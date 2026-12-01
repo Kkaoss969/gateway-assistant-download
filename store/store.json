@@ -72,7 +72,19 @@
     "de": "Der Gemini-Live-Assistent auf der Uhr: Sprache, Zuhause, Nachrichten, Telefonwecker und Hinweise. Aus dem Store bekommt er Schlüssel, Berechtigungen und Schutz vor Huaweis Energiesparen.",
     "ru": "Ассистент Gemini Live на часах: голос, умный дом, сообщения, будильники телефона и оповещения. Из Магазина он получает ключи, разрешения и защиту от энергосбережения Huawei."
    },
-   "permessi": []
+   "permessi": [],
+   "novita": {
+    "it": "Pagina «💡 Dispositivi» con i dispositivi di Google Home e il loro stato; resoconto dei consumi più preciso.",
+    "en": "New «💡 Devices» page with your Google Home devices and their state; more accurate battery report.",
+    "es": "Nueva página «💡 Dispositivos» con los dispositivos de Google Home y su estado; informe de consumo más preciso.",
+    "fr": "Nouvelle page « 💡 Appareils » avec les appareils Google Home et leur état ; rapport de consommation plus précis.",
+    "pt-PT": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o seu estado; relatório de consumo mais preciso.",
+    "pt-BR": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o estado deles; relatório de consumo mais preciso.",
+    "bg": "Нова страница «💡 Устройства» с устройствата от Google Home и състоянието им; по-точен отчет за консумацията.",
+    "tr": "Google Home cihazları ve durumlarıyla yeni «💡 Cihazlar» sayfası; daha doğru pil raporu.",
+    "de": "Neue Seite «💡 Geräte» mit deinen Google-Home-Geräten und ihrem Zustand; genauerer Verbrauchsbericht.",
+    "ru": "Новая страница «💡 Устройства» с устройствами Google Home и их состоянием; более точный отчёт о расходе батареи."
+   }
   },
   {
    "id": "nextup",
@@ -141,7 +153,19 @@
     "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
     "appops set $P LEGACY_STORAGE allow"
    ],
-   "codice": 116
+   "codice": 116,
+   "novita": {
+    "it": "Filtri Tutte, Non lette, Gruppi, Preferiti e liste con lo swipe; chiamate WhatsApp; testo degli avvisi più grande.",
+    "en": "All, Unread, Groups, Favourites and lists filters with swipe; WhatsApp calls; larger alert text.",
+    "es": "Filtros Todos, No leídos, Grupos, Favoritos y listas con deslizamiento; llamadas de WhatsApp; texto de avisos más grande.",
+    "fr": "Filtres Toutes, Non lues, Groupes, Favoris et listes avec balayage ; appels WhatsApp ; texte des alertes plus grand.",
+    "pt-PT": "Filtros Todas, Não lidas, Grupos, Favoritos e listas com deslizar; chamadas WhatsApp; texto dos avisos maior.",
+    "pt-BR": "Filtros Todas, Não lidas, Grupos, Favoritos e listas com deslizar; chamadas do WhatsApp; texto dos avisos maior.",
+    "bg": "Филтри Всички, Непрочетени, Групи, Любими и списъци с плъзгане; разговори в WhatsApp; по-голям текст на известията.",
+    "tr": "Kaydırmalı Tümü, Okunmamış, Gruplar, Favoriler ve listeler filtreleri; WhatsApp aramaları; daha büyük bildirim metni.",
+    "de": "Filter Alle, Ungelesen, Gruppen, Favoriten und Listen mit Wischen; WhatsApp-Anrufe; größerer Hinweistext.",
+    "ru": "Фильтры Все, Непрочитанные, Группы, Избранное и списки со свайпом; звонки WhatsApp; более крупный текст оповещений."
+   }
   },
   {
    "id": "nextgram",
@@ -183,7 +207,19 @@
     "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
     "appops set $P LEGACY_STORAGE allow"
    ],
-   "codice": 169
+   "codice": 169,
+   "novita": {
+    "it": "Swipe tra le cartelle come in Telegram; elenco delle chat salvato e subito pronto; «Segna tutte come lette» anche sui topic; testo degli avvisi più grande.",
+    "en": "Swipe between folders like in Telegram; chat list saved and ready at once; «Mark all as read» also for topics; larger alert text.",
+    "es": "Desliza entre carpetas como en Telegram; lista de chats guardada y lista al instante; «Marcar todo como leído» también en temas; texto de avisos más grande.",
+    "fr": "Balayage entre dossiers comme dans Telegram ; liste des discussions enregistrée et prête tout de suite ; « Tout marquer comme lu » aussi pour les sujets ; texte des alertes plus grand.",
+    "pt-PT": "Deslizar entre pastas como no Telegram; lista de conversas guardada e logo pronta; «Marcar tudo como lido» também nos tópicos; texto dos avisos maior.",
+    "pt-BR": "Deslize entre pastas como no Telegram; lista de conversas salva e pronta na hora; «Marcar tudo como lido» também nos tópicos; texto dos avisos maior.",
+    "bg": "Плъзгане между папките като в Telegram; списъкът с чатове е запазен и готов веднага; «Маркирай всички като прочетени» и за темите; по-голям текст на известията.",
+    "tr": "Telegram'daki gibi klasörler arasında kaydırma; sohbet listesi kayıtlı ve hemen hazır; konular için de «Tümünü okundu işaretle»; daha büyük bildirim metni.",
+    "de": "Wischen zwischen Ordnern wie in Telegram; Chatliste gespeichert und sofort bereit; «Alle als gelesen markieren» auch für Themen; größerer Hinweistext.",
+    "ru": "Свайп между папками как в Telegram; список чатов сохраняется и сразу готов; «Отметить всё прочитанным» и для тем; более крупный текст оповещений."
+   }
   }
  ]
 }
