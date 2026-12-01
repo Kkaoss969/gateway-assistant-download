@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.76",
-    "codice": 387,
+    "versione": "4.77",
+    "codice": 388,
     "novita": {
-      "it": "Le novità di ogni aggiornamento ora si vedono qui e nello Store; pagina Dispositivi di Google Home sugli orologi più veloce; per NextUp su Amazfit: cartella Vocali con il testo, velocità 1,5× e 2× e ascolto sul telefono.",
-      "en": "What's new in each update is now shown here and in the Store; faster Google Home Devices page on the watches; for NextUp on Amazfit: Voice folder with text, 1.5× and 2× speed and playback on the phone.",
-      "es": "Las novedades de cada actualización ahora se ven aquí y en la Tienda; página Dispositivos de Google Home en los relojes más rápida; para NextUp en Amazfit: carpeta Audios con el texto, velocidad 1,5× y 2× y escucha en el teléfono.",
-      "fr": "Les nouveautés de chaque mise à jour s'affichent maintenant ici et dans le Store ; page Appareils Google Home plus rapide sur les montres ; pour NextUp sur Amazfit : dossier Vocaux avec le texte, vitesse 1,5× et 2× et écoute sur le téléphone.",
-      "pt-PT": "As novidades de cada atualização aparecem agora aqui e na Loja; página Dispositivos do Google Home nos relógios mais rápida; para o NextUp no Amazfit: pasta Voz com o texto, velocidade 1,5× e 2× e audição no telemóvel.",
-      "pt-BR": "As novidades de cada atualização agora aparecem aqui e na Loja; página Dispositivos do Google Home nos relógios mais rápida; para o NextUp no Amazfit: pasta Áudios com o texto, velocidade 1,5× e 2× e reprodução no celular.",
-      "bg": "Новостите във всяка актуализация вече се виждат тук и в Магазина; по-бърза страница Устройства на Google Home на часовниците; за NextUp на Amazfit: папка Гласови с текст, скорост 1,5× и 2× и слушане на телефона.",
-      "tr": "Her güncellemenin yenilikleri artık burada ve Mağaza'da görünüyor; saatlerde daha hızlı Google Home Cihazlar sayfası; Amazfit'te NextUp için: metinli Sesli klasörü, 1,5× ve 2× hız ve telefonda dinleme.",
-      "de": "Die Neuerungen jedes Updates erscheinen jetzt hier und im Store; schnellere Google-Home-Geräteseite auf den Uhren; für NextUp auf Amazfit: Ordner Sprachnachrichten mit Text, 1,5×- und 2×-Tempo und Abspielen auf dem Telefon.",
-      "ru": "Что нового в каждом обновлении теперь видно здесь и в Магазине; более быстрая страница Устройства Google Home на часах; для NextUp на Amazfit: папка Голосовые с текстом, скорость 1,5× и 2× и прослушивание на телефоне."
+      "it": "Novità degli aggiornamenti anche sotto ogni orologio nella Home; niente più segnalazioni automatiche quando l'orologio è lontano o il telefono è senza rete; nel diario il motivo per cui Gateway si era chiuso.",
+      "en": "Update notes also under each watch on the Home screen; no more automatic reports when the watch is far away or the phone has no network; the diary now says why Gateway had closed.",
+      "es": "Novedades de las actualizaciones también bajo cada reloj en la Home; ya no hay informes automáticos cuando el reloj está lejos o el teléfono no tiene red; en el diario, el motivo por el que Gateway se había cerrado.",
+      "fr": "Nouveautés des mises à jour aussi sous chaque montre dans l'accueil ; plus de signalements automatiques quand la montre est loin ou le téléphone sans réseau ; le journal indique pourquoi Gateway s'était fermé.",
+      "pt-PT": "Novidades das atualizações também por baixo de cada relógio no ecrã inicial; sem relatórios automáticos quando o relógio está longe ou o telemóvel está sem rede; no diário, o motivo pelo qual o Gateway tinha fechado.",
+      "pt-BR": "Novidades das atualizações também abaixo de cada relógio na tela inicial; sem relatórios automáticos quando o relógio está longe ou o celular está sem rede; no diário, o motivo pelo qual o Gateway tinha fechado.",
+      "bg": "Новостите в обновленията и под всеки часовник на началния екран; без автоматични доклади, когато часовникът е далеч или телефонът е без мрежа; в дневника – защо Gateway се е затворил.",
+      "tr": "Güncelleme yenilikleri artık Ana ekranda her saatin altında da; saat uzaktayken veya telefonda ağ yokken otomatik rapor yok; günlükte Gateway'in neden kapandığı yazıyor.",
+      "de": "Update-Neuheiten jetzt auch unter jeder Uhr auf dem Startbildschirm; keine automatischen Meldungen mehr, wenn die Uhr weit weg ist oder das Telefon kein Netz hat; im Protokoll steht, warum Gateway beendet wurde.",
+      "ru": "Новое в обновлениях теперь и под каждыми часами на главном экране; больше нет автоматических отчётов, когда часы далеко или у телефона нет сети; в журнале указано, почему Gateway закрылся."
     }
   },
   "orologio": {
