@@ -41,6 +41,18 @@
       "tr": "Amazfit saatteki (Zepp OS) sesli asistan: Gemini ile sorular, ev, mesajlar, telefon alarmları ve uyarılar.",
       "de": "Der Sprachassistent auf der Amazfit-Uhr (Zepp OS): Fragen mit Gemini, Zuhause, Nachrichten, Handy-Wecker und Hinweise.",
       "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."
+     },
+     "novita": {
+      "it": "Pagina «💡 Dispositivi» con i dispositivi di Google Home e il loro stato.",
+      "en": "New «💡 Devices» page with your Google Home devices and their state.",
+      "es": "Nueva página «💡 Dispositivos» con los dispositivos de Google Home y su estado.",
+      "fr": "Nouvelle page « 💡 Appareils » avec les appareils Google Home et leur état.",
+      "pt-PT": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o seu estado.",
+      "pt-BR": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o estado deles.",
+      "bg": "Нова страница «💡 Устройства» с устройствата от Google Home и състоянието им.",
+      "tr": "Google Home cihazları ve durumlarıyla yeni «💡 Cihazlar» sayfası.",
+      "de": "Neue Seite «💡 Geräte» mit deinen Google-Home-Geräten und ihrem Zustand.",
+      "ru": "Новая страница «💡 Устройства» с устройствами Google Home и их состоянием."
      }
     },
     "harmony": {
@@ -57,6 +69,18 @@
       "tr": "HarmonyOS saatte (Watch 5, Ultimate 2…) Gemini Live asistanı: ses, ev, mesajlar, telefon alarmları ve uyarılar.",
       "de": "Der Gemini-Live-Assistent auf der HarmonyOS-Uhr (Watch 5, Ultimate 2…): Sprache, Zuhause, Nachrichten, Handy-Wecker und Hinweise.",
       "ru": "Ассистент Gemini Live на часах HarmonyOS (Watch 5, Ultimate 2…): голос, умный дом, сообщения, будильники телефона и оповещения."
+     },
+     "novita": {
+      "it": "Pagina «💡 Dispositivi» con i dispositivi di Google Home e il loro stato.",
+      "en": "New «💡 Devices» page with your Google Home devices and their state.",
+      "es": "Nueva página «💡 Dispositivos» con los dispositivos de Google Home y su estado.",
+      "fr": "Nouvelle page « 💡 Appareils » avec les appareils Google Home et leur état.",
+      "pt-PT": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o seu estado.",
+      "pt-BR": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o estado deles.",
+      "bg": "Нова страница «💡 Устройства» с устройствата от Google Home и състоянието им.",
+      "tr": "Google Home cihazları ve durumlarıyla yeni «💡 Cihazlar» sayfası.",
+      "de": "Neue Seite «💡 Geräte» mit deinen Google-Home-Geräten und ihrem Zustand.",
+      "ru": "Новая страница «💡 Устройства» с устройствами Google Home и их состоянием."
      }
     }
    },
@@ -109,6 +133,18 @@
       "tr": "Amazfit saatte (Zepp OS) WhatsApp: sohbetler ve mesajlar telefondaki Gateway'in doğrudan WhatsApp'ı üzerinden geçer, ek bağlı cihaz olmadan.",
       "de": "WhatsApp auf der Amazfit-Uhr (Zepp OS): Chats und Nachrichten laufen über Gateways direktes WhatsApp am Handy, ohne weiteres verknüpftes Gerät.",
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
+     },
+     "novita": {
+      "it": "Filtri Tutte, Non lette, Gruppi e Vocali con lo swipe; cartella Vocali con il testo dei vocali; nell'ascolto volume, velocità 1,5× e 2×, ascolto sul telefono e vocale successivo; vocali tenuti sull'orologio.",
+      "en": "All, Unread, Groups and Voice filters with swipe; Voice folder with the text of voice messages; while listening: volume, 1.5× and 2× speed, play on the phone and next message; voice messages kept on the watch.",
+      "es": "Filtros Todos, No leídos, Grupos y Audios con deslizamiento; carpeta Audios con el texto de los audios; al escuchar: volumen, velocidad 1,5× y 2×, escucha en el teléfono y audio siguiente; audios guardados en el reloj.",
+      "fr": "Filtres Toutes, Non lues, Groupes et Vocaux avec balayage ; dossier Vocaux avec le texte des messages vocaux ; à l'écoute : volume, vitesse 1,5× et 2×, écoute sur le téléphone et vocal suivant ; vocaux gardés sur la montre.",
+      "pt-PT": "Filtros Todas, Não lidas, Grupos e Voz com deslizar; pasta Voz com o texto das mensagens de voz; ao ouvir: volume, velocidade 1,5× e 2×, ouvir no telemóvel e mensagem seguinte; mensagens de voz guardadas no relógio.",
+      "pt-BR": "Filtros Todas, Não lidas, Grupos e Áudios com deslizar; pasta Áudios com o texto dos áudios; ao ouvir: volume, velocidade 1,5× e 2×, ouvir no celular e próximo áudio; áudios guardados no relógio.",
+      "bg": "Филтри Всички, Непрочетени, Групи и Гласови с плъзгане; папка Гласови с текста на съобщенията; при слушане: сила на звука, скорост 1,5× и 2×, слушане на телефона и следващо; гласовите остават на часовника.",
+      "tr": "Kaydırmalı Tümü, Okunmamış, Gruplar ve Sesli filtreleri; sesli mesajların metniyle Sesli klasörü; dinlerken ses düzeyi, 1,5× ve 2× hız, telefonda dinleme ve sonraki mesaj; sesli mesajlar saatte saklanır.",
+      "de": "Filter Alle, Ungelesen, Gruppen und Sprachnachrichten mit Wischen; Ordner Sprachnachrichten mit dem Text; beim Hören: Lautstärke, Tempo 1,5× und 2×, auf dem Telefon hören und nächste Nachricht; Sprachnachrichten bleiben auf der Uhr.",
+      "ru": "Фильтры Все, Непрочитанные, Группы и Голосовые со свайпом; папка Голосовые с текстом сообщений; при прослушивании: громкость, скорость 1,5× и 2×, прослушивание на телефоне и следующее; голосовые хранятся на часах."
      }
     }
    },
