@@ -7,13 +7,13 @@
    "nome": "Live Assistant",
    "pkg": "it.gemini.live",
    "icona": "live.png",
-   "versione": "1.1.199 · 580",
+   "versione": "1.1.199 · 584",
    "sistemi": {
     "huawei": "LiveAssistant.apk",
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.124 · 580",
+     "versione": "1.1.124 · 584",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -98,16 +98,16 @@
    },
    "permessi": [],
    "novita": {
-    "it": "Pagina «💡 Dispositivi» con i dispositivi di Google Home e il loro stato; resoconto dei consumi più preciso.",
-    "en": "New «💡 Devices» page with your Google Home devices and their state; more accurate battery report.",
-    "es": "Nueva página «💡 Dispositivos» con los dispositivos de Google Home y su estado; informe de consumo más preciso.",
-    "fr": "Nouvelle page « 💡 Appareils » avec les appareils Google Home et leur état ; rapport de consommation plus précis.",
-    "pt-PT": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o seu estado; relatório de consumo mais preciso.",
-    "pt-BR": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o estado deles; relatório de consumo mais preciso.",
-    "bg": "Нова страница «💡 Устройства» с устройствата от Google Home и състоянието им; по-точен отчет за консумацията.",
-    "tr": "Google Home cihazları ve durumlarıyla yeni «💡 Cihazlar» sayfası; daha doğru pil raporu.",
-    "de": "Neue Seite «💡 Geräte» mit deinen Google-Home-Geräten und ihrem Zustand; genauerer Verbrauchsbericht.",
-    "ru": "Новая страница «💡 Устройства» с устройствами Google Home и их состоянием; более точный отчёт о расходе батареи."
+    "it": "Telegram sull'orologio di nuovo funzionante (passa dal Bluetooth di Gateway, niente più chiusure dell'app) e si scollega sempre; novità degli aggiornamenti nelle impostazioni.",
+    "en": "Telegram on the watch works again (goes through Gateway's Bluetooth, no more app crashes) and always unlinks; update notes in the settings.",
+    "es": "Telegram en el reloj vuelve a funcionar (pasa por el Bluetooth de Gateway, sin más cierres de la app) y siempre se desvincula; novedades de las actualizaciones en los ajustes.",
+    "fr": "Telegram sur la montre fonctionne de nouveau (via le Bluetooth de Gateway, plus de plantages de l'app) et se dissocie toujours ; nouveautés des mises à jour dans les réglages.",
+    "pt-PT": "O Telegram no relógio volta a funcionar (passa pelo Bluetooth do Gateway, sem fechos da app) e desassocia-se sempre; novidades das atualizações nas definições.",
+    "pt-BR": "O Telegram no relógio volta a funcionar (passa pelo Bluetooth do Gateway, sem fechamentos do app) e sempre se desvincula; novidades das atualizações nas configurações.",
+    "bg": "Telegram на часовника работи отново (през Bluetooth на Gateway, без сривове на приложението) и винаги се прекъсва; новостите в обновленията са в настройките.",
+    "tr": "Saatte Telegram yeniden çalışıyor (Gateway'in Bluetooth'u üzerinden, uygulama artık çökmüyor) ve bağlantısı her zaman kesiliyor; güncelleme yenilikleri ayarlarda.",
+    "de": "Telegram auf der Uhr funktioniert wieder (über das Bluetooth von Gateway, keine App-Abstürze mehr) und lässt sich immer trennen; Update-Neuheiten in den Einstellungen.",
+    "ru": "Telegram на часах снова работает (через Bluetooth Gateway, без вылетов приложения) и всегда отвязывается; новое в обновлениях — в настройках."
    }
   },
   {
