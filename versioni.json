@@ -16,7 +16,19 @@
     }
   },
   "orologio": {
-    "versione": "1.3.95"
+    "versione": "1.3.95",
+    "novita": {
+      "it": "Le novità di ogni aggiornamento compaiono sull'orologio, sotto il pulsante, nella lingua dell'orologio.",
+      "en": "What's new in each update now appears on the watch, under the button, in the watch's language.",
+      "es": "Las novedades de cada actualización aparecen en el reloj, bajo el botón, en el idioma del reloj.",
+      "fr": "Les nouveautés de chaque mise à jour s'affichent sur la montre, sous le bouton, dans la langue de la montre.",
+      "pt-PT": "As novidades de cada atualização aparecem no relógio, por baixo do botão, no idioma do relógio.",
+      "pt-BR": "As novidades de cada atualização aparecem no relógio, abaixo do botão, no idioma do relógio.",
+      "bg": "Новостите във всяко обновление се показват на часовника, под бутона, на езика на часовника.",
+      "tr": "Her güncellemenin yenilikleri saatte, düğmenin altında, saatin dilinde görünür.",
+      "de": "Die Neuheiten jedes Updates erscheinen auf der Uhr unter der Schaltfläche, in der Sprache der Uhr.",
+      "ru": "Новое в каждом обновлении показывается на часах под кнопкой, на языке часов."
+    }
   },
   "orologioLive": {
     "versione": "1.1.199",
