@@ -1,1 +1,261 @@
-{"versione": 1, "nota": "Catalogo dello Store di Gateway: versioni pubblicate.", "app": [{"id": "live", "nome": "Live Assistant", "pkg": "it.gemini.live", "icona": "live.png", "versione": "1.1.199 · 584", "sistemi": {"huawei": "LiveAssistant.apk", "wear": {"file": "LiveAssistantWear.apk", "pkg": "it.gemini.ponte", "versione": "1.1.124 · 584", "desc": {"it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.", "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.", "es": "El asistente de voz en el reloj Wear OS: preguntas con Gemini, casa, mensajes, alarmas del teléfono y avisos. Gateway da permisos, accesibilidad y claves.", "fr": "L'assistant vocal sur la montre Wear OS : questions avec Gemini, maison, messages, alarmes du téléphone et alertes. Gateway règle autorisations, accessibilité et clés.", "pt-PT": "O assistente de voz no relógio Wear OS: perguntas com o Gemini, casa, mensagens, alarmes do telemóvel e avisos. O Gateway dá permissões, acessibilidade e chaves.", "pt-BR": "O assistente de voz no relógio Wear OS: perguntas com o Gemini, casa, mensagens, alarmes do celular e avisos. O Gateway dá permissões, acessibilidade e chaves.", "bg": "Гласовият асистент на часовника Wear OS: въпроси с Gemini, дом, съобщения, аларми на телефона и известия. Gateway дава разрешения, достъпност и ключове.", "tr": "Wear OS saatteki sesli asistan: Gemini ile sorular, ev, mesajlar, telefon alarmları ve uyarılar. Gateway izinleri, erişilebilirliği ve anahtarları ayarlar.", "de": "Der Sprachassistent auf der Wear OS-Uhr: Fragen mit Gemini, Zuhause, Nachrichten, Handy-Wecker und Hinweise. Gateway setzt Berechtigungen, Bedienungshilfe und Schlüssel.", "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."}}, "amazfit": {"qr": true, "versione": "1.3.94", "desc": {"it": "L'assistente vocale sull'orologio Amazfit (Zepp OS): domande con Gemini, casa, messaggi, sveglie del telefono e avvisi.", "en": "The voice assistant on the Amazfit watch (Zepp OS): questions with Gemini, home, messages, phone alarms and alerts.", "es": "El asistente de voz en el reloj Amazfit (Zepp OS): preguntas con Gemini, casa, mensajes, alarmas del teléfono y avisos.", "fr": "L'assistant vocal sur la montre Amazfit (Zepp OS) : questions avec Gemini, maison, messages, alarmes du téléphone et alertes.", "pt-PT": "O assistente de voz no relógio Amazfit (Zepp OS): perguntas com o Gemini, casa, mensagens, alarmes do telemóvel e avisos.", "pt-BR": "O assistente de voz no relógio Amazfit (Zepp OS): perguntas com o Gemini, casa, mensagens, alarmes do celular e avisos.", "bg": "Гласовият асистент на часовника Amazfit (Zepp OS): въпроси с Gemini, дом, съобщения, аларми на телефона и известия.", "tr": "Amazfit saatteki (Zepp OS) sesli asistan: Gemini ile sorular, ev, mesajlar, telefon alarmları ve uyarılar.", "de": "Der Sprachassistent auf der Amazfit-Uhr (Zepp OS): Fragen mit Gemini, Zuhause, Nachrichten, Handy-Wecker und Hinweise.", "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."}, "novita": {"it": "Le novità di ogni aggiornamento compaiono sull'orologio, sotto il pulsante, nella lingua dell'orologio.", "en": "What's new in each update now appears on the watch, under the button, in the watch's language.", "es": "Las novedades de cada actualización aparecen en el reloj, bajo el botón, en el idioma del reloj.", "fr": "Les nouveautés de chaque mise à jour s'affichent sur la montre, sous le bouton, dans la langue de la montre.", "pt-PT": "As novidades de cada atualização aparecem no relógio, por baixo do botão, no idioma do relógio.", "pt-BR": "As novidades de cada atualização aparecem no relógio, abaixo do botão, no idioma do relógio.", "bg": "Новостите във всяко обновление се показват на часовника, под бутона, на езика на часовника.", "tr": "Her güncellemenin yenilikleri saatte, düğmenin altında, saatin dilinde görünür.", "de": "Die Neuheiten jedes Updates erscheinen auf der Uhr unter der Schaltfläche, in der Sprache der Uhr.", "ru": "Новое в каждом обновлении показывается на часах под кнопкой, на языке часов."}}, "harmony": {"esterno": true, "versione": "0.4.49", "desc": {"it": "L'assistente con Gemini Live sull'orologio HarmonyOS (Watch 5, Ultimate 2…): voce, casa, messaggi, sveglie del telefono e avvisi.", "en": "The Gemini Live assistant on the HarmonyOS watch (Watch 5, Ultimate 2…): voice, home, messages, phone alarms and alerts.", "es": "El asistente con Gemini Live en el reloj HarmonyOS (Watch 5, Ultimate 2…): voz, casa, mensajes, alarmas del teléfono y avisos.", "fr": "L'assistant Gemini Live sur la montre HarmonyOS (Watch 5, Ultimate 2…) : voix, maison, messages, alarmes du téléphone et alertes.", "pt-PT": "O assistente com Gemini Live no relógio HarmonyOS (Watch 5, Ultimate 2…): voz, casa, mensagens, alarmes do telemóvel e avisos.", "pt-BR": "O assistente com Gemini Live no relógio HarmonyOS (Watch 5, Ultimate 2…): voz, casa, mensagens, alarmes do celular e avisos.", "bg": "Асистентът с Gemini Live на часовника с HarmonyOS (Watch 5, Ultimate 2…): глас, дом, съобщения, аларми на телефона и известия.", "tr": "HarmonyOS saatte (Watch 5, Ultimate 2…) Gemini Live asistanı: ses, ev, mesajlar, telefon alarmları ve uyarılar.", "de": "Der Gemini-Live-Assistent auf der HarmonyOS-Uhr (Watch 5, Ultimate 2…): Sprache, Zuhause, Nachrichten, Handy-Wecker und Hinweise.", "ru": "Ассистент Gemini Live на часах HarmonyOS (Watch 5, Ultimate 2…): голос, умный дом, сообщения, будильники телефона и оповещения."}, "novita": {"it": "Pagina «💡 Dispositivi» con i dispositivi di Google Home e il loro stato.", "en": "New «💡 Devices» page with your Google Home devices and their state.", "es": "Nueva página «💡 Dispositivos» con los dispositivos de Google Home y su estado.", "fr": "Nouvelle page « 💡 Appareils » avec les appareils Google Home et leur état.", "pt-PT": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o seu estado.", "pt-BR": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o estado deles.", "bg": "Нова страница «💡 Устройства» с устройствата от Google Home и състоянието им.", "tr": "Google Home cihazları ve durumlarıyla yeni «💡 Cihazlar» sayfası.", "de": "Neue Seite «💡 Geräte» mit deinen Google-Home-Geräten und ihrem Zustand.", "ru": "Новая страница «💡 Устройства» с устройствами Google Home и их состоянием."}}}, "desc": {"it": "L'assistente con Gemini Live sull'orologio: voce, casa, messaggi, sveglie del telefono e avvisi. Dallo Store riceve chiavi, permessi e protezioni dal risparmio energetico di Huawei.", "en": "The Gemini Live assistant on the watch: voice, home, messages, phone alarms and alerts. From the Store it gets keys, permissions and protection from Huawei's power saving.", "es": "El asistente con Gemini Live en el reloj: voz, casa, mensajes, alarmas del teléfono y avisos. Desde la Store recibe claves, permisos y protección del ahorro de energía de Huawei.", "fr": "L'assistant Gemini Live sur la montre : voix, maison, messages, réveils du téléphone et alertes. Depuis le Store il reçoit clés, autorisations et protection contre l'économie d'énergie de Huawei.", "pt-PT": "O assistente com Gemini Live no relógio: voz, casa, mensagens, alarmes do telemóvel e avisos. Pela Store recebe chaves, permissões e proteção da poupança de energia da Huawei.", "pt-BR": "O assistente com Gemini Live no relógio: voz, casa, mensagens, alarmes do celular e avisos. Pela Store recebe chaves, permissões e proteção da economia de energia da Huawei.", "bg": "Асистентът с Gemini Live на часовника: глас, дом, съобщения, аларми на телефона и известия. От Store получава ключове, разрешения и защита от пестенето на енергия на Huawei.", "tr": "Saatte Gemini Live asistanı: ses, ev, mesajlar, telefon alarmları ve bildirimler. Store'dan anahtarları, izinleri ve Huawei güç tasarrufuna karşı korumayı alır.", "de": "Der Gemini-Live-Assistent auf der Uhr: Sprache, Zuhause, Nachrichten, Telefonwecker und Hinweise. Aus dem Store bekommt er Schlüssel, Berechtigungen und Schutz vor Huaweis Energiesparen.", "ru": "Ассистент Gemini Live на часах: голос, умный дом, сообщения, будильники телефона и оповещения. Из Магазина он получает ключи, разрешения и защиту от энергосбережения Huawei."}, "permessi": [], "novita": {"it": "Telegram sull'orologio di nuovo funzionante (passa dal Bluetooth di Gateway, niente più chiusure dell'app) e si scollega sempre; novità degli aggiornamenti nelle impostazioni.", "en": "Telegram on the watch works again (goes through Gateway's Bluetooth, no more app crashes) and always unlinks; update notes in the settings.", "es": "Telegram en el reloj vuelve a funcionar (pasa por el Bluetooth de Gateway, sin más cierres de la app) y siempre se desvincula; novedades de las actualizaciones en los ajustes.", "fr": "Telegram sur la montre fonctionne de nouveau (via le Bluetooth de Gateway, plus de plantages de l'app) et se dissocie toujours ; nouveautés des mises à jour dans les réglages.", "pt-PT": "O Telegram no relógio volta a funcionar (passa pelo Bluetooth do Gateway, sem fechos da app) e desassocia-se sempre; novidades das atualizações nas definições.", "pt-BR": "O Telegram no relógio volta a funcionar (passa pelo Bluetooth do Gateway, sem fechamentos do app) e sempre se desvincula; novidades das atualizações nas configurações.", "bg": "Telegram на часовника работи отново (през Bluetooth на Gateway, без сривове на приложението) и винаги се прекъсва; новостите в обновленията са в настройките.", "tr": "Saatte Telegram yeniden çalışıyor (Gateway'in Bluetooth'u üzerinden, uygulama artık çökmüyor) ve bağlantısı her zaman kesiliyor; güncelleme yenilikleri ayarlarda.", "de": "Telegram auf der Uhr funktioniert wieder (über das Bluetooth von Gateway, keine App-Abstürze mehr) und lässt sich immer trennen; Update-Neuheiten in den Einstellungen.", "ru": "Telegram на часах снова работает (через Bluetooth Gateway, без вылетов приложения) и всегда отвязывается; новое в обновлениях — в настройках."}}, {"id": "nextup", "nome": "NextUp", "pkg": "it.gemini.nextup", "icona": "nextup.png", "versione": "0.1.0-116", "sistemi": {"huawei": "NextUp.apk", "wear": "NextUp.apk", "amazfit": {"qr": "prova/nextup-amazfit/", "versione": "0.0.2", "desc": {"it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.", "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.", "es": "WhatsApp en el reloj Amazfit (Zepp OS): los chats y mensajes pasan por el WhatsApp directo de Gateway en el teléfono, sin otro dispositivo vinculado.", "fr": "WhatsApp sur la montre Amazfit (Zepp OS) : discussions et messages passent par le WhatsApp direct de Gateway sur le téléphone, sans autre appareil associé.", "pt-PT": "WhatsApp no relógio Amazfit (Zepp OS): conversas e mensagens passam pelo WhatsApp direto do Gateway no telemóvel, sem outro dispositivo associado.", "pt-BR": "WhatsApp no relógio Amazfit (Zepp OS): conversas e mensagens passam pelo WhatsApp direto do Gateway no celular, sem outro aparelho conectado.", "bg": "WhatsApp на часовника Amazfit (Zepp OS): чатовете и съобщенията минават през директния WhatsApp на Gateway в телефона, без още едно свързано устройство.", "tr": "Amazfit saatte (Zepp OS) WhatsApp: sohbetler ve mesajlar telefondaki Gateway'in doğrudan WhatsApp'ı üzerinden geçer, ek bağlı cihaz olmadan.", "de": "WhatsApp auf der Amazfit-Uhr (Zepp OS): Chats und Nachrichten laufen über Gateways direktes WhatsApp am Handy, ohne weiteres verknüpftes Gerät.", "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."}, "novita": {"it": "Video e GIF dei messaggi si guardano sull'orologio, con l'audio (tocca il ▶ sulla miniatura).", "en": "Message videos and GIFs play on the watch, with sound (tap ▶ on the thumbnail).", "es": "Los vídeos y GIF de los mensajes se ven en el reloj, con sonido (toca ▶ en la miniatura).", "fr": "Les vidéos et GIF des messages se regardent sur la montre, avec le son (touchez ▶ sur la miniature).", "pt-PT": "Os vídeos e GIF das mensagens veem-se no relógio, com som (toque em ▶ na miniatura).", "pt-BR": "Vídeos e GIFs das mensagens rodam no relógio, com som (toque em ▶ na miniatura).", "bg": "Видеата и GIF-овете от съобщенията се гледат на часовника, със звук (докоснете ▶ върху миниатюрата).", "tr": "Mesajlardaki videolar ve GIF'ler saatte sesli oynatılır (küçük resimdeki ▶ simgesine dokunun).", "de": "Videos und GIFs aus Nachrichten laufen auf der Uhr, mit Ton (▶ auf dem Vorschaubild antippen).", "ru": "Видео и GIF из сообщений воспроизводятся на часах со звуком (нажмите ▶ на миниатюре)."}}}, "desc": {"it": "WhatsApp completo sull'orologio: chat, vocali, foto, avvisi e risposte, anche lontano dal telefono.", "en": "Full WhatsApp on the watch: chats, voice notes, photos, alerts and replies, even away from the phone.", "es": "WhatsApp completo en el reloj: chats, audios, fotos, avisos y respuestas, incluso lejos del teléfono.", "fr": "WhatsApp complet sur la montre : discussions, vocaux, photos, alertes et réponses, même loin du téléphone.", "pt-PT": "WhatsApp completo no relógio: conversas, mensagens de voz, fotos, avisos e respostas, mesmo longe do telemóvel.", "pt-BR": "WhatsApp completo no relógio: conversas, áudios, fotos, avisos e respostas, mesmo longe do celular.", "bg": "Пълен WhatsApp на часовника: чатове, гласови съобщения, снимки, известия и отговори, дори далеч от телефона.", "tr": "Saatte tam WhatsApp: sohbetler, sesli mesajlar, fotoğraflar, bildirimler ve yanıtlar, telefondan uzaktayken bile.", "de": "Vollständiges WhatsApp auf der Uhr: Chats, Sprachnachrichten, Fotos, Hinweise und Antworten, auch fern vom Telefon.", "ru": "Полноценный WhatsApp на часах: чаты, голосовые сообщения, фото, оповещения и ответы, даже вдали от телефона."}, "avviso": {"it": "NextUp non è un'app ufficiale di WhatsApp: usarla può portare al blocco del numero. Usala a tuo rischio, meglio con un numero secondario.", "en": "NextUp is not an official WhatsApp app: using it may get your number banned. Use it at your own risk, preferably with a secondary number.", "es": "NextUp no es una app oficial de WhatsApp: usarla puede llevar al bloqueo del número. Úsala bajo tu responsabilidad, mejor con un número secundario.", "fr": "NextUp n'est pas une app officielle de WhatsApp : l'utiliser peut entraîner le blocage du numéro. À vos risques, de préférence avec un numéro secondaire.", "pt-PT": "O NextUp não é uma app oficial do WhatsApp: usá-la pode levar ao bloqueio do número. Use por sua conta e risco, de preferência com um número secundário.", "pt-BR": "O NextUp não é um app oficial do WhatsApp: usar pode levar ao bloqueio do número. Use por sua conta e risco, de preferência com um número secundário.", "bg": "NextUp не е официално приложение на WhatsApp: използването му може да доведе до блокиране на номера. На ваш риск, по-добре с втори номер.", "tr": "NextUp resmi bir WhatsApp uygulaması değildir: kullanmak numaranın engellenmesine yol açabilir. Riski size ait, tercihen ikinci bir numarayla kullanın.", "de": "NextUp ist keine offizielle WhatsApp-App: die Nutzung kann zur Sperrung der Nummer führen. Nutzung auf eigenes Risiko, am besten mit einer Zweitnummer.", "ru": "NextUp — не официальное приложение WhatsApp: за его использование номер могут заблокировать. Используйте на свой риск, лучше со вторым номером."}, "permessi": ["pm grant $P android.permission.RECORD_AUDIO", "pm grant $P android.permission.POST_NOTIFICATIONS", "pm grant $P android.permission.READ_MEDIA_IMAGES", "pm grant $P android.permission.READ_EXTERNAL_STORAGE", "pm grant $P android.permission.ACCESS_COARSE_LOCATION", "pm grant $P android.permission.ACCESS_FINE_LOCATION", "dumpsys deviceidle whitelist +$P", "cmd appops set $P RUN_ANY_IN_BACKGROUND allow", "cmd appops set $P RUN_IN_BACKGROUND allow", "am set-standby-bucket $P active", "appops set $P SYSTEM_ALERT_WINDOW allow", "appops set $P MANAGE_EXTERNAL_STORAGE allow", "appops set $P REQUEST_INSTALL_PACKAGES allow", "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE", "appops set $P LEGACY_STORAGE allow"], "codice": 116, "novita": {"it": "Filtri Tutte, Non lette, Gruppi, Preferiti e liste con lo swipe; chiamate WhatsApp; testo degli avvisi più grande.", "en": "All, Unread, Groups, Favourites and lists filters with swipe; WhatsApp calls; larger alert text.", "es": "Filtros Todos, No leídos, Grupos, Favoritos y listas con deslizamiento; llamadas de WhatsApp; texto de avisos más grande.", "fr": "Filtres Toutes, Non lues, Groupes, Favoris et listes avec balayage ; appels WhatsApp ; texte des alertes plus grand.", "pt-PT": "Filtros Todas, Não lidas, Grupos, Favoritos e listas com deslizar; chamadas WhatsApp; texto dos avisos maior.", "pt-BR": "Filtros Todas, Não lidas, Grupos, Favoritos e listas com deslizar; chamadas do WhatsApp; texto dos avisos maior.", "bg": "Филтри Всички, Непрочетени, Групи, Любими и списъци с плъзгане; разговори в WhatsApp; по-голям текст на известията.", "tr": "Kaydırmalı Tümü, Okunmamış, Gruplar, Favoriler ve listeler filtreleri; WhatsApp aramaları; daha büyük bildirim metni.", "de": "Filter Alle, Ungelesen, Gruppen, Favoriten und Listen mit Wischen; WhatsApp-Anrufe; größerer Hinweistext.", "ru": "Фильтры Все, Непрочитанные, Группы, Избранное и списки со свайпом; звонки WhatsApp; более крупный текст оповещений."}}, {"id": "nextgram", "nome": "NextGram", "pkg": "it.gemini.nextgram", "icona": "nextgram.png", "versione": "0.1.0-169", "sistemi": {"huawei": "NextGram.apk", "wear": "NextGram.apk"}, "desc": {"it": "Telegram sull'orologio: chat, vocali, foto, sticker e avvisi, anche senza il telefono.", "en": "Telegram on the watch: chats, voice notes, photos, stickers and alerts, even without the phone.", "es": "Telegram en el reloj: chats, audios, fotos, stickers y avisos, incluso sin el teléfono.", "fr": "Telegram sur la montre : discussions, vocaux, photos, stickers et alertes, même sans le téléphone.", "pt-PT": "Telegram no relógio: conversas, mensagens de voz, fotos, stickers e avisos, mesmo sem o telemóvel.", "pt-BR": "Telegram no relógio: conversas, áudios, fotos, figurinhas e avisos, mesmo sem o celular.", "bg": "Telegram на часовника: чатове, гласови съобщения, снимки, стикери и известия, дори без телефона.", "tr": "Saatte Telegram: sohbetler, sesli mesajlar, fotoğraflar, çıkartmalar ve bildirimler, telefon olmadan bile.", "de": "Telegram auf der Uhr: Chats, Sprachnachrichten, Fotos, Sticker und Hinweise, auch ohne Telefon.", "ru": "Telegram на часах: чаты, голосовые сообщения, фото, стикеры и оповещения, даже без телефона."}, "permessi": ["pm grant $P android.permission.RECORD_AUDIO", "pm grant $P android.permission.POST_NOTIFICATIONS", "pm grant $P android.permission.READ_MEDIA_IMAGES", "pm grant $P android.permission.READ_EXTERNAL_STORAGE", "pm grant $P android.permission.ACCESS_COARSE_LOCATION", "pm grant $P android.permission.ACCESS_FINE_LOCATION", "pm grant $P android.permission.BLUETOOTH_CONNECT", "dumpsys deviceidle whitelist +$P", "cmd appops set $P RUN_ANY_IN_BACKGROUND allow", "cmd appops set $P RUN_IN_BACKGROUND allow", "am set-standby-bucket $P active", "appops set $P SYSTEM_ALERT_WINDOW allow", "appops set $P REQUEST_INSTALL_PACKAGES allow", "appops set $P MANAGE_EXTERNAL_STORAGE allow", "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE", "appops set $P LEGACY_STORAGE allow"], "codice": 169, "novita": {"it": "Swipe tra le cartelle come in Telegram; elenco delle chat salvato e subito pronto; «Segna tutte come lette» anche sui topic; testo degli avvisi più grande.", "en": "Swipe between folders like in Telegram; chat list saved and ready at once; «Mark all as read» also for topics; larger alert text.", "es": "Desliza entre carpetas como en Telegram; lista de chats guardada y lista al instante; «Marcar todo como leído» también en temas; texto de avisos más grande.", "fr": "Balayage entre dossiers comme dans Telegram ; liste des discussions enregistrée et prête tout de suite ; « Tout marquer comme lu » aussi pour les sujets ; texte des alertes plus grand.", "pt-PT": "Deslizar entre pastas como no Telegram; lista de conversas guardada e logo pronta; «Marcar tudo como lido» também nos tópicos; texto dos avisos maior.", "pt-BR": "Deslize entre pastas como no Telegram; lista de conversas salva e pronta na hora; «Marcar tudo como lido» também nos tópicos; texto dos avisos maior.", "bg": "Плъзгане между папките като в Telegram; списъкът с чатове е запазен и готов веднага; «Маркирай всички като прочетени» и за темите; по-голям текст на известията.", "tr": "Telegram'daki gibi klasörler arasında kaydırma; sohbet listesi kayıtlı ve hemen hazır; konular için de «Tümünü okundu işaretle»; daha büyük bildirim metni.", "de": "Wischen zwischen Ordnern wie in Telegram; Chatliste gespeichert und sofort bereit; «Alle als gelesen markieren» auch für Themen; größerer Hinweistext.", "ru": "Свайп между папками как в Telegram; список чатов сохраняется и сразу готов; «Отметить всё прочитанным» и для тем; более крупный текст оповещений."}}]}
+{
+ "versione": 1,
+ "nota": "Catalogo dello Store di Gateway: versioni pubblicate.",
+ "app": [
+  {
+   "id": "live",
+   "nome": "Live Assistant",
+   "pkg": "it.gemini.live",
+   "icona": "live.png",
+   "versione": "1.1.199 · 584",
+   "sistemi": {
+    "huawei": "LiveAssistant.apk",
+    "wear": {
+     "file": "LiveAssistantWear.apk",
+     "pkg": "it.gemini.ponte",
+     "versione": "1.1.124 · 584",
+     "desc": {
+      "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
+      "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
+      "es": "El asistente de voz en el reloj Wear OS: preguntas con Gemini, casa, mensajes, alarmas del teléfono y avisos. Gateway da permisos, accesibilidad y claves.",
+      "fr": "L'assistant vocal sur la montre Wear OS : questions avec Gemini, maison, messages, alarmes du téléphone et alertes. Gateway règle autorisations, accessibilité et clés.",
+      "pt-PT": "O assistente de voz no relógio Wear OS: perguntas com o Gemini, casa, mensagens, alarmes do telemóvel e avisos. O Gateway dá permissões, acessibilidade e chaves.",
+      "pt-BR": "O assistente de voz no relógio Wear OS: perguntas com o Gemini, casa, mensagens, alarmes do celular e avisos. O Gateway dá permissões, acessibilidade e chaves.",
+      "bg": "Гласовият асистент на часовника Wear OS: въпроси с Gemini, дом, съобщения, аларми на телефона и известия. Gateway дава разрешения, достъпност и ключове.",
+      "tr": "Wear OS saatteki sesli asistan: Gemini ile sorular, ev, mesajlar, telefon alarmları ve uyarılar. Gateway izinleri, erişilebilirliği ve anahtarları ayarlar.",
+      "de": "Der Sprachassistent auf der Wear OS-Uhr: Fragen mit Gemini, Zuhause, Nachrichten, Handy-Wecker und Hinweise. Gateway setzt Berechtigungen, Bedienungshilfe und Schlüssel.",
+      "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
+     }
+    },
+    "amazfit": {
+     "qr": true,
+     "versione": "1.3.94",
+     "desc": {
+      "it": "L'assistente vocale sull'orologio Amazfit (Zepp OS): domande con Gemini, casa, messaggi, sveglie del telefono e avvisi.",
+      "en": "The voice assistant on the Amazfit watch (Zepp OS): questions with Gemini, home, messages, phone alarms and alerts.",
+      "es": "El asistente de voz en el reloj Amazfit (Zepp OS): preguntas con Gemini, casa, mensajes, alarmas del teléfono y avisos.",
+      "fr": "L'assistant vocal sur la montre Amazfit (Zepp OS) : questions avec Gemini, maison, messages, alarmes du téléphone et alertes.",
+      "pt-PT": "O assistente de voz no relógio Amazfit (Zepp OS): perguntas com o Gemini, casa, mensagens, alarmes do telemóvel e avisos.",
+      "pt-BR": "O assistente de voz no relógio Amazfit (Zepp OS): perguntas com o Gemini, casa, mensagens, alarmes do celular e avisos.",
+      "bg": "Гласовият асистент на часовника Amazfit (Zepp OS): въпроси с Gemini, дом, съобщения, аларми на телефона и известия.",
+      "tr": "Amazfit saatteki (Zepp OS) sesli asistan: Gemini ile sorular, ev, mesajlar, telefon alarmları ve uyarılar.",
+      "de": "Der Sprachassistent auf der Amazfit-Uhr (Zepp OS): Fragen mit Gemini, Zuhause, Nachrichten, Handy-Wecker und Hinweise.",
+      "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."
+     },
+     "novita": {
+      "it": "Le novità di ogni aggiornamento compaiono sull'orologio, sotto il pulsante, nella lingua dell'orologio.",
+      "en": "What's new in each update now appears on the watch, under the button, in the watch's language.",
+      "es": "Las novedades de cada actualización aparecen en el reloj, bajo el botón, en el idioma del reloj.",
+      "fr": "Les nouveautés de chaque mise à jour s'affichent sur la montre, sous le bouton, dans la langue de la montre.",
+      "pt-PT": "As novidades de cada atualização aparecem no relógio, por baixo do botão, no idioma do relógio.",
+      "pt-BR": "As novidades de cada atualização aparecem no relógio, abaixo do botão, no idioma do relógio.",
+      "bg": "Новостите във всяко обновление се показват на часовника, под бутона, на езика на часовника.",
+      "tr": "Her güncellemenin yenilikleri saatte, düğmenin altında, saatin dilinde görünür.",
+      "de": "Die Neuheiten jedes Updates erscheinen auf der Uhr unter der Schaltfläche, in der Sprache der Uhr.",
+      "ru": "Новое в каждом обновлении показывается на часах под кнопкой, на языке часов."
+     }
+    },
+    "harmony": {
+     "esterno": true,
+     "versione": "0.4.49",
+     "desc": {
+      "it": "L'assistente con Gemini Live sull'orologio HarmonyOS (Watch 5, Ultimate 2…): voce, casa, messaggi, sveglie del telefono e avvisi.",
+      "en": "The Gemini Live assistant on the HarmonyOS watch (Watch 5, Ultimate 2…): voice, home, messages, phone alarms and alerts.",
+      "es": "El asistente con Gemini Live en el reloj HarmonyOS (Watch 5, Ultimate 2…): voz, casa, mensajes, alarmas del teléfono y avisos.",
+      "fr": "L'assistant Gemini Live sur la montre HarmonyOS (Watch 5, Ultimate 2…) : voix, maison, messages, alarmes du téléphone et alertes.",
+      "pt-PT": "O assistente com Gemini Live no relógio HarmonyOS (Watch 5, Ultimate 2…): voz, casa, mensagens, alarmes do telemóvel e avisos.",
+      "pt-BR": "O assistente com Gemini Live no relógio HarmonyOS (Watch 5, Ultimate 2…): voz, casa, mensagens, alarmes do celular e avisos.",
+      "bg": "Асистентът с Gemini Live на часовника с HarmonyOS (Watch 5, Ultimate 2…): глас, дом, съобщения, аларми на телефона и известия.",
+      "tr": "HarmonyOS saatte (Watch 5, Ultimate 2…) Gemini Live asistanı: ses, ev, mesajlar, telefon alarmları ve uyarılar.",
+      "de": "Der Gemini-Live-Assistent auf der HarmonyOS-Uhr (Watch 5, Ultimate 2…): Sprache, Zuhause, Nachrichten, Handy-Wecker und Hinweise.",
+      "ru": "Ассистент Gemini Live на часах HarmonyOS (Watch 5, Ultimate 2…): голос, умный дом, сообщения, будильники телефона и оповещения."
+     },
+     "novita": {
+      "it": "Pagina «💡 Dispositivi» con i dispositivi di Google Home e il loro stato.",
+      "en": "New «💡 Devices» page with your Google Home devices and their state.",
+      "es": "Nueva página «💡 Dispositivos» con los dispositivos de Google Home y su estado.",
+      "fr": "Nouvelle page « 💡 Appareils » avec les appareils Google Home et leur état.",
+      "pt-PT": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o seu estado.",
+      "pt-BR": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o estado deles.",
+      "bg": "Нова страница «💡 Устройства» с устройствата от Google Home и състоянието им.",
+      "tr": "Google Home cihazları ve durumlarıyla yeni «💡 Cihazlar» sayfası.",
+      "de": "Neue Seite «💡 Geräte» mit deinen Google-Home-Geräten und ihrem Zustand.",
+      "ru": "Новая страница «💡 Устройства» с устройствами Google Home и их состоянием."
+     }
+    }
+   },
+   "desc": {
+    "it": "L'assistente con Gemini Live sull'orologio: voce, casa, messaggi, sveglie del telefono e avvisi. Dallo Store riceve chiavi, permessi e protezioni dal risparmio energetico di Huawei.",
+    "en": "The Gemini Live assistant on the watch: voice, home, messages, phone alarms and alerts. From the Store it gets keys, permissions and protection from Huawei's power saving.",
+    "es": "El asistente con Gemini Live en el reloj: voz, casa, mensajes, alarmas del teléfono y avisos. Desde la Store recibe claves, permisos y protección del ahorro de energía de Huawei.",
+    "fr": "L'assistant Gemini Live sur la montre : voix, maison, messages, réveils du téléphone et alertes. Depuis le Store il reçoit clés, autorisations et protection contre l'économie d'énergie de Huawei.",
+    "pt-PT": "O assistente com Gemini Live no relógio: voz, casa, mensagens, alarmes do telemóvel e avisos. Pela Store recebe chaves, permissões e proteção da poupança de energia da Huawei.",
+    "pt-BR": "O assistente com Gemini Live no relógio: voz, casa, mensagens, alarmes do celular e avisos. Pela Store recebe chaves, permissões e proteção da economia de energia da Huawei.",
+    "bg": "Асистентът с Gemini Live на часовника: глас, дом, съобщения, аларми на телефона и известия. От Store получава ключове, разрешения и защита от пестенето на енергия на Huawei.",
+    "tr": "Saatte Gemini Live asistanı: ses, ev, mesajlar, telefon alarmları ve bildirimler. Store'dan anahtarları, izinleri ve Huawei güç tasarrufuna karşı korumayı alır.",
+    "de": "Der Gemini-Live-Assistent auf der Uhr: Sprache, Zuhause, Nachrichten, Telefonwecker und Hinweise. Aus dem Store bekommt er Schlüssel, Berechtigungen und Schutz vor Huaweis Energiesparen.",
+    "ru": "Ассистент Gemini Live на часах: голос, умный дом, сообщения, будильники телефона и оповещения. Из Магазина он получает ключи, разрешения и защиту от энергосбережения Huawei."
+   },
+   "permessi": [],
+   "novita": {
+    "it": "Telegram sull'orologio di nuovo funzionante (passa dal Bluetooth di Gateway, niente più chiusure dell'app) e si scollega sempre; novità degli aggiornamenti nelle impostazioni.",
+    "en": "Telegram on the watch works again (goes through Gateway's Bluetooth, no more app crashes) and always unlinks; update notes in the settings.",
+    "es": "Telegram en el reloj vuelve a funcionar (pasa por el Bluetooth de Gateway, sin más cierres de la app) y siempre se desvincula; novedades de las actualizaciones en los ajustes.",
+    "fr": "Telegram sur la montre fonctionne de nouveau (via le Bluetooth de Gateway, plus de plantages de l'app) et se dissocie toujours ; nouveautés des mises à jour dans les réglages.",
+    "pt-PT": "O Telegram no relógio volta a funcionar (passa pelo Bluetooth do Gateway, sem fechos da app) e desassocia-se sempre; novidades das atualizações nas definições.",
+    "pt-BR": "O Telegram no relógio volta a funcionar (passa pelo Bluetooth do Gateway, sem fechamentos do app) e sempre se desvincula; novidades das atualizações nas configurações.",
+    "bg": "Telegram на часовника работи отново (през Bluetooth на Gateway, без сривове на приложението) и винаги се прекъсва; новостите в обновленията са в настройките.",
+    "tr": "Saatte Telegram yeniden çalışıyor (Gateway'in Bluetooth'u üzerinden, uygulama artık çökmüyor) ve bağlantısı her zaman kesiliyor; güncelleme yenilikleri ayarlarda.",
+    "de": "Telegram auf der Uhr funktioniert wieder (über das Bluetooth von Gateway, keine App-Abstürze mehr) und lässt sich immer trennen; Update-Neuheiten in den Einstellungen.",
+    "ru": "Telegram на часах снова работает (через Bluetooth Gateway, без вылетов приложения) и всегда отвязывается; новое в обновлениях — в настройках."
+   }
+  },
+  {
+   "id": "nextup",
+   "nome": "NextUp",
+   "pkg": "it.gemini.nextup",
+   "icona": "nextup.png",
+   "versione": "0.1.0-116",
+   "sistemi": {
+    "huawei": "NextUp.apk",
+    "wear": "NextUp.apk",
+    "amazfit": {
+     "qr": "prova/nextup-amazfit/",
+     "versione": "0.0.2",
+     "desc": {
+      "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
+      "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
+      "es": "WhatsApp en el reloj Amazfit (Zepp OS): los chats y mensajes pasan por el WhatsApp directo de Gateway en el teléfono, sin otro dispositivo vinculado.",
+      "fr": "WhatsApp sur la montre Amazfit (Zepp OS) : discussions et messages passent par le WhatsApp direct de Gateway sur le téléphone, sans autre appareil associé.",
+      "pt-PT": "WhatsApp no relógio Amazfit (Zepp OS): conversas e mensagens passam pelo WhatsApp direto do Gateway no telemóvel, sem outro dispositivo associado.",
+      "pt-BR": "WhatsApp no relógio Amazfit (Zepp OS): conversas e mensagens passam pelo WhatsApp direto do Gateway no celular, sem outro aparelho conectado.",
+      "bg": "WhatsApp на часовника Amazfit (Zepp OS): чатовете и съобщенията минават през директния WhatsApp на Gateway в телефона, без още едно свързано устройство.",
+      "tr": "Amazfit saatte (Zepp OS) WhatsApp: sohbetler ve mesajlar telefondaki Gateway'in doğrudan WhatsApp'ı üzerinden geçer, ek bağlı cihaz olmadan.",
+      "de": "WhatsApp auf der Amazfit-Uhr (Zepp OS): Chats und Nachrichten laufen über Gateways direktes WhatsApp am Handy, ohne weiteres verknüpftes Gerät.",
+      "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
+     },
+     "novita": {
+      "it": "Video e GIF dei messaggi si guardano sull'orologio, con l'audio (tocca il ▶ sulla miniatura).",
+      "en": "Message videos and GIFs play on the watch, with sound (tap ▶ on the thumbnail).",
+      "es": "Los vídeos y GIF de los mensajes se ven en el reloj, con sonido (toca ▶ en la miniatura).",
+      "fr": "Les vidéos et GIF des messages se regardent sur la montre, avec le son (touchez ▶ sur la miniature).",
+      "pt-PT": "Os vídeos e GIF das mensagens veem-se no relógio, com som (toque em ▶ na miniatura).",
+      "pt-BR": "Vídeos e GIFs das mensagens rodam no relógio, com som (toque em ▶ na miniatura).",
+      "bg": "Видеата и GIF-овете от съобщенията се гледат на часовника, със звук (докоснете ▶ върху миниатюрата).",
+      "tr": "Mesajlardaki videolar ve GIF'ler saatte sesli oynatılır (küçük resimdeki ▶ simgesine dokunun).",
+      "de": "Videos und GIFs aus Nachrichten laufen auf der Uhr, mit Ton (▶ auf dem Vorschaubild antippen).",
+      "ru": "Видео и GIF из сообщений воспроизводятся на часах со звуком (нажмите ▶ на миниатюре)."
+     }
+    }
+   },
+   "desc": {
+    "it": "WhatsApp completo sull'orologio: chat, vocali, foto, avvisi e risposte, anche lontano dal telefono.",
+    "en": "Full WhatsApp on the watch: chats, voice notes, photos, alerts and replies, even away from the phone.",
+    "es": "WhatsApp completo en el reloj: chats, audios, fotos, avisos y respuestas, incluso lejos del teléfono.",
+    "fr": "WhatsApp complet sur la montre : discussions, vocaux, photos, alertes et réponses, même loin du téléphone.",
+    "pt-PT": "WhatsApp completo no relógio: conversas, mensagens de voz, fotos, avisos e respostas, mesmo longe do telemóvel.",
+    "pt-BR": "WhatsApp completo no relógio: conversas, áudios, fotos, avisos e respostas, mesmo longe do celular.",
+    "bg": "Пълен WhatsApp на часовника: чатове, гласови съобщения, снимки, известия и отговори, дори далеч от телефона.",
+    "tr": "Saatte tam WhatsApp: sohbetler, sesli mesajlar, fotoğraflar, bildirimler ve yanıtlar, telefondan uzaktayken bile.",
+    "de": "Vollständiges WhatsApp auf der Uhr: Chats, Sprachnachrichten, Fotos, Hinweise und Antworten, auch fern vom Telefon.",
+    "ru": "Полноценный WhatsApp на часах: чаты, голосовые сообщения, фото, оповещения и ответы, даже вдали от телефона."
+   },
+   "avviso": {
+    "it": "NextUp non è un'app ufficiale di WhatsApp: usarla può portare al blocco del numero. Usala a tuo rischio, meglio con un numero secondario.",
+    "en": "NextUp is not an official WhatsApp app: using it may get your number banned. Use it at your own risk, preferably with a secondary number.",
+    "es": "NextUp no es una app oficial de WhatsApp: usarla puede llevar al bloqueo del número. Úsala bajo tu responsabilidad, mejor con un número secundario.",
+    "fr": "NextUp n'est pas une app officielle de WhatsApp : l'utiliser peut entraîner le blocage du numéro. À vos risques, de préférence avec un numéro secondaire.",
+    "pt-PT": "O NextUp não é uma app oficial do WhatsApp: usá-la pode levar ao bloqueio do número. Use por sua conta e risco, de preferência com um número secundário.",
+    "pt-BR": "O NextUp não é um app oficial do WhatsApp: usar pode levar ao bloqueio do número. Use por sua conta e risco, de preferência com um número secundário.",
+    "bg": "NextUp не е официално приложение на WhatsApp: използването му може да доведе до блокиране на номера. На ваш риск, по-добре с втори номер.",
+    "tr": "NextUp resmi bir WhatsApp uygulaması değildir: kullanmak numaranın engellenmesine yol açabilir. Riski size ait, tercihen ikinci bir numarayla kullanın.",
+    "de": "NextUp ist keine offizielle WhatsApp-App: die Nutzung kann zur Sperrung der Nummer führen. Nutzung auf eigenes Risiko, am besten mit einer Zweitnummer.",
+    "ru": "NextUp — не официальное приложение WhatsApp: за его использование номер могут заблокировать. Используйте на свой риск, лучше со вторым номером."
+   },
+   "permessi": [
+    "pm grant $P android.permission.RECORD_AUDIO",
+    "pm grant $P android.permission.POST_NOTIFICATIONS",
+    "pm grant $P android.permission.READ_MEDIA_IMAGES",
+    "pm grant $P android.permission.READ_EXTERNAL_STORAGE",
+    "pm grant $P android.permission.ACCESS_COARSE_LOCATION",
+    "pm grant $P android.permission.ACCESS_FINE_LOCATION",
+    "dumpsys deviceidle whitelist +$P",
+    "cmd appops set $P RUN_ANY_IN_BACKGROUND allow",
+    "cmd appops set $P RUN_IN_BACKGROUND allow",
+    "am set-standby-bucket $P active",
+    "appops set $P SYSTEM_ALERT_WINDOW allow",
+    "appops set $P MANAGE_EXTERNAL_STORAGE allow",
+    "appops set $P REQUEST_INSTALL_PACKAGES allow",
+    "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
+    "appops set $P LEGACY_STORAGE allow"
+   ],
+   "codice": 116,
+   "novita": {
+    "it": "Filtri Tutte, Non lette, Gruppi, Preferiti e liste con lo swipe; chiamate WhatsApp; testo degli avvisi più grande.",
+    "en": "All, Unread, Groups, Favourites and lists filters with swipe; WhatsApp calls; larger alert text.",
+    "es": "Filtros Todos, No leídos, Grupos, Favoritos y listas con deslizamiento; llamadas de WhatsApp; texto de avisos más grande.",
+    "fr": "Filtres Toutes, Non lues, Groupes, Favoris et listes avec balayage ; appels WhatsApp ; texte des alertes plus grand.",
+    "pt-PT": "Filtros Todas, Não lidas, Grupos, Favoritos e listas com deslizar; chamadas WhatsApp; texto dos avisos maior.",
+    "pt-BR": "Filtros Todas, Não lidas, Grupos, Favoritos e listas com deslizar; chamadas do WhatsApp; texto dos avisos maior.",
+    "bg": "Филтри Всички, Непрочетени, Групи, Любими и списъци с плъзгане; разговори в WhatsApp; по-голям текст на известията.",
+    "tr": "Kaydırmalı Tümü, Okunmamış, Gruplar, Favoriler ve listeler filtreleri; WhatsApp aramaları; daha büyük bildirim metni.",
+    "de": "Filter Alle, Ungelesen, Gruppen, Favoriten und Listen mit Wischen; WhatsApp-Anrufe; größerer Hinweistext.",
+    "ru": "Фильтры Все, Непрочитанные, Группы, Избранное и списки со свайпом; звонки WhatsApp; более крупный текст оповещений."
+   }
+  },
+  {
+   "id": "nextgram",
+   "nome": "NextGram",
+   "pkg": "it.gemini.nextgram",
+   "icona": "nextgram.png",
+   "versione": "0.1.0-169",
+   "sistemi": {
+    "huawei": "NextGram.apk",
+    "wear": "NextGram.apk"
+   },
+   "desc": {
+    "it": "Telegram sull'orologio: chat, vocali, foto, sticker e avvisi, anche senza il telefono.",
+    "en": "Telegram on the watch: chats, voice notes, photos, stickers and alerts, even without the phone.",
+    "es": "Telegram en el reloj: chats, audios, fotos, stickers y avisos, incluso sin el teléfono.",
+    "fr": "Telegram sur la montre : discussions, vocaux, photos, stickers et alertes, même sans le téléphone.",
+    "pt-PT": "Telegram no relógio: conversas, mensagens de voz, fotos, stickers e avisos, mesmo sem o telemóvel.",
+    "pt-BR": "Telegram no relógio: conversas, áudios, fotos, figurinhas e avisos, mesmo sem o celular.",
+    "bg": "Telegram на часовника: чатове, гласови съобщения, снимки, стикери и известия, дори без телефона.",
+    "tr": "Saatte Telegram: sohbetler, sesli mesajlar, fotoğraflar, çıkartmalar ve bildirimler, telefon olmadan bile.",
+    "de": "Telegram auf der Uhr: Chats, Sprachnachrichten, Fotos, Sticker und Hinweise, auch ohne Telefon.",
+    "ru": "Telegram на часах: чаты, голосовые сообщения, фото, стикеры и оповещения, даже без телефона."
+   },
+   "permessi": [
+    "pm grant $P android.permission.RECORD_AUDIO",
+    "pm grant $P android.permission.POST_NOTIFICATIONS",
+    "pm grant $P android.permission.READ_MEDIA_IMAGES",
+    "pm grant $P android.permission.READ_EXTERNAL_STORAGE",
+    "pm grant $P android.permission.ACCESS_COARSE_LOCATION",
+    "pm grant $P android.permission.ACCESS_FINE_LOCATION",
+    "pm grant $P android.permission.BLUETOOTH_CONNECT",
+    "dumpsys deviceidle whitelist +$P",
+    "cmd appops set $P RUN_ANY_IN_BACKGROUND allow",
+    "cmd appops set $P RUN_IN_BACKGROUND allow",
+    "am set-standby-bucket $P active",
+    "appops set $P SYSTEM_ALERT_WINDOW allow",
+    "appops set $P REQUEST_INSTALL_PACKAGES allow",
+    "appops set $P MANAGE_EXTERNAL_STORAGE allow",
+    "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
+    "appops set $P LEGACY_STORAGE allow"
+   ],
+   "codice": 169,
+   "novita": {
+    "it": "Swipe tra le cartelle come in Telegram; elenco delle chat salvato e subito pronto; «Segna tutte come lette» anche sui topic; testo degli avvisi più grande.",
+    "en": "Swipe between folders like in Telegram; chat list saved and ready at once; «Mark all as read» also for topics; larger alert text.",
+    "es": "Desliza entre carpetas como en Telegram; lista de chats guardada y lista al instante; «Marcar todo como leído» también en temas; texto de avisos más grande.",
+    "fr": "Balayage entre dossiers comme dans Telegram ; liste des discussions enregistrée et prête tout de suite ; « Tout marquer comme lu » aussi pour les sujets ; texte des alertes plus grand.",
+    "pt-PT": "Deslizar entre pastas como no Telegram; lista de conversas guardada e logo pronta; «Marcar tudo como lido» também nos tópicos; texto dos avisos maior.",
+    "pt-BR": "Deslize entre pastas como no Telegram; lista de conversas salva e pronta na hora; «Marcar tudo como lido» também nos tópicos; texto dos avisos maior.",
+    "bg": "Плъзгане между папките като в Telegram; списъкът с чатове е запазен и готов веднага; «Маркирай всички като прочетени» и за темите; по-голям текст на известията.",
+    "tr": "Telegram'daki gibi klasörler arasında kaydırma; sohbet listesi kayıtlı ve hemen hazır; konular için de «Tümünü okundu işaretle»; daha büyük bildirim metni.",
+    "de": "Wischen zwischen Ordnern wie in Telegram; Chatliste gespeichert und sofort bereit; «Alle als gelesen markieren» auch für Themen; größerer Hinweistext.",
+    "ru": "Свайп между папками как в Telegram; список чатов сохраняется и сразу готов; «Отметить всё прочитанным» и для тем; более крупный текст оповещений."
+   }
+  }
+ ]
+}
