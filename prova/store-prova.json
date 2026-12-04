@@ -338,12 +338,12 @@
    "nome": "NextBand · Gateway Band",
    "pkg": "it.gemini.band",
    "icona": "nextband.png",
-   "versione": "0.0.22",
+   "versione": "0.0.23",
    "sistemi": {
     "xiaomi": {
      "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayBand.apk",
-     "versione": "0.0.22",
-     "codice": 22
+     "versione": "0.0.23",
+     "codice": 23
     }
    },
    "desc": {
@@ -383,16 +383,16 @@
     "ru": "Последние чаты WhatsApp и Telegram вместе, разными цветами\nПолные чаты WhatsApp и Telegram, с папками Telegram\nСообщения с миниатюрами фото\nБыстрые ответы (долгое нажатие)\nГолосовые в виде текста или на телефоне\nДом: быстрые команды и устройства Google Home\nУстановка и обновление NextBand с телефона"
    },
    "novita": {
-    "it": "Prima versione nello Store di prova. Miniature delle foto a tutta larghezza, testi più grandi, guida all'installazione con «Ferma Mi Fitness». Gateway Band con la grafica di Gateway.",
-    "en": "First version in the test Store. Full-width photo thumbnails, bigger text, installation guide with \"Stop Mi Fitness\". Gateway Band with the Gateway look.",
-    "es": "Primera versión en la Store de prueba. Miniaturas de las fotos a todo el ancho, textos más grandes, guía de instalación con «Detener Mi Fitness». Gateway Band con el aspecto de Gateway.",
-    "fr": "Première version dans le Store de test. Miniatures des photos en pleine largeur, textes plus grands, guide d'installation avec « Arrêter Mi Fitness ». Gateway Band au style de Gateway.",
-    "pt-PT": "Primeira versão na Store de teste. Miniaturas das fotos a toda a largura, textos maiores, guia de instalação com «Parar o Mi Fitness». Gateway Band com o aspeto do Gateway.",
-    "pt-BR": "Primeira versão na Store de teste. Miniaturas das fotos na largura toda, textos maiores, guia de instalação com \"Parar o Mi Fitness\". Gateway Band com o visual do Gateway.",
-    "bg": "Първа версия в пробния Store. Миниатюри на снимките на цялата ширина, по-голям текст, ръководство за инсталиране със „Спри Mi Fitness“. Gateway Band с вида на Gateway.",
-    "tr": "Test Store'daki ilk sürüm. Tam genişlikte fotoğraf küçük resimleri, daha büyük yazılar, \"Mi Fitness'ı durdur\" ile kurulum rehberi. Gateway görünümünde Gateway Band.",
-    "de": "Erste Version im Test-Store. Fotovorschau in voller Breite, größere Texte, Installationsanleitung mit „Mi Fitness beenden“. Gateway Band im Gateway-Look.",
-    "ru": "Первая версия в тестовом Store. Миниатюры фото на всю ширину, более крупный текст, инструкция по установке с кнопкой «Остановить Mi Fitness». Gateway Band в стиле Gateway."
+    "it": "Prima versione nello Store di prova. Miniature delle foto a tutta larghezza, testi più grandi, guida all'installazione con «Ferma Mi Fitness». Gateway Band con la grafica di Gateway. Avviso degli aggiornamenti: NextBand dice quando sulla band c'è da aggiornare, Gateway Band quando c'è una sua versione nuova nello Store.",
+    "en": "First version in the test Store. Full-width photo thumbnails, bigger text, installation guide with \"Stop Mi Fitness\". Gateway Band with the Gateway look. Update alerts: NextBand tells you when the band needs updating, Gateway Band when there's a new version of it in the Store.",
+    "es": "Primera versión en la Store de prueba. Miniaturas de las fotos a todo el ancho, textos más grandes, guía de instalación con «Detener Mi Fitness». Gateway Band con el aspecto de Gateway. Avisos de actualización: NextBand avisa cuando hay que actualizar la pulsera y Gateway Band cuando hay una versión nueva en la Store.",
+    "fr": "Première version dans le Store de test. Miniatures des photos en pleine largeur, textes plus grands, guide d'installation avec « Arrêter Mi Fitness ». Gateway Band au style de Gateway. Alertes de mise à jour : NextBand prévient quand le bracelet doit être mis à jour, Gateway Band quand une nouvelle version est dans le Store.",
+    "pt-PT": "Primeira versão na Store de teste. Miniaturas das fotos a toda a largura, textos maiores, guia de instalação com «Parar o Mi Fitness». Gateway Band com o aspeto do Gateway. Avisos de atualização: o NextBand avisa quando a pulseira precisa de atualizar e o Gateway Band quando há uma versão nova na Store.",
+    "pt-BR": "Primeira versão na Store de teste. Miniaturas das fotos na largura toda, textos maiores, guia de instalação com \"Parar o Mi Fitness\". Gateway Band com o visual do Gateway. Avisos de atualização: o NextBand avisa quando a pulseira precisa ser atualizada e o Gateway Band quando há uma versão nova na Store.",
+    "bg": "Първа версия в пробния Store. Миниатюри на снимките на цялата ширина, по-голям текст, ръководство за инсталиране със „Спри Mi Fitness“. Gateway Band с вида на Gateway. Известия за актуализации: NextBand казва кога гривната има нужда от обновяване, Gateway Band кога има нова версия в Store.",
+    "tr": "Test Store'daki ilk sürüm. Tam genişlikte fotoğraf küçük resimleri, daha büyük yazılar, \"Mi Fitness'ı durdur\" ile kurulum rehberi. Gateway görünümünde Gateway Band. Güncelleme uyarıları: NextBand bilekliğin güncellenmesi gerektiğinde, Gateway Band Store'da yeni sürümü olduğunda haber verir.",
+    "de": "Erste Version im Test-Store. Fotovorschau in voller Breite, größere Texte, Installationsanleitung mit „Mi Fitness beenden“. Gateway Band im Gateway-Look. Update-Hinweise: NextBand meldet, wenn das Band aktualisiert werden muss, Gateway Band, wenn es eine neue Version im Store gibt.",
+    "ru": "Первая версия в тестовом Store. Миниатюры фото на всю ширину, более крупный текст, инструкция по установке с кнопкой «Остановить Mi Fitness». Gateway Band в стиле Gateway. Уведомления об обновлениях: NextBand сообщает, когда браслет нужно обновить, Gateway Band — когда в Store есть новая версия."
    }
   }
  ]
