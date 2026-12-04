@@ -332,6 +332,44 @@
     "de": "Die App ist ein Werk von Escosis (github.com/Escosis/WristMirror, Open Source): alle Anerkennung gebührt ihm. Wir verteilen sie nur übersetzt, ohne Verbindung zum Autor. Schließe vor der Nutzung Huawei Health.\nErste Verbindung: 1) entkopple die Uhr im Bluetooth-Menü des Handys; 2) finde deine Huawei-ID mit der Funktion der App; 3) kopple die Uhr über die App und gib dabei deine Huawei-ID ein.\n⚠️ Wichtig: ohne Huawei-ID (oder mit einer falschen) wird die Uhr auf die Werkseinstellungen zurückgesetzt. Wenn die Uhr fragt, ob ihre Daten gelöscht werden sollen, nicht bestätigen.",
     "ru": "Приложение — работа Escosis (github.com/Escosis/WristMirror, открытый код): вся заслуга принадлежит автору. Мы только распространяем его в переводе и не связаны с автором. Перед использованием закройте Huawei Health.\nПервое подключение: 1) отвяжите часы в меню Bluetooth телефона; 2) найдите свой Huawei ID с помощью специальной функции приложения; 3) выполните сопряжение часов из приложения, введя свой Huawei ID.\n⚠️ Важно: без Huawei ID (или с неверным) часы сбрасываются до заводских настроек. Если часы просят стереть данные, не подтверждайте."
    }
+  },
+  {
+   "id": "nextband",
+   "nome": "NextBand · Gateway Band",
+   "pkg": "it.gemini.band",
+   "icona": "nextband.png",
+   "versione": "0.0.19",
+   "sistemi": {
+    "xiaomi": {
+     "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayBand.apk",
+     "versione": "0.0.19",
+     "codice": 19
+    }
+   },
+   "desc": {
+    "it": "WhatsApp, Telegram e casa sulla Xiaomi Smart Band 11 NFC. Gateway Band va sul telefono: prende la chiave della band dal tuo account Xiaomi e installa NextBand sulla band, senza altri programmi. Sulla band: ultime chat di WhatsApp e Telegram, messaggi con le foto, risposte rapide, vocali trascritti o ascoltati sul telefono, cartelle di Telegram, comandi rapidi e dispositivi di Google Home.",
+    "en": "WhatsApp, Telegram and home on the Xiaomi Smart Band 11 NFC. Gateway Band goes on the phone: it gets the band key from your Xiaomi account and installs NextBand on the band, with no other programs. On the band: latest WhatsApp and Telegram chats, messages with photos, quick replies, voice notes transcribed or played on the phone, Telegram folders, quick commands and Google Home devices.",
+    "es": "WhatsApp, Telegram y casa en la Xiaomi Smart Band 11 NFC. Gateway Band va en el teléfono: obtiene la clave de la pulsera de tu cuenta Xiaomi e instala NextBand en la pulsera, sin otros programas. En la pulsera: últimos chats de WhatsApp y Telegram, mensajes con fotos, respuestas rápidas, audios transcritos o escuchados en el teléfono, carpetas de Telegram, órdenes rápidas y dispositivos de Google Home.",
+    "fr": "WhatsApp, Telegram et maison sur la Xiaomi Smart Band 11 NFC. Gateway Band va sur le téléphone : il récupère la clé du bracelet depuis ton compte Xiaomi et installe NextBand sur le bracelet, sans autre logiciel. Sur le bracelet : dernières discussions WhatsApp et Telegram, messages avec photos, réponses rapides, vocaux transcrits ou écoutés sur le téléphone, dossiers Telegram, commandes rapides et appareils Google Home.",
+    "pt-PT": "WhatsApp, Telegram e casa na Xiaomi Smart Band 11 NFC. O Gateway Band vai no telemóvel: obtém a chave da pulseira da tua conta Xiaomi e instala o NextBand na pulseira, sem outros programas. Na pulseira: últimas conversas de WhatsApp e Telegram, mensagens com fotos, respostas rápidas, áudios transcritos ou ouvidos no telemóvel, pastas do Telegram, comandos rápidos e dispositivos Google Home.",
+    "pt-BR": "WhatsApp, Telegram e casa na Xiaomi Smart Band 11 NFC. O Gateway Band vai no celular: pega a chave da pulseira da sua conta Xiaomi e instala o NextBand na pulseira, sem outros programas. Na pulseira: últimas conversas do WhatsApp e Telegram, mensagens com fotos, respostas rápidas, áudios transcritos ou ouvidos no celular, pastas do Telegram, comandos rápidos e dispositivos Google Home.",
+    "bg": "WhatsApp, Telegram и дом на Xiaomi Smart Band 11 NFC. Gateway Band е на телефона: взима ключа на гривната от акаунта ти в Xiaomi и инсталира NextBand на гривната, без други програми. На гривната: последните чатове в WhatsApp и Telegram, съобщения със снимки, бързи отговори, гласови съобщения като текст или на телефона, папки на Telegram, бързи команди и устройства на Google Home.",
+    "tr": "Xiaomi Smart Band 11 NFC'de WhatsApp, Telegram ve ev. Gateway Band telefona yüklenir: bileklik anahtarını Xiaomi hesabınızdan alır ve NextBand'i başka program olmadan bilekliğe yükler. Bileklikte: son WhatsApp ve Telegram sohbetleri, fotoğraflı mesajlar, hızlı yanıtlar, yazıya çevrilen ya da telefonda dinlenen sesli mesajlar, Telegram klasörleri, hızlı komutlar ve Google Home cihazları.",
+    "de": "WhatsApp, Telegram und Zuhause auf dem Xiaomi Smart Band 11 NFC. Gateway Band kommt aufs Handy: es holt den Schlüssel des Bands aus deinem Xiaomi-Konto und installiert NextBand auf dem Band, ohne weitere Programme. Auf dem Band: letzte WhatsApp- und Telegram-Chats, Nachrichten mit Fotos, Schnellantworten, Sprachnachrichten als Text oder auf dem Handy abgespielt, Telegram-Ordner, Schnellbefehle und Google-Home-Geräte.",
+    "ru": "WhatsApp, Telegram и дом на Xiaomi Smart Band 11 NFC. Gateway Band ставится на телефон: берёт ключ браслета из вашего аккаунта Xiaomi и устанавливает NextBand на браслет без других программ. На браслете: последние чаты WhatsApp и Telegram, сообщения с фото, быстрые ответы, голосовые в виде текста или на телефоне, папки Telegram, быстрые команды и устройства Google Home."
+   },
+   "avviso": {
+    "it": "Serve Gateway con WhatsApp diretto (e Telegram diretto per Telegram) e Mi Fitness collegata alla band. Per installare NextBand Mi Fitness va fermata per qualche secondo: Gateway Band spiega come. La band non ha il microfono: niente vocali dalla band.",
+    "en": "Requires Gateway with Direct WhatsApp (and Direct Telegram for Telegram) and Mi Fitness connected to the band. To install NextBand, Mi Fitness must be stopped for a few seconds: Gateway Band explains how. The band has no microphone: no voice notes from the band.",
+    "es": "Necesita Gateway con WhatsApp directo (y Telegram directo para Telegram) y Mi Fitness conectada a la pulsera. Para instalar NextBand hay que detener Mi Fitness unos segundos: Gateway Band explica cómo. La pulsera no tiene micrófono: no se envían audios desde la pulsera.",
+    "fr": "Nécessite Gateway avec WhatsApp direct (et Telegram direct pour Telegram) et Mi Fitness connectée au bracelet. Pour installer NextBand, Mi Fitness doit être arrêtée quelques secondes : Gateway Band explique comment. Le bracelet n'a pas de micro : pas de vocaux depuis le bracelet.",
+    "pt-PT": "Precisa do Gateway com WhatsApp direto (e Telegram direto para o Telegram) e do Mi Fitness ligado à pulseira. Para instalar o NextBand é preciso parar o Mi Fitness alguns segundos: o Gateway Band explica como. A pulseira não tem microfone: não se enviam áudios a partir da pulseira.",
+    "pt-BR": "Precisa do Gateway com WhatsApp direto (e Telegram direto para o Telegram) e do Mi Fitness conectado à pulseira. Para instalar o NextBand é preciso parar o Mi Fitness por alguns segundos: o Gateway Band explica como. A pulseira não tem microfone: não dá para enviar áudios pela pulseira.",
+    "bg": "Нужни са Gateway с директен WhatsApp (и директен Telegram за Telegram) и Mi Fitness, свързана с гривната. За да инсталираш NextBand, Mi Fitness трябва да се спре за няколко секунди: Gateway Band обяснява как. Гривната няма микрофон: без гласови съобщения от гривната.",
+    "tr": "Doğrudan WhatsApp (Telegram için doğrudan Telegram) açık Gateway ve bilekliğe bağlı Mi Fitness gerekir. NextBand'i yüklemek için Mi Fitness birkaç saniye durdurulmalıdır: Gateway Band nasıl yapılacağını anlatır. Bileklikte mikrofon yok: bileklikten sesli mesaj gönderilemez.",
+    "de": "Benötigt Gateway mit WhatsApp direkt (und Telegram direkt für Telegram) und Mi Fitness, verbunden mit dem Band. Zum Installieren von NextBand muss Mi Fitness ein paar Sekunden beendet werden: Gateway Band erklärt, wie. Das Band hat kein Mikrofon: keine Sprachnachrichten vom Band.",
+    "ru": "Нужны Gateway с прямым WhatsApp (и прямым Telegram для Telegram) и Mi Fitness, подключённая к браслету. Чтобы установить NextBand, Mi Fitness нужно остановить на несколько секунд: Gateway Band объясняет, как. У браслета нет микрофона: голосовые с браслета не отправить."
+   }
   }
  ]
 }
