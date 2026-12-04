@@ -338,12 +338,12 @@
    "nome": "NextBand · Gateway Band",
    "pkg": "it.gemini.band",
    "icona": "nextband.png",
-   "versione": "0.0.25",
+   "versione": "0.0.26",
    "sistemi": {
     "xiaomi": {
      "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayBand.apk",
-     "versione": "0.0.25",
-     "codice": 25
+     "versione": "0.0.26",
+     "codice": 26
     }
    },
    "desc": {
