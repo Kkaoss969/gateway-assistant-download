@@ -115,7 +115,7 @@
    "nome": "NextUp",
    "pkg": "it.gemini.nextup",
    "icona": "nextup.png",
-   "versione": "0.1.0-117",
+   "versione": "0.1.0-118",
    "sistemi": {
     "huawei": "NextUp.apk",
     "wear": "NextUp.apk",
@@ -190,7 +190,7 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 117,
+   "codice": 118,
    "novita": {
     "it": "Avvisi dal telefono: con gli avvisi di NextUp spenti, le notifiche di WhatsApp arrivate dal telefono (es. Galaxy Wearable) aprono la chat in NextUp e si risponde da qui. Il permesso lo dà Gateway (versione di prova).",
     "en": "Notifications from the phone: with NextUp's notifications off, WhatsApp notifications coming from the phone (e.g. Galaxy Wearable) open the chat in NextUp and you reply from here. Gateway grants the permission (test version).",
@@ -209,7 +209,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-170",
+   "versione": "0.1.0-171",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk"
@@ -245,7 +245,7 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 170,
+   "codice": 171,
    "novita": {
     "it": "Avvisi dal telefono: con gli avvisi di NextGram spenti, le notifiche di Telegram arrivate dal telefono (es. Galaxy Wearable) aprono la chat in NextGram e si risponde da qui. Il permesso lo dà Gateway (versione di prova).",
     "en": "Notifications from the phone: with NextGram's notifications off, Telegram notifications coming from the phone (e.g. Galaxy Wearable) open the chat in NextGram and you reply from here. Gateway grants the permission (test version).",
