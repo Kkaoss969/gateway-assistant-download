@@ -115,7 +115,7 @@
    "nome": "NextUp",
    "pkg": "it.gemini.nextup",
    "icona": "nextup.png",
-   "versione": "0.1.0-116",
+   "versione": "0.1.0-117",
    "sistemi": {
     "huawei": "NextUp.apk",
     "wear": "NextUp.apk",
@@ -187,20 +187,21 @@
     "appops set $P MANAGE_EXTERNAL_STORAGE allow",
     "appops set $P REQUEST_INSTALL_PACKAGES allow",
     "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
-    "appops set $P LEGACY_STORAGE allow"
+    "appops set $P LEGACY_STORAGE allow",
+    "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 116,
+   "codice": 117,
    "novita": {
-    "it": "Filtri Tutte, Non lette, Gruppi, Preferiti e liste con lo swipe; chiamate WhatsApp; testo degli avvisi più grande.",
-    "en": "All, Unread, Groups, Favourites and lists filters with swipe; WhatsApp calls; larger alert text.",
-    "es": "Filtros Todos, No leídos, Grupos, Favoritos y listas con deslizamiento; llamadas de WhatsApp; texto de avisos más grande.",
-    "fr": "Filtres Toutes, Non lues, Groupes, Favoris et listes avec balayage ; appels WhatsApp ; texte des alertes plus grand.",
-    "pt-PT": "Filtros Todas, Não lidas, Grupos, Favoritos e listas com deslizar; chamadas WhatsApp; texto dos avisos maior.",
-    "pt-BR": "Filtros Todas, Não lidas, Grupos, Favoritos e listas com deslizar; chamadas do WhatsApp; texto dos avisos maior.",
-    "bg": "Филтри Всички, Непрочетени, Групи, Любими и списъци с плъзгане; разговори в WhatsApp; по-голям текст на известията.",
-    "tr": "Kaydırmalı Tümü, Okunmamış, Gruplar, Favoriler ve listeler filtreleri; WhatsApp aramaları; daha büyük bildirim metni.",
-    "de": "Filter Alle, Ungelesen, Gruppen, Favoriten und Listen mit Wischen; WhatsApp-Anrufe; größerer Hinweistext.",
-    "ru": "Фильтры Все, Непрочитанные, Группы, Избранное и списки со свайпом; звонки WhatsApp; более крупный текст оповещений."
+    "it": "Avvisi dal telefono: con gli avvisi di NextUp spenti, le notifiche di WhatsApp arrivate dal telefono (es. Galaxy Wearable) aprono la chat in NextUp e si risponde da qui. Il permesso lo dà Gateway (versione di prova).",
+    "en": "Notifications from the phone: with NextUp's notifications off, WhatsApp notifications coming from the phone (e.g. Galaxy Wearable) open the chat in NextUp and you reply from here. Gateway grants the permission (test version).",
+    "es": "Avisos del teléfono: con los avisos de NextUp apagados, las notificaciones de WhatsApp que llegan del teléfono (p. ej. Galaxy Wearable) abren el chat en NextUp y se responde desde aquí. El permiso lo da Gateway (versión de prueba).",
+    "fr": "Notifications du téléphone : avec les notifications de NextUp désactivées, les notifications WhatsApp venant du téléphone (ex. Galaxy Wearable) ouvrent la discussion dans NextUp et on répond d'ici. Gateway donne l'autorisation (version de test).",
+    "pt-PT": "Avisos do telemóvel: com os avisos do NextUp desligados, as notificações do WhatsApp vindas do telemóvel (ex. Galaxy Wearable) abrem a conversa no NextUp e responde-se daqui. A permissão é dada pelo Gateway (versão de teste).",
+    "pt-BR": "Avisos do celular: com os avisos do NextUp desligados, as notificações do WhatsApp vindas do celular (ex. Galaxy Wearable) abrem a conversa no NextUp e você responde daqui. A permissão é dada pelo Gateway (versão de teste).",
+    "bg": "Известия от телефона: с изключени известия на NextUp известията на WhatsApp от телефона (напр. Galaxy Wearable) отварят чата в NextUp и отговаряте оттук. Разрешението дава Gateway (тестова версия).",
+    "tr": "Telefondan bildirimler: NextUp bildirimleri kapalıyken telefondan gelen WhatsApp bildirimleri (ör. Galaxy Wearable) sohbeti NextUp'ta açar ve buradan yanıtlarsınız. İzni Gateway verir (deneme sürümü).",
+    "de": "Benachrichtigungen vom Handy: Sind die Benachrichtigungen von NextUp aus, öffnen WhatsApp-Benachrichtigungen vom Handy (z. B. Galaxy Wearable) den Chat in NextUp und du antwortest von hier. Die Berechtigung gibt Gateway (Testversion).",
+    "ru": "Уведомления с телефона: когда уведомления NextUp выключены, уведомления WhatsApp с телефона (например, Galaxy Wearable) открывают чат в NextUp, и ответить можно отсюда. Разрешение даёт Gateway (тестовая версия)."
    }
   },
   {
@@ -208,7 +209,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-169",
+   "versione": "0.1.0-170",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk"
@@ -241,20 +242,21 @@
     "appops set $P REQUEST_INSTALL_PACKAGES allow",
     "appops set $P MANAGE_EXTERNAL_STORAGE allow",
     "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
-    "appops set $P LEGACY_STORAGE allow"
+    "appops set $P LEGACY_STORAGE allow",
+    "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 169,
+   "codice": 170,
    "novita": {
-    "it": "Swipe tra le cartelle come in Telegram; elenco delle chat salvato e subito pronto; «Segna tutte come lette» anche sui topic; testo degli avvisi più grande.",
-    "en": "Swipe between folders like in Telegram; chat list saved and ready at once; «Mark all as read» also for topics; larger alert text.",
-    "es": "Desliza entre carpetas como en Telegram; lista de chats guardada y lista al instante; «Marcar todo como leído» también en temas; texto de avisos más grande.",
-    "fr": "Balayage entre dossiers comme dans Telegram ; liste des discussions enregistrée et prête tout de suite ; « Tout marquer comme lu » aussi pour les sujets ; texte des alertes plus grand.",
-    "pt-PT": "Deslizar entre pastas como no Telegram; lista de conversas guardada e logo pronta; «Marcar tudo como lido» também nos tópicos; texto dos avisos maior.",
-    "pt-BR": "Deslize entre pastas como no Telegram; lista de conversas salva e pronta na hora; «Marcar tudo como lido» também nos tópicos; texto dos avisos maior.",
-    "bg": "Плъзгане между папките като в Telegram; списъкът с чатове е запазен и готов веднага; «Маркирай всички като прочетени» и за темите; по-голям текст на известията.",
-    "tr": "Telegram'daki gibi klasörler arasında kaydırma; sohbet listesi kayıtlı ve hemen hazır; konular için de «Tümünü okundu işaretle»; daha büyük bildirim metni.",
-    "de": "Wischen zwischen Ordnern wie in Telegram; Chatliste gespeichert und sofort bereit; «Alle als gelesen markieren» auch für Themen; größerer Hinweistext.",
-    "ru": "Свайп между папками как в Telegram; список чатов сохраняется и сразу готов; «Отметить всё прочитанным» и для тем; более крупный текст оповещений."
+    "it": "Avvisi dal telefono: con gli avvisi di NextGram spenti, le notifiche di Telegram arrivate dal telefono (es. Galaxy Wearable) aprono la chat in NextGram e si risponde da qui. Il permesso lo dà Gateway (versione di prova).",
+    "en": "Notifications from the phone: with NextGram's notifications off, Telegram notifications coming from the phone (e.g. Galaxy Wearable) open the chat in NextGram and you reply from here. Gateway grants the permission (test version).",
+    "es": "Avisos del teléfono: con los avisos de NextGram apagados, las notificaciones de Telegram que llegan del teléfono (p. ej. Galaxy Wearable) abren el chat en NextGram y se responde desde aquí. El permiso lo da Gateway (versión de prueba).",
+    "fr": "Notifications du téléphone : avec les notifications de NextGram désactivées, les notifications Telegram venant du téléphone (ex. Galaxy Wearable) ouvrent la discussion dans NextGram et on répond d'ici. Gateway donne l'autorisation (version de test).",
+    "pt-PT": "Avisos do telemóvel: com os avisos do NextGram desligados, as notificações do Telegram vindas do telemóvel (ex. Galaxy Wearable) abrem a conversa no NextGram e responde-se daqui. A permissão é dada pelo Gateway (versão de teste).",
+    "pt-BR": "Avisos do celular: com os avisos do NextGram desligados, as notificações do Telegram vindas do celular (ex. Galaxy Wearable) abrem a conversa no NextGram e você responde daqui. A permissão é dada pelo Gateway (versão de teste).",
+    "bg": "Известия от телефона: с изключени известия на NextGram известията на Telegram от телефона (напр. Galaxy Wearable) отварят чата в NextGram и отговаряте оттук. Разрешението дава Gateway (тестова версия).",
+    "tr": "Telefondan bildirimler: NextGram bildirimleri kapalıyken telefondan gelen Telegram bildirimleri (ör. Galaxy Wearable) sohbeti NextGram'ta açar ve buradan yanıtlarsınız. İzni Gateway verir (deneme sürümü).",
+    "de": "Benachrichtigungen vom Handy: Sind die Benachrichtigungen von NextGram aus, öffnen Telegram-Benachrichtigungen vom Handy (z. B. Galaxy Wearable) den Chat in NextGram und du antwortest von hier. Die Berechtigung gibt Gateway (Testversion).",
+    "ru": "Уведомления с телефона: когда уведомления NextGram выключены, уведомления Telegram с телефона (например, Galaxy Wearable) открывают чат в NextGram, и ответить можно отсюда. Разрешение даёт Gateway (тестовая версия)."
    }
   },
   {
