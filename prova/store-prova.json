@@ -338,12 +338,12 @@
    "nome": "NextBand · Gateway Band",
    "pkg": "it.gemini.band",
    "icona": "nextband.png",
-   "versione": "0.0.20",
+   "versione": "0.0.21",
    "sistemi": {
     "xiaomi": {
      "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayBand.apk",
-     "versione": "0.0.20",
-     "codice": 20
+     "versione": "0.0.21",
+     "codice": 21
     }
    },
    "desc": {
@@ -383,16 +383,16 @@
     "ru": "Последние чаты WhatsApp и Telegram вместе, разными цветами\nПолные чаты WhatsApp и Telegram, с папками Telegram\nСообщения с миниатюрами фото\nБыстрые ответы (долгое нажатие)\nГолосовые в виде текста или на телефоне\nДом: быстрые команды и устройства Google Home\nУстановка и обновление NextBand с телефона"
    },
    "novita": {
-    "it": "Prima versione nello Store di prova. Miniature delle foto a tutta larghezza, testi più grandi, guida all'installazione con «Ferma Mi Fitness».",
-    "en": "First version in the test Store. Full-width photo thumbnails, bigger text, installation guide with \"Stop Mi Fitness\".",
-    "es": "Primera versión en la Store de prueba. Miniaturas de las fotos a todo el ancho, textos más grandes, guía de instalación con «Detener Mi Fitness».",
-    "fr": "Première version dans le Store de test. Miniatures des photos en pleine largeur, textes plus grands, guide d'installation avec « Arrêter Mi Fitness ».",
-    "pt-PT": "Primeira versão na Store de teste. Miniaturas das fotos a toda a largura, textos maiores, guia de instalação com «Parar o Mi Fitness».",
-    "pt-BR": "Primeira versão na Store de teste. Miniaturas das fotos na largura toda, textos maiores, guia de instalação com \"Parar o Mi Fitness\".",
-    "bg": "Първа версия в пробния Store. Миниатюри на снимките на цялата ширина, по-голям текст, ръководство за инсталиране със „Спри Mi Fitness“.",
-    "tr": "Test Store'daki ilk sürüm. Tam genişlikte fotoğraf küçük resimleri, daha büyük yazılar, \"Mi Fitness'ı durdur\" ile kurulum rehberi.",
-    "de": "Erste Version im Test-Store. Fotovorschau in voller Breite, größere Texte, Installationsanleitung mit „Mi Fitness beenden“.",
-    "ru": "Первая версия в тестовом Store. Миниатюры фото на всю ширину, более крупный текст, инструкция по установке с кнопкой «Остановить Mi Fitness»."
+    "it": "Prima versione nello Store di prova. Miniature delle foto a tutta larghezza, testi più grandi, guida all'installazione con «Ferma Mi Fitness». Gateway Band con la grafica di Gateway.",
+    "en": "First version in the test Store. Full-width photo thumbnails, bigger text, installation guide with \"Stop Mi Fitness\". Gateway Band with the Gateway look.",
+    "es": "Primera versión en la Store de prueba. Miniaturas de las fotos a todo el ancho, textos más grandes, guía de instalación con «Detener Mi Fitness». Gateway Band con el aspecto de Gateway.",
+    "fr": "Première version dans le Store de test. Miniatures des photos en pleine largeur, textes plus grands, guide d'installation avec « Arrêter Mi Fitness ». Gateway Band au style de Gateway.",
+    "pt-PT": "Primeira versão na Store de teste. Miniaturas das fotos a toda a largura, textos maiores, guia de instalação com «Parar o Mi Fitness». Gateway Band com o aspeto do Gateway.",
+    "pt-BR": "Primeira versão na Store de teste. Miniaturas das fotos na largura toda, textos maiores, guia de instalação com \"Parar o Mi Fitness\". Gateway Band com o visual do Gateway.",
+    "bg": "Първа версия в пробния Store. Миниатюри на снимките на цялата ширина, по-голям текст, ръководство за инсталиране със „Спри Mi Fitness“. Gateway Band с вида на Gateway.",
+    "tr": "Test Store'daki ilk sürüm. Tam genişlikte fotoğraf küçük resimleri, daha büyük yazılar, \"Mi Fitness'ı durdur\" ile kurulum rehberi. Gateway görünümünde Gateway Band.",
+    "de": "Erste Version im Test-Store. Fotovorschau in voller Breite, größere Texte, Installationsanleitung mit „Mi Fitness beenden“. Gateway Band im Gateway-Look.",
+    "ru": "Первая версия в тестовом Store. Миниатюры фото на всю ширину, более крупный текст, инструкция по установке с кнопкой «Остановить Mi Fitness». Gateway Band в стиле Gateway."
    }
   }
  ]
