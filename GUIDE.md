@@ -55,7 +55,7 @@ Keys are entered **only once** in Gateway Assistant → **🔑 API keys** and wo
 **Gemini Live (trial)**: in the Zepp app → Live Assistant → Settings turn on **Use Gemini Live** (needs Gateway Assistant 1.65 or later on the same phone). The answer arrives already as voice, without waiting for speech synthesis; if Live fails the normal method is used.
 
 ## Gateway Store: the apps for your watch
-In Gateway Assistant tap **Store** in the bottom bar: it has our apps for your watches, grouped by system (Huawei, Wear OS, Amazfit, HarmonyOS).
+In Gateway Assistant tap **Store** in the bottom bar: it has our apps for your watches, grouped by system (Huawei, Wear OS, Amazfit, HarmonyOS, Xiaomi Band 11).
 - **Live Assistant**: the voice assistant with Gemini Live (see each watch's section below).
 - **NextUp** (Huawei, Wear OS, Amazfit): full WhatsApp on the watch, with chats, voice notes, photos, alerts and replies, even away from the phone. On first start choose how to use it:
   - **through Gateway**: it doesn't take a slot among WhatsApp's linked devices; *Direct WhatsApp* must be on in Gateway. On Amazfit NextUp always works this way;
@@ -70,6 +70,22 @@ In Gateway Assistant tap **Store** in the bottom bar: it has our apps for your w
 4. **Amazfit**: tap **📷 Show the QR code** and scan it with the Zepp app (developer mode). **HarmonyOS**: Live is installed from the ⌚ HarmonyOS watch page, which signs the app with your Huawei account.
 
 **Updates**: on Gateway's Home each watch shows its apps, **green** when up to date and **orange** when there's a new version. Tap the watch: the Store opens, with **🔄 Update** or **🔄 Update all**. **🔍 Check the versions on the watches** re-reads what's installed.
+
+## Xiaomi Smart Band 11 (NextBand)
+On the **Xiaomi Smart Band 11 NFC** you get **NextBand**: latest WhatsApp and Telegram chats together, full chats with Telegram folders and photo thumbnails, quick and smart replies, reply to a message (long press), a T9 keypad with predictive text, **Questions** (agenda, alarm, saved questions) and **Home** (quick commands and Google Home devices).
+
+**What you need**: Gateway Assistant with *Direct WhatsApp* (and *Direct Telegram* for Telegram) and Mi Fitness connected to the band. The band has no microphone: no voice notes or dictation from the band (received voice notes can be read as text or played on the phone).
+
+**How to install**
+1. In the Gateway Store open the **Xiaomi Band 11** tab and install **Gateway Band**, the app that goes on the phone.
+2. In Gateway Band tap **Sign in with Xiaomi** (the same account as Mi Fitness) and enter the **Gateway channel code**.
+3. Tap **Stop Mi Fitness** (→ Force stop), swipe Mi Fitness away from recent apps too, then turn Bluetooth off and on.
+4. Tap **Install on the band** and wait for **installed**.
+5. Reconnect the band to Mi Fitness: turn Bluetooth off and on, open Mi Fitness, swipe it away from recent apps and open it again, give it a few minutes and when it asks to access the band tap **Allow**. NextBand is among the band's apps.
+
+**Updates**: when there is a new NextBand, Gateway Band sends a notification and the band shows "Update ready": in Gateway Band tap **🔄 Update on the band** (same steps 3–5). Gateway Band updates from the Store.
+
+**Keypad**: the bottom-left key changes mode (**T9** → abc → ABC → 123). In T9 tap once per letter and pick the suggested word (**Next** for more, **0** confirms with a space); the band learns new words you type with abc. Long press on a key = digit, long press on **Del** = clear all.
 
 ## Huawei watch (Watch 3, Watch 4)
 For **Huawei Watch 3 and Watch 4** (the Android-based ones) there is **Live Assistant**, with **Gemini Live**: while you speak the question is already going to Gemini and the answer comes straight back as voice, usually in 1-3 seconds. It works with the watch's Wi-Fi or LTE and also over Bluetooth only, through Gateway. It installs from **Gateway Assistant**, no computer needed.

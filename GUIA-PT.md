@@ -56,7 +56,7 @@ As chaves introduzem-se **uma só vez** no Gateway Assistant → **🔑 Chaves A
 **Gemini Live (teste)**: na app Zepp → Live Assistant → Definições ligue **Usar o Gemini Live** (precisa do Gateway Assistant 1.65 ou posterior no mesmo telemóvel). A resposta chega já como voz, sem esperar pela síntese; se o Live falhar, usa-se o método normal.
 
 ## Store do Gateway: as apps para o relógio
-No Gateway Assistant toque em **Store** na barra de baixo: estão lá as nossas apps para os seus relógios, agrupadas por sistema (Huawei, Wear OS, Amazfit, HarmonyOS).
+No Gateway Assistant toque em **Store** na barra de baixo: estão lá as nossas apps para os seus relógios, agrupadas por sistema (Huawei, Wear OS, Amazfit, HarmonyOS, Xiaomi Band 11).
 - **Live Assistant**: o assistente de voz com o Gemini Live (veja a secção de cada relógio mais abaixo).
 - **NextUp** (Huawei, Wear OS, Amazfit): WhatsApp completo no relógio, com conversas, mensagens de voz, fotos, avisos e respostas, mesmo longe do telemóvel. No primeiro arranque escolha como o usar:
   - **através do Gateway**: não ocupa um lugar entre os dispositivos ligados do WhatsApp; é preciso o *WhatsApp direto* ativo no Gateway. No Amazfit o NextUp funciona sempre assim;
@@ -71,6 +71,22 @@ No Gateway Assistant toque em **Store** na barra de baixo: estão lá as nossas 
 4. **Amazfit**: toque em **📷 Mostrar o código QR** e leia-o com a app Zepp (modo de programador). **HarmonyOS**: o Live instala-se a partir da página ⌚ Relógio HarmonyOS, que assina a app com a sua conta Huawei.
 
 **Atualizações**: no Início do Gateway cada relógio mostra as suas apps, a **verde** se estão atualizadas e a **laranja** se há uma versão nova. Toque no relógio: abre-se a Store, com **🔄 Atualizar** ou **🔄 Atualizar todas**. **🔍 Verificar as versões nos relógios** volta a ler o que está instalado.
+
+## Xiaomi Smart Band 11 (NextBand)
+Na **Xiaomi Smart Band 11 NFC** instala-se o **NextBand**: últimas conversas de WhatsApp e Telegram juntas, conversas completas com as pastas do Telegram e miniaturas das fotos, respostas rápidas e inteligentes, resposta a uma mensagem (toque longo), teclado T9 também preditivo, **Perguntas** (agenda, alarme, perguntas guardadas) e **Casa** (comandos rápidos e dispositivos Google Home).
+
+**O que é preciso**: Gateway Assistant com *WhatsApp direto* (e *Telegram direto* para o Telegram) e o Mi Fitness ligado à pulseira. A pulseira não tem microfone: a partir dela não há áudios nem ditado (os áudios recebidos leem-se como texto ou ouvem-se no telemóvel).
+
+**Como se instala**
+1. Na Store do Gateway abra o separador **Xiaomi Band 11** e instale o **Gateway Band**, a app que vai no telemóvel.
+2. No Gateway Band toque em **Iniciar sessão com Xiaomi** (a mesma conta do Mi Fitness) e escreva o **código do canal do Gateway**.
+3. Toque em **Parar o Mi Fitness** (→ Forçar paragem), retire o Mi Fitness também das apps recentes e desligue e ligue o Bluetooth.
+4. Toque em **Instalar na pulseira** e espere por **instalada**.
+5. Volte a ligar a pulseira ao Mi Fitness: desligue e ligue o Bluetooth, abra o Mi Fitness, feche-o nas apps recentes e volte a abri-lo, deixe-o trabalhar alguns minutos e quando pedir acesso à pulseira toque em **Permitir**. O NextBand está entre as apps da pulseira.
+
+**Atualizações**: quando há um NextBand novo, o Gateway Band avisa e a pulseira mostra «Atualização pronta»: no Gateway Band toque em **🔄 Atualizar na pulseira** (mesmos passos 3–5). O Gateway Band atualiza-se pela Store.
+
+**Teclado**: a tecla em baixo à esquerda muda o modo (**T9** → abc → ABC → 123). Em T9 toca uma vez por letra e escolhe a palavra proposta (**Outra** para as seguintes, **0** confirma com espaço); a pulseira aprende as palavras novas escritas com abc. Toque longo numa tecla = número, toque longo em **Apagar** = apagar tudo.
 
 ## Relógio Huawei (Watch 3, Watch 4)
 Para os **Huawei Watch 3 e Watch 4** (os baseados em Android) existe o **Live Assistant**, com **Gemini Live**: enquanto fala, a pergunta já vai para o Gemini e a resposta volta diretamente como voz, normalmente em 1-3 segundos. Funciona com o Wi-Fi ou LTE do relógio e também só por Bluetooth, através do Gateway. Instala-se a partir do **Gateway Assistant**, sem computador.

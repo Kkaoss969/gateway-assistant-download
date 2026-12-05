@@ -56,7 +56,7 @@ Les clés se saisissent **une seule fois** dans Gateway Assistant → **🔑 Cl�
 **Gemini Live (essai)** : dans l'app Zepp → Live Assistant → Réglages, activez **Utiliser Gemini Live** (nécessite Gateway Assistant 1.65 ou plus récent sur le même téléphone). La réponse arrive déjà en voix, sans attendre la synthèse ; si Live échoue, la méthode normale est utilisée.
 
 ## Store de Gateway : les apps pour la montre
-Dans Gateway Assistant touchez **Store** dans la barre du bas : vous y trouvez nos apps pour vos montres, classées par système (Huawei, Wear OS, Amazfit, HarmonyOS).
+Dans Gateway Assistant touchez **Store** dans la barre du bas : vous y trouvez nos apps pour vos montres, classées par système (Huawei, Wear OS, Amazfit, HarmonyOS, Xiaomi Band 11).
 - **Live Assistant** : l'assistant vocal avec Gemini Live (voir la section de chaque montre plus bas).
 - **NextUp** (Huawei, Wear OS, Amazfit) : WhatsApp complet sur la montre, avec discussions, messages vocaux, photos, alertes et réponses, même loin du téléphone. Au premier lancement, choisissez comment l'utiliser :
   - **via Gateway** : n'occupe pas de place parmi les appareils connectés de WhatsApp ; *WhatsApp direct* doit être activé dans Gateway. Sur Amazfit, NextUp fonctionne toujours ainsi ;
@@ -71,6 +71,22 @@ Dans Gateway Assistant touchez **Store** dans la barre du bas : vous y trouvez n
 4. **Amazfit** : touchez **📷 Afficher le code QR** et scannez-le avec l'app Zepp (mode développeur). **HarmonyOS** : Live s'installe depuis la page ⌚ Montre HarmonyOS, qui signe l'app avec votre compte Huawei.
 
 **Mises à jour** : sur l'Accueil de Gateway chaque montre affiche ses apps, en **vert** si elles sont à jour et en **orange** s'il y a une nouvelle version. Touchez la montre : le Store s'ouvre, avec **🔄 Mettre à jour** ou **🔄 Tout mettre à jour**. **🔍 Vérifier les versions sur les montres** relit ce qui est installé.
+
+## Xiaomi Smart Band 11 (NextBand)
+Sur le **Xiaomi Smart Band 11 NFC** s'installe **NextBand** : dernières discussions WhatsApp et Telegram ensemble, discussions complètes avec les dossiers Telegram et les miniatures des photos, réponses rapides et intelligentes, réponse à un message (appui long), clavier T9 aussi prédictif, **Questions** (agenda, alarme, questions enregistrées) et **Maison** (commandes rapides et appareils Google Home).
+
+**Ce qu'il faut** : Gateway Assistant avec *WhatsApp direct* (et *Telegram direct* pour Telegram) et Mi Fitness connecté au bracelet. Le bracelet n'a pas de micro : pas de vocaux ni de dictée depuis le bracelet (les vocaux reçus se lisent en texte ou s'écoutent sur le téléphone).
+
+**Installation**
+1. Dans le Store de Gateway ouvrez l'onglet **Xiaomi Band 11** et installez **Gateway Band**, l'app qui va sur le téléphone.
+2. Dans Gateway Band touchez **Se connecter avec Xiaomi** (le même compte que Mi Fitness) et saisissez le **code du canal de Gateway**.
+3. Touchez **Arrêter Mi Fitness** (→ Forcer l'arrêt), retirez aussi Mi Fitness des apps récentes, puis éteignez et rallumez le Bluetooth.
+4. Touchez **Installer sur le bracelet** et attendez **installée**.
+5. Reconnectez le bracelet à Mi Fitness : éteignez et rallumez le Bluetooth, ouvrez Mi Fitness, fermez-la depuis les apps récentes et rouvrez-la, laissez-la travailler quelques minutes et quand elle demande l'accès au bracelet touchez **Autoriser**. NextBand est parmi les apps du bracelet.
+
+**Mises à jour** : quand il y a un nouveau NextBand, Gateway Band envoie une notification et le bracelet affiche « Mise à jour prête » : dans Gateway Band touchez **🔄 Mettre à jour sur le bracelet** (mêmes étapes 3–5). Gateway Band se met à jour depuis le Store.
+
+**Clavier** : la touche en bas à gauche change de mode (**T9** → abc → ABC → 123). En T9 touchez une fois par lettre et choisissez le mot proposé (**Autre** pour les suivants, **0** valide avec un espace) ; le bracelet apprend les nouveaux mots écrits avec abc. Appui long sur une touche = chiffre, appui long sur **Eff.** = tout effacer.
 
 ## Montre Huawei (Watch 3, Watch 4)
 Pour les **Huawei Watch 3 et Watch 4** (celles basées sur Android), il y a **Live Assistant**, avec **Gemini Live** : pendant que vous parlez, la question part déjà vers Gemini et la réponse revient directement en voix, en général en 1 à 3 secondes. Il fonctionne avec le Wi-Fi ou la LTE de la montre et aussi seulement en Bluetooth, via Gateway. Il s'installe depuis **Gateway Assistant**, sans ordinateur.

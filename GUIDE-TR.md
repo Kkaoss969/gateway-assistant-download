@@ -57,7 +57,7 @@ Anahtarlar Gateway Assistant → **🔑 API anahtarları** bölümüne **yalnız
 **Gemini Live (deneme)**: Zepp uygulaması → Live Assistant → Ayarlar'da **Gemini Live kullan**'ı açın (aynı telefonda Gateway Assistant 1.65 veya üstü gerekir). Yanıt, ses sentezini beklemeden doğrudan ses olarak gelir; Live başarısız olursa normal yöntem kullanılır.
 
 ## Gateway Store: saat için uygulamalar
-Gateway Assistant'ta alt çubuktaki **Store**'a dokunun: saatleriniz için uygulamalarımız sisteme göre gruplanmış olarak orada (Huawei, Wear OS, Amazfit, HarmonyOS).
+Gateway Assistant'ta alt çubuktaki **Store**'a dokunun: saatleriniz için uygulamalarımız sisteme göre gruplanmış olarak orada (Huawei, Wear OS, Amazfit, HarmonyOS, Xiaomi Band 11).
 - **Live Assistant**: Gemini Live ile sesli asistan (aşağıda her saatin bölümüne bakın).
 - **NextUp** (Huawei, Wear OS, Amazfit): saatte tam WhatsApp; sohbetler, sesli mesajlar, fotoğraflar, bildirimler ve yanıtlar, telefondan uzaktayken bile. İlk açılışta nasıl kullanacağınızı seçin:
   - **Gateway üzerinden**: WhatsApp'ın bağlı cihazları arasında yer kaplamaz; Gateway'de *Doğrudan WhatsApp* açık olmalı. Amazfit'te NextUp her zaman böyle çalışır;
@@ -72,6 +72,22 @@ Gateway Assistant'ta alt çubuktaki **Store**'a dokunun: saatleriniz için uygul
 4. **Amazfit**: **📷 QR kodunu göster**'e dokunun ve Zepp uygulamasıyla tarayın (geliştirici modu). **HarmonyOS**: Live, uygulamayı Huawei hesabınızla imzalayan ⌚ HarmonyOS saat sayfasından yüklenir.
 
 **Güncellemeler**: Gateway'in Ana sayfasında her saat uygulamalarını gösterir; güncelse **yeşil**, yeni sürüm varsa **turuncu**. Saate dokunun: Store **🔄 Güncelle** ya da **🔄 Tümünü güncelle** ile açılır. **🔍 Saatlerdeki sürümleri kontrol et** yüklü olanları yeniden okur.
+
+## Xiaomi Smart Band 11 (NextBand)
+**Xiaomi Smart Band 11 NFC** üzerine **NextBand** kurulur: son WhatsApp ve Telegram sohbetleri bir arada, Telegram klasörleri ve fotoğraf küçük resimleriyle eksiksiz sohbetler, hızlı ve akıllı yanıtlar, bir mesaja yanıt (uzun basma), akıllı tahminli T9 klavye, **Sorular** (ajanda, alarm, kayıtlı sorular) ve **Ev** (hızlı komutlar ve Google Home cihazları).
+
+**Gerekenler**: *Doğrudan WhatsApp* (Telegram için *Doğrudan Telegram*) açık Gateway Assistant ve bilekliğe bağlı Mi Fitness. Bileklikte mikrofon yok: bileklikten sesli mesaj ve dikte yok (gelen sesli mesajlar yazı olarak okunur ya da telefonda dinlenir).
+
+**Kurulum**
+1. Gateway Store'da **Xiaomi Band 11** sekmesini açın ve telefona kurulan **Gateway Band** uygulamasını yükleyin.
+2. Gateway Band'de **Xiaomi ile giriş yap**'a dokunun (Mi Fitness ile aynı hesap) ve **Gateway kanal kodunu** yazın.
+3. **Mi Fitness'ı durdur**'a dokunun (→ Durmaya zorla), Mi Fitness'ı son uygulamalardan da kaldırın, sonra Bluetooth'u kapatıp açın.
+4. **Bilekliğe yükle**'ye dokunun ve **yüklendi** yazısını bekleyin.
+5. Bilekliği Mi Fitness'a yeniden bağlayın: Bluetooth'u kapatıp açın, Mi Fitness'ı açın, son uygulamalardan kapatıp yeniden açın, birkaç dakika bekleyin ve bilekliğe erişim istediğinde **İzin ver**'e dokunun. NextBand bilekliğin uygulamaları arasında olur.
+
+**Güncellemeler**: yeni bir NextBand çıktığında Gateway Band bildirim gönderir ve bileklik "Güncelleme hazır" gösterir: Gateway Band'de **🔄 Bileklikte güncelle**'ye dokunun (aynı 3–5 adımları). Gateway Band, Store'dan güncellenir.
+
+**Klavye**: sol alttaki tuş modu değiştirir (**T9** → abc → ABC → 123). T9'da her harf için bir kez dokunun ve önerilen kelimeyi seçin (sonrakiler için **Diğer**, **0** boşlukla onaylar); bileklik abc ile yazdığınız yeni kelimeleri öğrenir. Bir tuşa uzun basma = rakam, **Sil**'e uzun basma = hepsini sil.
 
 ## Huawei saat (Watch 3, Watch 4)
 **Huawei Watch 3 ve Watch 4** (Android tabanlı olanlar) için **Gemini Live**'lı **Live Assistant** var: siz konuşurken soru zaten Gemini'ye gider ve yanıt doğrudan ses olarak, genellikle 1-3 saniyede geri gelir. Saatin Wi-Fi'si veya LTE'siyle, ayrıca Gateway üzerinden yalnızca Bluetooth ile de çalışır. **Gateway Assistant**'tan yüklenir, bilgisayar gerekmez.
