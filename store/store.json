@@ -256,6 +256,68 @@
     "de": "Wischen zwischen Ordnern wie in Telegram; Chatliste gespeichert und sofort bereit; «Alle als gelesen markieren» auch für Themen; größerer Hinweistext.",
     "ru": "Свайп между папками как в Telegram; список чатов сохраняется и сразу готов; «Отметить всё прочитанным» и для тем; более крупный текст оповещений."
    }
+  },
+  {
+   "id": "nextband",
+   "nome": "NextBand · Gateway Band",
+   "pkg": "it.gemini.band",
+   "icona": "nextband.png",
+   "versione": "0.0.33",
+   "sistemi": {
+    "xiaomi": {
+     "file": "GatewayBand.apk",
+     "versione": "0.0.33",
+     "codice": 33
+    }
+   },
+   "desc": {
+    "it": "WhatsApp, Telegram e casa sulla Xiaomi Smart Band 11 NFC. Gateway Band va sul telefono: prende la chiave della band dal tuo account Xiaomi e installa NextBand sulla band, senza altri programmi.",
+    "en": "WhatsApp, Telegram and home on the Xiaomi Smart Band 11 NFC. Gateway Band goes on the phone: it gets the band key from your Xiaomi account and installs NextBand on the band, with no other programs.",
+    "es": "WhatsApp, Telegram y casa en la Xiaomi Smart Band 11 NFC. Gateway Band va en el teléfono: obtiene la clave de la pulsera de tu cuenta Xiaomi e instala NextBand en la pulsera, sin otros programas.",
+    "fr": "WhatsApp, Telegram et maison sur la Xiaomi Smart Band 11 NFC. Gateway Band va sur le téléphone : il récupère la clé du bracelet depuis ton compte Xiaomi et installe NextBand sur le bracelet, sans autre logiciel.",
+    "pt-PT": "WhatsApp, Telegram e casa na Xiaomi Smart Band 11 NFC. O Gateway Band vai no telemóvel: obtém a chave da pulseira da tua conta Xiaomi e instala o NextBand na pulseira, sem outros programas.",
+    "pt-BR": "WhatsApp, Telegram e casa na Xiaomi Smart Band 11 NFC. O Gateway Band vai no celular: pega a chave da pulseira da sua conta Xiaomi e instala o NextBand na pulseira, sem outros programas.",
+    "bg": "WhatsApp, Telegram и дом на Xiaomi Smart Band 11 NFC. Gateway Band е на телефона: взима ключа на гривната от акаунта ти в Xiaomi и инсталира NextBand на гривната, без други програми.",
+    "tr": "Xiaomi Smart Band 11 NFC'de WhatsApp, Telegram ve ev. Gateway Band telefona yüklenir: bileklik anahtarını Xiaomi hesabınızdan alır ve NextBand'i başka program olmadan bilekliğe yükler.",
+    "de": "WhatsApp, Telegram und Zuhause auf dem Xiaomi Smart Band 11 NFC. Gateway Band kommt aufs Handy: es holt den Schlüssel des Bands aus deinem Xiaomi-Konto und installiert NextBand auf dem Band, ohne weitere Programme.",
+    "ru": "WhatsApp, Telegram и дом на Xiaomi Smart Band 11 NFC. Gateway Band ставится на телефон: берёт ключ браслета из вашего аккаунта Xiaomi и устанавливает NextBand на браслет без других программ."
+   },
+   "avviso": {
+    "it": "Serve Gateway con WhatsApp diretto (e Telegram diretto per Telegram) e Mi Fitness collegata alla band. Per installare NextBand Mi Fitness va fermata per qualche secondo: Gateway Band spiega come. La band non ha il microfono: niente vocali dalla band.",
+    "en": "Requires Gateway with Direct WhatsApp (and Direct Telegram for Telegram) and Mi Fitness connected to the band. To install NextBand, Mi Fitness must be stopped for a few seconds: Gateway Band explains how. The band has no microphone: no voice notes from the band.",
+    "es": "Necesita Gateway con WhatsApp directo (y Telegram directo para Telegram) y Mi Fitness conectada a la pulsera. Para instalar NextBand hay que detener Mi Fitness unos segundos: Gateway Band explica cómo. La pulsera no tiene micrófono: no se envían audios desde la pulsera.",
+    "fr": "Nécessite Gateway avec WhatsApp direct (et Telegram direct pour Telegram) et Mi Fitness connectée au bracelet. Pour installer NextBand, Mi Fitness doit être arrêtée quelques secondes : Gateway Band explique comment. Le bracelet n'a pas de micro : pas de vocaux depuis le bracelet.",
+    "pt-PT": "Precisa do Gateway com WhatsApp direto (e Telegram direto para o Telegram) e do Mi Fitness ligado à pulseira. Para instalar o NextBand é preciso parar o Mi Fitness alguns segundos: o Gateway Band explica como. A pulseira não tem microfone: não se enviam áudios a partir da pulseira.",
+    "pt-BR": "Precisa do Gateway com WhatsApp direto (e Telegram direto para o Telegram) e do Mi Fitness conectado à pulseira. Para instalar o NextBand é preciso parar o Mi Fitness por alguns segundos: o Gateway Band explica como. A pulseira não tem microfone: não dá para enviar áudios pela pulseira.",
+    "bg": "Нужни са Gateway с директен WhatsApp (и директен Telegram за Telegram) и Mi Fitness, свързана с гривната. За да инсталираш NextBand, Mi Fitness трябва да се спре за няколко секунди: Gateway Band обяснява как. Гривната няма микрофон: без гласови съобщения от гривната.",
+    "tr": "Doğrudan WhatsApp (Telegram için doğrudan Telegram) açık Gateway ve bilekliğe bağlı Mi Fitness gerekir. NextBand'i yüklemek için Mi Fitness birkaç saniye durdurulmalıdır: Gateway Band nasıl yapılacağını anlatır. Bileklikte mikrofon yok: bileklikten sesli mesaj gönderilemez.",
+    "de": "Benötigt Gateway mit WhatsApp direkt (und Telegram direkt für Telegram) und Mi Fitness, verbunden mit dem Band. Zum Installieren von NextBand muss Mi Fitness ein paar Sekunden beendet werden: Gateway Band erklärt, wie. Das Band hat kein Mikrofon: keine Sprachnachrichten vom Band.",
+    "ru": "Нужны Gateway с прямым WhatsApp (и прямым Telegram для Telegram) и Mi Fitness, подключённая к браслету. Чтобы установить NextBand, Mi Fitness нужно остановить на несколько секунд: Gateway Band объясняет, как. У браслета нет микрофона: голосовые с браслета не отправить."
+   },
+   "funzioni": {
+    "it": "Ultime chat di WhatsApp e Telegram insieme, con colori diversi\nChat complete di WhatsApp e Telegram, con le cartelle di Telegram\nMessaggi con le miniature delle foto\nRisposte rapide (pressione lunga)\nTastiera T9 con tasti grandi\nRisposte intelligenti proposte da Gemini\nDomande: agenda, sveglia, domande salvate\nVocali trascritti in testo o ascoltati sul telefono\nCasa: comandi rapidi e dispositivi di Google Home\nInstallazione e aggiornamento di NextBand dal telefono",
+    "en": "Latest WhatsApp and Telegram chats together, in different colors\nFull WhatsApp and Telegram chats, with Telegram folders\nMessages with photo thumbnails\nQuick replies (long press)\nT9 keypad with big keys\nSmart replies suggested by Gemini\nQuestions: agenda, alarm, saved questions\nVoice notes as text or played on the phone\nHome: quick commands and Google Home devices\nNextBand installed and updated from the phone",
+    "es": "Últimos chats de WhatsApp y Telegram juntos, con colores distintos\nChats completos de WhatsApp y Telegram, con las carpetas de Telegram\nMensajes con miniaturas de las fotos\nRespuestas rápidas (pulsación larga)\nTeclado T9 con teclas grandes\nRespuestas inteligentes de Gemini\nPreguntas: agenda, alarma, preguntas guardadas\nAudios transcritos o escuchados en el teléfono\nCasa: órdenes rápidas y dispositivos de Google Home\nInstalación y actualización de NextBand desde el teléfono",
+    "fr": "Dernières discussions WhatsApp et Telegram ensemble, en couleurs différentes\nDiscussions WhatsApp et Telegram complètes, avec les dossiers Telegram\nMessages avec miniatures des photos\nRéponses rapides (appui long)\nClavier T9 à grandes touches\nRéponses intelligentes de Gemini\nQuestions : agenda, alarme, questions enregistrées\nVocaux transcrits ou écoutés sur le téléphone\nMaison : commandes rapides et appareils Google Home\nInstallation et mise à jour de NextBand depuis le téléphone",
+    "pt-PT": "Últimas conversas de WhatsApp e Telegram juntas, com cores diferentes\nConversas completas de WhatsApp e Telegram, com as pastas do Telegram\nMensagens com miniaturas das fotos\nRespostas rápidas (toque longo)\nTeclado T9 com teclas grandes\nRespostas inteligentes do Gemini\nPerguntas: agenda, alarme, perguntas guardadas\nÁudios transcritos ou ouvidos no telemóvel\nCasa: comandos rápidos e dispositivos Google Home\nInstalação e atualização do NextBand a partir do telemóvel",
+    "pt-BR": "Últimas conversas do WhatsApp e Telegram juntas, com cores diferentes\nConversas completas do WhatsApp e Telegram, com as pastas do Telegram\nMensagens com miniaturas das fotos\nRespostas rápidas (toque longo)\nTeclado T9 com teclas grandes\nRespostas inteligentes do Gemini\nPerguntas: agenda, alarme, perguntas salvas\nÁudios transcritos ou ouvidos no celular\nCasa: comandos rápidos e dispositivos Google Home\nInstalação e atualização do NextBand pelo celular",
+    "bg": "Последните чатове в WhatsApp и Telegram заедно, в различни цветове\nПълни чатове в WhatsApp и Telegram, с папките на Telegram\nСъобщения с миниатюри на снимките\nБързи отговори (продължително натискане)\nКлавиатура T9 с големи бутони\nУмни отговори от Gemini\nВъпроси: програма, аларма, запазени въпроси\nГласови съобщения като текст или на телефона\nДом: бързи команди и устройства на Google Home\nИнсталиране и обновяване на NextBand от телефона",
+    "tr": "Son WhatsApp ve Telegram sohbetleri bir arada, farklı renklerde\nTelegram klasörleriyle eksiksiz WhatsApp ve Telegram sohbetleri\nFotoğraf küçük resimli mesajlar\nHızlı yanıtlar (uzun basma)\nBüyük tuşlu T9 klavye\nGemini'den akıllı yanıtlar\nSorular: ajanda, alarm, kayıtlı sorular\nYazıya çevrilen ya da telefonda dinlenen sesli mesajlar\nEv: hızlı komutlar ve Google Home cihazları\nNextBand'in telefondan yüklenmesi ve güncellenmesi",
+    "de": "Letzte WhatsApp- und Telegram-Chats zusammen, in verschiedenen Farben\nVollständige WhatsApp- und Telegram-Chats, mit Telegram-Ordnern\nNachrichten mit Fotovorschau\nSchnellantworten (lange drücken)\nT9-Tastatur mit großen Tasten\nIntelligente Antworten von Gemini\nFragen: Termine, Wecker, gespeicherte Fragen\nSprachnachrichten als Text oder auf dem Handy abgespielt\nZuhause: Schnellbefehle und Google-Home-Geräte\nNextBand vom Handy aus installieren und aktualisieren",
+    "ru": "Последние чаты WhatsApp и Telegram вместе, разными цветами\nПолные чаты WhatsApp и Telegram, с папками Telegram\nСообщения с миниатюрами фото\nБыстрые ответы (долгое нажатие)\nКлавиатура T9 с крупными кнопками\nУмные ответы от Gemini\nВопросы: планы, будильник, сохранённые вопросы\nГолосовые в виде текста или на телефоне\nДом: быстрые команды и устройства Google Home\nУстановка и обновление NextBand с телефона"
+   },
+   "novita": {
+    "it": "Tastiera T9 con tasti grandi per scrivere risposte e domande. Risposta a un messaggio: pressione lunga sul messaggio. Risposte intelligenti proposte da Gemini in ogni chat. Nuova pagina «Domande»: agenda di oggi e domani, prossima sveglia, domande salvate (risposta con Gemini). Avvisi degli aggiornamenti.",
+    "en": "T9 keypad with big keys to write replies and questions. Reply to a message: long press on it. Smart replies suggested by Gemini in every chat. New \"Questions\" page: today's and tomorrow's agenda, next alarm, saved questions (answered by Gemini). Update alerts.",
+    "es": "Teclado T9 con teclas grandes para escribir respuestas y preguntas. Responder a un mensaje: pulsación larga sobre él. Respuestas inteligentes de Gemini en cada chat. Nueva página «Preguntas»: agenda de hoy y mañana, próxima alarma, preguntas guardadas (respuesta con Gemini). Avisos de actualización.",
+    "fr": "Clavier T9 à grandes touches pour écrire réponses et questions. Répondre à un message : appui long dessus. Réponses intelligentes de Gemini dans chaque discussion. Nouvelle page « Questions » : agenda du jour et du lendemain, prochaine alarme, questions enregistrées (réponse par Gemini). Alertes de mise à jour.",
+    "pt-PT": "Teclado T9 com teclas grandes para escrever respostas e perguntas. Responder a uma mensagem: toque longo nela. Respostas inteligentes do Gemini em cada conversa. Nova página «Perguntas»: agenda de hoje e amanhã, próximo alarme, perguntas guardadas (resposta com o Gemini). Avisos de atualização.",
+    "pt-BR": "Teclado T9 com teclas grandes para escrever respostas e perguntas. Responder a uma mensagem: toque longo nela. Respostas inteligentes do Gemini em cada conversa. Nova página \"Perguntas\": agenda de hoje e amanhã, próximo alarme, perguntas salvas (resposta com o Gemini). Avisos de atualização.",
+    "bg": "Клавиатура T9 с големи бутони за отговори и въпроси. Отговор на съобщение: продължително натискане върху него. Умни отговори от Gemini във всеки чат. Нова страница „Въпроси“: програма за днес и утре, следваща аларма, запазени въпроси (отговор от Gemini). Известия за обновления.",
+    "tr": "Yanıt ve soru yazmak için büyük tuşlu T9 klavye. Bir mesaja yanıt: mesaja uzun basın. Her sohbette Gemini'den akıllı yanıtlar. Yeni \"Sorular\" sayfası: bugünün ve yarının ajandası, sonraki alarm, kayıtlı sorular (Gemini yanıtlar). Güncelleme uyarıları.",
+    "de": "T9-Tastatur mit großen Tasten für Antworten und Fragen. Auf eine Nachricht antworten: lange darauf drücken. Intelligente Antworten von Gemini in jedem Chat. Neue Seite „Fragen“: Termine heute und morgen, nächster Wecker, gespeicherte Fragen (Antwort von Gemini). Update-Hinweise.",
+    "ru": "Клавиатура T9 с крупными кнопками для ответов и вопросов. Ответ на сообщение: долгое нажатие на него. Умные ответы от Gemini в каждом чате. Новая страница «Вопросы»: планы на сегодня и завтра, следующий будильник, сохранённые вопросы (ответ Gemini). Уведомления об обновлениях."
+   }
   }
  ]
 }
