@@ -76,6 +76,8 @@ Gateway Assistant'ta alt çubuktaki **Store**'a dokunun: saatleriniz için uygul
 ## Xiaomi Smart Band 11 (NextBand)
 **Xiaomi Smart Band 11 NFC** üzerine **NextBand** kurulur: son WhatsApp ve Telegram sohbetleri bir arada, Telegram klasörleri ve fotoğraf küçük resimleriyle eksiksiz sohbetler, hızlı ve akıllı yanıtlar, bir mesaja yanıt (uzun basma), akıllı tahminli T9 klavye, **Sorular** (ajanda, alarm, kayıtlı sorular) ve **Ev** (hızlı komutlar ve Google Home cihazları).
 
+⚠️ Xiaomi Smart Band 11'de ve Çin yazılımlı bilekliklerde çalışır. Global yazılımlı Band 9, 10 ve 10 Pro'da Xiaomi harici uygulama kurulumunu kaldırdı: orada NextBand kurulamaz.
+
 **Gerekenler**: *Doğrudan WhatsApp* (Telegram için *Doğrudan Telegram*) açık Gateway Assistant ve bilekliğe bağlı Mi Fitness. Bileklikte mikrofon yok: bileklikten sesli mesaj ve dikte yok (gelen sesli mesajlar yazı olarak okunur ya da telefonda dinlenir).
 
 **Kurulum**

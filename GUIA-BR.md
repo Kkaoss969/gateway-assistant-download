@@ -75,6 +75,8 @@ No Gateway Assistant toque em **Store** na barra de baixo: estão lá os nossos 
 ## Xiaomi Smart Band 11 (NextBand)
 Na **Xiaomi Smart Band 11 NFC** vai o **NextBand**: últimas conversas do WhatsApp e Telegram juntas, conversas completas com as pastas do Telegram e miniaturas das fotos, respostas rápidas e inteligentes, resposta a uma mensagem (toque longo), teclado T9 também preditivo, **Perguntas** (agenda, alarme, perguntas salvas) e **Casa** (comandos rápidos e dispositivos Google Home).
 
+⚠️ Funciona na Xiaomi Smart Band 11 e em pulseiras com firmware chinês. Nas Band 9, 10 e 10 Pro com firmware Global a Xiaomi removeu a instalação de apps externos: nelas o NextBand não pode ser instalado.
+
 **O que é preciso**: Gateway Assistant com *WhatsApp direto* (e *Telegram direto* para o Telegram) e o Mi Fitness conectado à pulseira. A pulseira não tem microfone: nela não há áudios nem ditado (os áudios recebidos são lidos como texto ou ouvidos no celular).
 
 **Como instalar**
