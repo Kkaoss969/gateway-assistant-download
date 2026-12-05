@@ -338,12 +338,12 @@
    "nome": "NextBand · Gateway Band",
    "pkg": "it.gemini.band",
    "icona": "nextband.png",
-   "versione": "0.0.27",
+   "versione": "0.0.28",
    "sistemi": {
     "xiaomi": {
      "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayBand.apk",
-     "versione": "0.0.27",
-     "codice": 27
+     "versione": "0.0.28",
+     "codice": 28
     }
    },
    "desc": {
@@ -383,16 +383,16 @@
     "ru": "Последние чаты WhatsApp и Telegram вместе, разными цветами\nПолные чаты WhatsApp и Telegram, с папками Telegram\nСообщения с миниатюрами фото\nБыстрые ответы (долгое нажатие)\nУмные ответы от Gemini\nВопросы: планы, будильник, сохранённые вопросы\nГолосовые в виде текста или на телефоне\nДом: быстрые команды и устройства Google Home\nУстановка и обновление NextBand с телефона"
    },
    "novita": {
-    "it": "Risposta a un messaggio: pressione lunga sul messaggio. Risposte intelligenti proposte da Gemini in ogni chat. Nuova pagina «Domande»: agenda di oggi e domani, prossima sveglia, domande salvate (risposta con Gemini) e domanda scritta. Avvisi degli aggiornamenti.",
-    "en": "Reply to a message: long press on it. Smart replies suggested by Gemini in every chat. New \"Questions\" page: today's and tomorrow's agenda, next alarm, saved questions (answered by Gemini) and typed question. Update alerts.",
-    "es": "Responder a un mensaje: pulsación larga sobre él. Respuestas inteligentes de Gemini en cada chat. Nueva página «Preguntas»: agenda de hoy y mañana, próxima alarma, preguntas guardadas (respuesta con Gemini) y pregunta escrita. Avisos de actualización.",
-    "fr": "Répondre à un message : appui long dessus. Réponses intelligentes de Gemini dans chaque discussion. Nouvelle page « Questions » : agenda du jour et du lendemain, prochaine alarme, questions enregistrées (réponse par Gemini) et question écrite. Alertes de mise à jour.",
-    "pt-PT": "Responder a uma mensagem: toque longo nela. Respostas inteligentes do Gemini em cada conversa. Nova página «Perguntas»: agenda de hoje e amanhã, próximo alarme, perguntas guardadas (resposta com o Gemini) e pergunta escrita. Avisos de atualização.",
-    "pt-BR": "Responder a uma mensagem: toque longo nela. Respostas inteligentes do Gemini em cada conversa. Nova página \"Perguntas\": agenda de hoje e amanhã, próximo alarme, perguntas salvas (resposta com o Gemini) e pergunta escrita. Avisos de atualização.",
-    "bg": "Отговор на съобщение: продължително натискане върху него. Умни отговори от Gemini във всеки чат. Нова страница „Въпроси“: програма за днес и утре, следваща аларма, запазени въпроси (отговор от Gemini) и написан въпрос. Известия за обновления.",
-    "tr": "Bir mesaja yanıt: mesaja uzun basın. Her sohbette Gemini'den akıllı yanıtlar. Yeni \"Sorular\" sayfası: bugünün ve yarının ajandası, sonraki alarm, kayıtlı sorular (Gemini yanıtlar) ve yazılı soru. Güncelleme uyarıları.",
-    "de": "Auf eine Nachricht antworten: lange darauf drücken. Intelligente Antworten von Gemini in jedem Chat. Neue Seite „Fragen“: Termine heute und morgen, nächster Wecker, gespeicherte Fragen (Antwort von Gemini) und getippte Frage. Update-Hinweise.",
-    "ru": "Ответ на сообщение: долгое нажатие на него. Умные ответы от Gemini в каждом чате. Новая страница «Вопросы»: планы на сегодня и завтра, следующий будильник, сохранённые вопросы (ответ Gemini) и написанный вопрос. Уведомления об обновлениях."
+    "it": "Risposta a un messaggio: pressione lunga sul messaggio. Risposte intelligenti proposte da Gemini in ogni chat. Nuova pagina «Domande»: agenda di oggi e domani, prossima sveglia, domande salvate (risposta con Gemini). Avvisi degli aggiornamenti.",
+    "en": "Reply to a message: long press on it. Smart replies suggested by Gemini in every chat. New \"Questions\" page: today's and tomorrow's agenda, next alarm, saved questions (answered by Gemini). Update alerts.",
+    "es": "Responder a un mensaje: pulsación larga sobre él. Respuestas inteligentes de Gemini en cada chat. Nueva página «Preguntas»: agenda de hoy y mañana, próxima alarma, preguntas guardadas (respuesta con Gemini). Avisos de actualización.",
+    "fr": "Répondre à un message : appui long dessus. Réponses intelligentes de Gemini dans chaque discussion. Nouvelle page « Questions » : agenda du jour et du lendemain, prochaine alarme, questions enregistrées (réponse par Gemini). Alertes de mise à jour.",
+    "pt-PT": "Responder a uma mensagem: toque longo nela. Respostas inteligentes do Gemini em cada conversa. Nova página «Perguntas»: agenda de hoje e amanhã, próximo alarme, perguntas guardadas (resposta com o Gemini). Avisos de atualização.",
+    "pt-BR": "Responder a uma mensagem: toque longo nela. Respostas inteligentes do Gemini em cada conversa. Nova página \"Perguntas\": agenda de hoje e amanhã, próximo alarme, perguntas salvas (resposta com o Gemini). Avisos de atualização.",
+    "bg": "Отговор на съобщение: продължително натискане върху него. Умни отговори от Gemini във всеки чат. Нова страница „Въпроси“: програма за днес и утре, следваща аларма, запазени въпроси (отговор от Gemini). Известия за обновления.",
+    "tr": "Bir mesaja yanıt: mesaja uzun basın. Her sohbette Gemini'den akıllı yanıtlar. Yeni \"Sorular\" sayfası: bugünün ve yarının ajandası, sonraki alarm, kayıtlı sorular (Gemini yanıtlar). Güncelleme uyarıları.",
+    "de": "Auf eine Nachricht antworten: lange darauf drücken. Intelligente Antworten von Gemini in jedem Chat. Neue Seite „Fragen“: Termine heute und morgen, nächster Wecker, gespeicherte Fragen (Antwort von Gemini). Update-Hinweise.",
+    "ru": "Ответ на сообщение: долгое нажатие на него. Умные ответы от Gemini в каждом чате. Новая страница «Вопросы»: планы на сегодня и завтра, следующий будильник, сохранённые вопросы (ответ Gemini). Уведомления об обновлениях."
    }
   }
  ]
