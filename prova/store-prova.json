@@ -13,7 +13,7 @@
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.124 · 590",
+     "versione": "1.1.124 · 592",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -115,7 +115,7 @@
    "nome": "NextUp",
    "pkg": "it.gemini.nextup",
    "icona": "nextup.png",
-   "versione": "0.1.0-122",
+   "versione": "0.1.0-123",
    "sistemi": {
     "huawei": "NextUp.apk",
     "wear": "NextUp.apk",
@@ -190,7 +190,7 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 122,
+   "codice": 123,
    "novita": {
     "it": "Notifiche con testo e anteprima delle foto anche con gli avvisi spenti: all'arrivo di un messaggio NextUp si collega per pochi secondi, mostra la notifica e si scollega. Live resta la riserva.",
     "en": "Notifications with text and photo previews even with alerts off: when a message arrives NextUp connects for a few seconds, shows the notification and disconnects. Live stays as the fallback.",
@@ -209,7 +209,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-177",
+   "versione": "0.1.0-178",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk"
@@ -245,7 +245,7 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 177,
+   "codice": 178,
    "novita": {
     "it": "Notifiche con testo e anteprima delle foto anche con gli avvisi spenti: all'arrivo di un messaggio NextGram si collega per pochi secondi, mostra la notifica e si scollega. Live resta la riserva.",
     "en": "Notifications with text and photo previews even with alerts off: when a message arrives NextGram connects for a few seconds, shows the notification and disconnects. Live stays as the fallback.",
