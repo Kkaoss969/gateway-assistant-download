@@ -13,7 +13,7 @@
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.124 · 588",
+     "versione": "1.1.124 · 590",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -115,7 +115,7 @@
    "nome": "NextUp",
    "pkg": "it.gemini.nextup",
    "icona": "nextup.png",
-   "versione": "0.1.0-121",
+   "versione": "0.1.0-122",
    "sistemi": {
     "huawei": "NextUp.apk",
     "wear": "NextUp.apk",
@@ -190,18 +190,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 121,
+   "codice": 122,
    "novita": {
-    "it": "Avvisi dal telefono: con gli avvisi di NextUp spenti, le notifiche di WhatsApp arrivate dal telefono (es. Galaxy Wearable) aprono la chat in NextUp e si risponde da qui. Il permesso lo dà Gateway (versione di prova).",
-    "en": "Notifications from the phone: with NextUp's notifications off, WhatsApp notifications coming from the phone (e.g. Galaxy Wearable) open the chat in NextUp and you reply from here. Gateway grants the permission (test version).",
-    "es": "Avisos del teléfono: con los avisos de NextUp apagados, las notificaciones de WhatsApp que llegan del teléfono (p. ej. Galaxy Wearable) abren el chat en NextUp y se responde desde aquí. El permiso lo da Gateway (versión de prueba).",
-    "fr": "Notifications du téléphone : avec les notifications de NextUp désactivées, les notifications WhatsApp venant du téléphone (ex. Galaxy Wearable) ouvrent la discussion dans NextUp et on répond d'ici. Gateway donne l'autorisation (version de test).",
-    "pt-PT": "Avisos do telemóvel: com os avisos do NextUp desligados, as notificações do WhatsApp vindas do telemóvel (ex. Galaxy Wearable) abrem a conversa no NextUp e responde-se daqui. A permissão é dada pelo Gateway (versão de teste).",
-    "pt-BR": "Avisos do celular: com os avisos do NextUp desligados, as notificações do WhatsApp vindas do celular (ex. Galaxy Wearable) abrem a conversa no NextUp e você responde daqui. A permissão é dada pelo Gateway (versão de teste).",
-    "bg": "Известия от телефона: с изключени известия на NextUp известията на WhatsApp от телефона (напр. Galaxy Wearable) отварят чата в NextUp и отговаряте оттук. Разрешението дава Gateway (тестова версия).",
-    "tr": "Telefondan bildirimler: NextUp bildirimleri kapalıyken telefondan gelen WhatsApp bildirimleri (ör. Galaxy Wearable) sohbeti NextUp'ta açar ve buradan yanıtlarsınız. İzni Gateway verir (deneme sürümü).",
-    "de": "Benachrichtigungen vom Handy: Sind die Benachrichtigungen von NextUp aus, öffnen WhatsApp-Benachrichtigungen vom Handy (z. B. Galaxy Wearable) den Chat in NextUp und du antwortest von hier. Die Berechtigung gibt Gateway (Testversion).",
-    "ru": "Уведомления с телефона: когда уведомления NextUp выключены, уведомления WhatsApp с телефона (например, Galaxy Wearable) открывают чат в NextUp, и ответить можно отсюда. Разрешение даёт Gateway (тестовая версия)."
+    "it": "Notifiche con testo e anteprima delle foto anche con gli avvisi spenti: all'arrivo di un messaggio NextUp si collega per pochi secondi, mostra la notifica e si scollega. Live resta la riserva.",
+    "en": "Notifications with text and photo previews even with alerts off: when a message arrives NextUp connects for a few seconds, shows the notification and disconnects. Live stays as the fallback.",
+    "es": "Notificaciones con texto y vista previa de las fotos incluso con los avisos apagados: al llegar un mensaje NextUp se conecta unos segundos, muestra la notificación y se desconecta. Live queda como reserva.",
+    "fr": "Notifications avec texte et aperçu des photos même avec les alertes désactivées : à l'arrivée d'un message NextUp se connecte quelques secondes, affiche la notification et se déconnecte. Live reste en secours.",
+    "pt-PT": "Notificações com texto e pré-visualização das fotos mesmo com os avisos desligados: quando chega uma mensagem o NextUp liga-se por alguns segundos, mostra a notificação e desliga-se. O Live fica como reserva.",
+    "pt-BR": "Notificações com texto e prévia das fotos mesmo com os avisos desligados: quando chega uma mensagem o NextUp se conecta por alguns segundos, mostra a notificação e se desconecta. O Live fica como reserva.",
+    "bg": "Известия с текст и преглед на снимките дори при изключени известия: при ново съобщение NextUp се свързва за няколко секунди, показва известието и се изключва. Live остава резерва.",
+    "tr": "Uyarılar kapalıyken bile metin ve fotoğraf önizlemeli bildirimler: mesaj geldiğinde NextUp birkaç saniye bağlanır, bildirimi gösterir ve bağlantıyı keser. Live yedek olarak kalır.",
+    "de": "Benachrichtigungen mit Text und Fotovorschau auch bei ausgeschalteten Hinweisen: Bei einer neuen Nachricht verbindet sich NextUp für ein paar Sekunden, zeigt die Benachrichtigung und trennt sich wieder. Live bleibt die Reserve.",
+    "ru": "Уведомления с текстом и превью фото даже при выключенных оповещениях: при новом сообщении NextUp подключается на несколько секунд, показывает уведомление и отключается. Live остаётся запасным вариантом."
    }
   },
   {
@@ -209,7 +209,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-176",
+   "versione": "0.1.0-177",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk"
@@ -245,18 +245,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 176,
+   "codice": 177,
    "novita": {
-    "it": "Avvisi dal telefono: con gli avvisi di NextGram spenti, le notifiche di Telegram arrivate dal telefono (es. Galaxy Wearable) aprono la chat in NextGram e si risponde da qui. Il permesso lo dà Gateway (versione di prova).",
-    "en": "Notifications from the phone: with NextGram's notifications off, Telegram notifications coming from the phone (e.g. Galaxy Wearable) open the chat in NextGram and you reply from here. Gateway grants the permission (test version).",
-    "es": "Avisos del teléfono: con los avisos de NextGram apagados, las notificaciones de Telegram que llegan del teléfono (p. ej. Galaxy Wearable) abren el chat en NextGram y se responde desde aquí. El permiso lo da Gateway (versión de prueba).",
-    "fr": "Notifications du téléphone : avec les notifications de NextGram désactivées, les notifications Telegram venant du téléphone (ex. Galaxy Wearable) ouvrent la discussion dans NextGram et on répond d'ici. Gateway donne l'autorisation (version de test).",
-    "pt-PT": "Avisos do telemóvel: com os avisos do NextGram desligados, as notificações do Telegram vindas do telemóvel (ex. Galaxy Wearable) abrem a conversa no NextGram e responde-se daqui. A permissão é dada pelo Gateway (versão de teste).",
-    "pt-BR": "Avisos do celular: com os avisos do NextGram desligados, as notificações do Telegram vindas do celular (ex. Galaxy Wearable) abrem a conversa no NextGram e você responde daqui. A permissão é dada pelo Gateway (versão de teste).",
-    "bg": "Известия от телефона: с изключени известия на NextGram известията на Telegram от телефона (напр. Galaxy Wearable) отварят чата в NextGram и отговаряте оттук. Разрешението дава Gateway (тестова версия).",
-    "tr": "Telefondan bildirimler: NextGram bildirimleri kapalıyken telefondan gelen Telegram bildirimleri (ör. Galaxy Wearable) sohbeti NextGram'ta açar ve buradan yanıtlarsınız. İzni Gateway verir (deneme sürümü).",
-    "de": "Benachrichtigungen vom Handy: Sind die Benachrichtigungen von NextGram aus, öffnen Telegram-Benachrichtigungen vom Handy (z. B. Galaxy Wearable) den Chat in NextGram und du antwortest von hier. Die Berechtigung gibt Gateway (Testversion).",
-    "ru": "Уведомления с телефона: когда уведомления NextGram выключены, уведомления Telegram с телефона (например, Galaxy Wearable) открывают чат в NextGram, и ответить можно отсюда. Разрешение даёт Gateway (тестовая версия)."
+    "it": "Notifiche con testo e anteprima delle foto anche con gli avvisi spenti: all'arrivo di un messaggio NextGram si collega per pochi secondi, mostra la notifica e si scollega. Live resta la riserva.",
+    "en": "Notifications with text and photo previews even with alerts off: when a message arrives NextGram connects for a few seconds, shows the notification and disconnects. Live stays as the fallback.",
+    "es": "Notificaciones con texto y vista previa de las fotos incluso con los avisos apagados: al llegar un mensaje NextGram se conecta unos segundos, muestra la notificación y se desconecta. Live queda como reserva.",
+    "fr": "Notifications avec texte et aperçu des photos même avec les alertes désactivées : à l'arrivée d'un message NextGram se connecte quelques secondes, affiche la notification et se déconnecte. Live reste en secours.",
+    "pt-PT": "Notificações com texto e pré-visualização das fotos mesmo com os avisos desligados: quando chega uma mensagem o NextGram liga-se por alguns segundos, mostra a notificação e desliga-se. O Live fica como reserva.",
+    "pt-BR": "Notificações com texto e prévia das fotos mesmo com os avisos desligados: quando chega uma mensagem o NextGram se conecta por alguns segundos, mostra a notificação e se desconecta. O Live fica como reserva.",
+    "bg": "Известия с текст и преглед на снимките дори при изключени известия: при ново съобщение NextGram се свързва за няколко секунди, показва известието и се изключва. Live остава резерва.",
+    "tr": "Uyarılar kapalıyken bile metin ve fotoğraf önizlemeli bildirimler: mesaj geldiğinde NextGram birkaç saniye bağlanır, bildirimi gösterir ve bağlantıyı keser. Live yedek olarak kalır.",
+    "de": "Benachrichtigungen mit Text und Fotovorschau auch bei ausgeschalteten Hinweisen: Bei einer neuen Nachricht verbindet sich NextGram für ein paar Sekunden, zeigt die Benachrichtigung und trennt sich wieder. Live bleibt die Reserve.",
+    "ru": "Уведомления с текстом и превью фото даже при выключенных оповещениях: при новом сообщении NextGram подключается на несколько секунд, показывает уведомление и отключается. Live остаётся запасным вариантом."
    }
   },
   {
