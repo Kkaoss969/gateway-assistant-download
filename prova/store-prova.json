@@ -296,6 +296,53 @@
    "codice": 2228061
   },
   {
+   "id": "alexa",
+   "nome": "Alexa per Huawei Watch (Amazon)",
+   "pkg": "com.amazon.dee.alexaonwearos",
+   "icona": "alexa.png",
+   "versione": "2.0.1952-gw6",
+   "sistemi": {
+    "huawei": "https://raw.githubusercontent.com/Kkaoss969/alexa-wear-huawei/main/AlexaWear-Huawei.apk"
+   },
+   "desc": {
+    "it": "Alexa di Amazon sull'orologio: parte in ascolto appena la apri, riascolta dopo la risposta, uno scossone per parlare e due per chiudere. Senza Wi-Fi si collega attraverso Live e il Bluetooth di Gateway. Solo Huawei Watch 3/4.",
+    "en": "Amazon Alexa on your watch: it starts listening as soon as you open it, listens again after the answer, one shake to talk and two to close. Without Wi-Fi it connects through Live and Gateway's Bluetooth. Huawei Watch 3/4 only.",
+    "es": "Alexa de Amazon en el reloj: empieza a escuchar en cuanto la abres, vuelve a escuchar tras la respuesta, una sacudida para hablar y dos para cerrar. Sin Wi-Fi se conecta a través de Live y del Bluetooth de Gateway. Solo Huawei Watch 3/4.",
+    "fr": "Alexa d'Amazon sur la montre : elle écoute dès l'ouverture, réécoute après la réponse, une secousse pour parler et deux pour fermer. Sans Wi-Fi, elle se connecte via Live et le Bluetooth de Gateway. Huawei Watch 3/4 uniquement.",
+    "pt-PT": "Alexa da Amazon no relógio: começa a ouvir assim que a abre, volta a ouvir depois da resposta, um abanão para falar e dois para fechar. Sem Wi-Fi liga-se através do Live e do Bluetooth do Gateway. Só Huawei Watch 3/4.",
+    "pt-BR": "Alexa da Amazon no relógio: começa a ouvir assim que você abre, ouve de novo depois da resposta, uma sacudida para falar e duas para fechar. Sem Wi-Fi se conecta pelo Live e pelo Bluetooth do Gateway. Só Huawei Watch 3/4.",
+    "bg": "Alexa на Amazon на часовника: започва да слуша веднага щом я отворите, слуша отново след отговора, едно разклащане за говорене и две за затваряне. Без Wi-Fi се свързва през Live и Bluetooth на Gateway. Само Huawei Watch 3/4.",
+    "tr": "Saatinizde Amazon Alexa: açar açmaz dinlemeye başlar, yanıttan sonra yeniden dinler, konuşmak için bir sallama, kapatmak için iki. Wi-Fi olmadan Live ve Gateway'in Bluetooth'u üzerinden bağlanır. Yalnızca Huawei Watch 3/4.",
+    "de": "Amazon Alexa auf der Uhr: hört sofort beim Öffnen zu, hört nach der Antwort erneut zu, einmal schütteln zum Sprechen, zweimal zum Schließen. Ohne WLAN verbindet sie sich über Live und das Bluetooth von Gateway. Nur Huawei Watch 3/4.",
+    "ru": "Amazon Alexa на часах: начинает слушать сразу при открытии, снова слушает после ответа, одно встряхивание — говорить, два — закрыть. Без Wi-Fi подключается через Live и Bluetooth Gateway. Только Huawei Watch 3/4."
+   },
+   "avviso": {
+    "it": "App di Amazon modificata da noi, non ufficiale. Al primo avvio fai l'accesso con il codice che compare sull'orologio. Senza Wi-Fi servono Live e Gateway aggiornati. Le impostazioni nostre sono nelle impostazioni di Alexa (riquadro «Gateway»). Serve un Gateway aggiornato.",
+    "en": "Amazon's app modified by us, not official. On first launch sign in with the code shown on the watch. Without Wi-Fi it needs up-to-date Live and Gateway. Our settings are in Alexa's settings (\"Gateway\" box). Requires an up-to-date Gateway.",
+    "es": "App de Amazon modificada por nosotros, no oficial. En el primer inicio entra con el código que aparece en el reloj. Sin Wi-Fi necesita Live y Gateway actualizados. Nuestros ajustes están en los ajustes de Alexa (recuadro «Gateway»). Necesita un Gateway actualizado.",
+    "fr": "App d'Amazon modifiée par nous, non officielle. Au premier lancement, connectez-vous avec le code affiché sur la montre. Sans Wi-Fi, il faut Live et Gateway à jour. Nos réglages sont dans les réglages d'Alexa (encadré « Gateway »). Nécessite un Gateway à jour.",
+    "pt-PT": "App da Amazon modificada por nós, não oficial. No primeiro arranque inicie sessão com o código que aparece no relógio. Sem Wi-Fi precisa do Live e do Gateway atualizados. As nossas definições estão nas definições da Alexa (quadro «Gateway»). Precisa de um Gateway atualizado.",
+    "pt-BR": "App da Amazon modificado por nós, não oficial. Na primeira vez entre com o código que aparece no relógio. Sem Wi-Fi precisa do Live e do Gateway atualizados. Nossas configurações ficam nas configurações da Alexa (quadro «Gateway»). Precisa de um Gateway atualizado.",
+    "bg": "Приложението на Amazon, променено от нас, неофициално. При първо стартиране влезте с кода, показан на часовника. Без Wi-Fi са нужни обновени Live и Gateway. Нашите настройки са в настройките на Alexa (каре „Gateway“). Нужен е обновен Gateway.",
+    "tr": "Amazon'un bizim değiştirdiğimiz uygulaması, resmi değil. İlk açılışta saatte görünen kodla giriş yapın. Wi-Fi olmadan güncel Live ve Gateway gerekir. Ayarlarımız Alexa ayarlarında («Gateway» kutusu). Güncel bir Gateway gerekir.",
+    "de": "Von uns angepasste App von Amazon, nicht offiziell. Beim ersten Start mit dem Code anmelden, der auf der Uhr erscheint. Ohne WLAN braucht es aktuelle Versionen von Live und Gateway. Unsere Einstellungen sind in den Alexa-Einstellungen (Kasten „Gateway“). Erfordert ein aktuelles Gateway.",
+    "ru": "Приложение Amazon, изменённое нами, неофициальное. При первом запуске войдите с кодом, показанным на часах. Без Wi-Fi нужны обновлённые Live и Gateway. Наши настройки — в настройках Alexa (блок «Gateway»). Нужен обновлённый Gateway."
+   },
+   "permessi": [
+    "pm grant $P android.permission.RECORD_AUDIO",
+    "pm grant $P android.permission.ACCESS_FINE_LOCATION",
+    "pm grant $P android.permission.ACCESS_COARSE_LOCATION",
+    "pm grant $P android.permission.READ_CONTACTS",
+    "pm grant $P android.permission.READ_PHONE_STATE",
+    "pm grant $P android.permission.CALL_PHONE",
+    "dumpsys deviceidle whitelist +$P",
+    "cmd appops set $P RUN_ANY_IN_BACKGROUND allow",
+    "cmd appops set $P RUN_IN_BACKGROUND allow",
+    "am set-standby-bucket $P active"
+   ],
+   "codice": 1200045
+  },
+  {
    "id": "wristmirror",
    "nome": "WristMirror · Escosis",
    "pkg": "it.gemini.wristmirror",
