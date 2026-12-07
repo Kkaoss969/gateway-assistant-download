@@ -7,7 +7,7 @@
    "nome": "Live Assistant",
    "pkg": "it.gemini.live",
    "icona": "live.png",
-   "versione": "1.1.199 · 584",
+   "versione": "1.1.200 · 592",
    "sistemi": {
     "huawei": "LiveAssistant.apk",
     "wear": {
@@ -98,16 +98,16 @@
    },
    "permessi": [],
    "novita": {
-    "it": "Telegram sull'orologio di nuovo funzionante (passa dal Bluetooth di Gateway, niente più chiusure dell'app) e si scollega sempre; novità degli aggiornamenti nelle impostazioni.",
-    "en": "Telegram on the watch works again (goes through Gateway's Bluetooth, no more app crashes) and always unlinks; update notes in the settings.",
-    "es": "Telegram en el reloj vuelve a funcionar (pasa por el Bluetooth de Gateway, sin más cierres de la app) y siempre se desvincula; novedades de las actualizaciones en los ajustes.",
-    "fr": "Telegram sur la montre fonctionne de nouveau (via le Bluetooth de Gateway, plus de plantages de l'app) et se dissocie toujours ; nouveautés des mises à jour dans les réglages.",
-    "pt-PT": "O Telegram no relógio volta a funcionar (passa pelo Bluetooth do Gateway, sem fechos da app) e desassocia-se sempre; novidades das atualizações nas definições.",
-    "pt-BR": "O Telegram no relógio volta a funcionar (passa pelo Bluetooth do Gateway, sem fechamentos do app) e sempre se desvincula; novidades das atualizações nas configurações.",
-    "bg": "Telegram на часовника работи отново (през Bluetooth на Gateway, без сривове на приложението) и винаги се прекъсва; новостите в обновленията са в настройките.",
-    "tr": "Saatte Telegram yeniden çalışıyor (Gateway'in Bluetooth'u üzerinden, uygulama artık çökmüyor) ve bağlantısı her zaman kesiliyor; güncelleme yenilikleri ayarlarda.",
-    "de": "Telegram auf der Uhr funktioniert wieder (über das Bluetooth von Gateway, keine App-Abstürze mehr) und lässt sich immer trennen; Update-Neuheiten in den Einstellungen.",
-    "ru": "Telegram на часах снова работает (через Bluetooth Gateway, без вылетов приложения) и всегда отвязывается; новое в обновлениях — в настройках."
+    "it": "• Alexa (Store di prova) si collega attraverso Live e il Bluetooth di Gateway, anche senza Wi-Fi\n• Pagina «💡 Dispositivi» con i dispositivi di Google Home\n• Telegram sull'orologio attraverso il Bluetooth di Gateway\n• Monitor dei consumi più preciso",
+    "en": "• Alexa (Test Store) connects through Live and Gateway's Bluetooth, even without Wi-Fi\n• «💡 Devices» page with your Google Home devices\n• Telegram on the watch through Gateway's Bluetooth\n• More accurate battery monitor",
+    "es": "• Alexa (Store de prueba) se conecta a través de Live y del Bluetooth de Gateway, incluso sin Wi-Fi\n• Página «💡 Dispositivos» con los dispositivos de Google Home\n• Telegram en el reloj a través del Bluetooth de Gateway\n• Monitor de consumo más preciso",
+    "fr": "• Alexa (Store de test) se connecte via Live et le Bluetooth de Gateway, même sans Wi-Fi\n• Page « 💡 Appareils » avec les appareils Google Home\n• Telegram sur la montre via le Bluetooth de Gateway\n• Suivi de la consommation plus précis",
+    "pt-PT": "• A Alexa (Store de teste) liga-se através do Live e do Bluetooth do Gateway, mesmo sem Wi-Fi\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio através do Bluetooth do Gateway\n• Monitor de consumos mais preciso",
+    "pt-BR": "• A Alexa (Store de teste) se conecta pelo Live e pelo Bluetooth do Gateway, mesmo sem Wi-Fi\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio pelo Bluetooth do Gateway\n• Monitor de consumo mais preciso",
+    "bg": "• Alexa (тестов Store) се свързва през Live и Bluetooth на Gateway, дори без Wi-Fi\n• Страница «💡 Устройства» с устройствата от Google Home\n• Telegram на часовника през Bluetooth на Gateway\n• По-точен монитор на консумацията",
+    "tr": "• Alexa (Deneme Store'u), Wi-Fi olmadan bile Live ve Gateway'in Bluetooth'u üzerinden bağlanır\n• Google Home cihazlarıyla «💡 Cihazlar» sayfası\n• Gateway'in Bluetooth'u üzerinden saatte Telegram\n• Daha hassas tüketim izleyici",
+    "de": "• Alexa (Test-Store) verbindet sich über Live und das Bluetooth von Gateway, auch ohne WLAN\n• Seite «💡 Geräte» mit deinen Google-Home-Geräten\n• Telegram auf der Uhr über das Bluetooth von Gateway\n• Genauerer Verbrauchsmonitor",
+    "ru": "• Alexa (тестовый Store) подключается через Live и Bluetooth Gateway, даже без Wi-Fi\n• Страница «💡 Устройства» с устройствами Google Home\n• Telegram на часах через Bluetooth Gateway\n• Более точный монитор расхода"
    }
   },
   {
