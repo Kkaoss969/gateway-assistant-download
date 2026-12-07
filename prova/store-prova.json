@@ -13,7 +13,7 @@
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.124 · 592",
+     "versione": "1.1.125 · 593",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -25,6 +25,18 @@
       "tr": "Wear OS saatteki sesli asistan: Gemini ile sorular, ev, mesajlar, telefon alarmları ve uyarılar. Gateway izinleri, erişilebilirliği ve anahtarları ayarlar.",
       "de": "Der Sprachassistent auf der Wear OS-Uhr: Fragen mit Gemini, Zuhause, Nachrichten, Handy-Wecker und Hinweise. Gateway setzt Berechtigungen, Bedienungshilfe und Schlüssel.",
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
+     },
+     "novita": {
+      "it": "• Notifiche di WhatsApp e Telegram mostrate da NextUp e NextGram, con l'anteprima delle foto, e il tocco apre la chat giusta\n• Alexa Wear (Store di prova) si collega attraverso Live e il Bluetooth di Gateway\n• Pagina «💡 Dispositivi» con i dispositivi di Google Home\n• Telegram sull'orologio attraverso il Bluetooth di Gateway",
+      "en": "• WhatsApp and Telegram notifications shown by NextUp and NextGram, with photo previews, and a tap opens the right chat\n• Alexa Wear (Test Store) connects through Live and Gateway's Bluetooth\n• «💡 Devices» page with your Google Home devices\n• Telegram on the watch through Gateway's Bluetooth",
+      "es": "• Notificaciones de WhatsApp y Telegram mostradas por NextUp y NextGram, con vista previa de las fotos, y el toque abre el chat correcto\n• Alexa Wear (Store de prueba) se conecta a través de Live y del Bluetooth de Gateway\n• Página «💡 Dispositivos» con los dispositivos de Google Home\n• Telegram en el reloj a través del Bluetooth de Gateway",
+      "fr": "• Notifications WhatsApp et Telegram affichées par NextUp et NextGram, avec l'aperçu des photos, et un toucher ouvre la bonne discussion\n• Alexa Wear (Store de test) se connecte via Live et le Bluetooth de Gateway\n• Page « 💡 Appareils » avec les appareils Google Home\n• Telegram sur la montre via le Bluetooth de Gateway",
+      "pt-PT": "• Notificações do WhatsApp e do Telegram mostradas pelo NextUp e pelo NextGram, com pré-visualização das fotos, e o toque abre a conversa certa\n• A Alexa Wear (Store de teste) liga-se através do Live e do Bluetooth do Gateway\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio através do Bluetooth do Gateway",
+      "pt-BR": "• Notificações do WhatsApp e do Telegram mostradas pelo NextUp e pelo NextGram, com prévia das fotos, e o toque abre a conversa certa\n• A Alexa Wear (Store de teste) se conecta pelo Live e pelo Bluetooth do Gateway\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio pelo Bluetooth do Gateway",
+      "bg": "• Известията от WhatsApp и Telegram се показват от NextUp и NextGram, с преглед на снимките, а докосването отваря правилния чат\n• Alexa Wear (тестов Store) се свързва през Live и Bluetooth на Gateway\n• Страница «💡 Устройства» с устройствата от Google Home\n• Telegram на часовника през Bluetooth на Gateway",
+      "tr": "• WhatsApp ve Telegram bildirimleri fotoğraf önizlemesiyle NextUp ve NextGram tarafından gösterilir, dokunmak doğru sohbeti açar\n• Alexa Wear (Deneme Store'u) Live ve Gateway'in Bluetooth'u üzerinden bağlanır\n• Google Home cihazlarıyla «💡 Cihazlar» sayfası\n• Gateway'in Bluetooth'u üzerinden saatte Telegram",
+      "de": "• WhatsApp- und Telegram-Benachrichtigungen werden von NextUp und NextGram mit Fotovorschau angezeigt, ein Tippen öffnet den richtigen Chat\n• Alexa Wear (Test-Store) verbindet sich über Live und das Bluetooth von Gateway\n• Seite «💡 Geräte» mit deinen Google-Home-Geräten\n• Telegram auf der Uhr über das Bluetooth von Gateway",
+      "ru": "• Уведомления WhatsApp и Telegram показывают NextUp и NextGram, с превью фото, а касание открывает нужный чат\n• Alexa Wear (тестовый Store) подключается через Live и Bluetooth Gateway\n• Страница «💡 Устройства» с устройствами Google Home\n• Telegram на часах через Bluetooth Gateway"
      }
     },
     "amazfit": {

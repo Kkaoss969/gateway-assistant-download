@@ -13,7 +13,7 @@
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.124 · 584",
+     "versione": "1.1.125 · 593",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -25,6 +25,18 @@
       "tr": "Wear OS saatteki sesli asistan: Gemini ile sorular, ev, mesajlar, telefon alarmları ve uyarılar. Gateway izinleri, erişilebilirliği ve anahtarları ayarlar.",
       "de": "Der Sprachassistent auf der Wear OS-Uhr: Fragen mit Gemini, Zuhause, Nachrichten, Handy-Wecker und Hinweise. Gateway setzt Berechtigungen, Bedienungshilfe und Schlüssel.",
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
+     },
+     "novita": {
+      "it": "• Notifiche di WhatsApp e Telegram mostrate da NextUp e NextGram, con l'anteprima delle foto, e il tocco apre la chat giusta\n• Alexa Wear (Store di prova) si collega attraverso Live e il Bluetooth di Gateway\n• Pagina «💡 Dispositivi» con i dispositivi di Google Home\n• Telegram sull'orologio attraverso il Bluetooth di Gateway",
+      "en": "• WhatsApp and Telegram notifications shown by NextUp and NextGram, with photo previews, and a tap opens the right chat\n• Alexa Wear (Test Store) connects through Live and Gateway's Bluetooth\n• «💡 Devices» page with your Google Home devices\n• Telegram on the watch through Gateway's Bluetooth",
+      "es": "• Notificaciones de WhatsApp y Telegram mostradas por NextUp y NextGram, con vista previa de las fotos, y el toque abre el chat correcto\n• Alexa Wear (Store de prueba) se conecta a través de Live y del Bluetooth de Gateway\n• Página «💡 Dispositivos» con los dispositivos de Google Home\n• Telegram en el reloj a través del Bluetooth de Gateway",
+      "fr": "• Notifications WhatsApp et Telegram affichées par NextUp et NextGram, avec l'aperçu des photos, et un toucher ouvre la bonne discussion\n• Alexa Wear (Store de test) se connecte via Live et le Bluetooth de Gateway\n• Page « 💡 Appareils » avec les appareils Google Home\n• Telegram sur la montre via le Bluetooth de Gateway",
+      "pt-PT": "• Notificações do WhatsApp e do Telegram mostradas pelo NextUp e pelo NextGram, com pré-visualização das fotos, e o toque abre a conversa certa\n• A Alexa Wear (Store de teste) liga-se através do Live e do Bluetooth do Gateway\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio através do Bluetooth do Gateway",
+      "pt-BR": "• Notificações do WhatsApp e do Telegram mostradas pelo NextUp e pelo NextGram, com prévia das fotos, e o toque abre a conversa certa\n• A Alexa Wear (Store de teste) se conecta pelo Live e pelo Bluetooth do Gateway\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio pelo Bluetooth do Gateway",
+      "bg": "• Известията от WhatsApp и Telegram се показват от NextUp и NextGram, с преглед на снимките, а докосването отваря правилния чат\n• Alexa Wear (тестов Store) се свързва през Live и Bluetooth на Gateway\n• Страница «💡 Устройства» с устройствата от Google Home\n• Telegram на часовника през Bluetooth на Gateway",
+      "tr": "• WhatsApp ve Telegram bildirimleri fotoğraf önizlemesiyle NextUp ve NextGram tarafından gösterilir, dokunmak doğru sohbeti açar\n• Alexa Wear (Deneme Store'u) Live ve Gateway'in Bluetooth'u üzerinden bağlanır\n• Google Home cihazlarıyla «💡 Cihazlar» sayfası\n• Gateway'in Bluetooth'u üzerinden saatte Telegram",
+      "de": "• WhatsApp- und Telegram-Benachrichtigungen werden von NextUp und NextGram mit Fotovorschau angezeigt, ein Tippen öffnet den richtigen Chat\n• Alexa Wear (Test-Store) verbindet sich über Live und das Bluetooth von Gateway\n• Seite «💡 Geräte» mit deinen Google-Home-Geräten\n• Telegram auf der Uhr über das Bluetooth von Gateway",
+      "ru": "• Уведомления WhatsApp и Telegram показывают NextUp и NextGram, с превью фото, а касание открывает нужный чат\n• Alexa Wear (тестовый Store) подключается через Live и Bluetooth Gateway\n• Страница «💡 Устройства» с устройствами Google Home\n• Telegram на часах через Bluetooth Gateway"
      }
     },
     "amazfit": {
@@ -115,7 +127,7 @@
    "nome": "NextUp",
    "pkg": "it.gemini.nextup",
    "icona": "nextup.png",
-   "versione": "0.1.0-116",
+   "versione": "0.1.0-123",
    "sistemi": {
     "huawei": "NextUp.apk",
     "wear": "NextUp.apk",
@@ -189,18 +201,18 @@
     "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
     "appops set $P LEGACY_STORAGE allow"
    ],
-   "codice": 116,
+   "codice": 123,
    "novita": {
-    "it": "Filtri Tutte, Non lette, Gruppi, Preferiti e liste con lo swipe; chiamate WhatsApp; testo degli avvisi più grande.",
-    "en": "All, Unread, Groups, Favourites and lists filters with swipe; WhatsApp calls; larger alert text.",
-    "es": "Filtros Todos, No leídos, Grupos, Favoritos y listas con deslizamiento; llamadas de WhatsApp; texto de avisos más grande.",
-    "fr": "Filtres Toutes, Non lues, Groupes, Favoris et listes avec balayage ; appels WhatsApp ; texte des alertes plus grand.",
-    "pt-PT": "Filtros Todas, Não lidas, Grupos, Favoritos e listas com deslizar; chamadas WhatsApp; texto dos avisos maior.",
-    "pt-BR": "Filtros Todas, Não lidas, Grupos, Favoritos e listas com deslizar; chamadas do WhatsApp; texto dos avisos maior.",
-    "bg": "Филтри Всички, Непрочетени, Групи, Любими и списъци с плъзгане; разговори в WhatsApp; по-голям текст на известията.",
-    "tr": "Kaydırmalı Tümü, Okunmamış, Gruplar, Favoriler ve listeler filtreleri; WhatsApp aramaları; daha büyük bildirim metni.",
-    "de": "Filter Alle, Ungelesen, Gruppen, Favoriten und Listen mit Wischen; WhatsApp-Anrufe; größerer Hinweistext.",
-    "ru": "Фильтры Все, Непрочитанные, Группы, Избранное и списки со свайпом; звонки WhatsApp; более крупный текст оповещений."
+    "it": "Notifiche con testo e anteprima delle foto anche con gli avvisi spenti: all'arrivo di un messaggio NextUp si collega per pochi secondi, mostra la notifica e si scollega. Live resta la riserva.",
+    "en": "Notifications with text and photo previews even with alerts off: when a message arrives NextUp connects for a few seconds, shows the notification and disconnects. Live stays as the fallback.",
+    "es": "Notificaciones con texto y vista previa de las fotos incluso con los avisos apagados: al llegar un mensaje NextUp se conecta unos segundos, muestra la notificación y se desconecta. Live queda como reserva.",
+    "fr": "Notifications avec texte et aperçu des photos même avec les alertes désactivées : à l'arrivée d'un message NextUp se connecte quelques secondes, affiche la notification et se déconnecte. Live reste en secours.",
+    "pt-PT": "Notificações com texto e pré-visualização das fotos mesmo com os avisos desligados: quando chega uma mensagem o NextUp liga-se por alguns segundos, mostra a notificação e desliga-se. O Live fica como reserva.",
+    "pt-BR": "Notificações com texto e prévia das fotos mesmo com os avisos desligados: quando chega uma mensagem o NextUp se conecta por alguns segundos, mostra a notificação e se desconecta. O Live fica como reserva.",
+    "bg": "Известия с текст и преглед на снимките дори при изключени известия: при ново съобщение NextUp се свързва за няколко секунди, показва известието и се изключва. Live остава резерва.",
+    "tr": "Uyarılar kapalıyken bile metin ve fotoğraf önizlemeli bildirimler: mesaj geldiğinde NextUp birkaç saniye bağlanır, bildirimi gösterir ve bağlantıyı keser. Live yedek olarak kalır.",
+    "de": "Benachrichtigungen mit Text und Fotovorschau auch bei ausgeschalteten Hinweisen: Bei einer neuen Nachricht verbindet sich NextUp für ein paar Sekunden, zeigt die Benachrichtigung und trennt sich wieder. Live bleibt die Reserve.",
+    "ru": "Уведомления с текстом и превью фото даже при выключенных оповещениях: при новом сообщении NextUp подключается на несколько секунд, показывает уведомление и отключается. Live остаётся запасным вариантом."
    }
   },
   {
@@ -208,7 +220,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-169",
+   "versione": "0.1.0-178",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk"
@@ -243,18 +255,18 @@
     "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
     "appops set $P LEGACY_STORAGE allow"
    ],
-   "codice": 169,
+   "codice": 178,
    "novita": {
-    "it": "Swipe tra le cartelle come in Telegram; elenco delle chat salvato e subito pronto; «Segna tutte come lette» anche sui topic; testo degli avvisi più grande.",
-    "en": "Swipe between folders like in Telegram; chat list saved and ready at once; «Mark all as read» also for topics; larger alert text.",
-    "es": "Desliza entre carpetas como en Telegram; lista de chats guardada y lista al instante; «Marcar todo como leído» también en temas; texto de avisos más grande.",
-    "fr": "Balayage entre dossiers comme dans Telegram ; liste des discussions enregistrée et prête tout de suite ; « Tout marquer comme lu » aussi pour les sujets ; texte des alertes plus grand.",
-    "pt-PT": "Deslizar entre pastas como no Telegram; lista de conversas guardada e logo pronta; «Marcar tudo como lido» também nos tópicos; texto dos avisos maior.",
-    "pt-BR": "Deslize entre pastas como no Telegram; lista de conversas salva e pronta na hora; «Marcar tudo como lido» também nos tópicos; texto dos avisos maior.",
-    "bg": "Плъзгане между папките като в Telegram; списъкът с чатове е запазен и готов веднага; «Маркирай всички като прочетени» и за темите; по-голям текст на известията.",
-    "tr": "Telegram'daki gibi klasörler arasında kaydırma; sohbet listesi kayıtlı ve hemen hazır; konular için de «Tümünü okundu işaretle»; daha büyük bildirim metni.",
-    "de": "Wischen zwischen Ordnern wie in Telegram; Chatliste gespeichert und sofort bereit; «Alle als gelesen markieren» auch für Themen; größerer Hinweistext.",
-    "ru": "Свайп между папками как в Telegram; список чатов сохраняется и сразу готов; «Отметить всё прочитанным» и для тем; более крупный текст оповещений."
+    "it": "Notifiche con testo e anteprima delle foto anche con gli avvisi spenti: all'arrivo di un messaggio NextGram si collega per pochi secondi, mostra la notifica e si scollega. Live resta la riserva.",
+    "en": "Notifications with text and photo previews even with alerts off: when a message arrives NextGram connects for a few seconds, shows the notification and disconnects. Live stays as the fallback.",
+    "es": "Notificaciones con texto y vista previa de las fotos incluso con los avisos apagados: al llegar un mensaje NextGram se conecta unos segundos, muestra la notificación y se desconecta. Live queda como reserva.",
+    "fr": "Notifications avec texte et aperçu des photos même avec les alertes désactivées : à l'arrivée d'un message NextGram se connecte quelques secondes, affiche la notification et se déconnecte. Live reste en secours.",
+    "pt-PT": "Notificações com texto e pré-visualização das fotos mesmo com os avisos desligados: quando chega uma mensagem o NextGram liga-se por alguns segundos, mostra a notificação e desliga-se. O Live fica como reserva.",
+    "pt-BR": "Notificações com texto e prévia das fotos mesmo com os avisos desligados: quando chega uma mensagem o NextGram se conecta por alguns segundos, mostra a notificação e se desconecta. O Live fica como reserva.",
+    "bg": "Известия с текст и преглед на снимките дори при изключени известия: при ново съобщение NextGram се свързва за няколко секунди, показва известието и се изключва. Live остава резерва.",
+    "tr": "Uyarılar kapalıyken bile metin ve fotoğraf önizlemeli bildirimler: mesaj geldiğinde NextGram birkaç saniye bağlanır, bildirimi gösterir ve bağlantıyı keser. Live yedek olarak kalır.",
+    "de": "Benachrichtigungen mit Text und Fotovorschau auch bei ausgeschalteten Hinweisen: Bei einer neuen Nachricht verbindet sich NextGram für ein paar Sekunden, zeigt die Benachrichtigung und trennt sich wieder. Live bleibt die Reserve.",
+    "ru": "Уведомления с текстом и превью фото даже при выключенных оповещениях: при новом сообщении NextGram подключается на несколько секунд, показывает уведомление и отключается. Live остаётся запасным вариантом."
    }
   },
   {
