@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.80",
-    "codice": 391,
+    "versione": "4.81",
+    "codice": 392,
     "novita": {
-      "it": "• Store di prova: Alexa per gli orologi Huawei (app di Amazon adattata da noi, non ufficiale)\n• Alexa può collegarsi attraverso Live e il Bluetooth di Gateway, anche senza Wi-Fi",
-      "en": "• Test Store: Alexa for Huawei watches (Amazon's app adapted by us, not official)\n• Alexa can connect through Live and Gateway's Bluetooth, even without Wi-Fi",
-      "es": "• Store de prueba: Alexa para los relojes Huawei (app de Amazon adaptada por nosotros, no oficial)\n• Alexa puede conectarse a través de Live y del Bluetooth de Gateway, incluso sin Wi-Fi",
-      "fr": "• Store de test : Alexa pour les montres Huawei (app d'Amazon adaptée par nous, non officielle)\n• Alexa peut se connecter via Live et le Bluetooth de Gateway, même sans Wi-Fi",
-      "pt-PT": "• Store de teste: Alexa para os relógios Huawei (app da Amazon adaptada por nós, não oficial)\n• A Alexa pode ligar-se através do Live e do Bluetooth do Gateway, mesmo sem Wi-Fi",
-      "pt-BR": "• Store de teste: Alexa para os relógios Huawei (app da Amazon adaptado por nós, não oficial)\n• A Alexa pode se conectar pelo Live e pelo Bluetooth do Gateway, mesmo sem Wi-Fi",
-      "bg": "• Тестов Store: Alexa за часовниците Huawei (приложението на Amazon, адаптирано от нас, неофициално)\n• Alexa може да се свързва през Live и Bluetooth на Gateway, дори без Wi-Fi",
-      "tr": "• Deneme Store'u: Huawei saatler için Alexa (Amazon'un bizim uyarladığımız uygulaması, resmi değil)\n• Alexa, Wi-Fi olmadan bile Live ve Gateway'in Bluetooth'u üzerinden bağlanabilir",
-      "de": "• Test-Store: Alexa für Huawei-Uhren (von uns angepasste App von Amazon, nicht offiziell)\n• Alexa kann sich über Live und das Bluetooth von Gateway verbinden, auch ohne WLAN",
-      "ru": "• Тестовый Store: Alexa для часов Huawei (приложение Amazon, адаптированное нами, неофициальное)\n• Alexa может подключаться через Live и Bluetooth Gateway, даже без Wi-Fi"
+      "it": "• I vocali scaricati in anticipo dall'orologio non risultano più ascoltati finché non li ascolti davvero\n• Xiaomi Band: niente più avvisi per le chat silenziate (stesse regole degli orologi)",
+      "en": "• Voice messages downloaded in advance by the watch no longer show as played until you actually listen to them\n• Xiaomi Band: no more alerts for muted chats (same rules as the watches)",
+      "es": "• Las notas de voz descargadas de antemano por el reloj ya no aparecen como escuchadas hasta que las escuchas de verdad\n• Xiaomi Band: ya no hay avisos de los chats silenciados (mismas reglas que los relojes)",
+      "fr": "• Les vocaux téléchargés à l'avance par la montre ne sont plus marqués comme écoutés tant que tu ne les écoutes pas vraiment\n• Xiaomi Band : plus d'alertes pour les discussions en sourdine (mêmes règles que les montres)",
+      "pt-PT": "• As mensagens de voz descarregadas antecipadamente pelo relógio já não aparecem como ouvidas até as ouvires mesmo\n• Xiaomi Band: deixam de chegar avisos das conversas silenciadas (mesmas regras dos relógios)",
+      "pt-BR": "• As mensagens de voz baixadas antes pelo relógio não aparecem mais como ouvidas até você ouvir de verdade\n• Xiaomi Band: não chegam mais avisos das conversas silenciadas (mesmas regras dos relógios)",
+      "bg": "• Гласовите съобщения, изтеглени предварително от часовника, вече не се отбелязват като изслушани, докато наистина не ги чуеш\n• Xiaomi Band: без известия за заглушени чатове (същите правила като за часовниците)",
+      "tr": "• Saatin önceden indirdiği sesli mesajlar, gerçekten dinleyene kadar artık dinlenmiş görünmüyor\n• Xiaomi Band: sessize alınmış sohbetler için artık uyarı yok (saatlerle aynı kurallar)",
+      "de": "• Von der Uhr vorab geladene Sprachnachrichten gelten erst als angehört, wenn du sie wirklich anhörst\n• Xiaomi Band: keine Hinweise mehr für stummgeschaltete Chats (gleiche Regeln wie bei den Uhren)",
+      "ru": "• Голосовые, заранее загруженные часами, больше не отмечаются прослушанными, пока вы их действительно не прослушаете\n• Xiaomi Band: больше нет оповещений из чатов без звука (те же правила, что и для часов)"
     }
   },
   "orologio": {
