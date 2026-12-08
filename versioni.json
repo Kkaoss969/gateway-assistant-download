@@ -31,19 +31,19 @@
     }
   },
   "orologioLive": {
-    "versione": "1.1.200",
-    "codice": 311,
+    "versione": "1.1.201",
+    "codice": 312,
     "novita": {
-      "it": "• Alexa (Store di prova) si collega attraverso Live e il Bluetooth di Gateway, anche senza Wi-Fi\n• Pagina «💡 Dispositivi» con i dispositivi di Google Home\n• Telegram sull'orologio attraverso il Bluetooth di Gateway\n• Monitor dei consumi più preciso",
-      "en": "• Alexa (Test Store) connects through Live and Gateway's Bluetooth, even without Wi-Fi\n• «💡 Devices» page with your Google Home devices\n• Telegram on the watch through Gateway's Bluetooth\n• More accurate battery monitor",
-      "es": "• Alexa (Store de prueba) se conecta a través de Live y del Bluetooth de Gateway, incluso sin Wi-Fi\n• Página «💡 Dispositivos» con los dispositivos de Google Home\n• Telegram en el reloj a través del Bluetooth de Gateway\n• Monitor de consumo más preciso",
-      "fr": "• Alexa (Store de test) se connecte via Live et le Bluetooth de Gateway, même sans Wi-Fi\n• Page « 💡 Appareils » avec les appareils Google Home\n• Telegram sur la montre via le Bluetooth de Gateway\n• Suivi de la consommation plus précis",
-      "pt-PT": "• A Alexa (Store de teste) liga-se através do Live e do Bluetooth do Gateway, mesmo sem Wi-Fi\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio através do Bluetooth do Gateway\n• Monitor de consumos mais preciso",
-      "pt-BR": "• A Alexa (Store de teste) se conecta pelo Live e pelo Bluetooth do Gateway, mesmo sem Wi-Fi\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio pelo Bluetooth do Gateway\n• Monitor de consumo mais preciso",
-      "bg": "• Alexa (тестов Store) се свързва през Live и Bluetooth на Gateway, дори без Wi-Fi\n• Страница «💡 Устройства» с устройствата от Google Home\n• Telegram на часовника през Bluetooth на Gateway\n• По-точен монитор на консумацията",
-      "tr": "• Alexa (Deneme Store'u), Wi-Fi olmadan bile Live ve Gateway'in Bluetooth'u üzerinden bağlanır\n• Google Home cihazlarıyla «💡 Cihazlar» sayfası\n• Gateway'in Bluetooth'u üzerinden saatte Telegram\n• Daha hassas tüketim izleyici",
-      "de": "• Alexa (Test-Store) verbindet sich über Live und das Bluetooth von Gateway, auch ohne WLAN\n• Seite «💡 Geräte» mit deinen Google-Home-Geräten\n• Telegram auf der Uhr über das Bluetooth von Gateway\n• Genauerer Verbrauchsmonitor",
-      "ru": "• Alexa (тестовый Store) подключается через Live и Bluetooth Gateway, даже без Wi-Fi\n• Страница «💡 Устройства» с устройствами Google Home\n• Telegram на часах через Bluetooth Gateway\n• Более точный монитор расхода"
+      "it": "Con NextUp e NextGram: i vocali scaricati in anticipo non risultano più ascoltati su WhatsApp, le menzioni nei gruppi silenziati arrivano come notifica di NextUp, e le notifiche di NextGram attraverso Gateway mostrano la foto.",
+      "en": "With NextUp and NextGram: voice messages downloaded in advance no longer show as played on WhatsApp, mentions in muted groups arrive as a NextUp notification, and NextGram notifications through Gateway show the photo.",
+      "es": "Con NextUp y NextGram: los audios descargados por adelantado ya no aparecen como escuchados en WhatsApp, las menciones en grupos silenciados llegan como notificación de NextUp y las notificaciones de NextGram a través de Gateway muestran la foto.",
+      "fr": "Avec NextUp et NextGram : les messages vocaux téléchargés à l'avance n'apparaissent plus comme écoutés sur WhatsApp, les mentions dans les groupes en sourdine arrivent comme notification de NextUp, et les notifications de NextGram via Gateway affichent la photo.",
+      "pt-PT": "Com o NextUp e o NextGram: as mensagens de voz descarregadas antecipadamente já não aparecem como ouvidas no WhatsApp, as menções em grupos silenciados chegam como notificação do NextUp e as notificações do NextGram através do Gateway mostram a fotografia.",
+      "pt-BR": "Com o NextUp e o NextGram: os áudios baixados antecipadamente não aparecem mais como ouvidos no WhatsApp, as menções em grupos silenciados chegam como notificação do NextUp e as notificações do NextGram pelo Gateway mostram a foto.",
+      "bg": "С NextUp и NextGram: предварително изтеглените гласови съобщения вече не се отбелязват като изслушани в WhatsApp, споменаванията в заглушени групи идват като известие от NextUp, а известията на NextGram през Gateway показват снимката.",
+      "tr": "NextUp ve NextGram ile: önceden indirilen sesli mesajlar artık WhatsApp'ta dinlenmiş görünmüyor, sessize alınmış gruplardaki bahsetmeler NextUp bildirimi olarak geliyor ve Gateway üzerinden gelen NextGram bildirimleri fotoğrafı gösteriyor.",
+      "de": "Mit NextUp und NextGram: vorab geladene Sprachnachrichten erscheinen in WhatsApp nicht mehr als abgespielt, Erwähnungen in stummgeschalteten Gruppen kommen als NextUp-Benachrichtigung, und NextGram-Benachrichtigungen über Gateway zeigen das Foto.",
+      "ru": "С NextUp и NextGram: заранее загруженные голосовые сообщения больше не отмечаются в WhatsApp как прослушанные, упоминания в заглушённых группах приходят уведомлением NextUp, а уведомления NextGram через Gateway показывают фото."
     }
   },
   "orologioWear": {
