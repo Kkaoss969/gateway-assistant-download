@@ -7,13 +7,13 @@
    "nome": "Live Assistant",
    "pkg": "it.gemini.live",
    "icona": "live.png",
-   "versione": "1.1.200 · 592",
+   "versione": "1.1.200 · 594",
    "sistemi": {
     "huawei": "LiveAssistant.apk",
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.125 · 593",
+     "versione": "1.1.125 · 594",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -221,7 +221,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-178",
+   "versione": "0.1.0-179",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk"
@@ -257,18 +257,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 178,
+   "codice": 179,
    "novita": {
-    "it": "Notifiche con testo e anteprima delle foto anche con gli avvisi spenti: all'arrivo di un messaggio NextGram si collega per pochi secondi, mostra la notifica e si scollega. Live resta la riserva.",
-    "en": "Notifications with text and photo previews even with alerts off: when a message arrives NextGram connects for a few seconds, shows the notification and disconnects. Live stays as the fallback.",
-    "es": "Notificaciones con texto y vista previa de las fotos incluso con los avisos apagados: al llegar un mensaje NextGram se conecta unos segundos, muestra la notificación y se desconecta. Live queda como reserva.",
-    "fr": "Notifications avec texte et aperçu des photos même avec les alertes désactivées : à l'arrivée d'un message NextGram se connecte quelques secondes, affiche la notification et se déconnecte. Live reste en secours.",
-    "pt-PT": "Notificações com texto e pré-visualização das fotos mesmo com os avisos desligados: quando chega uma mensagem o NextGram liga-se por alguns segundos, mostra a notificação e desliga-se. O Live fica como reserva.",
-    "pt-BR": "Notificações com texto e prévia das fotos mesmo com os avisos desligados: quando chega uma mensagem o NextGram se conecta por alguns segundos, mostra a notificação e se desconecta. O Live fica como reserva.",
-    "bg": "Известия с текст и преглед на снимките дори при изключени известия: при ново съобщение NextGram се свързва за няколко секунди, показва известието и се изключва. Live остава резерва.",
-    "tr": "Uyarılar kapalıyken bile metin ve fotoğraf önizlemeli bildirimler: mesaj geldiğinde NextGram birkaç saniye bağlanır, bildirimi gösterir ve bağlantıyı keser. Live yedek olarak kalır.",
-    "de": "Benachrichtigungen mit Text und Fotovorschau auch bei ausgeschalteten Hinweisen: Bei einer neuen Nachricht verbindet sich NextGram für ein paar Sekunden, zeigt die Benachrichtigung und trennt sich wieder. Live bleibt die Reserve.",
-    "ru": "Уведомления с текстом и превью фото даже при выключенных оповещениях: при новом сообщении NextGram подключается на несколько секунд, показывает уведомление и отключается. Live остаётся запасным вариантом."
+    "it": "Le notifiche arrivate attraverso Gateway (telefono vicino) mostrano anche la foto o l'anteprima del video.",
+    "en": "Notifications received through Gateway (phone nearby) now also show the photo or the video preview.",
+    "es": "Las notificaciones recibidas a través de Gateway (teléfono cerca) ahora también muestran la foto o la vista previa del vídeo.",
+    "fr": "Les notifications reçues via Gateway (téléphone à proximité) affichent aussi la photo ou l'aperçu de la vidéo.",
+    "pt-PT": "As notificações recebidas através do Gateway (telemóvel por perto) mostram também a fotografia ou a pré-visualização do vídeo.",
+    "pt-BR": "As notificações recebidas pelo Gateway (celular por perto) agora mostram também a foto ou a prévia do vídeo.",
+    "bg": "Известията, получени през Gateway (телефонът е наблизо), вече показват и снимката или прегледа на видеото.",
+    "tr": "Gateway üzerinden gelen bildirimler (telefon yakındayken) artık fotoğrafı veya video önizlemesini de gösteriyor.",
+    "de": "Benachrichtigungen über Gateway (Telefon in der Nähe) zeigen jetzt auch das Foto oder die Videovorschau.",
+    "ru": "Уведомления, полученные через Gateway (телефон рядом), теперь показывают и фото или превью видео."
    }
   },
   {
