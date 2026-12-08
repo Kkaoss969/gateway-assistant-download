@@ -7,13 +7,13 @@
    "nome": "Live Assistant",
    "pkg": "it.gemini.live",
    "icona": "live.png",
-   "versione": "1.1.200 · 594",
+   "versione": "1.1.200 · 595",
    "sistemi": {
     "huawei": "LiveAssistant.apk",
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.125 · 594",
+     "versione": "1.1.125 · 595",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -127,7 +127,7 @@
    "nome": "NextUp",
    "pkg": "it.gemini.nextup",
    "icona": "nextup.png",
-   "versione": "0.1.0-123",
+   "versione": "0.1.0-124",
    "sistemi": {
     "huawei": "NextUp.apk",
     "wear": "NextUp.apk",
@@ -202,18 +202,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 123,
+   "codice": 124,
    "novita": {
-    "it": "Notifiche con testo e anteprima delle foto anche con gli avvisi spenti: all'arrivo di un messaggio NextUp si collega per pochi secondi, mostra la notifica e si scollega. Live resta la riserva.",
-    "en": "Notifications with text and photo previews even with alerts off: when a message arrives NextUp connects for a few seconds, shows the notification and disconnects. Live stays as the fallback.",
-    "es": "Notificaciones con texto y vista previa de las fotos incluso con los avisos apagados: al llegar un mensaje NextUp se conecta unos segundos, muestra la notificación y se desconecta. Live queda como reserva.",
-    "fr": "Notifications avec texte et aperçu des photos même avec les alertes désactivées : à l'arrivée d'un message NextUp se connecte quelques secondes, affiche la notification et se déconnecte. Live reste en secours.",
-    "pt-PT": "Notificações com texto e pré-visualização das fotos mesmo com os avisos desligados: quando chega uma mensagem o NextUp liga-se por alguns segundos, mostra a notificação e desliga-se. O Live fica como reserva.",
-    "pt-BR": "Notificações com texto e prévia das fotos mesmo com os avisos desligados: quando chega uma mensagem o NextUp se conecta por alguns segundos, mostra a notificação e se desconecta. O Live fica como reserva.",
-    "bg": "Известия с текст и преглед на снимките дори при изключени известия: при ново съобщение NextUp се свързва за няколко секунди, показва известието и се изключва. Live остава резерва.",
-    "tr": "Uyarılar kapalıyken bile metin ve fotoğraf önizlemeli bildirimler: mesaj geldiğinde NextUp birkaç saniye bağlanır, bildirimi gösterir ve bağlantıyı keser. Live yedek olarak kalır.",
-    "de": "Benachrichtigungen mit Text und Fotovorschau auch bei ausgeschalteten Hinweisen: Bei einer neuen Nachricht verbindet sich NextUp für ein paar Sekunden, zeigt die Benachrichtigung und trennt sich wieder. Live bleibt die Reserve.",
-    "ru": "Уведомления с текстом и превью фото даже при выключенных оповещениях: при новом сообщении NextUp подключается на несколько секунд, показывает уведомление и отключается. Live остаётся запасным вариантом."
+    "it": "I vocali scaricati in anticipo per la notifica non risultano più ascoltati su WhatsApp (e la notifica resta sul telefono). Le menzioni nei gruppi silenziati arrivano anche con gli avvisi dei gruppi spenti.",
+    "en": "Voice messages downloaded in advance for the notification no longer show as played on WhatsApp (and the notification stays on the phone). Mentions in muted groups arrive even with group alerts off.",
+    "es": "Los audios descargados por adelantado para la notificación ya no aparecen como escuchados en WhatsApp (y la notificación sigue en el teléfono). Las menciones en grupos silenciados llegan aunque los avisos de grupos estén apagados.",
+    "fr": "Les messages vocaux téléchargés à l'avance pour la notification n'apparaissent plus comme écoutés sur WhatsApp (et la notification reste sur le téléphone). Les mentions dans les groupes en sourdine arrivent même avec les alertes de groupe désactivées.",
+    "pt-PT": "As mensagens de voz descarregadas antecipadamente para a notificação já não aparecem como ouvidas no WhatsApp (e a notificação fica no telemóvel). As menções em grupos silenciados chegam mesmo com os avisos de grupos desligados.",
+    "pt-BR": "Os áudios baixados antecipadamente para a notificação não aparecem mais como ouvidos no WhatsApp (e a notificação continua no celular). As menções em grupos silenciados chegam mesmo com os avisos de grupos desligados.",
+    "bg": "Гласовите съобщения, изтеглени предварително за известието, вече не се показват като изслушани в WhatsApp (и известието остава на телефона). Споменаванията в заглушени групи пристигат и при изключени известия за групи.",
+    "tr": "Bildirim için önceden indirilen sesli mesajlar artık WhatsApp'ta dinlenmiş görünmüyor (ve bildirim telefonda kalıyor). Sessize alınmış gruplardaki bahsetmeler, grup uyarıları kapalıyken de geliyor.",
+    "de": "Für die Benachrichtigung vorab geladene Sprachnachrichten erscheinen in WhatsApp nicht mehr als abgespielt (und die Benachrichtigung bleibt auf dem Telefon). Erwähnungen in stummgeschalteten Gruppen kommen auch bei ausgeschalteten Gruppenhinweisen an.",
+    "ru": "Голосовые сообщения, заранее загруженные для уведомления, больше не отмечаются в WhatsApp как прослушанные (и уведомление остаётся на телефоне). Упоминания в заглушённых группах приходят даже при выключенных оповещениях групп."
    }
   },
   {
