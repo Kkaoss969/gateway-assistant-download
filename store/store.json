@@ -7,13 +7,13 @@
    "nome": "Live Assistant",
    "pkg": "it.gemini.live",
    "icona": "live.png",
-   "versione": "1.1.201 · 596",
+   "versione": "1.1.202 · 610",
    "sistemi": {
     "huawei": "LiveAssistant.apk",
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.126 · 597",
+     "versione": "1.1.127 · 611",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "• Notifiche di WhatsApp e Telegram mostrate da NextUp e NextGram, con l'anteprima delle foto, e il tocco apre la chat giusta\n• Alexa Wear (Store di prova) si collega attraverso Live e il Bluetooth di Gateway\n• Pagina «💡 Dispositivi» con i dispositivi di Google Home\n• Telegram sull'orologio attraverso il Bluetooth di Gateway",
-      "en": "• WhatsApp and Telegram notifications shown by NextUp and NextGram, with photo previews, and a tap opens the right chat\n• Alexa Wear (Test Store) connects through Live and Gateway's Bluetooth\n• «💡 Devices» page with your Google Home devices\n• Telegram on the watch through Gateway's Bluetooth",
-      "es": "• Notificaciones de WhatsApp y Telegram mostradas por NextUp y NextGram, con vista previa de las fotos, y el toque abre el chat correcto\n• Alexa Wear (Store de prueba) se conecta a través de Live y del Bluetooth de Gateway\n• Página «💡 Dispositivos» con los dispositivos de Google Home\n• Telegram en el reloj a través del Bluetooth de Gateway",
-      "fr": "• Notifications WhatsApp et Telegram affichées par NextUp et NextGram, avec l'aperçu des photos, et un toucher ouvre la bonne discussion\n• Alexa Wear (Store de test) se connecte via Live et le Bluetooth de Gateway\n• Page « 💡 Appareils » avec les appareils Google Home\n• Telegram sur la montre via le Bluetooth de Gateway",
-      "pt-PT": "• Notificações do WhatsApp e do Telegram mostradas pelo NextUp e pelo NextGram, com pré-visualização das fotos, e o toque abre a conversa certa\n• A Alexa Wear (Store de teste) liga-se através do Live e do Bluetooth do Gateway\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio através do Bluetooth do Gateway",
-      "pt-BR": "• Notificações do WhatsApp e do Telegram mostradas pelo NextUp e pelo NextGram, com prévia das fotos, e o toque abre a conversa certa\n• A Alexa Wear (Store de teste) se conecta pelo Live e pelo Bluetooth do Gateway\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio pelo Bluetooth do Gateway",
-      "bg": "• Известията от WhatsApp и Telegram се показват от NextUp и NextGram, с преглед на снимките, а докосването отваря правилния чат\n• Alexa Wear (тестов Store) се свързва през Live и Bluetooth на Gateway\n• Страница «💡 Устройства» с устройствата от Google Home\n• Telegram на часовника през Bluetooth на Gateway",
-      "tr": "• WhatsApp ve Telegram bildirimleri fotoğraf önizlemesiyle NextUp ve NextGram tarafından gösterilir, dokunmak doğru sohbeti açar\n• Alexa Wear (Deneme Store'u) Live ve Gateway'in Bluetooth'u üzerinden bağlanır\n• Google Home cihazlarıyla «💡 Cihazlar» sayfası\n• Gateway'in Bluetooth'u üzerinden saatte Telegram",
-      "de": "• WhatsApp- und Telegram-Benachrichtigungen werden von NextUp und NextGram mit Fotovorschau angezeigt, ein Tippen öffnet den richtigen Chat\n• Alexa Wear (Test-Store) verbindet sich über Live und das Bluetooth von Gateway\n• Seite «💡 Geräte» mit deinen Google-Home-Geräten\n• Telegram auf der Uhr über das Bluetooth von Gateway",
-      "ru": "• Уведомления WhatsApp и Telegram показывают NextUp и NextGram, с превью фото, а касание открывает нужный чат\n• Alexa Wear (тестовый Store) подключается через Live и Bluetooth Gateway\n• Страница «💡 Устройства» с устройствами Google Home\n• Telegram на часах через Bluetooth Gateway"
+      "it": "• «Cerca su Google …»: i risultati si aprono sull'orologio, in una pagina fatta per lo schermo tondo\n• Senza browser sull'orologio (Galaxy Watch): risultati come schede e pagine in lettura, solo il testo\n• «Apri la pagina originale»: il telefono apre il sito e lo mostra sull'orologio, si scorre fluido con dito e corona e si tocca come sul telefono",
+      "en": "• «Search Google for …»: results open on the watch, in a page made for the round screen\n• No browser on the watch (Galaxy Watch): results as cards and pages in reading mode, text only\n• «Open the original page»: the phone opens the site and shows it on the watch, with smooth scrolling by finger and crown and taps like on the phone",
+      "es": "• «Busca en Google …»: los resultados se abren en el reloj, en una página hecha para la pantalla redonda\n• Sin navegador en el reloj (Galaxy Watch): resultados como tarjetas y páginas en modo lectura, solo texto\n• «Abrir la página original»: el teléfono abre el sitio y lo muestra en el reloj, con desplazamiento fluido con el dedo y la corona y toques como en el teléfono",
+      "fr": "• « Cherche sur Google … » : les résultats s'ouvrent sur la montre, dans une page faite pour l'écran rond\n• Sans navigateur sur la montre (Galaxy Watch) : résultats en cartes et pages en mode lecture, texte seul\n• « Ouvrir la page d'origine » : le téléphone ouvre le site et l'affiche sur la montre, défilement fluide au doigt et à la couronne, toucher comme sur le téléphone",
+      "pt-PT": "• «Pesquisa no Google …»: os resultados abrem no relógio, numa página feita para o ecrã redondo\n• Sem navegador no relógio (Galaxy Watch): resultados em cartões e páginas em modo de leitura, só texto\n• «Abrir a página original»: o telemóvel abre o site e mostra-o no relógio, com deslocamento fluido com o dedo e a coroa e toques como no telemóvel",
+      "pt-BR": "• «Pesquise no Google …»: os resultados abrem no relógio, numa página feita para a tela redonda\n• Sem navegador no relógio (Galaxy Watch): resultados em cartões e páginas em modo leitura, só texto\n• «Abrir a página original»: o celular abre o site e mostra no relógio, com rolagem fluida com o dedo e a coroa e toques como no celular",
+      "bg": "• «Потърси в Google …»: резултатите се отварят на часовника, в страница за кръглия екран\n• Без браузър на часовника (Galaxy Watch): резултати като карти и страници в режим за четене, само текст\n• «Отвори оригиналната страница»: телефонът отваря сайта и го показва на часовника, с плавно превъртане с пръст и корона и докосване като на телефона",
+      "tr": "• «Google'da ara …»: sonuçlar saatte, yuvarlak ekrana uygun bir sayfada açılır\n• Saatte tarayıcı yoksa (Galaxy Watch): sonuçlar kart olarak, sayfalar yalnızca metinle okuma modunda\n• «Orijinal sayfayı aç»: telefon siteyi açar ve saatte gösterir; parmak ve kuronla akıcı kaydırma, telefondaki gibi dokunma",
+      "de": "• «Suche bei Google nach …»: Die Ergebnisse öffnen sich auf der Uhr, auf einer Seite für den runden Bildschirm\n• Ohne Browser auf der Uhr (Galaxy Watch): Ergebnisse als Karten und Seiten im Lesemodus, nur Text\n• «Originalseite öffnen»: Das Telefon öffnet die Seite und zeigt sie auf der Uhr, flüssiges Scrollen mit Finger und Krone und Tippen wie am Telefon",
+      "ru": "• «Найди в Google …»: результаты открываются на часах, на странице для круглого экрана\n• Без браузера на часах (Galaxy Watch): результаты карточками и страницы в режиме чтения, только текст\n• «Открыть исходную страницу»: телефон открывает сайт и показывает его на часах, плавная прокрутка пальцем и колёсиком, нажатия как на телефоне"
      }
     },
     "amazfit": {
@@ -110,16 +110,16 @@
    },
    "permessi": [],
    "novita": {
-    "it": "Con NextUp e NextGram: i vocali scaricati in anticipo non risultano più ascoltati su WhatsApp, le menzioni nei gruppi silenziati arrivano come notifica di NextUp, e le notifiche di NextGram attraverso Gateway mostrano la foto.",
-    "en": "With NextUp and NextGram: voice messages downloaded in advance no longer show as played on WhatsApp, mentions in muted groups arrive as a NextUp notification, and NextGram notifications through Gateway show the photo.",
-    "es": "Con NextUp y NextGram: los audios descargados por adelantado ya no aparecen como escuchados en WhatsApp, las menciones en grupos silenciados llegan como notificación de NextUp y las notificaciones de NextGram a través de Gateway muestran la foto.",
-    "fr": "Avec NextUp et NextGram : les messages vocaux téléchargés à l'avance n'apparaissent plus comme écoutés sur WhatsApp, les mentions dans les groupes en sourdine arrivent comme notification de NextUp, et les notifications de NextGram via Gateway affichent la photo.",
-    "pt-PT": "Com o NextUp e o NextGram: as mensagens de voz descarregadas antecipadamente já não aparecem como ouvidas no WhatsApp, as menções em grupos silenciados chegam como notificação do NextUp e as notificações do NextGram através do Gateway mostram a fotografia.",
-    "pt-BR": "Com o NextUp e o NextGram: os áudios baixados antecipadamente não aparecem mais como ouvidos no WhatsApp, as menções em grupos silenciados chegam como notificação do NextUp e as notificações do NextGram pelo Gateway mostram a foto.",
-    "bg": "С NextUp и NextGram: предварително изтеглените гласови съобщения вече не се отбелязват като изслушани в WhatsApp, споменаванията в заглушени групи идват като известие от NextUp, а известията на NextGram през Gateway показват снимката.",
-    "tr": "NextUp ve NextGram ile: önceden indirilen sesli mesajlar artık WhatsApp'ta dinlenmiş görünmüyor, sessize alınmış gruplardaki bahsetmeler NextUp bildirimi olarak geliyor ve Gateway üzerinden gelen NextGram bildirimleri fotoğrafı gösteriyor.",
-    "de": "Mit NextUp und NextGram: vorab geladene Sprachnachrichten erscheinen in WhatsApp nicht mehr als abgespielt, Erwähnungen in stummgeschalteten Gruppen kommen als NextUp-Benachrichtigung, und NextGram-Benachrichtigungen über Gateway zeigen das Foto.",
-    "ru": "С NextUp и NextGram: заранее загруженные голосовые сообщения больше не отмечаются в WhatsApp как прослушанные, упоминания в заглушённых группах приходят уведомлением NextUp, а уведомления NextGram через Gateway показывают фото."
+    "it": "• «Cerca su Google …»: i risultati si aprono sull'orologio, in una pagina fatta per lo schermo tondo\n• Senza browser sull'orologio (Galaxy Watch): risultati come schede e pagine in lettura, solo il testo\n• «Apri la pagina originale»: il telefono apre il sito e lo mostra sull'orologio, si scorre fluido con dito e corona e si tocca come sul telefono",
+    "en": "• «Search Google for …»: results open on the watch, in a page made for the round screen\n• No browser on the watch (Galaxy Watch): results as cards and pages in reading mode, text only\n• «Open the original page»: the phone opens the site and shows it on the watch, with smooth scrolling by finger and crown and taps like on the phone",
+    "es": "• «Busca en Google …»: los resultados se abren en el reloj, en una página hecha para la pantalla redonda\n• Sin navegador en el reloj (Galaxy Watch): resultados como tarjetas y páginas en modo lectura, solo texto\n• «Abrir la página original»: el teléfono abre el sitio y lo muestra en el reloj, con desplazamiento fluido con el dedo y la corona y toques como en el teléfono",
+    "fr": "• « Cherche sur Google … » : les résultats s'ouvrent sur la montre, dans une page faite pour l'écran rond\n• Sans navigateur sur la montre (Galaxy Watch) : résultats en cartes et pages en mode lecture, texte seul\n• « Ouvrir la page d'origine » : le téléphone ouvre le site et l'affiche sur la montre, défilement fluide au doigt et à la couronne, toucher comme sur le téléphone",
+    "pt-PT": "• «Pesquisa no Google …»: os resultados abrem no relógio, numa página feita para o ecrã redondo\n• Sem navegador no relógio (Galaxy Watch): resultados em cartões e páginas em modo de leitura, só texto\n• «Abrir a página original»: o telemóvel abre o site e mostra-o no relógio, com deslocamento fluido com o dedo e a coroa e toques como no telemóvel",
+    "pt-BR": "• «Pesquise no Google …»: os resultados abrem no relógio, numa página feita para a tela redonda\n• Sem navegador no relógio (Galaxy Watch): resultados em cartões e páginas em modo leitura, só texto\n• «Abrir a página original»: o celular abre o site e mostra no relógio, com rolagem fluida com o dedo e a coroa e toques como no celular",
+    "bg": "• «Потърси в Google …»: резултатите се отварят на часовника, в страница за кръглия екран\n• Без браузър на часовника (Galaxy Watch): резултати като карти и страници в режим за четене, само текст\n• «Отвори оригиналната страница»: телефонът отваря сайта и го показва на часовника, с плавно превъртане с пръст и корона и докосване като на телефона",
+    "tr": "• «Google'da ara …»: sonuçlar saatte, yuvarlak ekrana uygun bir sayfada açılır\n• Saatte tarayıcı yoksa (Galaxy Watch): sonuçlar kart olarak, sayfalar yalnızca metinle okuma modunda\n• «Orijinal sayfayı aç»: telefon siteyi açar ve saatte gösterir; parmak ve kuronla akıcı kaydırma, telefondaki gibi dokunma",
+    "de": "• «Suche bei Google nach …»: Die Ergebnisse öffnen sich auf der Uhr, auf einer Seite für den runden Bildschirm\n• Ohne Browser auf der Uhr (Galaxy Watch): Ergebnisse als Karten und Seiten im Lesemodus, nur Text\n• «Originalseite öffnen»: Das Telefon öffnet die Seite und zeigt sie auf der Uhr, flüssiges Scrollen mit Finger und Krone und Tippen wie am Telefon",
+    "ru": "• «Найди в Google …»: результаты открываются на часах, на странице для круглого экрана\n• Без браузера на часах (Galaxy Watch): результаты карточками и страницы в режиме чтения, только текст\n• «Открыть исходную страницу»: телефон открывает сайт и показывает его на часах, плавная прокрутка пальцем и колёсиком, нажатия как на телефоне"
    }
   },
   {
@@ -220,7 +220,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-179",
+   "versione": "0.1.0-180",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk"
@@ -255,18 +255,18 @@
     "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
     "appops set $P LEGACY_STORAGE allow"
    ],
-   "codice": 179,
+   "codice": 180,
    "novita": {
-    "it": "Le notifiche arrivate attraverso Gateway (telefono vicino) mostrano anche la foto o l'anteprima del video.",
-    "en": "Notifications received through Gateway (phone nearby) now also show the photo or the video preview.",
-    "es": "Las notificaciones recibidas a través de Gateway (teléfono cerca) ahora también muestran la foto o la vista previa del vídeo.",
-    "fr": "Les notifications reçues via Gateway (téléphone à proximité) affichent aussi la photo ou l'aperçu de la vidéo.",
-    "pt-PT": "As notificações recebidas através do Gateway (telemóvel por perto) mostram também a fotografia ou a pré-visualização do vídeo.",
-    "pt-BR": "As notificações recebidas pelo Gateway (celular por perto) agora mostram também a foto ou a prévia do vídeo.",
-    "bg": "Известията, получени през Gateway (телефонът е наблизо), вече показват и снимката или прегледа на видеото.",
-    "tr": "Gateway üzerinden gelen bildirimler (telefon yakındayken) artık fotoğrafı veya video önizlemesini de gösteriyor.",
-    "de": "Benachrichtigungen über Gateway (Telefon in der Nähe) zeigen jetzt auch das Foto oder die Videovorschau.",
-    "ru": "Уведомления, полученные через Gateway (телефон рядом), теперь показывают и фото или превью видео."
+    "it": "Wear OS: installando un'app ricevuta in una chat, la conferma di Android si apre di nuovo e alla fine compare «Installata» o l'errore (prima restava fermo su «Conferma l'installazione»).",
+    "en": "Wear OS: when installing an app received in a chat, Android's confirmation opens again and at the end you see «Installed» or the error (before it got stuck on «Confirm the installation»).",
+    "es": "Wear OS: al instalar una app recibida en un chat, la confirmación de Android vuelve a abrirse y al final aparece «Instalada» o el error (antes se quedaba en «Confirma la instalación»).",
+    "fr": "Wear OS : en installant une app reçue dans une discussion, la confirmation d'Android s'ouvre de nouveau et à la fin s'affiche « Installée » ou l'erreur (avant, cela restait bloqué sur « Confirmez l'installation »).",
+    "pt-PT": "Wear OS: ao instalar uma app recebida num chat, a confirmação do Android volta a abrir e no fim aparece «Instalada» ou o erro (antes ficava parado em «Confirme a instalação»).",
+    "pt-BR": "Wear OS: ao instalar um app recebido em um chat, a confirmação do Android volta a abrir e no fim aparece «Instalado» ou o erro (antes ficava parado em «Confirme a instalação»).",
+    "bg": "Wear OS: при инсталиране на приложение, получено в чат, потвърждението на Android отново се отваря и накрая се показва «Инсталирано» или грешката (преди спираше на «Потвърдете инсталирането»).",
+    "tr": "Wear OS: bir sohbette gelen uygulama yüklenirken Android onayı yeniden açılıyor ve sonunda «Yüklendi» ya da hata görünüyor (önceden «Yüklemeyi onaylayın» ekranında takılıyordu).",
+    "de": "Wear OS: Beim Installieren einer in einem Chat erhaltenen App öffnet sich die Bestätigung von Android wieder, und am Ende erscheint «Installiert» oder der Fehler (vorher blieb es bei «Bestätige die Installation» hängen).",
+    "ru": "Wear OS: при установке приложения, полученного в чате, подтверждение Android снова открывается, а в конце видно «Установлено» или ошибку (раньше всё застревало на «Подтвердите установку»)."
    }
   },
   {
