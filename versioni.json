@@ -31,19 +31,19 @@
     }
   },
   "orologioLive": {
-    "versione": "1.1.201",
-    "codice": 312,
+    "versione": "1.1.202",
+    "codice": 313,
     "novita": {
-      "it": "Con NextUp e NextGram: i vocali scaricati in anticipo non risultano più ascoltati su WhatsApp, le menzioni nei gruppi silenziati arrivano come notifica di NextUp, e le notifiche di NextGram attraverso Gateway mostrano la foto.",
-      "en": "With NextUp and NextGram: voice messages downloaded in advance no longer show as played on WhatsApp, mentions in muted groups arrive as a NextUp notification, and NextGram notifications through Gateway show the photo.",
-      "es": "Con NextUp y NextGram: los audios descargados por adelantado ya no aparecen como escuchados en WhatsApp, las menciones en grupos silenciados llegan como notificación de NextUp y las notificaciones de NextGram a través de Gateway muestran la foto.",
-      "fr": "Avec NextUp et NextGram : les messages vocaux téléchargés à l'avance n'apparaissent plus comme écoutés sur WhatsApp, les mentions dans les groupes en sourdine arrivent comme notification de NextUp, et les notifications de NextGram via Gateway affichent la photo.",
-      "pt-PT": "Com o NextUp e o NextGram: as mensagens de voz descarregadas antecipadamente já não aparecem como ouvidas no WhatsApp, as menções em grupos silenciados chegam como notificação do NextUp e as notificações do NextGram através do Gateway mostram a fotografia.",
-      "pt-BR": "Com o NextUp e o NextGram: os áudios baixados antecipadamente não aparecem mais como ouvidos no WhatsApp, as menções em grupos silenciados chegam como notificação do NextUp e as notificações do NextGram pelo Gateway mostram a foto.",
-      "bg": "С NextUp и NextGram: предварително изтеглените гласови съобщения вече не се отбелязват като изслушани в WhatsApp, споменаванията в заглушени групи идват като известие от NextUp, а известията на NextGram през Gateway показват снимката.",
-      "tr": "NextUp ve NextGram ile: önceden indirilen sesli mesajlar artık WhatsApp'ta dinlenmiş görünmüyor, sessize alınmış gruplardaki bahsetmeler NextUp bildirimi olarak geliyor ve Gateway üzerinden gelen NextGram bildirimleri fotoğrafı gösteriyor.",
-      "de": "Mit NextUp und NextGram: vorab geladene Sprachnachrichten erscheinen in WhatsApp nicht mehr als abgespielt, Erwähnungen in stummgeschalteten Gruppen kommen als NextUp-Benachrichtigung, und NextGram-Benachrichtigungen über Gateway zeigen das Foto.",
-      "ru": "С NextUp и NextGram: заранее загруженные голосовые сообщения больше не отмечаются в WhatsApp как прослушанные, упоминания в заглушённых группах приходят уведомлением NextUp, а уведомления NextGram через Gateway показывают фото."
+      "it": "• «Cerca su Google …»: i risultati si aprono sull'orologio, in una pagina fatta per lo schermo tondo\n• Senza browser sull'orologio (Galaxy Watch): risultati come schede e pagine in lettura, solo il testo\n• «Apri la pagina originale»: il telefono apre il sito e lo mostra sull'orologio, si scorre fluido con dito e corona e si tocca come sul telefono",
+      "en": "• «Search Google for …»: results open on the watch, in a page made for the round screen\n• No browser on the watch (Galaxy Watch): results as cards and pages in reading mode, text only\n• «Open the original page»: the phone opens the site and shows it on the watch, with smooth scrolling by finger and crown and taps like on the phone",
+      "es": "• «Busca en Google …»: los resultados se abren en el reloj, en una página hecha para la pantalla redonda\n• Sin navegador en el reloj (Galaxy Watch): resultados como tarjetas y páginas en modo lectura, solo texto\n• «Abrir la página original»: el teléfono abre el sitio y lo muestra en el reloj, con desplazamiento fluido con el dedo y la corona y toques como en el teléfono",
+      "fr": "• « Cherche sur Google … » : les résultats s'ouvrent sur la montre, dans une page faite pour l'écran rond\n• Sans navigateur sur la montre (Galaxy Watch) : résultats en cartes et pages en mode lecture, texte seul\n• « Ouvrir la page d'origine » : le téléphone ouvre le site et l'affiche sur la montre, défilement fluide au doigt et à la couronne, toucher comme sur le téléphone",
+      "pt-PT": "• «Pesquisa no Google …»: os resultados abrem no relógio, numa página feita para o ecrã redondo\n• Sem navegador no relógio (Galaxy Watch): resultados em cartões e páginas em modo de leitura, só texto\n• «Abrir a página original»: o telemóvel abre o site e mostra-o no relógio, com deslocamento fluido com o dedo e a coroa e toques como no telemóvel",
+      "pt-BR": "• «Pesquise no Google …»: os resultados abrem no relógio, numa página feita para a tela redonda\n• Sem navegador no relógio (Galaxy Watch): resultados em cartões e páginas em modo leitura, só texto\n• «Abrir a página original»: o celular abre o site e mostra no relógio, com rolagem fluida com o dedo e a coroa e toques como no celular",
+      "bg": "• «Потърси в Google …»: резултатите се отварят на часовника, в страница за кръглия екран\n• Без браузър на часовника (Galaxy Watch): резултати като карти и страници в режим за четене, само текст\n• «Отвори оригиналната страница»: телефонът отваря сайта и го показва на часовника, с плавно превъртане с пръст и корона и докосване като на телефона",
+      "tr": "• «Google'da ara …»: sonuçlar saatte, yuvarlak ekrana uygun bir sayfada açılır\n• Saatte tarayıcı yoksa (Galaxy Watch): sonuçlar kart olarak, sayfalar yalnızca metinle okuma modunda\n• «Orijinal sayfayı aç»: telefon siteyi açar ve saatte gösterir; parmak ve kuronla akıcı kaydırma, telefondaki gibi dokunma",
+      "de": "• «Suche bei Google nach …»: Die Ergebnisse öffnen sich auf der Uhr, auf einer Seite für den runden Bildschirm\n• Ohne Browser auf der Uhr (Galaxy Watch): Ergebnisse als Karten und Seiten im Lesemodus, nur Text\n• «Originalseite öffnen»: Das Telefon öffnet die Seite und zeigt sie auf der Uhr, flüssiges Scrollen mit Finger und Krone und Tippen wie am Telefon",
+      "ru": "• «Найди в Google …»: результаты открываются на часах, на странице для круглого экрана\n• Без браузера на часах (Galaxy Watch): результаты карточками и страницы в режиме чтения, только текст\n• «Открыть исходную страницу»: телефон открывает сайт и показывает его на часах, плавная прокрутка пальцем и колёсиком, нажатия как на телефоне"
     }
   },
   "orologioWear": {
