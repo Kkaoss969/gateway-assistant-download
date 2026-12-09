@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.81",
-    "codice": 392,
+    "versione": "4.82",
+    "codice": 393,
     "novita": {
-      "it": "• I vocali scaricati in anticipo dall'orologio non risultano più ascoltati finché non li ascolti davvero\n• Xiaomi Band: niente più avvisi per le chat silenziate (stesse regole degli orologi)",
-      "en": "• Voice messages downloaded in advance by the watch no longer show as played until you actually listen to them\n• Xiaomi Band: no more alerts for muted chats (same rules as the watches)",
-      "es": "• Las notas de voz descargadas de antemano por el reloj ya no aparecen como escuchadas hasta que las escuchas de verdad\n• Xiaomi Band: ya no hay avisos de los chats silenciados (mismas reglas que los relojes)",
-      "fr": "• Les vocaux téléchargés à l'avance par la montre ne sont plus marqués comme écoutés tant que tu ne les écoutes pas vraiment\n• Xiaomi Band : plus d'alertes pour les discussions en sourdine (mêmes règles que les montres)",
-      "pt-PT": "• As mensagens de voz descarregadas antecipadamente pelo relógio já não aparecem como ouvidas até as ouvires mesmo\n• Xiaomi Band: deixam de chegar avisos das conversas silenciadas (mesmas regras dos relógios)",
-      "pt-BR": "• As mensagens de voz baixadas antes pelo relógio não aparecem mais como ouvidas até você ouvir de verdade\n• Xiaomi Band: não chegam mais avisos das conversas silenciadas (mesmas regras dos relógios)",
-      "bg": "• Гласовите съобщения, изтеглени предварително от часовника, вече не се отбелязват като изслушани, докато наистина не ги чуеш\n• Xiaomi Band: без известия за заглушени чатове (същите правила като за часовниците)",
-      "tr": "• Saatin önceden indirdiği sesli mesajlar, gerçekten dinleyene kadar artık dinlenmiş görünmüyor\n• Xiaomi Band: sessize alınmış sohbetler için artık uyarı yok (saatlerle aynı kurallar)",
-      "de": "• Von der Uhr vorab geladene Sprachnachrichten gelten erst als angehört, wenn du sie wirklich anhörst\n• Xiaomi Band: keine Hinweise mehr für stummgeschaltete Chats (gleiche Regeln wie bei den Uhren)",
-      "ru": "• Голосовые, заранее загруженные часами, больше не отмечаются прослушанными, пока вы их действительно не прослушаете\n• Xiaomi Band: больше нет оповещений из чатов без звука (те же правила, что и для часов)"
+      "it": "• Pagine web per l'orologio: il telefono apre il sito e lo manda a Live, così anche il Galaxy Watch vede le pagine vere (serve Live aggiornato)\n• Installazione su Wear OS: se l'orologio ha cambiato porta del Debug wireless, Gateway la cerca da solo e riparte",
+      "en": "• Web pages for the watch: the phone opens the site and sends it to Live, so even the Galaxy Watch sees the real pages (update Live too)\n• Installing on Wear OS: if the watch changed its Wireless debugging port, Gateway finds it by itself and starts again",
+      "es": "• Páginas web para el reloj: el teléfono abre el sitio y lo manda a Live, así también el Galaxy Watch ve las páginas reales (actualiza también Live)\n• Instalación en Wear OS: si el reloj cambió el puerto de la depuración inalámbrica, Gateway lo busca solo y vuelve a empezar",
+      "fr": "• Pages web pour la montre : le téléphone ouvre le site et l'envoie à Live, ainsi même la Galaxy Watch voit les vraies pages (mettez aussi Live à jour)\n• Installation sur Wear OS : si la montre a changé le port du débogage sans fil, Gateway le trouve tout seul et recommence",
+      "pt-PT": "• Páginas web para o relógio: o telemóvel abre o site e envia-o ao Live, assim até o Galaxy Watch vê as páginas reais (atualize também o Live)\n• Instalação no Wear OS: se o relógio mudou a porta da depuração sem fios, o Gateway encontra-a sozinho e recomeça",
+      "pt-BR": "• Páginas web para o relógio: o celular abre o site e envia ao Live, assim até o Galaxy Watch vê as páginas reais (atualize também o Live)\n• Instalação no Wear OS: se o relógio mudou a porta da depuração sem fio, o Gateway encontra sozinho e recomeça",
+      "bg": "• Уеб страници за часовника: телефонът отваря сайта и го праща на Live, така и Galaxy Watch вижда истинските страници (обновете и Live)\n• Инсталиране на Wear OS: ако часовникът е сменил порта за безжично отстраняване на грешки, Gateway сам го намира и започва отново",
+      "tr": "• Saat için web sayfaları: telefon siteyi açıp Live'a gönderir, böylece Galaxy Watch bile gerçek sayfaları görür (Live'ı da güncelleyin)\n• Wear OS'e yükleme: saat kablosuz hata ayıklama bağlantı noktasını değiştirdiyse Gateway onu kendisi bulur ve yeniden başlar",
+      "de": "• Webseiten für die Uhr: Das Telefon öffnet die Seite und schickt sie an Live, so sieht auch die Galaxy Watch die echten Seiten (Live auch aktualisieren)\n• Installation auf Wear OS: Hat die Uhr den Port für kabelloses Debugging geändert, findet Gateway ihn selbst und beginnt neu",
+      "ru": "• Веб-страницы для часов: телефон открывает сайт и отправляет его в Live, так что даже Galaxy Watch видит настоящие страницы (обновите и Live)\n• Установка на Wear OS: если часы сменили порт беспроводной отладки, Gateway сам его находит и начинает заново"
     }
   },
   "orologio": {
