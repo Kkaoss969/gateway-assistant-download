@@ -1,459 +1,459 @@
 {
- "versione": 1,
- "nota": "Catalogo di PROVA dello Store di Gateway: non pubblicato, solo per i tester.",
- "app": [
-  {
-   "id": "live",
-   "nome": "Live Assistant",
-   "pkg": "it.gemini.live",
-   "icona": "live.png",
-   "versione": "1.1.201 · 596",
-   "sistemi": {
-    "huawei": "LiveAssistant.apk",
-    "wear": {
-     "file": "LiveAssistantWear.apk",
-     "pkg": "it.gemini.ponte",
-     "versione": "1.1.126 · 597",
-     "desc": {
-      "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
-      "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
-      "es": "El asistente de voz en el reloj Wear OS: preguntas con Gemini, casa, mensajes, alarmas del teléfono y avisos. Gateway da permisos, accesibilidad y claves.",
-      "fr": "L'assistant vocal sur la montre Wear OS : questions avec Gemini, maison, messages, alarmes du téléphone et alertes. Gateway règle autorisations, accessibilité et clés.",
-      "pt-PT": "O assistente de voz no relógio Wear OS: perguntas com o Gemini, casa, mensagens, alarmes do telemóvel e avisos. O Gateway dá permissões, acessibilidade e chaves.",
-      "pt-BR": "O assistente de voz no relógio Wear OS: perguntas com o Gemini, casa, mensagens, alarmes do celular e avisos. O Gateway dá permissões, acessibilidade e chaves.",
-      "bg": "Гласовият асистент на часовника Wear OS: въпроси с Gemini, дом, съобщения, аларми на телефона и известия. Gateway дава разрешения, достъпност и ключове.",
-      "tr": "Wear OS saatteki sesli asistan: Gemini ile sorular, ev, mesajlar, telefon alarmları ve uyarılar. Gateway izinleri, erişilebilirliği ve anahtarları ayarlar.",
-      "de": "Der Sprachassistent auf der Wear OS-Uhr: Fragen mit Gemini, Zuhause, Nachrichten, Handy-Wecker und Hinweise. Gateway setzt Berechtigungen, Bedienungshilfe und Schlüssel.",
-      "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
-     },
-     "novita": {
-      "it": "• Notifiche di WhatsApp e Telegram mostrate da NextUp e NextGram, con l'anteprima delle foto, e il tocco apre la chat giusta\n• Alexa Wear (Store di prova) si collega attraverso Live e il Bluetooth di Gateway\n• Pagina «💡 Dispositivi» con i dispositivi di Google Home\n• Telegram sull'orologio attraverso il Bluetooth di Gateway",
-      "en": "• WhatsApp and Telegram notifications shown by NextUp and NextGram, with photo previews, and a tap opens the right chat\n• Alexa Wear (Test Store) connects through Live and Gateway's Bluetooth\n• «💡 Devices» page with your Google Home devices\n• Telegram on the watch through Gateway's Bluetooth",
-      "es": "• Notificaciones de WhatsApp y Telegram mostradas por NextUp y NextGram, con vista previa de las fotos, y el toque abre el chat correcto\n• Alexa Wear (Store de prueba) se conecta a través de Live y del Bluetooth de Gateway\n• Página «💡 Dispositivos» con los dispositivos de Google Home\n• Telegram en el reloj a través del Bluetooth de Gateway",
-      "fr": "• Notifications WhatsApp et Telegram affichées par NextUp et NextGram, avec l'aperçu des photos, et un toucher ouvre la bonne discussion\n• Alexa Wear (Store de test) se connecte via Live et le Bluetooth de Gateway\n• Page « 💡 Appareils » avec les appareils Google Home\n• Telegram sur la montre via le Bluetooth de Gateway",
-      "pt-PT": "• Notificações do WhatsApp e do Telegram mostradas pelo NextUp e pelo NextGram, com pré-visualização das fotos, e o toque abre a conversa certa\n• A Alexa Wear (Store de teste) liga-se através do Live e do Bluetooth do Gateway\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio através do Bluetooth do Gateway",
-      "pt-BR": "• Notificações do WhatsApp e do Telegram mostradas pelo NextUp e pelo NextGram, com prévia das fotos, e o toque abre a conversa certa\n• A Alexa Wear (Store de teste) se conecta pelo Live e pelo Bluetooth do Gateway\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio pelo Bluetooth do Gateway",
-      "bg": "• Известията от WhatsApp и Telegram се показват от NextUp и NextGram, с преглед на снимките, а докосването отваря правилния чат\n• Alexa Wear (тестов Store) се свързва през Live и Bluetooth на Gateway\n• Страница «💡 Устройства» с устройствата от Google Home\n• Telegram на часовника през Bluetooth на Gateway",
-      "tr": "• WhatsApp ve Telegram bildirimleri fotoğraf önizlemesiyle NextUp ve NextGram tarafından gösterilir, dokunmak doğru sohbeti açar\n• Alexa Wear (Deneme Store'u) Live ve Gateway'in Bluetooth'u üzerinden bağlanır\n• Google Home cihazlarıyla «💡 Cihazlar» sayfası\n• Gateway'in Bluetooth'u üzerinden saatte Telegram",
-      "de": "• WhatsApp- und Telegram-Benachrichtigungen werden von NextUp und NextGram mit Fotovorschau angezeigt, ein Tippen öffnet den richtigen Chat\n• Alexa Wear (Test-Store) verbindet sich über Live und das Bluetooth von Gateway\n• Seite «💡 Geräte» mit deinen Google-Home-Geräten\n• Telegram auf der Uhr über das Bluetooth von Gateway",
-      "ru": "• Уведомления WhatsApp и Telegram показывают NextUp и NextGram, с превью фото, а касание открывает нужный чат\n• Alexa Wear (тестовый Store) подключается через Live и Bluetooth Gateway\n• Страница «💡 Устройства» с устройствами Google Home\n• Telegram на часах через Bluetooth Gateway"
-     }
+  "versione": 1,
+  "nota": "Catalogo di PROVA dello Store di Gateway: non pubblicato, solo per i tester.",
+  "app": [
+    {
+      "id": "live",
+      "nome": "Live Assistant",
+      "pkg": "it.gemini.live",
+      "icona": "live.png",
+      "versione": "1.1.201 · 596",
+      "sistemi": {
+        "huawei": "LiveAssistant.apk",
+        "wear": {
+          "file": "LiveAssistantWear.apk",
+          "pkg": "it.gemini.ponte",
+          "versione": "1.1.126 · 597",
+          "desc": {
+            "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
+            "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
+            "es": "El asistente de voz en el reloj Wear OS: preguntas con Gemini, casa, mensajes, alarmas del teléfono y avisos. Gateway da permisos, accesibilidad y claves.",
+            "fr": "L'assistant vocal sur la montre Wear OS : questions avec Gemini, maison, messages, alarmes du téléphone et alertes. Gateway règle autorisations, accessibilité et clés.",
+            "pt-PT": "O assistente de voz no relógio Wear OS: perguntas com o Gemini, casa, mensagens, alarmes do telemóvel e avisos. O Gateway dá permissões, acessibilidade e chaves.",
+            "pt-BR": "O assistente de voz no relógio Wear OS: perguntas com o Gemini, casa, mensagens, alarmes do celular e avisos. O Gateway dá permissões, acessibilidade e chaves.",
+            "bg": "Гласовият асистент на часовника Wear OS: въпроси с Gemini, дом, съобщения, аларми на телефона и известия. Gateway дава разрешения, достъпност и ключове.",
+            "tr": "Wear OS saatteki sesli asistan: Gemini ile sorular, ev, mesajlar, telefon alarmları ve uyarılar. Gateway izinleri, erişilebilirliği ve anahtarları ayarlar.",
+            "de": "Der Sprachassistent auf der Wear OS-Uhr: Fragen mit Gemini, Zuhause, Nachrichten, Handy-Wecker und Hinweise. Gateway setzt Berechtigungen, Bedienungshilfe und Schlüssel.",
+            "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
+          },
+          "novita": {
+            "it": "• Notifiche di WhatsApp e Telegram mostrate da NextUp e NextGram, con l'anteprima delle foto, e il tocco apre la chat giusta\n• Alexa Wear (Store di prova) si collega attraverso Live e il Bluetooth di Gateway\n• Pagina «💡 Dispositivi» con i dispositivi di Google Home\n• Telegram sull'orologio attraverso il Bluetooth di Gateway",
+            "en": "• WhatsApp and Telegram notifications shown by NextUp and NextGram, with photo previews, and a tap opens the right chat\n• Alexa Wear (Test Store) connects through Live and Gateway's Bluetooth\n• «💡 Devices» page with your Google Home devices\n• Telegram on the watch through Gateway's Bluetooth",
+            "es": "• Notificaciones de WhatsApp y Telegram mostradas por NextUp y NextGram, con vista previa de las fotos, y el toque abre el chat correcto\n• Alexa Wear (Store de prueba) se conecta a través de Live y del Bluetooth de Gateway\n• Página «💡 Dispositivos» con los dispositivos de Google Home\n• Telegram en el reloj a través del Bluetooth de Gateway",
+            "fr": "• Notifications WhatsApp et Telegram affichées par NextUp et NextGram, avec l'aperçu des photos, et un toucher ouvre la bonne discussion\n• Alexa Wear (Store de test) se connecte via Live et le Bluetooth de Gateway\n• Page « 💡 Appareils » avec les appareils Google Home\n• Telegram sur la montre via le Bluetooth de Gateway",
+            "pt-PT": "• Notificações do WhatsApp e do Telegram mostradas pelo NextUp e pelo NextGram, com pré-visualização das fotos, e o toque abre a conversa certa\n• A Alexa Wear (Store de teste) liga-se através do Live e do Bluetooth do Gateway\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio através do Bluetooth do Gateway",
+            "pt-BR": "• Notificações do WhatsApp e do Telegram mostradas pelo NextUp e pelo NextGram, com prévia das fotos, e o toque abre a conversa certa\n• A Alexa Wear (Store de teste) se conecta pelo Live e pelo Bluetooth do Gateway\n• Página «💡 Dispositivos» com os dispositivos do Google Home\n• Telegram no relógio pelo Bluetooth do Gateway",
+            "bg": "• Известията от WhatsApp и Telegram се показват от NextUp и NextGram, с преглед на снимките, а докосването отваря правилния чат\n• Alexa Wear (тестов Store) се свързва през Live и Bluetooth на Gateway\n• Страница «💡 Устройства» с устройствата от Google Home\n• Telegram на часовника през Bluetooth на Gateway",
+            "tr": "• WhatsApp ve Telegram bildirimleri fotoğraf önizlemesiyle NextUp ve NextGram tarafından gösterilir, dokunmak doğru sohbeti açar\n• Alexa Wear (Deneme Store'u) Live ve Gateway'in Bluetooth'u üzerinden bağlanır\n• Google Home cihazlarıyla «💡 Cihazlar» sayfası\n• Gateway'in Bluetooth'u üzerinden saatte Telegram",
+            "de": "• WhatsApp- und Telegram-Benachrichtigungen werden von NextUp und NextGram mit Fotovorschau angezeigt, ein Tippen öffnet den richtigen Chat\n• Alexa Wear (Test-Store) verbindet sich über Live und das Bluetooth von Gateway\n• Seite «💡 Geräte» mit deinen Google-Home-Geräten\n• Telegram auf der Uhr über das Bluetooth von Gateway",
+            "ru": "• Уведомления WhatsApp и Telegram показывают NextUp и NextGram, с превью фото, а касание открывает нужный чат\n• Alexa Wear (тестовый Store) подключается через Live и Bluetooth Gateway\n• Страница «💡 Устройства» с устройствами Google Home\n• Telegram на часах через Bluetooth Gateway"
+          }
+        },
+        "amazfit": {
+          "qr": true,
+          "versione": "1.3.94",
+          "desc": {
+            "it": "L'assistente vocale sull'orologio Amazfit (Zepp OS): domande con Gemini, casa, messaggi, sveglie del telefono e avvisi.",
+            "en": "The voice assistant on the Amazfit watch (Zepp OS): questions with Gemini, home, messages, phone alarms and alerts.",
+            "es": "El asistente de voz en el reloj Amazfit (Zepp OS): preguntas con Gemini, casa, mensajes, alarmas del teléfono y avisos.",
+            "fr": "L'assistant vocal sur la montre Amazfit (Zepp OS) : questions avec Gemini, maison, messages, alarmes du téléphone et alertes.",
+            "pt-PT": "O assistente de voz no relógio Amazfit (Zepp OS): perguntas com o Gemini, casa, mensagens, alarmes do telemóvel e avisos.",
+            "pt-BR": "O assistente de voz no relógio Amazfit (Zepp OS): perguntas com o Gemini, casa, mensagens, alarmes do celular e avisos.",
+            "bg": "Гласовият асистент на часовника Amazfit (Zepp OS): въпроси с Gemini, дом, съобщения, аларми на телефона и известия.",
+            "tr": "Amazfit saatteki (Zepp OS) sesli asistan: Gemini ile sorular, ev, mesajlar, telefon alarmları ve uyarılar.",
+            "de": "Der Sprachassistent auf der Amazfit-Uhr (Zepp OS): Fragen mit Gemini, Zuhause, Nachrichten, Handy-Wecker und Hinweise.",
+            "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."
+          },
+          "novita": {
+            "it": "Le novità di ogni aggiornamento compaiono sull'orologio, sotto il pulsante, nella lingua dell'orologio.",
+            "en": "What's new in each update now appears on the watch, under the button, in the watch's language.",
+            "es": "Las novedades de cada actualización aparecen en el reloj, bajo el botón, en el idioma del reloj.",
+            "fr": "Les nouveautés de chaque mise à jour s'affichent sur la montre, sous le bouton, dans la langue de la montre.",
+            "pt-PT": "As novidades de cada atualização aparecem no relógio, por baixo do botão, no idioma do relógio.",
+            "pt-BR": "As novidades de cada atualização aparecem no relógio, abaixo do botão, no idioma do relógio.",
+            "bg": "Новостите във всяко обновление се показват на часовника, под бутона, на езика на часовника.",
+            "tr": "Her güncellemenin yenilikleri saatte, düğmenin altında, saatin dilinde görünür.",
+            "de": "Die Neuheiten jedes Updates erscheinen auf der Uhr unter der Schaltfläche, in der Sprache der Uhr.",
+            "ru": "Новое в каждом обновлении показывается на часах под кнопкой, на языке часов."
+          }
+        },
+        "harmony": {
+          "esterno": true,
+          "versione": "0.4.49",
+          "desc": {
+            "it": "L'assistente con Gemini Live sull'orologio HarmonyOS (Watch 5, Ultimate 2…): voce, casa, messaggi, sveglie del telefono e avvisi.",
+            "en": "The Gemini Live assistant on the HarmonyOS watch (Watch 5, Ultimate 2…): voice, home, messages, phone alarms and alerts.",
+            "es": "El asistente con Gemini Live en el reloj HarmonyOS (Watch 5, Ultimate 2…): voz, casa, mensajes, alarmas del teléfono y avisos.",
+            "fr": "L'assistant Gemini Live sur la montre HarmonyOS (Watch 5, Ultimate 2…) : voix, maison, messages, alarmes du téléphone et alertes.",
+            "pt-PT": "O assistente com Gemini Live no relógio HarmonyOS (Watch 5, Ultimate 2…): voz, casa, mensagens, alarmes do telemóvel e avisos.",
+            "pt-BR": "O assistente com Gemini Live no relógio HarmonyOS (Watch 5, Ultimate 2…): voz, casa, mensagens, alarmes do celular e avisos.",
+            "bg": "Асистентът с Gemini Live на часовника с HarmonyOS (Watch 5, Ultimate 2…): глас, дом, съобщения, аларми на телефона и известия.",
+            "tr": "HarmonyOS saatte (Watch 5, Ultimate 2…) Gemini Live asistanı: ses, ev, mesajlar, telefon alarmları ve uyarılar.",
+            "de": "Der Gemini-Live-Assistent auf der HarmonyOS-Uhr (Watch 5, Ultimate 2…): Sprache, Zuhause, Nachrichten, Handy-Wecker und Hinweise.",
+            "ru": "Ассистент Gemini Live на часах HarmonyOS (Watch 5, Ultimate 2…): голос, умный дом, сообщения, будильники телефона и оповещения."
+          },
+          "novita": {
+            "it": "Pagina «💡 Dispositivi» con i dispositivi di Google Home e il loro stato.",
+            "en": "New «💡 Devices» page with your Google Home devices and their state.",
+            "es": "Nueva página «💡 Dispositivos» con los dispositivos de Google Home y su estado.",
+            "fr": "Nouvelle page « 💡 Appareils » avec les appareils Google Home et leur état.",
+            "pt-PT": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o seu estado.",
+            "pt-BR": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o estado deles.",
+            "bg": "Нова страница «💡 Устройства» с устройствата от Google Home и състоянието им.",
+            "tr": "Google Home cihazları ve durumlarıyla yeni «💡 Cihazlar» sayfası.",
+            "de": "Neue Seite «💡 Geräte» mit deinen Google-Home-Geräten und ihrem Zustand.",
+            "ru": "Новая страница «💡 Устройства» с устройствами Google Home и их состоянием."
+          }
+        }
+      },
+      "desc": {
+        "it": "L'assistente con Gemini Live sull'orologio: voce, casa, messaggi, sveglie del telefono e avvisi. Dallo Store riceve chiavi, permessi e protezioni dal risparmio energetico di Huawei.",
+        "en": "The Gemini Live assistant on the watch: voice, home, messages, phone alarms and alerts. From the Store it gets keys, permissions and protection from Huawei's power saving.",
+        "es": "El asistente con Gemini Live en el reloj: voz, casa, mensajes, alarmas del teléfono y avisos. Desde la Store recibe claves, permisos y protección del ahorro de energía de Huawei.",
+        "fr": "L'assistant Gemini Live sur la montre : voix, maison, messages, réveils du téléphone et alertes. Depuis le Store il reçoit clés, autorisations et protection contre l'économie d'énergie de Huawei.",
+        "pt-PT": "O assistente com Gemini Live no relógio: voz, casa, mensagens, alarmes do telemóvel e avisos. Pela Store recebe chaves, permissões e proteção da poupança de energia da Huawei.",
+        "pt-BR": "O assistente com Gemini Live no relógio: voz, casa, mensagens, alarmes do celular e avisos. Pela Store recebe chaves, permissões e proteção da economia de energia da Huawei.",
+        "bg": "Асистентът с Gemini Live на часовника: глас, дом, съобщения, аларми на телефона и известия. От Store получава ключове, разрешения и защита от пестенето на енергия на Huawei.",
+        "tr": "Saatte Gemini Live asistanı: ses, ev, mesajlar, telefon alarmları ve bildirimler. Store'dan anahtarları, izinleri ve Huawei güç tasarrufuna karşı korumayı alır.",
+        "de": "Der Gemini-Live-Assistent auf der Uhr: Sprache, Zuhause, Nachrichten, Telefonwecker und Hinweise. Aus dem Store bekommt er Schlüssel, Berechtigungen und Schutz vor Huaweis Energiesparen.",
+        "ru": "Ассистент Gemini Live на часах: голос, умный дом, сообщения, будильники телефона и оповещения. Из Магазина он получает ключи, разрешения и защиту от энергосбережения Huawei."
+      },
+      "permessi": [],
+      "novita": {
+        "it": "Con NextUp e NextGram: i vocali scaricati in anticipo non risultano più ascoltati su WhatsApp, le menzioni nei gruppi silenziati arrivano come notifica di NextUp, e le notifiche di NextGram attraverso Gateway mostrano la foto.",
+        "en": "With NextUp and NextGram: voice messages downloaded in advance no longer show as played on WhatsApp, mentions in muted groups arrive as a NextUp notification, and NextGram notifications through Gateway show the photo.",
+        "es": "Con NextUp y NextGram: los audios descargados por adelantado ya no aparecen como escuchados en WhatsApp, las menciones en grupos silenciados llegan como notificación de NextUp y las notificaciones de NextGram a través de Gateway muestran la foto.",
+        "fr": "Avec NextUp et NextGram : les messages vocaux téléchargés à l'avance n'apparaissent plus comme écoutés sur WhatsApp, les mentions dans les groupes en sourdine arrivent comme notification de NextUp, et les notifications de NextGram via Gateway affichent la photo.",
+        "pt-PT": "Com o NextUp e o NextGram: as mensagens de voz descarregadas antecipadamente já não aparecem como ouvidas no WhatsApp, as menções em grupos silenciados chegam como notificação do NextUp e as notificações do NextGram através do Gateway mostram a fotografia.",
+        "pt-BR": "Com o NextUp e o NextGram: os áudios baixados antecipadamente não aparecem mais como ouvidos no WhatsApp, as menções em grupos silenciados chegam como notificação do NextUp e as notificações do NextGram pelo Gateway mostram a foto.",
+        "bg": "С NextUp и NextGram: предварително изтеглените гласови съобщения вече не се отбелязват като изслушани в WhatsApp, споменаванията в заглушени групи идват като известие от NextUp, а известията на NextGram през Gateway показват снимката.",
+        "tr": "NextUp ve NextGram ile: önceden indirilen sesli mesajlar artık WhatsApp'ta dinlenmiş görünmüyor, sessize alınmış gruplardaki bahsetmeler NextUp bildirimi olarak geliyor ve Gateway üzerinden gelen NextGram bildirimleri fotoğrafı gösteriyor.",
+        "de": "Mit NextUp und NextGram: vorab geladene Sprachnachrichten erscheinen in WhatsApp nicht mehr als abgespielt, Erwähnungen in stummgeschalteten Gruppen kommen als NextUp-Benachrichtigung, und NextGram-Benachrichtigungen über Gateway zeigen das Foto.",
+        "ru": "С NextUp и NextGram: заранее загруженные голосовые сообщения больше не отмечаются в WhatsApp как прослушанные, упоминания в заглушённых группах приходят уведомлением NextUp, а уведомления NextGram через Gateway показывают фото."
+      }
     },
-    "amazfit": {
-     "qr": true,
-     "versione": "1.3.94",
-     "desc": {
-      "it": "L'assistente vocale sull'orologio Amazfit (Zepp OS): domande con Gemini, casa, messaggi, sveglie del telefono e avvisi.",
-      "en": "The voice assistant on the Amazfit watch (Zepp OS): questions with Gemini, home, messages, phone alarms and alerts.",
-      "es": "El asistente de voz en el reloj Amazfit (Zepp OS): preguntas con Gemini, casa, mensajes, alarmas del teléfono y avisos.",
-      "fr": "L'assistant vocal sur la montre Amazfit (Zepp OS) : questions avec Gemini, maison, messages, alarmes du téléphone et alertes.",
-      "pt-PT": "O assistente de voz no relógio Amazfit (Zepp OS): perguntas com o Gemini, casa, mensagens, alarmes do telemóvel e avisos.",
-      "pt-BR": "O assistente de voz no relógio Amazfit (Zepp OS): perguntas com o Gemini, casa, mensagens, alarmes do celular e avisos.",
-      "bg": "Гласовият асистент на часовника Amazfit (Zepp OS): въпроси с Gemini, дом, съобщения, аларми на телефона и известия.",
-      "tr": "Amazfit saatteki (Zepp OS) sesli asistan: Gemini ile sorular, ev, mesajlar, telefon alarmları ve uyarılar.",
-      "de": "Der Sprachassistent auf der Amazfit-Uhr (Zepp OS): Fragen mit Gemini, Zuhause, Nachrichten, Handy-Wecker und Hinweise.",
-      "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."
-     },
-     "novita": {
-      "it": "Le novità di ogni aggiornamento compaiono sull'orologio, sotto il pulsante, nella lingua dell'orologio.",
-      "en": "What's new in each update now appears on the watch, under the button, in the watch's language.",
-      "es": "Las novedades de cada actualización aparecen en el reloj, bajo el botón, en el idioma del reloj.",
-      "fr": "Les nouveautés de chaque mise à jour s'affichent sur la montre, sous le bouton, dans la langue de la montre.",
-      "pt-PT": "As novidades de cada atualização aparecem no relógio, por baixo do botão, no idioma do relógio.",
-      "pt-BR": "As novidades de cada atualização aparecem no relógio, abaixo do botão, no idioma do relógio.",
-      "bg": "Новостите във всяко обновление се показват на часовника, под бутона, на езика на часовника.",
-      "tr": "Her güncellemenin yenilikleri saatte, düğmenin altında, saatin dilinde görünür.",
-      "de": "Die Neuheiten jedes Updates erscheinen auf der Uhr unter der Schaltfläche, in der Sprache der Uhr.",
-      "ru": "Новое в каждом обновлении показывается на часах под кнопкой, на языке часов."
-     }
+    {
+      "id": "nextup",
+      "nome": "NextUp",
+      "pkg": "it.gemini.nextup",
+      "icona": "nextup.png",
+      "versione": "0.1.0-124",
+      "sistemi": {
+        "huawei": "NextUp.apk",
+        "wear": "NextUp.apk",
+        "amazfit": {
+          "qr": "prova/nextup-amazfit/",
+          "versione": "0.0.2",
+          "desc": {
+            "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
+            "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
+            "es": "WhatsApp en el reloj Amazfit (Zepp OS): los chats y mensajes pasan por el WhatsApp directo de Gateway en el teléfono, sin otro dispositivo vinculado.",
+            "fr": "WhatsApp sur la montre Amazfit (Zepp OS) : discussions et messages passent par le WhatsApp direct de Gateway sur le téléphone, sans autre appareil associé.",
+            "pt-PT": "WhatsApp no relógio Amazfit (Zepp OS): conversas e mensagens passam pelo WhatsApp direto do Gateway no telemóvel, sem outro dispositivo associado.",
+            "pt-BR": "WhatsApp no relógio Amazfit (Zepp OS): conversas e mensagens passam pelo WhatsApp direto do Gateway no celular, sem outro aparelho conectado.",
+            "bg": "WhatsApp на часовника Amazfit (Zepp OS): чатовете и съобщенията минават през директния WhatsApp на Gateway в телефона, без още едно свързано устройство.",
+            "tr": "Amazfit saatte (Zepp OS) WhatsApp: sohbetler ve mesajlar telefondaki Gateway'in doğrudan WhatsApp'ı üzerinden geçer, ek bağlı cihaz olmadan.",
+            "de": "WhatsApp auf der Amazfit-Uhr (Zepp OS): Chats und Nachrichten laufen über Gateways direktes WhatsApp am Handy, ohne weiteres verknüpftes Gerät.",
+            "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
+          },
+          "novita": {
+            "it": "Video e GIF dei messaggi si guardano sull'orologio, con l'audio (tocca il ▶ sulla miniatura).",
+            "en": "Message videos and GIFs play on the watch, with sound (tap ▶ on the thumbnail).",
+            "es": "Los vídeos y GIF de los mensajes se ven en el reloj, con sonido (toca ▶ en la miniatura).",
+            "fr": "Les vidéos et GIF des messages se regardent sur la montre, avec le son (touchez ▶ sur la miniature).",
+            "pt-PT": "Os vídeos e GIF das mensagens veem-se no relógio, com som (toque em ▶ na miniatura).",
+            "pt-BR": "Vídeos e GIFs das mensagens rodam no relógio, com som (toque em ▶ na miniatura).",
+            "bg": "Видеата и GIF-овете от съобщенията се гледат на часовника, със звук (докоснете ▶ върху миниатюрата).",
+            "tr": "Mesajlardaki videolar ve GIF'ler saatte sesli oynatılır (küçük resimdeki ▶ simgesine dokunun).",
+            "de": "Videos und GIFs aus Nachrichten laufen auf der Uhr, mit Ton (▶ auf dem Vorschaubild antippen).",
+            "ru": "Видео и GIF из сообщений воспроизводятся на часах со звуком (нажмите ▶ на миниатюре)."
+          }
+        }
+      },
+      "desc": {
+        "it": "WhatsApp completo sull'orologio: chat, vocali, foto, avvisi e risposte, anche lontano dal telefono.",
+        "en": "Full WhatsApp on the watch: chats, voice notes, photos, alerts and replies, even away from the phone.",
+        "es": "WhatsApp completo en el reloj: chats, audios, fotos, avisos y respuestas, incluso lejos del teléfono.",
+        "fr": "WhatsApp complet sur la montre : discussions, vocaux, photos, alertes et réponses, même loin du téléphone.",
+        "pt-PT": "WhatsApp completo no relógio: conversas, mensagens de voz, fotos, avisos e respostas, mesmo longe do telemóvel.",
+        "pt-BR": "WhatsApp completo no relógio: conversas, áudios, fotos, avisos e respostas, mesmo longe do celular.",
+        "bg": "Пълен WhatsApp на часовника: чатове, гласови съобщения, снимки, известия и отговори, дори далеч от телефона.",
+        "tr": "Saatte tam WhatsApp: sohbetler, sesli mesajlar, fotoğraflar, bildirimler ve yanıtlar, telefondan uzaktayken bile.",
+        "de": "Vollständiges WhatsApp auf der Uhr: Chats, Sprachnachrichten, Fotos, Hinweise und Antworten, auch fern vom Telefon.",
+        "ru": "Полноценный WhatsApp на часах: чаты, голосовые сообщения, фото, оповещения и ответы, даже вдали от телефона."
+      },
+      "avviso": {
+        "it": "NextUp non è un'app ufficiale di WhatsApp: usarla può portare al blocco del numero. Usala a tuo rischio, meglio con un numero secondario.",
+        "en": "NextUp is not an official WhatsApp app: using it may get your number banned. Use it at your own risk, preferably with a secondary number.",
+        "es": "NextUp no es una app oficial de WhatsApp: usarla puede llevar al bloqueo del número. Úsala bajo tu responsabilidad, mejor con un número secundario.",
+        "fr": "NextUp n'est pas une app officielle de WhatsApp : l'utiliser peut entraîner le blocage du numéro. À vos risques, de préférence avec un numéro secondaire.",
+        "pt-PT": "O NextUp não é uma app oficial do WhatsApp: usá-la pode levar ao bloqueio do número. Use por sua conta e risco, de preferência com um número secundário.",
+        "pt-BR": "O NextUp não é um app oficial do WhatsApp: usar pode levar ao bloqueio do número. Use por sua conta e risco, de preferência com um número secundário.",
+        "bg": "NextUp не е официално приложение на WhatsApp: използването му може да доведе до блокиране на номера. На ваш риск, по-добре с втори номер.",
+        "tr": "NextUp resmi bir WhatsApp uygulaması değildir: kullanmak numaranın engellenmesine yol açabilir. Riski size ait, tercihen ikinci bir numarayla kullanın.",
+        "de": "NextUp ist keine offizielle WhatsApp-App: die Nutzung kann zur Sperrung der Nummer führen. Nutzung auf eigenes Risiko, am besten mit einer Zweitnummer.",
+        "ru": "NextUp — не официальное приложение WhatsApp: за его использование номер могут заблокировать. Используйте на свой риск, лучше со вторым номером."
+      },
+      "permessi": [
+        "pm grant $P android.permission.RECORD_AUDIO",
+        "pm grant $P android.permission.POST_NOTIFICATIONS",
+        "pm grant $P android.permission.READ_MEDIA_IMAGES",
+        "pm grant $P android.permission.READ_EXTERNAL_STORAGE",
+        "pm grant $P android.permission.ACCESS_COARSE_LOCATION",
+        "pm grant $P android.permission.ACCESS_FINE_LOCATION",
+        "dumpsys deviceidle whitelist +$P",
+        "cmd appops set $P RUN_ANY_IN_BACKGROUND allow",
+        "cmd appops set $P RUN_IN_BACKGROUND allow",
+        "am set-standby-bucket $P active",
+        "appops set $P SYSTEM_ALERT_WINDOW allow",
+        "appops set $P MANAGE_EXTERNAL_STORAGE allow",
+        "appops set $P REQUEST_INSTALL_PACKAGES allow",
+        "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
+        "appops set $P LEGACY_STORAGE allow",
+        "cmd notification allow_listener $P/$P.AvvisiTelefono"
+      ],
+      "codice": 124,
+      "novita": {
+        "it": "I vocali scaricati in anticipo per la notifica non risultano più ascoltati su WhatsApp (e la notifica resta sul telefono). Le menzioni nei gruppi silenziati arrivano anche con gli avvisi dei gruppi spenti.",
+        "en": "Voice messages downloaded in advance for the notification no longer show as played on WhatsApp (and the notification stays on the phone). Mentions in muted groups arrive even with group alerts off.",
+        "es": "Los audios descargados por adelantado para la notificación ya no aparecen como escuchados en WhatsApp (y la notificación sigue en el teléfono). Las menciones en grupos silenciados llegan aunque los avisos de grupos estén apagados.",
+        "fr": "Les messages vocaux téléchargés à l'avance pour la notification n'apparaissent plus comme écoutés sur WhatsApp (et la notification reste sur le téléphone). Les mentions dans les groupes en sourdine arrivent même avec les alertes de groupe désactivées.",
+        "pt-PT": "As mensagens de voz descarregadas antecipadamente para a notificação já não aparecem como ouvidas no WhatsApp (e a notificação fica no telemóvel). As menções em grupos silenciados chegam mesmo com os avisos de grupos desligados.",
+        "pt-BR": "Os áudios baixados antecipadamente para a notificação não aparecem mais como ouvidos no WhatsApp (e a notificação continua no celular). As menções em grupos silenciados chegam mesmo com os avisos de grupos desligados.",
+        "bg": "Гласовите съобщения, изтеглени предварително за известието, вече не се показват като изслушани в WhatsApp (и известието остава на телефона). Споменаванията в заглушени групи пристигат и при изключени известия за групи.",
+        "tr": "Bildirim için önceden indirilen sesli mesajlar artık WhatsApp'ta dinlenmiş görünmüyor (ve bildirim telefonda kalıyor). Sessize alınmış gruplardaki bahsetmeler, grup uyarıları kapalıyken de geliyor.",
+        "de": "Für die Benachrichtigung vorab geladene Sprachnachrichten erscheinen in WhatsApp nicht mehr als abgespielt (und die Benachrichtigung bleibt auf dem Telefon). Erwähnungen in stummgeschalteten Gruppen kommen auch bei ausgeschalteten Gruppenhinweisen an.",
+        "ru": "Голосовые сообщения, заранее загруженные для уведомления, больше не отмечаются в WhatsApp как прослушанные (и уведомление остаётся на телефоне). Упоминания в заглушённых группах приходят даже при выключенных оповещениях групп."
+      }
     },
-    "harmony": {
-     "esterno": true,
-     "versione": "0.4.49",
-     "desc": {
-      "it": "L'assistente con Gemini Live sull'orologio HarmonyOS (Watch 5, Ultimate 2…): voce, casa, messaggi, sveglie del telefono e avvisi.",
-      "en": "The Gemini Live assistant on the HarmonyOS watch (Watch 5, Ultimate 2…): voice, home, messages, phone alarms and alerts.",
-      "es": "El asistente con Gemini Live en el reloj HarmonyOS (Watch 5, Ultimate 2…): voz, casa, mensajes, alarmas del teléfono y avisos.",
-      "fr": "L'assistant Gemini Live sur la montre HarmonyOS (Watch 5, Ultimate 2…) : voix, maison, messages, alarmes du téléphone et alertes.",
-      "pt-PT": "O assistente com Gemini Live no relógio HarmonyOS (Watch 5, Ultimate 2…): voz, casa, mensagens, alarmes do telemóvel e avisos.",
-      "pt-BR": "O assistente com Gemini Live no relógio HarmonyOS (Watch 5, Ultimate 2…): voz, casa, mensagens, alarmes do celular e avisos.",
-      "bg": "Асистентът с Gemini Live на часовника с HarmonyOS (Watch 5, Ultimate 2…): глас, дом, съобщения, аларми на телефона и известия.",
-      "tr": "HarmonyOS saatte (Watch 5, Ultimate 2…) Gemini Live asistanı: ses, ev, mesajlar, telefon alarmları ve uyarılar.",
-      "de": "Der Gemini-Live-Assistent auf der HarmonyOS-Uhr (Watch 5, Ultimate 2…): Sprache, Zuhause, Nachrichten, Handy-Wecker und Hinweise.",
-      "ru": "Ассистент Gemini Live на часах HarmonyOS (Watch 5, Ultimate 2…): голос, умный дом, сообщения, будильники телефона и оповещения."
-     },
-     "novita": {
-      "it": "Pagina «💡 Dispositivi» con i dispositivi di Google Home e il loro stato.",
-      "en": "New «💡 Devices» page with your Google Home devices and their state.",
-      "es": "Nueva página «💡 Dispositivos» con los dispositivos de Google Home y su estado.",
-      "fr": "Nouvelle page « 💡 Appareils » avec les appareils Google Home et leur état.",
-      "pt-PT": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o seu estado.",
-      "pt-BR": "Nova página «💡 Dispositivos» com os dispositivos do Google Home e o estado deles.",
-      "bg": "Нова страница «💡 Устройства» с устройствата от Google Home и състоянието им.",
-      "tr": "Google Home cihazları ve durumlarıyla yeni «💡 Cihazlar» sayfası.",
-      "de": "Neue Seite «💡 Geräte» mit deinen Google-Home-Geräten und ihrem Zustand.",
-      "ru": "Новая страница «💡 Устройства» с устройствами Google Home и их состоянием."
-     }
+    {
+      "id": "nextgram",
+      "nome": "NextGram",
+      "pkg": "it.gemini.nextgram",
+      "icona": "nextgram.png",
+      "versione": "0.1.0-180",
+      "sistemi": {
+        "huawei": "NextGram.apk",
+        "wear": "NextGram.apk"
+      },
+      "desc": {
+        "it": "Telegram sull'orologio: chat, vocali, foto, sticker e avvisi, anche senza il telefono.",
+        "en": "Telegram on the watch: chats, voice notes, photos, stickers and alerts, even without the phone.",
+        "es": "Telegram en el reloj: chats, audios, fotos, stickers y avisos, incluso sin el teléfono.",
+        "fr": "Telegram sur la montre : discussions, vocaux, photos, stickers et alertes, même sans le téléphone.",
+        "pt-PT": "Telegram no relógio: conversas, mensagens de voz, fotos, stickers e avisos, mesmo sem o telemóvel.",
+        "pt-BR": "Telegram no relógio: conversas, áudios, fotos, figurinhas e avisos, mesmo sem o celular.",
+        "bg": "Telegram на часовника: чатове, гласови съобщения, снимки, стикери и известия, дори без телефона.",
+        "tr": "Saatte Telegram: sohbetler, sesli mesajlar, fotoğraflar, çıkartmalar ve bildirimler, telefon olmadan bile.",
+        "de": "Telegram auf der Uhr: Chats, Sprachnachrichten, Fotos, Sticker und Hinweise, auch ohne Telefon.",
+        "ru": "Telegram на часах: чаты, голосовые сообщения, фото, стикеры и оповещения, даже без телефона."
+      },
+      "permessi": [
+        "pm grant $P android.permission.RECORD_AUDIO",
+        "pm grant $P android.permission.POST_NOTIFICATIONS",
+        "pm grant $P android.permission.READ_MEDIA_IMAGES",
+        "pm grant $P android.permission.READ_EXTERNAL_STORAGE",
+        "pm grant $P android.permission.ACCESS_COARSE_LOCATION",
+        "pm grant $P android.permission.ACCESS_FINE_LOCATION",
+        "pm grant $P android.permission.BLUETOOTH_CONNECT",
+        "dumpsys deviceidle whitelist +$P",
+        "cmd appops set $P RUN_ANY_IN_BACKGROUND allow",
+        "cmd appops set $P RUN_IN_BACKGROUND allow",
+        "am set-standby-bucket $P active",
+        "appops set $P SYSTEM_ALERT_WINDOW allow",
+        "appops set $P REQUEST_INSTALL_PACKAGES allow",
+        "appops set $P MANAGE_EXTERNAL_STORAGE allow",
+        "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
+        "appops set $P LEGACY_STORAGE allow",
+        "cmd notification allow_listener $P/$P.AvvisiTelefono"
+      ],
+      "codice": 180,
+      "novita": {
+        "it": "Wear OS: installando un'app ricevuta in una chat, la conferma di Android si apre di nuovo e alla fine compare «Installata» o l'errore (prima restava fermo su «Conferma l'installazione»).",
+        "en": "Wear OS: when installing an app received in a chat, Android's confirmation opens again and at the end you see «Installed» or the error (before it got stuck on «Confirm the installation»).",
+        "es": "Wear OS: al instalar una app recibida en un chat, la confirmación de Android vuelve a abrirse y al final aparece «Instalada» o el error (antes se quedaba en «Confirma la instalación»).",
+        "fr": "Wear OS : en installant une app reçue dans une discussion, la confirmation d'Android s'ouvre de nouveau et à la fin s'affiche « Installée » ou l'erreur (avant, cela restait bloqué sur « Confirmez l'installation »).",
+        "pt-PT": "Wear OS: ao instalar uma app recebida num chat, a confirmação do Android volta a abrir e no fim aparece «Instalada» ou o erro (antes ficava parado em «Confirme a instalação»).",
+        "pt-BR": "Wear OS: ao instalar um app recebido em um chat, a confirmação do Android volta a abrir e no fim aparece «Instalado» ou o erro (antes ficava parado em «Confirme a instalação»).",
+        "bg": "Wear OS: при инсталиране на приложение, получено в чат, потвърждението на Android отново се отваря и накрая се показва «Инсталирано» или грешката (преди спираше на «Потвърдете инсталирането»).",
+        "tr": "Wear OS: bir sohbette gelen uygulama yüklenirken Android onayı yeniden açılıyor ve sonunda «Yüklendi» ya da hata görünüyor (önceden «Yüklemeyi onaylayın» ekranında takılıyordu).",
+        "de": "Wear OS: Beim Installieren einer in einem Chat erhaltenen App öffnet sich die Bestätigung von Android wieder, und am Ende erscheint «Installiert» oder der Fehler (vorher blieb es bei «Bestätige die Installation» hängen).",
+        "ru": "Wear OS: при установке приложения, полученного в чате, подтверждение Android снова открывается, а в конце видно «Установлено» или ошибку (раньше всё застревало на «Подтвердите установку»)."
+      }
+    },
+    {
+      "id": "tastiera",
+      "nome": "Gboard per Watch 4 (tastiera)",
+      "pkg": "com.google.android.inputmethod.latin",
+      "icona": "tastiera.png",
+      "versione": "5.3.10-it1",
+      "sistemi": {
+        "huawei": "https://raw.githubusercontent.com/Kkaoss969/gboard-wear-it/main/GboardWear-IT.apks"
+      },
+      "desc": {
+        "it": "Tastiera Gboard per Wear OS con i suggerimenti nella tua lingua, anche più lingue insieme. Prima dell'installazione scegli le lingue; poi si cambiano da «Strumenti dell'orologio». Solo Huawei Watch 4.",
+        "en": "Gboard for Wear OS with suggestions in your language, even several languages together. Choose the languages before installing; change them later from \"Watch tools\". Huawei Watch 4 only.",
+        "es": "Gboard para Wear OS con sugerencias en tu idioma, incluso varios idiomas a la vez. Elige los idiomas antes de instalar; luego se cambian en «Herramientas del reloj». Solo Huawei Watch 4.",
+        "fr": "Gboard pour Wear OS avec les suggestions dans votre langue, même plusieurs langues à la fois. Choisissez les langues avant l'installation ; ensuite on les change dans « Outils de la montre ». Huawei Watch 4 uniquement.",
+        "pt-PT": "Gboard para Wear OS com sugestões no seu idioma, até vários idiomas juntos. Escolha os idiomas antes de instalar; depois mudam-se em «Ferramentas do relógio». Só Huawei Watch 4.",
+        "pt-BR": "Gboard para Wear OS com sugestões no seu idioma, até vários idiomas juntos. Escolha os idiomas antes de instalar; depois dá para trocar em «Ferramentas do relógio». Só Huawei Watch 4.",
+        "bg": "Gboard за Wear OS с предложения на вашия език, дори няколко езика заедно. Изберете езиците преди инсталиране; после се сменят от „Инструменти на часовника“. Само Huawei Watch 4.",
+        "tr": "Kendi dilinizde önerilerle Wear OS için Gboard, birden çok dil bir arada bile. Yüklemeden önce dilleri seçin; sonra «Saat araçları»ndan değiştirilir. Yalnızca Huawei Watch 4.",
+        "de": "Gboard für Wear OS mit Vorschlägen in deiner Sprache, auch mehrere Sprachen zusammen. Wähle die Sprachen vor der Installation; später änderst du sie unter „Werkzeuge der Uhr“. Nur Huawei Watch 4.",
+        "ru": "Gboard для Wear OS с подсказками на вашем языке, даже на нескольких языках сразу. Выберите языки перед установкой; потом их можно сменить в «Инструментах часов». Только Huawei Watch 4."
+      },
+      "avviso": {
+        "it": "Tastiera di Google modificata da noi, non ufficiale. Funziona solo sul Watch 4: serve almeno Android 11, quindi sul Watch 3 (Android 10) non si installa. La tastiera Huawei viene spenta (si riaccende dagli Strumenti). Serve un Gateway aggiornato.",
+        "en": "Google's keyboard modified by us, not official. Works only on the Watch 4: it needs Android 11 or later, so it won't install on the Watch 3 (Android 10). The Huawei keyboard is turned off (turn it back on from the Tools). Requires an up-to-date Gateway.",
+        "es": "Teclado de Google modificado por nosotros, no oficial. Solo funciona en el Watch 4: necesita Android 11 o posterior, así que en el Watch 3 (Android 10) no se instala. Se apaga el teclado de Huawei (se reactiva desde Herramientas). Requiere un Gateway actualizado.",
+        "fr": "Clavier de Google modifié par nous, non officiel. Fonctionne uniquement sur la Watch 4 : il faut Android 11 ou plus récent, donc il ne s'installe pas sur la Watch 3 (Android 10). Le clavier Huawei est désactivé (on le réactive depuis les Outils). Nécessite un Gateway à jour.",
+        "pt-PT": "Teclado da Google modificado por nós, não oficial. Só funciona no Watch 4: precisa do Android 11 ou mais recente, por isso no Watch 3 (Android 10) não se instala. O teclado da Huawei é desligado (volta a ligar-se nas Ferramentas). É preciso um Gateway atualizado.",
+        "pt-BR": "Teclado do Google modificado por nós, não oficial. Só funciona no Watch 4: precisa do Android 11 ou mais recente, então no Watch 3 (Android 10) não instala. O teclado da Huawei é desligado (liga de novo pelas Ferramentas). Precisa de um Gateway atualizado.",
+        "bg": "Клавиатурата на Google, променена от нас, неофициална. Работи само на Watch 4: нужен е Android 11 или по-нов, затова на Watch 3 (Android 10) не се инсталира. Клавиатурата на Huawei се изключва (включва се отново от Инструменти). Нужен е обновен Gateway.",
+        "tr": "Bizim tarafımızdan değiştirilmiş Google klavyesi, resmi değil. Yalnızca Watch 4'te çalışır: Android 11 veya üstü gerekir, bu yüzden Watch 3'e (Android 10) yüklenmez. Huawei klavyesi kapatılır (Araçlar'dan yeniden açılır). Güncel bir Gateway gerekir.",
+        "de": "Von uns veränderte Google-Tastatur, nicht offiziell. Funktioniert nur auf der Watch 4: sie braucht Android 11 oder neuer, daher lässt sie sich auf der Watch 3 (Android 10) nicht installieren. Die Huawei-Tastatur wird ausgeschaltet (wieder einschalten unter Werkzeuge). Erfordert ein aktuelles Gateway.",
+        "ru": "Клавиатура Google, изменённая нами, не официальная. Работает только на Watch 4: нужен Android 11 или новее, поэтому на Watch 3 (Android 10) она не установится. Клавиатура Huawei отключается (её можно вернуть в Инструментах). Нужен актуальный Gateway."
+      },
+      "permessi": [],
+      "codice": 2228061
+    },
+    {
+      "id": "alexa",
+      "nome": "Alexa Wear (Amazon)",
+      "pkg": "com.amazon.dee.alexaonwearos",
+      "icona": "alexa.png",
+      "versione": "2.0.1952-gw6",
+      "sistemi": {
+        "huawei": "https://raw.githubusercontent.com/Kkaoss969/alexa-wear-huawei/main/AlexaWear-Huawei.apk",
+        "wear": "https://raw.githubusercontent.com/Kkaoss969/alexa-wear-huawei/main/AlexaWear-Huawei.apk"
+      },
+      "desc": {
+        "it": "Alexa di Amazon sull'orologio: parte in ascolto appena la apri, riascolta dopo la risposta, uno scossone per parlare e due per chiudere. Senza Wi-Fi si collega attraverso Live e il Bluetooth di Gateway. Huawei Watch 3/4 e Wear OS.",
+        "en": "Amazon Alexa on your watch: it starts listening as soon as you open it, listens again after the answer, one shake to talk and two to close. Without Wi-Fi it connects through Live and Gateway's Bluetooth. Huawei Watch 3/4 and Wear OS.",
+        "es": "Alexa de Amazon en el reloj: empieza a escuchar en cuanto la abres, vuelve a escuchar tras la respuesta, una sacudida para hablar y dos para cerrar. Sin Wi-Fi se conecta a través de Live y del Bluetooth de Gateway. Huawei Watch 3/4 y Wear OS.",
+        "fr": "Alexa d'Amazon sur la montre : elle écoute dès l'ouverture, réécoute après la réponse, une secousse pour parler et deux pour fermer. Sans Wi-Fi, elle se connecte via Live et le Bluetooth de Gateway. Huawei Watch 3/4 et Wear OS.",
+        "pt-PT": "Alexa da Amazon no relógio: começa a ouvir assim que a abre, volta a ouvir depois da resposta, um abanão para falar e dois para fechar. Sem Wi-Fi liga-se através do Live e do Bluetooth do Gateway. Huawei Watch 3/4 e Wear OS.",
+        "pt-BR": "Alexa da Amazon no relógio: começa a ouvir assim que você abre, ouve de novo depois da resposta, uma sacudida para falar e duas para fechar. Sem Wi-Fi se conecta pelo Live e pelo Bluetooth do Gateway. Huawei Watch 3/4 e Wear OS.",
+        "bg": "Alexa на Amazon на часовника: започва да слуша веднага щом я отворите, слуша отново след отговора, едно разклащане за говорене и две за затваряне. Без Wi-Fi се свързва през Live и Bluetooth на Gateway. Huawei Watch 3/4 и Wear OS.",
+        "tr": "Saatinizde Amazon Alexa: açar açmaz dinlemeye başlar, yanıttan sonra yeniden dinler, konuşmak için bir sallama, kapatmak için iki. Wi-Fi olmadan Live ve Gateway'in Bluetooth'u üzerinden bağlanır. Huawei Watch 3/4 ve Wear OS.",
+        "de": "Amazon Alexa auf der Uhr: hört sofort beim Öffnen zu, hört nach der Antwort erneut zu, einmal schütteln zum Sprechen, zweimal zum Schließen. Ohne WLAN verbindet sie sich über Live und das Bluetooth von Gateway. Huawei Watch 3/4 und Wear OS.",
+        "ru": "Amazon Alexa на часах: начинает слушать сразу при открытии, снова слушает после ответа, одно встряхивание — говорить, два — закрыть. Без Wi-Fi подключается через Live и Bluetooth Gateway. Huawei Watch 3/4 и Wear OS."
+      },
+      "avviso": {
+        "it": "App di Amazon modificata da noi, non ufficiale. Al primo avvio fai l'accesso con il codice che compare sull'orologio. Senza Wi-Fi servono Live e Gateway aggiornati. Le impostazioni nostre sono nelle impostazioni di Alexa (riquadro «Gateway»). Serve un Gateway aggiornato. Su Wear OS, se c'è l'Alexa ufficiale, va prima disinstallata (firma diversa).",
+        "en": "Amazon's app modified by us, not official. On first launch sign in with the code shown on the watch. Without Wi-Fi it needs up-to-date Live and Gateway. Our settings are in Alexa's settings (\"Gateway\" box). Requires an up-to-date Gateway. On Wear OS, uninstall the official Alexa first if it's there (different signature).",
+        "es": "App de Amazon modificada por nosotros, no oficial. En el primer inicio entra con el código que aparece en el reloj. Sin Wi-Fi necesita Live y Gateway actualizados. Nuestros ajustes están en los ajustes de Alexa (recuadro «Gateway»). Necesita un Gateway actualizado. En Wear OS, si está la Alexa oficial, desinstálala antes (firma distinta).",
+        "fr": "App d'Amazon modifiée par nous, non officielle. Au premier lancement, connectez-vous avec le code affiché sur la montre. Sans Wi-Fi, il faut Live et Gateway à jour. Nos réglages sont dans les réglages d'Alexa (encadré « Gateway »). Nécessite un Gateway à jour. Sur Wear OS, désinstallez d'abord l'Alexa officielle si elle est présente (signature différente).",
+        "pt-PT": "App da Amazon modificada por nós, não oficial. No primeiro arranque inicie sessão com o código que aparece no relógio. Sem Wi-Fi precisa do Live e do Gateway atualizados. As nossas definições estão nas definições da Alexa (quadro «Gateway»). Precisa de um Gateway atualizado. No Wear OS, se houver a Alexa oficial, desinstale-a primeiro (assinatura diferente).",
+        "pt-BR": "App da Amazon modificado por nós, não oficial. Na primeira vez entre com o código que aparece no relógio. Sem Wi-Fi precisa do Live e do Gateway atualizados. Nossas configurações ficam nas configurações da Alexa (quadro «Gateway»). Precisa de um Gateway atualizado. No Wear OS, se tiver a Alexa oficial, desinstale antes (assinatura diferente).",
+        "bg": "Приложението на Amazon, променено от нас, неофициално. При първо стартиране влезте с кода, показан на часовника. Без Wi-Fi са нужни обновени Live и Gateway. Нашите настройки са в настройките на Alexa (каре „Gateway“). Нужен е обновен Gateway. На Wear OS, ако има официалната Alexa, първо я деинсталирайте (различен подпис).",
+        "tr": "Amazon'un bizim değiştirdiğimiz uygulaması, resmi değil. İlk açılışta saatte görünen kodla giriş yapın. Wi-Fi olmadan güncel Live ve Gateway gerekir. Ayarlarımız Alexa ayarlarında («Gateway» kutusu). Güncel bir Gateway gerekir. Wear OS'ta resmi Alexa varsa önce kaldırın (imza farklı).",
+        "de": "Von uns angepasste App von Amazon, nicht offiziell. Beim ersten Start mit dem Code anmelden, der auf der Uhr erscheint. Ohne WLAN braucht es aktuelle Versionen von Live und Gateway. Unsere Einstellungen sind in den Alexa-Einstellungen (Kasten „Gateway“). Erfordert ein aktuelles Gateway. Auf Wear OS vorher die offizielle Alexa deinstallieren, falls vorhanden (andere Signatur).",
+        "ru": "Приложение Amazon, изменённое нами, неофициальное. При первом запуске войдите с кодом, показанным на часах. Без Wi-Fi нужны обновлённые Live и Gateway. Наши настройки — в настройках Alexa (блок «Gateway»). Нужен обновлённый Gateway. На Wear OS сначала удалите официальную Alexa, если она есть (другая подпись)."
+      },
+      "permessi": [
+        "pm grant $P android.permission.RECORD_AUDIO",
+        "pm grant $P android.permission.ACCESS_FINE_LOCATION",
+        "pm grant $P android.permission.ACCESS_COARSE_LOCATION",
+        "pm grant $P android.permission.READ_CONTACTS",
+        "pm grant $P android.permission.READ_PHONE_STATE",
+        "pm grant $P android.permission.CALL_PHONE",
+        "dumpsys deviceidle whitelist +$P",
+        "cmd appops set $P RUN_ANY_IN_BACKGROUND allow",
+        "cmd appops set $P RUN_IN_BACKGROUND allow",
+        "am set-standby-bucket $P active"
+      ],
+      "codice": 1200045
+    },
+    {
+      "id": "wristmirror",
+      "nome": "WristMirror · Escosis",
+      "pkg": "it.gemini.wristmirror",
+      "icona": "wristmirror.png",
+      "versione": "1.2.0",
+      "sistemi": {
+        "telefono": {
+          "file": "https://github.com/Kkaoss969/wristmirror-it/releases/latest/download/WristMirror-it.apk",
+          "info": "https://github.com/Kkaoss969/wristmirror-it/releases/latest/download/versione.json",
+          "versione": "1.2.0"
+        }
+      },
+      "desc": {
+        "it": "WristMirror di Escosis: app per il telefono che gestisce i quadranti degli orologi Huawei (serie WATCH, GT, FIT…): legge, attiva ed elimina i quadranti e installa quadranti HWT di terze parti, anche sostituendone uno esistente. Tradotta nella lingua del telefono.",
+        "en": "WristMirror by Escosis: phone app that manages Huawei watch faces (WATCH, GT, FIT… series): it reads, activates and deletes watch faces and installs third-party HWT watch faces, also by replacing an existing one. Translated into the phone's language.",
+        "es": "WristMirror de Escosis: app para el teléfono que gestiona las esferas de los relojes Huawei (series WATCH, GT, FIT…): lee, activa y elimina esferas e instala esferas HWT de terceros, también sustituyendo una existente. Traducida al idioma del teléfono.",
+        "fr": "WristMirror d'Escosis : app pour le téléphone qui gère les cadrans des montres Huawei (séries WATCH, GT, FIT…) : elle lit, active et supprime les cadrans et installe des cadrans HWT tiers, aussi en remplaçant un cadran existant. Traduite dans la langue du téléphone.",
+        "pt-PT": "WristMirror da Escosis: app para o telemóvel que gere os mostradores dos relógios Huawei (séries WATCH, GT, FIT…): lê, ativa e elimina mostradores e instala mostradores HWT de terceiros, também substituindo um existente. Traduzida no idioma do telemóvel.",
+        "pt-BR": "WristMirror da Escosis: app para o celular que gerencia os mostradores dos relógios Huawei (séries WATCH, GT, FIT…): lê, ativa e exclui mostradores e instala mostradores HWT de terceiros, também substituindo um existente. Traduzido no idioma do celular.",
+        "bg": "WristMirror от Escosis: приложение за телефона, което управлява циферблатите на часовниците Huawei (серии WATCH, GT, FIT…): чете, активира и изтрива циферблати и инсталира HWT циферблати от трети страни, също и чрез замяна на съществуващ. Преведено на езика на телефона.",
+        "tr": "Escosis'in WristMirror uygulaması: huawei saat kadranlarını (WATCH, GT, FIT… serileri) yöneten telefon uygulaması: kadranları okur, etkinleştirir ve siler, üçüncü taraf HWT kadranları da yükler, mevcut bir kadranı değiştirerek de. Telefonun diline çevrilmiştir.",
+        "de": "WristMirror von Escosis: handy-App zum Verwalten von Huawei-Zifferblättern (Serien WATCH, GT, FIT…): liest, aktiviert und löscht Zifferblätter und installiert HWT-Zifferblätter von Drittanbietern, auch durch Ersetzen eines vorhandenen. In die Sprache des Handys übersetzt.",
+        "ru": "WristMirror от Escosis: приложение для телефона, которое управляет циферблатами Huawei (серии WATCH, GT, FIT…): читает, включает и удаляет циферблаты и устанавливает сторонние циферблаты HWT, в том числе заменяя существующий. Переведено на язык телефона."
+      },
+      "avviso": {
+        "it": "L'app è opera di Escosis (github.com/Escosis/WristMirror, open source): tutto il merito è suo. Noi la distribuiamo solo tradotta, senza affiliazione con l'autore. Prima di usarla chiudi Huawei Health.\nPrimo collegamento: 1) togli l'abbinamento dello smartwatch dal menu Bluetooth del telefono; 2) trova il tuo ID Huawei con l'apposita funzione dell'app; 3) abbina lo smartwatch dall'app, inserendo il tuo ID Huawei.\n⚠️ Importante: senza ID Huawei (o con uno sbagliato) lo smartwatch viene riportato alle impostazioni di fabbrica. Se lo smartwatch chiede di cancellare i dati, non confermare.",
+        "en": "The app is the work of Escosis (github.com/Escosis/WristMirror, open source): all credit goes to them. We only distribute it translated, not affiliated with the author. Close Huawei Health before using it.\nFirst connection: 1) unpair the smartwatch from the phone's Bluetooth menu; 2) find your Huawei ID with the app's dedicated feature; 3) pair the smartwatch from the app, entering your Huawei ID.\n⚠️ Important: without a Huawei ID (or with a wrong one) the smartwatch is reset to factory settings. If the smartwatch asks to erase its data, don't confirm.",
+        "es": "La app es obra de Escosis (github.com/Escosis/WristMirror, código abierto): todo el mérito es suyo. Nosotros solo la distribuimos traducida, sin relación con el autor. Antes de usarla cierra Huawei Health.\nPrimera conexión: 1) desempareja el reloj desde el menú Bluetooth del teléfono; 2) busca tu ID de Huawei con la función de la app; 3) empareja el reloj desde la app, introduciendo tu ID de Huawei.\n⚠️ Importante: sin ID de Huawei (o con uno incorrecto) el reloj se restablece a los ajustes de fábrica. Si el reloj pide borrar sus datos, no confirmes.",
+        "fr": "L'app est l'œuvre d'Escosis (github.com/Escosis/WristMirror, open source) : tout le mérite lui revient. Nous la distribuons seulement traduite, sans lien avec l'auteur. Fermez Huawei Health avant de l'utiliser.\nPremière connexion : 1) dissociez la montre depuis le menu Bluetooth du téléphone ; 2) trouvez votre ID Huawei avec la fonction prévue dans l'app ; 3) associez la montre depuis l'app en saisissant votre ID Huawei.\n⚠️ Important : sans ID Huawei (ou avec un ID erroné), la montre est réinitialisée aux paramètres d'usine. Si la montre demande d'effacer ses données, ne confirmez pas.",
+        "pt-PT": "A app é obra da Escosis (github.com/Escosis/WristMirror, código aberto): todo o mérito é seu. Nós só a distribuímos traduzida, sem ligação ao autor. Antes de a usar feche a Huawei Health.\nPrimeira ligação: 1) desemparelhe o relógio no menu Bluetooth do telemóvel; 2) encontre o seu ID Huawei com a função da app; 3) emparelhe o relógio a partir da app, introduzindo o seu ID Huawei.\n⚠️ Importante: sem ID Huawei (ou com um errado) o relógio é reposto nas definições de fábrica. Se o relógio pedir para apagar os dados, não confirme.",
+        "pt-BR": "O app é obra da Escosis (github.com/Escosis/WristMirror, código aberto): todo o mérito é dela. Nós só distribuímos traduzido, sem vínculo com o autor. Antes de usar feche o Huawei Health.\nPrimeira conexão: 1) desfaça o pareamento do relógio no menu Bluetooth do celular; 2) encontre seu ID Huawei com a função do app; 3) pareie o relógio pelo app, inserindo seu ID Huawei.\n⚠️ Importante: sem ID Huawei (ou com um errado) o relógio volta às configurações de fábrica. Se o relógio pedir para apagar os dados, não confirme.",
+        "bg": "Приложението е дело на Escosis (github.com/Escosis/WristMirror, с отворен код): цялата заслуга е негова. Ние само го разпространяваме преведено, без връзка с автора. Преди употреба затворете Huawei Health.\nПърво свързване: 1) разкачете часовника от менюто Bluetooth на телефона; 2) намерете своя Huawei ID с функцията на приложението; 3) сдвоете часовника от приложението, като въведете своя Huawei ID.\n⚠️ Важно: без Huawei ID (или с грешен) часовникът се връща към фабричните настройки. Ако часовникът поиска да изтрие данните си, не потвърждавайте.",
+        "tr": "Uygulama Escosis'in eseridir (github.com/Escosis/WristMirror, açık kaynak): tüm emek ona aittir. Biz yalnızca çevrilmiş olarak dağıtıyoruz, geliştiriciyle bir bağımız yok. Kullanmadan önce Huawei Health'i kapatın.\nİlk bağlantı: 1) saatin eşleştirmesini telefonun Bluetooth menüsünden kaldırın; 2) Huawei ID'nizi uygulamadaki özellikle bulun; 3) Huawei ID'nizi girerek saati uygulamadan eşleştirin.\n⚠️ Önemli: Huawei ID olmadan (veya yanlış bir ID ile) saat fabrika ayarlarına sıfırlanır. Saat verilerini silmeyi sorarsa onaylamayın.",
+        "de": "Die App ist ein Werk von Escosis (github.com/Escosis/WristMirror, Open Source): alle Anerkennung gebührt ihm. Wir verteilen sie nur übersetzt, ohne Verbindung zum Autor. Schließe vor der Nutzung Huawei Health.\nErste Verbindung: 1) entkopple die Uhr im Bluetooth-Menü des Handys; 2) finde deine Huawei-ID mit der Funktion der App; 3) kopple die Uhr über die App und gib dabei deine Huawei-ID ein.\n⚠️ Wichtig: ohne Huawei-ID (oder mit einer falschen) wird die Uhr auf die Werkseinstellungen zurückgesetzt. Wenn die Uhr fragt, ob ihre Daten gelöscht werden sollen, nicht bestätigen.",
+        "ru": "Приложение — работа Escosis (github.com/Escosis/WristMirror, открытый код): вся заслуга принадлежит автору. Мы только распространяем его в переводе и не связаны с автором. Перед использованием закройте Huawei Health.\nПервое подключение: 1) отвяжите часы в меню Bluetooth телефона; 2) найдите свой Huawei ID с помощью специальной функции приложения; 3) выполните сопряжение часов из приложения, введя свой Huawei ID.\n⚠️ Важно: без Huawei ID (или с неверным) часы сбрасываются до заводских настроек. Если часы просят стереть данные, не подтверждайте."
+      }
+    },
+    {
+      "id": "nextband",
+      "nome": "NextBand · Gateway Band",
+      "pkg": "it.gemini.band",
+      "icona": "nextband.png",
+      "versione": "0.0.92",
+      "sistemi": {
+        "xiaomi": {
+          "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayBand.apk",
+          "versione": "0.0.92",
+          "codice": 92
+        }
+      },
+      "desc": {
+        "it": "WhatsApp, Telegram e casa sulla Xiaomi Smart Band 11 NFC. Gateway Band va sul telefono: prende la chiave della band dal tuo account Xiaomi e installa NextBand sulla band, senza altri programmi.",
+        "en": "WhatsApp, Telegram and home on the Xiaomi Smart Band 11 NFC. Gateway Band goes on the phone: it gets the band key from your Xiaomi account and installs NextBand on the band, with no other programs.",
+        "es": "WhatsApp, Telegram y casa en la Xiaomi Smart Band 11 NFC. Gateway Band va en el teléfono: obtiene la clave de la pulsera de tu cuenta Xiaomi e instala NextBand en la pulsera, sin otros programas.",
+        "fr": "WhatsApp, Telegram et maison sur la Xiaomi Smart Band 11 NFC. Gateway Band va sur le téléphone : il récupère la clé du bracelet depuis ton compte Xiaomi et installe NextBand sur le bracelet, sans autre logiciel.",
+        "pt-PT": "WhatsApp, Telegram e casa na Xiaomi Smart Band 11 NFC. O Gateway Band vai no telemóvel: obtém a chave da pulseira da tua conta Xiaomi e instala o NextBand na pulseira, sem outros programas.",
+        "pt-BR": "WhatsApp, Telegram e casa na Xiaomi Smart Band 11 NFC. O Gateway Band vai no celular: pega a chave da pulseira da sua conta Xiaomi e instala o NextBand na pulseira, sem outros programas.",
+        "bg": "WhatsApp, Telegram и дом на Xiaomi Smart Band 11 NFC. Gateway Band е на телефона: взима ключа на гривната от акаунта ти в Xiaomi и инсталира NextBand на гривната, без други програми.",
+        "tr": "Xiaomi Smart Band 11 NFC'de WhatsApp, Telegram ve ev. Gateway Band telefona yüklenir: bileklik anahtarını Xiaomi hesabınızdan alır ve NextBand'i başka program olmadan bilekliğe yükler.",
+        "de": "WhatsApp, Telegram und Zuhause auf dem Xiaomi Smart Band 11 NFC. Gateway Band kommt aufs Handy: es holt den Schlüssel des Bands aus deinem Xiaomi-Konto und installiert NextBand auf dem Band, ohne weitere Programme.",
+        "ru": "WhatsApp, Telegram и дом на Xiaomi Smart Band 11 NFC. Gateway Band ставится на телефон: берёт ключ браслета из вашего аккаунта Xiaomi и устанавливает NextBand на браслет без других программ."
+      },
+      "avviso": {
+        "it": "Funziona sulla Xiaomi Smart Band 11 e sulle band con firmware cinese. Sulle Band 9, 10 e 10 Pro con firmware Global Xiaomi ha tolto l'installazione di app esterne: lì NextBand non si può installare. Serve Gateway con WhatsApp diretto (e Telegram diretto per Telegram) e Mi Fitness collegata alla band. Per installare NextBand Mi Fitness va fermata per qualche secondo: Gateway Band spiega come. La band non ha il microfono: niente vocali dalla band.",
+        "en": "Works on the Xiaomi Smart Band 11 and on bands with Chinese firmware. On Band 9, 10 and 10 Pro with Global firmware Xiaomi removed third-party app installation: NextBand cannot be installed there. Requires Gateway with Direct WhatsApp (and Direct Telegram for Telegram) and Mi Fitness connected to the band. To install NextBand, Mi Fitness must be stopped for a few seconds: Gateway Band explains how. The band has no microphone: no voice notes from the band.",
+        "es": "Funciona en la Xiaomi Smart Band 11 y en pulseras con firmware chino. En las Band 9, 10 y 10 Pro con firmware Global Xiaomi quitó la instalación de apps externas: allí NextBand no se puede instalar. Necesita Gateway con WhatsApp directo (y Telegram directo para Telegram) y Mi Fitness conectada a la pulsera. Para instalar NextBand hay que detener Mi Fitness unos segundos: Gateway Band explica cómo. La pulsera no tiene micrófono: no se envían audios desde la pulsera.",
+        "fr": "Fonctionne sur le Xiaomi Smart Band 11 et sur les bracelets au firmware chinois. Sur les Band 9, 10 et 10 Pro au firmware Global, Xiaomi a supprimé l'installation d'apps externes : NextBand ne peut pas y être installé. Nécessite Gateway avec WhatsApp direct (et Telegram direct pour Telegram) et Mi Fitness connectée au bracelet. Pour installer NextBand, Mi Fitness doit être arrêtée quelques secondes : Gateway Band explique comment. Le bracelet n'a pas de micro : pas de vocaux depuis le bracelet.",
+        "pt-PT": "Funciona na Xiaomi Smart Band 11 e nas pulseiras com firmware chinês. Nas Band 9, 10 e 10 Pro com firmware Global a Xiaomi retirou a instalação de apps externas: aí o NextBand não pode ser instalado. Precisa do Gateway com WhatsApp direto (e Telegram direto para o Telegram) e do Mi Fitness ligado à pulseira. Para instalar o NextBand é preciso parar o Mi Fitness alguns segundos: o Gateway Band explica como. A pulseira não tem microfone: não se enviam áudios a partir da pulseira.",
+        "pt-BR": "Funciona na Xiaomi Smart Band 11 e em pulseiras com firmware chinês. Nas Band 9, 10 e 10 Pro com firmware Global a Xiaomi removeu a instalação de apps externos: nelas o NextBand não pode ser instalado. Precisa do Gateway com WhatsApp direto (e Telegram direto para o Telegram) e do Mi Fitness conectado à pulseira. Para instalar o NextBand é preciso parar o Mi Fitness por alguns segundos: o Gateway Band explica como. A pulseira não tem microfone: não dá para enviar áudios pela pulseira.",
+        "bg": "Работи на Xiaomi Smart Band 11 и на гривни с китайски фърмуер. На Band 9, 10 и 10 Pro с Global фърмуер Xiaomi е премахнала инсталирането на външни приложения: там NextBand не може да се инсталира. Нужни са Gateway с директен WhatsApp (и директен Telegram за Telegram) и Mi Fitness, свързана с гривната. За да инсталираш NextBand, Mi Fitness трябва да се спре за няколко секунди: Gateway Band обяснява как. Гривната няма микрофон: без гласови съобщения от гривната.",
+        "tr": "Xiaomi Smart Band 11'de ve Çin yazılımlı bilekliklerde çalışır. Global yazılımlı Band 9, 10 ve 10 Pro'da Xiaomi harici uygulama kurulumunu kaldırdı: orada NextBand kurulamaz. Doğrudan WhatsApp (Telegram için doğrudan Telegram) açık Gateway ve bilekliğe bağlı Mi Fitness gerekir. NextBand'i yüklemek için Mi Fitness birkaç saniye durdurulmalıdır: Gateway Band nasıl yapılacağını anlatır. Bileklikte mikrofon yok: bileklikten sesli mesaj gönderilemez.",
+        "de": "Funktioniert auf dem Xiaomi Smart Band 11 und auf Bändern mit chinesischer Firmware. Auf Band 9, 10 und 10 Pro mit Global-Firmware hat Xiaomi die Installation fremder Apps entfernt: dort lässt sich NextBand nicht installieren. Benötigt Gateway mit WhatsApp direkt (und Telegram direkt für Telegram) und Mi Fitness, verbunden mit dem Band. Zum Installieren von NextBand muss Mi Fitness ein paar Sekunden beendet werden: Gateway Band erklärt, wie. Das Band hat kein Mikrofon: keine Sprachnachrichten vom Band.",
+        "ru": "Работает на Xiaomi Smart Band 11 и на браслетах с китайской прошивкой. На Band 9, 10 и 10 Pro с глобальной прошивкой Xiaomi убрала установку сторонних приложений: там NextBand не установить. Нужны Gateway с прямым WhatsApp (и прямым Telegram для Telegram) и Mi Fitness, подключённая к браслету. Чтобы установить NextBand, Mi Fitness нужно остановить на несколько секунд: Gateway Band объясняет, как. У браслета нет микрофона: голосовые с браслета не отправить."
+      },
+      "funzioni": {
+        "it": "Ultime chat di WhatsApp e Telegram insieme, con colori diversi\nChat complete di WhatsApp e Telegram, con le cartelle di Telegram\nMessaggi con le miniature delle foto\nRisposte rapide (pressione lunga)\nTastiera T9 con tasti grandi\nRisposte intelligenti proposte da Gemini\nDomande: agenda, sveglia, domande salvate\nVocali trascritti in testo o ascoltati sul telefono\nCasa: comandi rapidi e dispositivi di Google Home\nInstallazione e aggiornamento di NextBand dal telefono",
+        "en": "Latest WhatsApp and Telegram chats together, in different colors\nFull WhatsApp and Telegram chats, with Telegram folders\nMessages with photo thumbnails\nQuick replies (long press)\nT9 keypad with big keys\nSmart replies suggested by Gemini\nQuestions: agenda, alarm, saved questions\nVoice notes as text or played on the phone\nHome: quick commands and Google Home devices\nNextBand installed and updated from the phone",
+        "es": "Últimos chats de WhatsApp y Telegram juntos, con colores distintos\nChats completos de WhatsApp y Telegram, con las carpetas de Telegram\nMensajes con miniaturas de las fotos\nRespuestas rápidas (pulsación larga)\nTeclado T9 con teclas grandes\nRespuestas inteligentes de Gemini\nPreguntas: agenda, alarma, preguntas guardadas\nAudios transcritos o escuchados en el teléfono\nCasa: órdenes rápidas y dispositivos de Google Home\nInstalación y actualización de NextBand desde el teléfono",
+        "fr": "Dernières discussions WhatsApp et Telegram ensemble, en couleurs différentes\nDiscussions WhatsApp et Telegram complètes, avec les dossiers Telegram\nMessages avec miniatures des photos\nRéponses rapides (appui long)\nClavier T9 à grandes touches\nRéponses intelligentes de Gemini\nQuestions : agenda, alarme, questions enregistrées\nVocaux transcrits ou écoutés sur le téléphone\nMaison : commandes rapides et appareils Google Home\nInstallation et mise à jour de NextBand depuis le téléphone",
+        "pt-PT": "Últimas conversas de WhatsApp e Telegram juntas, com cores diferentes\nConversas completas de WhatsApp e Telegram, com as pastas do Telegram\nMensagens com miniaturas das fotos\nRespostas rápidas (toque longo)\nTeclado T9 com teclas grandes\nRespostas inteligentes do Gemini\nPerguntas: agenda, alarme, perguntas guardadas\nÁudios transcritos ou ouvidos no telemóvel\nCasa: comandos rápidos e dispositivos Google Home\nInstalação e atualização do NextBand a partir do telemóvel",
+        "pt-BR": "Últimas conversas do WhatsApp e Telegram juntas, com cores diferentes\nConversas completas do WhatsApp e Telegram, com as pastas do Telegram\nMensagens com miniaturas das fotos\nRespostas rápidas (toque longo)\nTeclado T9 com teclas grandes\nRespostas inteligentes do Gemini\nPerguntas: agenda, alarme, perguntas salvas\nÁudios transcritos ou ouvidos no celular\nCasa: comandos rápidos e dispositivos Google Home\nInstalação e atualização do NextBand pelo celular",
+        "bg": "Последните чатове в WhatsApp и Telegram заедно, в различни цветове\nПълни чатове в WhatsApp и Telegram, с папките на Telegram\nСъобщения с миниатюри на снимките\nБързи отговори (продължително натискане)\nКлавиатура T9 с големи бутони\nУмни отговори от Gemini\nВъпроси: програма, аларма, запазени въпроси\nГласови съобщения като текст или на телефона\nДом: бързи команди и устройства на Google Home\nИнсталиране и обновяване на NextBand от телефона",
+        "tr": "Son WhatsApp ve Telegram sohbetleri bir arada, farklı renklerde\nTelegram klasörleriyle eksiksiz WhatsApp ve Telegram sohbetleri\nFotoğraf küçük resimli mesajlar\nHızlı yanıtlar (uzun basma)\nBüyük tuşlu T9 klavye\nGemini'den akıllı yanıtlar\nSorular: ajanda, alarm, kayıtlı sorular\nYazıya çevrilen ya da telefonda dinlenen sesli mesajlar\nEv: hızlı komutlar ve Google Home cihazları\nNextBand'in telefondan yüklenmesi ve güncellenmesi",
+        "de": "Letzte WhatsApp- und Telegram-Chats zusammen, in verschiedenen Farben\nVollständige WhatsApp- und Telegram-Chats, mit Telegram-Ordnern\nNachrichten mit Fotovorschau\nSchnellantworten (lange drücken)\nT9-Tastatur mit großen Tasten\nIntelligente Antworten von Gemini\nFragen: Termine, Wecker, gespeicherte Fragen\nSprachnachrichten als Text oder auf dem Handy abgespielt\nZuhause: Schnellbefehle und Google-Home-Geräte\nNextBand vom Handy aus installieren und aktualisieren",
+        "ru": "Последние чаты WhatsApp и Telegram вместе, разными цветами\nПолные чаты WhatsApp и Telegram, с папками Telegram\nСообщения с миниатюрами фото\nБыстрые ответы (долгое нажатие)\nКлавиатура T9 с крупными кнопками\nУмные ответы от Gemini\nВопросы: планы, будильник, сохранённые вопросы\nГолосовые в виде текста или на телефоне\nДом: быстрые команды и устройства Google Home\nУстановка и обновление NextBand с телефона"
+      },
+      "novita": {
+        "it": "Installazione più affidabile: un'operazione alla volta, ripresa automatica se la band si ferma, Mi Fitness riaperta da sola alla fine. Pagina Notifiche con testi più grandi e «Carica altre». Un avviso per contatto e niente avvisi per le chat silenziate. Un avviso per contatto: più messaggi della stessa persona nello stesso avviso, la band vibra di nuovo solo dopo 30 secondi; l'avviso resta 30 minuti in NextBand. Emoji leggibili anche nella notifica che fa vibrare la band. Avviso con due icone: Home e Chiudi (torna al quadrante). Tasto Home più grande in ogni pagina. Nomi scritti con lettere decorative leggibili sulla band. Dopo un'installazione Gateway Band si ricollega da sola a Mi Fitness. Icone al posto delle pillole: tasto Home con la casetta in ogni pagina, pagina Telefono con le icone su due colonne e le icone vere delle app scelte e di Google Home (scaricate una volta sola). Nuova pagina Notifiche: le notifiche del telefono delle ultime 24 ore, con Rispondi e Cancella. Home con icone nuove su due colonne, così le chat si vedono subito. Avvisi dei messaggi sulla band (da accendere in Gateway Band, «Avvisi sulla band»): la band vibra con la notifica, «Ignora» porta all'avviso con Rispondi, Apri chat e Home. Sveglia del telefono sulla band con Ferma e Posticipa. Pagina Agenda (7 giorni). Emoji sulla tastiera e reazioni ai messaggi (pressione lunga). Quadranti .bin installabili da Gateway Band. Elenco delle app sulla band e disinstallazione. Collegamento diretto senza spegnere e riaccendere il Bluetooth.",
+        "en": "More reliable installation: one operation at a time, automatic resume if the band stops, Mi Fitness reopened by itself at the end. Notifications page with bigger text and \"Load more\". One alert per contact and no alerts for muted chats. One alert per contact: several messages from the same person in the same alert, the band vibrates again only after 30 seconds; the alert stays 30 minutes in NextBand. Readable emoji also in the notification that makes the band vibrate. Alert with two icons: Home and Close (back to the watch face). Bigger Home button on every page. Names written with decorative letters readable on the band. After an installation Gateway Band reconnects to Mi Fitness by itself. Icons instead of pills: Home button with the little house on every page, Phone page with icons in two columns and the real icons of the chosen apps and of Google Home (downloaded only once). New Notifications page: the phone's notifications from the last 24 hours, with Reply and Delete. Home with new icons in two columns, so chats show up right away. Message alerts on the band (turn on in Gateway Band, \"Alerts on the band\"): the band vibrates with the notification, \"Ignore\" leads to the alert with Reply, Open chat and Home. Phone alarm on the band with Stop and Snooze. Agenda page (7 days). Emoji on the keypad and reactions to messages (long press). .bin watch faces installable from Gateway Band. List of apps on the band and uninstall. Direct connection without turning Bluetooth off and on.",
+        "es": "Instalación más fiable: una operación cada vez, reanudación automática si la pulsera se detiene, Mi Fitness se vuelve a abrir sola al final. Página Notificaciones con textos más grandes y «Cargar más». Un aviso por contacto y sin avisos de chats silenciados. Un aviso por contacto: varios mensajes de la misma persona en el mismo aviso, la pulsera vuelve a vibrar solo tras 30 segundos; el aviso se queda 30 minutos en NextBand. Emojis legibles también en la notificación que hace vibrar la pulsera. Aviso con dos iconos: Inicio y Cerrar (vuelve a la esfera). Botón Inicio más grande en cada página. Nombres escritos con letras decorativas legibles en la pulsera. Tras una instalación, Gateway Band se vuelve a conectar sola a Mi Fitness. Iconos en lugar de pastillas: botón Inicio con la casita en cada página, página Teléfono con iconos en dos columnas y los iconos reales de las apps elegidas y de Google Home (se descargan una sola vez). Nueva página Notificaciones: las notificaciones del teléfono de las últimas 24 horas, con Responder y Borrar. Inicio con iconos nuevos en dos columnas, para ver los chats enseguida. Avisos de mensajes en la pulsera (se activan en Gateway Band, «Avisos en la pulsera»): la pulsera vibra con la notificación, «Ignorar» lleva al aviso con Responder, Abrir chat e Inicio. Alarma del teléfono en la pulsera con Detener y Posponer. Página Agenda (7 días). Emojis en el teclado y reacciones a los mensajes (pulsación larga). Esferas .bin instalables desde Gateway Band. Lista de apps de la pulsera y desinstalación. Conexión directa sin apagar y encender el Bluetooth.",
+        "fr": "Installation plus fiable : une opération à la fois, reprise automatique si le bracelet s'arrête, Mi Fitness rouverte toute seule à la fin. Page Notifications avec des textes plus grands et « Charger plus ». Une alerte par contact et plus d'alertes pour les discussions en sourdine. Une alerte par contact : plusieurs messages de la même personne dans la même alerte, le bracelet ne vibre à nouveau qu'après 30 secondes ; l'alerte reste 30 minutes dans NextBand. Emoji lisibles aussi dans la notification qui fait vibrer le bracelet. Alerte avec deux icônes : Accueil et Fermer (retour au cadran). Bouton Accueil plus grand sur chaque page. Noms écrits avec des lettres décoratives lisibles sur le bracelet. Après une installation, Gateway Band se reconnecte tout seul à Mi Fitness. Des icônes à la place des pilules : bouton Accueil avec la petite maison sur chaque page, page Téléphone avec des icônes sur deux colonnes et les vraies icônes des apps choisies et de Google Home (téléchargées une seule fois). Nouvelle page Notifications : les notifications du téléphone des dernières 24 heures, avec Répondre et Effacer. Accueil avec de nouvelles icônes sur deux colonnes, pour voir tout de suite les discussions. Alertes de messages sur le bracelet (à activer dans Gateway Band, « Alertes sur le bracelet ») : le bracelet vibre avec la notification, « Ignorer » mène à l'alerte avec Répondre, Ouvrir la discussion et Accueil. Alarme du téléphone sur le bracelet avec Arrêter et Répéter. Page Agenda (7 jours). Emoji sur le clavier et réactions aux messages (appui long). Cadrans .bin installables depuis Gateway Band. Liste des apps du bracelet et désinstallation. Connexion directe sans éteindre et rallumer le Bluetooth.",
+        "pt-PT": "Instalação mais fiável: uma operação de cada vez, retoma automática se a pulseira parar, Mi Fitness reaberto sozinho no fim. Página Notificações com textos maiores e «Carregar mais». Um aviso por contacto e sem avisos das conversas silenciadas. Um aviso por contacto: várias mensagens da mesma pessoa no mesmo aviso, a pulseira só volta a vibrar após 30 segundos; o aviso fica 30 minutos no NextBand. Emojis legíveis também na notificação que faz vibrar a pulseira. Aviso com dois ícones: Início e Fechar (volta ao mostrador). Botão Início maior em cada página. Nomes escritos com letras decorativas legíveis na pulseira. Depois de uma instalação, o Gateway Band volta a ligar-se sozinho ao Mi Fitness. Ícones em vez de pílulas: botão Início com a casinha em cada página, página Telefone com ícones em duas colunas e os ícones verdadeiros das apps escolhidas e do Google Home (descarregados uma só vez). Nova página Notificações: as notificações do telemóvel das últimas 24 horas, com Responder e Apagar. Início com ícones novos em duas colunas, para ver logo as conversas. Avisos de mensagens na pulseira (ativar no Gateway Band, «Avisos na pulseira»): a pulseira vibra com a notificação, «Ignorar» leva ao aviso com Responder, Abrir conversa e Início. Alarme do telemóvel na pulseira com Parar e Adiar. Página Agenda (7 dias). Emojis no teclado e reações às mensagens (toque longo). Mostradores .bin instaláveis a partir do Gateway Band. Lista das apps da pulseira e desinstalação. Ligação direta sem desligar e ligar o Bluetooth.",
+        "pt-BR": "Instalação mais confiável: uma operação por vez, retomada automática se a pulseira parar, Mi Fitness reaberto sozinho no final. Página Notificações com textos maiores e \"Carregar mais\". Um aviso por contato e sem avisos das conversas silenciadas. Um aviso por contato: várias mensagens da mesma pessoa no mesmo aviso, a pulseira só vibra de novo depois de 30 segundos; o aviso fica 30 minutos no NextBand. Emojis legíveis também na notificação que faz a pulseira vibrar. Aviso com dois ícones: Início e Fechar (volta ao mostrador). Botão Início maior em cada página. Nomes escritos com letras decorativas legíveis na pulseira. Depois de uma instalação, o Gateway Band se reconecta sozinho ao Mi Fitness. Ícones no lugar das pílulas: botão Início com a casinha em cada página, página Telefone com ícones em duas colunas e os ícones de verdade dos apps escolhidos e do Google Home (baixados uma vez só). Nova página Notificações: as notificações do celular das últimas 24 horas, com Responder e Apagar. Início com ícones novos em duas colunas, para ver as conversas logo. Avisos de mensagens na pulseira (ativar no Gateway Band, \"Avisos na pulseira\"): a pulseira vibra com a notificação, \"Ignorar\" leva ao aviso com Responder, Abrir conversa e Início. Alarme do celular na pulseira com Parar e Adiar. Página Agenda (7 dias). Emojis no teclado e reações às mensagens (toque longo). Mostradores .bin instaláveis pelo Gateway Band. Lista dos apps da pulseira e desinstalação. Conexão direta sem desligar e ligar o Bluetooth.",
+        "bg": "По-надеждно инсталиране: една операция наведнъж, автоматично продължаване, ако гривната спре, Mi Fitness се отваря сама накрая. Страница Известия с по-големи текстове и „Зареди още“. Едно известие на контакт и без известия от заглушени чатове. Едно известие на контакт: няколко съобщения от един човек в едно известие, гривната вибрира отново едва след 30 секунди; известието остава 30 минути в NextBand. Четими емоджи и в известието, което кара гривната да вибрира. Известие с две икони: Начало и Затвори (връщане към циферблата). По-голям бутон Начало на всяка страница. Имена с декоративни букви се четат на гривната. След инсталиране Gateway Band се свързва отново с Mi Fitness сам. Икони вместо хапчета: бутон Начало с къщичка на всяка страница, страница Телефон с икони в две колони и истинските икони на избраните приложения и на Google Home (изтеглят се само веднъж). Нова страница Известия: известията на телефона от последните 24 часа, с Отговори и Изтрий. Начален екран с нови икони в две колони, за да се виждат чатовете веднага. Известия за съобщения на гривната (включват се в Gateway Band, „Известия на гривната“): гривната вибрира с известието, „Игнорирай“ води до известието с Отговори, Отвори чата и Начало. Будилникът на телефона на гривната със Спри и Отложи. Страница Програма (7 дни). Емоджи на клавиатурата и реакции на съобщения (продължително натискане). Циферблати .bin, инсталирани от Gateway Band. Списък на приложенията на гривната и деинсталиране. Пряка връзка без изключване и включване на Bluetooth.",
+        "tr": "Daha güvenilir kurulum: aynı anda tek işlem, bileklik durursa otomatik devam, sonunda Mi Fitness kendiliğinden açılır. Daha büyük yazılı ve \"Daha fazla yükle\" düğmeli Bildirimler sayfası. Kişi başına bir uyarı, sessize alınmış sohbetlerden uyarı yok. Kişi başına bir uyarı: aynı kişiden gelen birden çok mesaj aynı uyarıda, bileklik ancak 30 saniye sonra yeniden titrer; uyarı NextBand'de 30 dakika kalır. Bilekliği titreten bildirimde de okunabilir emojiler. İki simgeli uyarı: Ana sayfa ve Kapat (kadrana döner). Her sayfada daha büyük Ana sayfa düğmesi. Süslü harflerle yazılmış adlar bileklikte okunur. Kurulumdan sonra Gateway Band Mi Fitness'a kendiliğinden yeniden bağlanır. Hap düğmeler yerine simgeler: her sayfada evcikli Ana sayfa düğmesi, iki sütun simgeli Telefon sayfası ve seçilen uygulamalarla Google Home'un gerçek simgeleri (yalnızca bir kez indirilir). Yeni Bildirimler sayfası: telefonun son 24 saatteki bildirimleri, Yanıtla ve Sil ile. Sohbetler hemen görünsün diye iki sütunda yeni simgeli ana sayfa. Bileklikte mesaj uyarıları (Gateway Band'de \"Bileklikte uyarılar\" ile açılır): bileklik bildirimle titrer, \"Yoksay\" Yanıtla, Sohbeti aç ve Ana sayfa içeren uyarıya götürür. Telefon alarmı bileklikte Durdur ve Ertele ile. Ajanda sayfası (7 gün). Klavyede emoji ve mesajlara tepkiler (uzun basma). Gateway Band'den yüklenebilen .bin kadranlar. Bileklikteki uygulamaların listesi ve kaldırma. Bluetooth'u kapatıp açmadan doğrudan bağlantı.",
+        "de": "Zuverlässigere Installation: eine Aktion nach der anderen, automatische Fortsetzung, wenn das Band stockt, Mi Fitness öffnet sich am Ende von selbst. Seite Mitteilungen mit größerer Schrift und „Mehr laden“. Ein Hinweis pro Kontakt und keine Hinweise für stummgeschaltete Chats. Ein Hinweis pro Kontakt: mehrere Nachrichten derselben Person im selben Hinweis, das Band vibriert erst nach 30 Sekunden erneut; der Hinweis bleibt 30 Minuten in NextBand. Lesbare Emojis auch in der Benachrichtigung, die das Band vibrieren lässt. Hinweis mit zwei Symbolen: Start und Schließen (zurück zum Zifferblatt). Größere Start-Taste auf jeder Seite. Namen mit Zierbuchstaben sind auf dem Band lesbar. Nach einer Installation verbindet sich Gateway Band von selbst wieder mit Mi Fitness. Symbole statt Pillen: Start-Taste mit dem Häuschen auf jeder Seite, Seite Telefon mit Symbolen in zwei Spalten und den echten Symbolen der gewählten Apps und von Google Home (nur einmal geladen). Neue Seite Mitteilungen: die Mitteilungen des Handys der letzten 24 Stunden, mit Antworten und Löschen. Startseite mit neuen Symbolen in zwei Spalten, damit die Chats sofort zu sehen sind. Nachrichtenhinweise auf dem Band (in Gateway Band unter „Hinweise auf dem Band“ einschalten): das Band vibriert mit der Benachrichtigung, „Ignorieren“ führt zum Hinweis mit Antworten, Chat öffnen und Start. Telefonwecker auf dem Band mit Stoppen und Schlummern. Seite Agenda (7 Tage). Emojis auf der Tastatur und Reaktionen auf Nachrichten (lange drücken). .bin-Zifferblätter aus Gateway Band installierbar. Liste der Apps auf dem Band und Deinstallation. Direktverbindung ohne Bluetooth aus- und einzuschalten.",
+        "ru": "Более надёжная установка: одна операция за раз, автоматическое продолжение, если браслет остановился, Mi Fitness открывается сама в конце. Страница «Уведомления» с более крупным текстом и «Загрузить ещё». Одно оповещение на контакт и никаких оповещений из чатов без звука. Одно оповещение на контакт: несколько сообщений от одного человека в одном оповещении, браслет снова вибрирует только через 30 секунд; оповещение остаётся в NextBand 30 минут. Читаемые эмодзи и в уведомлении, от которого вибрирует браслет. Оповещение с двумя значками: «Домой» и «Закрыть» (возврат к циферблату). Более крупная кнопка «Домой» на каждой странице. Имена, написанные декоративными буквами, читаются на браслете. После установки Gateway Band сам заново подключается к Mi Fitness. Значки вместо кнопок-таблеток: кнопка «Домой» с домиком на каждой странице, страница «Телефон» со значками в два столбца и настоящими значками выбранных приложений и Google Home (загружаются один раз). Новая страница «Уведомления»: уведомления телефона за последние 24 часа, с кнопками Ответить и Удалить. Главный экран с новыми значками в два столбца, чтобы чаты были видны сразу. Оповещения о сообщениях на браслете (включаются в Gateway Band, «Оповещения на браслете»): браслет вибрирует с уведомлением, «Игнорировать» ведёт к оповещению с кнопками Ответить, Открыть чат и Домой. Будильник телефона на браслете с кнопками Стоп и Отложить. Страница «Повестка» (7 дней). Эмодзи на клавиатуре и реакции на сообщения (долгое нажатие). Циферблаты .bin устанавливаются из Gateway Band. Список приложений на браслете и удаление. Прямое подключение без выключения и включения Bluetooth."
+      }
     }
-   },
-   "desc": {
-    "it": "L'assistente con Gemini Live sull'orologio: voce, casa, messaggi, sveglie del telefono e avvisi. Dallo Store riceve chiavi, permessi e protezioni dal risparmio energetico di Huawei.",
-    "en": "The Gemini Live assistant on the watch: voice, home, messages, phone alarms and alerts. From the Store it gets keys, permissions and protection from Huawei's power saving.",
-    "es": "El asistente con Gemini Live en el reloj: voz, casa, mensajes, alarmas del teléfono y avisos. Desde la Store recibe claves, permisos y protección del ahorro de energía de Huawei.",
-    "fr": "L'assistant Gemini Live sur la montre : voix, maison, messages, réveils du téléphone et alertes. Depuis le Store il reçoit clés, autorisations et protection contre l'économie d'énergie de Huawei.",
-    "pt-PT": "O assistente com Gemini Live no relógio: voz, casa, mensagens, alarmes do telemóvel e avisos. Pela Store recebe chaves, permissões e proteção da poupança de energia da Huawei.",
-    "pt-BR": "O assistente com Gemini Live no relógio: voz, casa, mensagens, alarmes do celular e avisos. Pela Store recebe chaves, permissões e proteção da economia de energia da Huawei.",
-    "bg": "Асистентът с Gemini Live на часовника: глас, дом, съобщения, аларми на телефона и известия. От Store получава ключове, разрешения и защита от пестенето на енергия на Huawei.",
-    "tr": "Saatte Gemini Live asistanı: ses, ev, mesajlar, telefon alarmları ve bildirimler. Store'dan anahtarları, izinleri ve Huawei güç tasarrufuna karşı korumayı alır.",
-    "de": "Der Gemini-Live-Assistent auf der Uhr: Sprache, Zuhause, Nachrichten, Telefonwecker und Hinweise. Aus dem Store bekommt er Schlüssel, Berechtigungen und Schutz vor Huaweis Energiesparen.",
-    "ru": "Ассистент Gemini Live на часах: голос, умный дом, сообщения, будильники телефона и оповещения. Из Магазина он получает ключи, разрешения и защиту от энергосбережения Huawei."
-   },
-   "permessi": [],
-   "novita": {
-    "it": "Con NextUp e NextGram: i vocali scaricati in anticipo non risultano più ascoltati su WhatsApp, le menzioni nei gruppi silenziati arrivano come notifica di NextUp, e le notifiche di NextGram attraverso Gateway mostrano la foto.",
-    "en": "With NextUp and NextGram: voice messages downloaded in advance no longer show as played on WhatsApp, mentions in muted groups arrive as a NextUp notification, and NextGram notifications through Gateway show the photo.",
-    "es": "Con NextUp y NextGram: los audios descargados por adelantado ya no aparecen como escuchados en WhatsApp, las menciones en grupos silenciados llegan como notificación de NextUp y las notificaciones de NextGram a través de Gateway muestran la foto.",
-    "fr": "Avec NextUp et NextGram : les messages vocaux téléchargés à l'avance n'apparaissent plus comme écoutés sur WhatsApp, les mentions dans les groupes en sourdine arrivent comme notification de NextUp, et les notifications de NextGram via Gateway affichent la photo.",
-    "pt-PT": "Com o NextUp e o NextGram: as mensagens de voz descarregadas antecipadamente já não aparecem como ouvidas no WhatsApp, as menções em grupos silenciados chegam como notificação do NextUp e as notificações do NextGram através do Gateway mostram a fotografia.",
-    "pt-BR": "Com o NextUp e o NextGram: os áudios baixados antecipadamente não aparecem mais como ouvidos no WhatsApp, as menções em grupos silenciados chegam como notificação do NextUp e as notificações do NextGram pelo Gateway mostram a foto.",
-    "bg": "С NextUp и NextGram: предварително изтеглените гласови съобщения вече не се отбелязват като изслушани в WhatsApp, споменаванията в заглушени групи идват като известие от NextUp, а известията на NextGram през Gateway показват снимката.",
-    "tr": "NextUp ve NextGram ile: önceden indirilen sesli mesajlar artık WhatsApp'ta dinlenmiş görünmüyor, sessize alınmış gruplardaki bahsetmeler NextUp bildirimi olarak geliyor ve Gateway üzerinden gelen NextGram bildirimleri fotoğrafı gösteriyor.",
-    "de": "Mit NextUp und NextGram: vorab geladene Sprachnachrichten erscheinen in WhatsApp nicht mehr als abgespielt, Erwähnungen in stummgeschalteten Gruppen kommen als NextUp-Benachrichtigung, und NextGram-Benachrichtigungen über Gateway zeigen das Foto.",
-    "ru": "С NextUp и NextGram: заранее загруженные голосовые сообщения больше не отмечаются в WhatsApp как прослушанные, упоминания в заглушённых группах приходят уведомлением NextUp, а уведомления NextGram через Gateway показывают фото."
-   }
-  },
-  {
-   "id": "nextup",
-   "nome": "NextUp",
-   "pkg": "it.gemini.nextup",
-   "icona": "nextup.png",
-   "versione": "0.1.0-124",
-   "sistemi": {
-    "huawei": "NextUp.apk",
-    "wear": "NextUp.apk",
-    "amazfit": {
-     "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.2",
-     "desc": {
-      "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
-      "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
-      "es": "WhatsApp en el reloj Amazfit (Zepp OS): los chats y mensajes pasan por el WhatsApp directo de Gateway en el teléfono, sin otro dispositivo vinculado.",
-      "fr": "WhatsApp sur la montre Amazfit (Zepp OS) : discussions et messages passent par le WhatsApp direct de Gateway sur le téléphone, sans autre appareil associé.",
-      "pt-PT": "WhatsApp no relógio Amazfit (Zepp OS): conversas e mensagens passam pelo WhatsApp direto do Gateway no telemóvel, sem outro dispositivo associado.",
-      "pt-BR": "WhatsApp no relógio Amazfit (Zepp OS): conversas e mensagens passam pelo WhatsApp direto do Gateway no celular, sem outro aparelho conectado.",
-      "bg": "WhatsApp на часовника Amazfit (Zepp OS): чатовете и съобщенията минават през директния WhatsApp на Gateway в телефона, без още едно свързано устройство.",
-      "tr": "Amazfit saatte (Zepp OS) WhatsApp: sohbetler ve mesajlar telefondaki Gateway'in doğrudan WhatsApp'ı üzerinden geçer, ek bağlı cihaz olmadan.",
-      "de": "WhatsApp auf der Amazfit-Uhr (Zepp OS): Chats und Nachrichten laufen über Gateways direktes WhatsApp am Handy, ohne weiteres verknüpftes Gerät.",
-      "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
-     },
-     "novita": {
-      "it": "Video e GIF dei messaggi si guardano sull'orologio, con l'audio (tocca il ▶ sulla miniatura).",
-      "en": "Message videos and GIFs play on the watch, with sound (tap ▶ on the thumbnail).",
-      "es": "Los vídeos y GIF de los mensajes se ven en el reloj, con sonido (toca ▶ en la miniatura).",
-      "fr": "Les vidéos et GIF des messages se regardent sur la montre, avec le son (touchez ▶ sur la miniature).",
-      "pt-PT": "Os vídeos e GIF das mensagens veem-se no relógio, com som (toque em ▶ na miniatura).",
-      "pt-BR": "Vídeos e GIFs das mensagens rodam no relógio, com som (toque em ▶ na miniatura).",
-      "bg": "Видеата и GIF-овете от съобщенията се гледат на часовника, със звук (докоснете ▶ върху миниатюрата).",
-      "tr": "Mesajlardaki videolar ve GIF'ler saatte sesli oynatılır (küçük resimdeki ▶ simgesine dokunun).",
-      "de": "Videos und GIFs aus Nachrichten laufen auf der Uhr, mit Ton (▶ auf dem Vorschaubild antippen).",
-      "ru": "Видео и GIF из сообщений воспроизводятся на часах со звуком (нажмите ▶ на миниатюре)."
-     }
-    }
-   },
-   "desc": {
-    "it": "WhatsApp completo sull'orologio: chat, vocali, foto, avvisi e risposte, anche lontano dal telefono.",
-    "en": "Full WhatsApp on the watch: chats, voice notes, photos, alerts and replies, even away from the phone.",
-    "es": "WhatsApp completo en el reloj: chats, audios, fotos, avisos y respuestas, incluso lejos del teléfono.",
-    "fr": "WhatsApp complet sur la montre : discussions, vocaux, photos, alertes et réponses, même loin du téléphone.",
-    "pt-PT": "WhatsApp completo no relógio: conversas, mensagens de voz, fotos, avisos e respostas, mesmo longe do telemóvel.",
-    "pt-BR": "WhatsApp completo no relógio: conversas, áudios, fotos, avisos e respostas, mesmo longe do celular.",
-    "bg": "Пълен WhatsApp на часовника: чатове, гласови съобщения, снимки, известия и отговори, дори далеч от телефона.",
-    "tr": "Saatte tam WhatsApp: sohbetler, sesli mesajlar, fotoğraflar, bildirimler ve yanıtlar, telefondan uzaktayken bile.",
-    "de": "Vollständiges WhatsApp auf der Uhr: Chats, Sprachnachrichten, Fotos, Hinweise und Antworten, auch fern vom Telefon.",
-    "ru": "Полноценный WhatsApp на часах: чаты, голосовые сообщения, фото, оповещения и ответы, даже вдали от телефона."
-   },
-   "avviso": {
-    "it": "NextUp non è un'app ufficiale di WhatsApp: usarla può portare al blocco del numero. Usala a tuo rischio, meglio con un numero secondario.",
-    "en": "NextUp is not an official WhatsApp app: using it may get your number banned. Use it at your own risk, preferably with a secondary number.",
-    "es": "NextUp no es una app oficial de WhatsApp: usarla puede llevar al bloqueo del número. Úsala bajo tu responsabilidad, mejor con un número secundario.",
-    "fr": "NextUp n'est pas une app officielle de WhatsApp : l'utiliser peut entraîner le blocage du numéro. À vos risques, de préférence avec un numéro secondaire.",
-    "pt-PT": "O NextUp não é uma app oficial do WhatsApp: usá-la pode levar ao bloqueio do número. Use por sua conta e risco, de preferência com um número secundário.",
-    "pt-BR": "O NextUp não é um app oficial do WhatsApp: usar pode levar ao bloqueio do número. Use por sua conta e risco, de preferência com um número secundário.",
-    "bg": "NextUp не е официално приложение на WhatsApp: използването му може да доведе до блокиране на номера. На ваш риск, по-добре с втори номер.",
-    "tr": "NextUp resmi bir WhatsApp uygulaması değildir: kullanmak numaranın engellenmesine yol açabilir. Riski size ait, tercihen ikinci bir numarayla kullanın.",
-    "de": "NextUp ist keine offizielle WhatsApp-App: die Nutzung kann zur Sperrung der Nummer führen. Nutzung auf eigenes Risiko, am besten mit einer Zweitnummer.",
-    "ru": "NextUp — не официальное приложение WhatsApp: за его использование номер могут заблокировать. Используйте на свой риск, лучше со вторым номером."
-   },
-   "permessi": [
-    "pm grant $P android.permission.RECORD_AUDIO",
-    "pm grant $P android.permission.POST_NOTIFICATIONS",
-    "pm grant $P android.permission.READ_MEDIA_IMAGES",
-    "pm grant $P android.permission.READ_EXTERNAL_STORAGE",
-    "pm grant $P android.permission.ACCESS_COARSE_LOCATION",
-    "pm grant $P android.permission.ACCESS_FINE_LOCATION",
-    "dumpsys deviceidle whitelist +$P",
-    "cmd appops set $P RUN_ANY_IN_BACKGROUND allow",
-    "cmd appops set $P RUN_IN_BACKGROUND allow",
-    "am set-standby-bucket $P active",
-    "appops set $P SYSTEM_ALERT_WINDOW allow",
-    "appops set $P MANAGE_EXTERNAL_STORAGE allow",
-    "appops set $P REQUEST_INSTALL_PACKAGES allow",
-    "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
-    "appops set $P LEGACY_STORAGE allow",
-    "cmd notification allow_listener $P/$P.AvvisiTelefono"
-   ],
-   "codice": 124,
-   "novita": {
-    "it": "I vocali scaricati in anticipo per la notifica non risultano più ascoltati su WhatsApp (e la notifica resta sul telefono). Le menzioni nei gruppi silenziati arrivano anche con gli avvisi dei gruppi spenti.",
-    "en": "Voice messages downloaded in advance for the notification no longer show as played on WhatsApp (and the notification stays on the phone). Mentions in muted groups arrive even with group alerts off.",
-    "es": "Los audios descargados por adelantado para la notificación ya no aparecen como escuchados en WhatsApp (y la notificación sigue en el teléfono). Las menciones en grupos silenciados llegan aunque los avisos de grupos estén apagados.",
-    "fr": "Les messages vocaux téléchargés à l'avance pour la notification n'apparaissent plus comme écoutés sur WhatsApp (et la notification reste sur le téléphone). Les mentions dans les groupes en sourdine arrivent même avec les alertes de groupe désactivées.",
-    "pt-PT": "As mensagens de voz descarregadas antecipadamente para a notificação já não aparecem como ouvidas no WhatsApp (e a notificação fica no telemóvel). As menções em grupos silenciados chegam mesmo com os avisos de grupos desligados.",
-    "pt-BR": "Os áudios baixados antecipadamente para a notificação não aparecem mais como ouvidos no WhatsApp (e a notificação continua no celular). As menções em grupos silenciados chegam mesmo com os avisos de grupos desligados.",
-    "bg": "Гласовите съобщения, изтеглени предварително за известието, вече не се показват като изслушани в WhatsApp (и известието остава на телефона). Споменаванията в заглушени групи пристигат и при изключени известия за групи.",
-    "tr": "Bildirim için önceden indirilen sesli mesajlar artık WhatsApp'ta dinlenmiş görünmüyor (ve bildirim telefonda kalıyor). Sessize alınmış gruplardaki bahsetmeler, grup uyarıları kapalıyken de geliyor.",
-    "de": "Für die Benachrichtigung vorab geladene Sprachnachrichten erscheinen in WhatsApp nicht mehr als abgespielt (und die Benachrichtigung bleibt auf dem Telefon). Erwähnungen in stummgeschalteten Gruppen kommen auch bei ausgeschalteten Gruppenhinweisen an.",
-    "ru": "Голосовые сообщения, заранее загруженные для уведомления, больше не отмечаются в WhatsApp как прослушанные (и уведомление остаётся на телефоне). Упоминания в заглушённых группах приходят даже при выключенных оповещениях групп."
-   }
-  },
-  {
-   "id": "nextgram",
-   "nome": "NextGram",
-   "pkg": "it.gemini.nextgram",
-   "icona": "nextgram.png",
-   "versione": "0.1.0-179",
-   "sistemi": {
-    "huawei": "NextGram.apk",
-    "wear": "NextGram.apk"
-   },
-   "desc": {
-    "it": "Telegram sull'orologio: chat, vocali, foto, sticker e avvisi, anche senza il telefono.",
-    "en": "Telegram on the watch: chats, voice notes, photos, stickers and alerts, even without the phone.",
-    "es": "Telegram en el reloj: chats, audios, fotos, stickers y avisos, incluso sin el teléfono.",
-    "fr": "Telegram sur la montre : discussions, vocaux, photos, stickers et alertes, même sans le téléphone.",
-    "pt-PT": "Telegram no relógio: conversas, mensagens de voz, fotos, stickers e avisos, mesmo sem o telemóvel.",
-    "pt-BR": "Telegram no relógio: conversas, áudios, fotos, figurinhas e avisos, mesmo sem o celular.",
-    "bg": "Telegram на часовника: чатове, гласови съобщения, снимки, стикери и известия, дори без телефона.",
-    "tr": "Saatte Telegram: sohbetler, sesli mesajlar, fotoğraflar, çıkartmalar ve bildirimler, telefon olmadan bile.",
-    "de": "Telegram auf der Uhr: Chats, Sprachnachrichten, Fotos, Sticker und Hinweise, auch ohne Telefon.",
-    "ru": "Telegram на часах: чаты, голосовые сообщения, фото, стикеры и оповещения, даже без телефона."
-   },
-   "permessi": [
-    "pm grant $P android.permission.RECORD_AUDIO",
-    "pm grant $P android.permission.POST_NOTIFICATIONS",
-    "pm grant $P android.permission.READ_MEDIA_IMAGES",
-    "pm grant $P android.permission.READ_EXTERNAL_STORAGE",
-    "pm grant $P android.permission.ACCESS_COARSE_LOCATION",
-    "pm grant $P android.permission.ACCESS_FINE_LOCATION",
-    "pm grant $P android.permission.BLUETOOTH_CONNECT",
-    "dumpsys deviceidle whitelist +$P",
-    "cmd appops set $P RUN_ANY_IN_BACKGROUND allow",
-    "cmd appops set $P RUN_IN_BACKGROUND allow",
-    "am set-standby-bucket $P active",
-    "appops set $P SYSTEM_ALERT_WINDOW allow",
-    "appops set $P REQUEST_INSTALL_PACKAGES allow",
-    "appops set $P MANAGE_EXTERNAL_STORAGE allow",
-    "pm grant $P android.permission.WRITE_EXTERNAL_STORAGE",
-    "appops set $P LEGACY_STORAGE allow",
-    "cmd notification allow_listener $P/$P.AvvisiTelefono"
-   ],
-   "codice": 179,
-   "novita": {
-    "it": "Le notifiche arrivate attraverso Gateway (telefono vicino) mostrano anche la foto o l'anteprima del video.",
-    "en": "Notifications received through Gateway (phone nearby) now also show the photo or the video preview.",
-    "es": "Las notificaciones recibidas a través de Gateway (teléfono cerca) ahora también muestran la foto o la vista previa del vídeo.",
-    "fr": "Les notifications reçues via Gateway (téléphone à proximité) affichent aussi la photo ou l'aperçu de la vidéo.",
-    "pt-PT": "As notificações recebidas através do Gateway (telemóvel por perto) mostram também a fotografia ou a pré-visualização do vídeo.",
-    "pt-BR": "As notificações recebidas pelo Gateway (celular por perto) agora mostram também a foto ou a prévia do vídeo.",
-    "bg": "Известията, получени през Gateway (телефонът е наблизо), вече показват и снимката или прегледа на видеото.",
-    "tr": "Gateway üzerinden gelen bildirimler (telefon yakındayken) artık fotoğrafı veya video önizlemesini de gösteriyor.",
-    "de": "Benachrichtigungen über Gateway (Telefon in der Nähe) zeigen jetzt auch das Foto oder die Videovorschau.",
-    "ru": "Уведомления, полученные через Gateway (телефон рядом), теперь показывают и фото или превью видео."
-   }
-  },
-  {
-   "id": "tastiera",
-   "nome": "Gboard per Watch 4 (tastiera)",
-   "pkg": "com.google.android.inputmethod.latin",
-   "icona": "tastiera.png",
-   "versione": "5.3.10-it1",
-   "sistemi": {
-    "huawei": "https://raw.githubusercontent.com/Kkaoss969/gboard-wear-it/main/GboardWear-IT.apks"
-   },
-   "desc": {
-    "it": "Tastiera Gboard per Wear OS con i suggerimenti nella tua lingua, anche più lingue insieme. Prima dell'installazione scegli le lingue; poi si cambiano da «Strumenti dell'orologio». Solo Huawei Watch 4.",
-    "en": "Gboard for Wear OS with suggestions in your language, even several languages together. Choose the languages before installing; change them later from \"Watch tools\". Huawei Watch 4 only.",
-    "es": "Gboard para Wear OS con sugerencias en tu idioma, incluso varios idiomas a la vez. Elige los idiomas antes de instalar; luego se cambian en «Herramientas del reloj». Solo Huawei Watch 4.",
-    "fr": "Gboard pour Wear OS avec les suggestions dans votre langue, même plusieurs langues à la fois. Choisissez les langues avant l'installation ; ensuite on les change dans « Outils de la montre ». Huawei Watch 4 uniquement.",
-    "pt-PT": "Gboard para Wear OS com sugestões no seu idioma, até vários idiomas juntos. Escolha os idiomas antes de instalar; depois mudam-se em «Ferramentas do relógio». Só Huawei Watch 4.",
-    "pt-BR": "Gboard para Wear OS com sugestões no seu idioma, até vários idiomas juntos. Escolha os idiomas antes de instalar; depois dá para trocar em «Ferramentas do relógio». Só Huawei Watch 4.",
-    "bg": "Gboard за Wear OS с предложения на вашия език, дори няколко езика заедно. Изберете езиците преди инсталиране; после се сменят от „Инструменти на часовника“. Само Huawei Watch 4.",
-    "tr": "Kendi dilinizde önerilerle Wear OS için Gboard, birden çok dil bir arada bile. Yüklemeden önce dilleri seçin; sonra «Saat araçları»ndan değiştirilir. Yalnızca Huawei Watch 4.",
-    "de": "Gboard für Wear OS mit Vorschlägen in deiner Sprache, auch mehrere Sprachen zusammen. Wähle die Sprachen vor der Installation; später änderst du sie unter „Werkzeuge der Uhr“. Nur Huawei Watch 4.",
-    "ru": "Gboard для Wear OS с подсказками на вашем языке, даже на нескольких языках сразу. Выберите языки перед установкой; потом их можно сменить в «Инструментах часов». Только Huawei Watch 4."
-   },
-   "avviso": {
-    "it": "Tastiera di Google modificata da noi, non ufficiale. Funziona solo sul Watch 4: serve almeno Android 11, quindi sul Watch 3 (Android 10) non si installa. La tastiera Huawei viene spenta (si riaccende dagli Strumenti). Serve un Gateway aggiornato.",
-    "en": "Google's keyboard modified by us, not official. Works only on the Watch 4: it needs Android 11 or later, so it won't install on the Watch 3 (Android 10). The Huawei keyboard is turned off (turn it back on from the Tools). Requires an up-to-date Gateway.",
-    "es": "Teclado de Google modificado por nosotros, no oficial. Solo funciona en el Watch 4: necesita Android 11 o posterior, así que en el Watch 3 (Android 10) no se instala. Se apaga el teclado de Huawei (se reactiva desde Herramientas). Requiere un Gateway actualizado.",
-    "fr": "Clavier de Google modifié par nous, non officiel. Fonctionne uniquement sur la Watch 4 : il faut Android 11 ou plus récent, donc il ne s'installe pas sur la Watch 3 (Android 10). Le clavier Huawei est désactivé (on le réactive depuis les Outils). Nécessite un Gateway à jour.",
-    "pt-PT": "Teclado da Google modificado por nós, não oficial. Só funciona no Watch 4: precisa do Android 11 ou mais recente, por isso no Watch 3 (Android 10) não se instala. O teclado da Huawei é desligado (volta a ligar-se nas Ferramentas). É preciso um Gateway atualizado.",
-    "pt-BR": "Teclado do Google modificado por nós, não oficial. Só funciona no Watch 4: precisa do Android 11 ou mais recente, então no Watch 3 (Android 10) não instala. O teclado da Huawei é desligado (liga de novo pelas Ferramentas). Precisa de um Gateway atualizado.",
-    "bg": "Клавиатурата на Google, променена от нас, неофициална. Работи само на Watch 4: нужен е Android 11 или по-нов, затова на Watch 3 (Android 10) не се инсталира. Клавиатурата на Huawei се изключва (включва се отново от Инструменти). Нужен е обновен Gateway.",
-    "tr": "Bizim tarafımızdan değiştirilmiş Google klavyesi, resmi değil. Yalnızca Watch 4'te çalışır: Android 11 veya üstü gerekir, bu yüzden Watch 3'e (Android 10) yüklenmez. Huawei klavyesi kapatılır (Araçlar'dan yeniden açılır). Güncel bir Gateway gerekir.",
-    "de": "Von uns veränderte Google-Tastatur, nicht offiziell. Funktioniert nur auf der Watch 4: sie braucht Android 11 oder neuer, daher lässt sie sich auf der Watch 3 (Android 10) nicht installieren. Die Huawei-Tastatur wird ausgeschaltet (wieder einschalten unter Werkzeuge). Erfordert ein aktuelles Gateway.",
-    "ru": "Клавиатура Google, изменённая нами, не официальная. Работает только на Watch 4: нужен Android 11 или новее, поэтому на Watch 3 (Android 10) она не установится. Клавиатура Huawei отключается (её можно вернуть в Инструментах). Нужен актуальный Gateway."
-   },
-   "permessi": [],
-   "codice": 2228061
-  },
-  {
-   "id": "alexa",
-   "nome": "Alexa Wear (Amazon)",
-   "pkg": "com.amazon.dee.alexaonwearos",
-   "icona": "alexa.png",
-   "versione": "2.0.1952-gw6",
-   "sistemi": {
-    "huawei": "https://raw.githubusercontent.com/Kkaoss969/alexa-wear-huawei/main/AlexaWear-Huawei.apk",
-    "wear": "https://raw.githubusercontent.com/Kkaoss969/alexa-wear-huawei/main/AlexaWear-Huawei.apk"
-   },
-   "desc": {
-    "it": "Alexa di Amazon sull'orologio: parte in ascolto appena la apri, riascolta dopo la risposta, uno scossone per parlare e due per chiudere. Senza Wi-Fi si collega attraverso Live e il Bluetooth di Gateway. Huawei Watch 3/4 e Wear OS.",
-    "en": "Amazon Alexa on your watch: it starts listening as soon as you open it, listens again after the answer, one shake to talk and two to close. Without Wi-Fi it connects through Live and Gateway's Bluetooth. Huawei Watch 3/4 and Wear OS.",
-    "es": "Alexa de Amazon en el reloj: empieza a escuchar en cuanto la abres, vuelve a escuchar tras la respuesta, una sacudida para hablar y dos para cerrar. Sin Wi-Fi se conecta a través de Live y del Bluetooth de Gateway. Huawei Watch 3/4 y Wear OS.",
-    "fr": "Alexa d'Amazon sur la montre : elle écoute dès l'ouverture, réécoute après la réponse, une secousse pour parler et deux pour fermer. Sans Wi-Fi, elle se connecte via Live et le Bluetooth de Gateway. Huawei Watch 3/4 et Wear OS.",
-    "pt-PT": "Alexa da Amazon no relógio: começa a ouvir assim que a abre, volta a ouvir depois da resposta, um abanão para falar e dois para fechar. Sem Wi-Fi liga-se através do Live e do Bluetooth do Gateway. Huawei Watch 3/4 e Wear OS.",
-    "pt-BR": "Alexa da Amazon no relógio: começa a ouvir assim que você abre, ouve de novo depois da resposta, uma sacudida para falar e duas para fechar. Sem Wi-Fi se conecta pelo Live e pelo Bluetooth do Gateway. Huawei Watch 3/4 e Wear OS.",
-    "bg": "Alexa на Amazon на часовника: започва да слуша веднага щом я отворите, слуша отново след отговора, едно разклащане за говорене и две за затваряне. Без Wi-Fi се свързва през Live и Bluetooth на Gateway. Huawei Watch 3/4 и Wear OS.",
-    "tr": "Saatinizde Amazon Alexa: açar açmaz dinlemeye başlar, yanıttan sonra yeniden dinler, konuşmak için bir sallama, kapatmak için iki. Wi-Fi olmadan Live ve Gateway'in Bluetooth'u üzerinden bağlanır. Huawei Watch 3/4 ve Wear OS.",
-    "de": "Amazon Alexa auf der Uhr: hört sofort beim Öffnen zu, hört nach der Antwort erneut zu, einmal schütteln zum Sprechen, zweimal zum Schließen. Ohne WLAN verbindet sie sich über Live und das Bluetooth von Gateway. Huawei Watch 3/4 und Wear OS.",
-    "ru": "Amazon Alexa на часах: начинает слушать сразу при открытии, снова слушает после ответа, одно встряхивание — говорить, два — закрыть. Без Wi-Fi подключается через Live и Bluetooth Gateway. Huawei Watch 3/4 и Wear OS."
-   },
-   "avviso": {
-    "it": "App di Amazon modificata da noi, non ufficiale. Al primo avvio fai l'accesso con il codice che compare sull'orologio. Senza Wi-Fi servono Live e Gateway aggiornati. Le impostazioni nostre sono nelle impostazioni di Alexa (riquadro «Gateway»). Serve un Gateway aggiornato. Su Wear OS, se c'è l'Alexa ufficiale, va prima disinstallata (firma diversa).",
-    "en": "Amazon's app modified by us, not official. On first launch sign in with the code shown on the watch. Without Wi-Fi it needs up-to-date Live and Gateway. Our settings are in Alexa's settings (\"Gateway\" box). Requires an up-to-date Gateway. On Wear OS, uninstall the official Alexa first if it's there (different signature).",
-    "es": "App de Amazon modificada por nosotros, no oficial. En el primer inicio entra con el código que aparece en el reloj. Sin Wi-Fi necesita Live y Gateway actualizados. Nuestros ajustes están en los ajustes de Alexa (recuadro «Gateway»). Necesita un Gateway actualizado. En Wear OS, si está la Alexa oficial, desinstálala antes (firma distinta).",
-    "fr": "App d'Amazon modifiée par nous, non officielle. Au premier lancement, connectez-vous avec le code affiché sur la montre. Sans Wi-Fi, il faut Live et Gateway à jour. Nos réglages sont dans les réglages d'Alexa (encadré « Gateway »). Nécessite un Gateway à jour. Sur Wear OS, désinstallez d'abord l'Alexa officielle si elle est présente (signature différente).",
-    "pt-PT": "App da Amazon modificada por nós, não oficial. No primeiro arranque inicie sessão com o código que aparece no relógio. Sem Wi-Fi precisa do Live e do Gateway atualizados. As nossas definições estão nas definições da Alexa (quadro «Gateway»). Precisa de um Gateway atualizado. No Wear OS, se houver a Alexa oficial, desinstale-a primeiro (assinatura diferente).",
-    "pt-BR": "App da Amazon modificado por nós, não oficial. Na primeira vez entre com o código que aparece no relógio. Sem Wi-Fi precisa do Live e do Gateway atualizados. Nossas configurações ficam nas configurações da Alexa (quadro «Gateway»). Precisa de um Gateway atualizado. No Wear OS, se tiver a Alexa oficial, desinstale antes (assinatura diferente).",
-    "bg": "Приложението на Amazon, променено от нас, неофициално. При първо стартиране влезте с кода, показан на часовника. Без Wi-Fi са нужни обновени Live и Gateway. Нашите настройки са в настройките на Alexa (каре „Gateway“). Нужен е обновен Gateway. На Wear OS, ако има официалната Alexa, първо я деинсталирайте (различен подпис).",
-    "tr": "Amazon'un bizim değiştirdiğimiz uygulaması, resmi değil. İlk açılışta saatte görünen kodla giriş yapın. Wi-Fi olmadan güncel Live ve Gateway gerekir. Ayarlarımız Alexa ayarlarında («Gateway» kutusu). Güncel bir Gateway gerekir. Wear OS'ta resmi Alexa varsa önce kaldırın (imza farklı).",
-    "de": "Von uns angepasste App von Amazon, nicht offiziell. Beim ersten Start mit dem Code anmelden, der auf der Uhr erscheint. Ohne WLAN braucht es aktuelle Versionen von Live und Gateway. Unsere Einstellungen sind in den Alexa-Einstellungen (Kasten „Gateway“). Erfordert ein aktuelles Gateway. Auf Wear OS vorher die offizielle Alexa deinstallieren, falls vorhanden (andere Signatur).",
-    "ru": "Приложение Amazon, изменённое нами, неофициальное. При первом запуске войдите с кодом, показанным на часах. Без Wi-Fi нужны обновлённые Live и Gateway. Наши настройки — в настройках Alexa (блок «Gateway»). Нужен обновлённый Gateway. На Wear OS сначала удалите официальную Alexa, если она есть (другая подпись)."
-   },
-   "permessi": [
-    "pm grant $P android.permission.RECORD_AUDIO",
-    "pm grant $P android.permission.ACCESS_FINE_LOCATION",
-    "pm grant $P android.permission.ACCESS_COARSE_LOCATION",
-    "pm grant $P android.permission.READ_CONTACTS",
-    "pm grant $P android.permission.READ_PHONE_STATE",
-    "pm grant $P android.permission.CALL_PHONE",
-    "dumpsys deviceidle whitelist +$P",
-    "cmd appops set $P RUN_ANY_IN_BACKGROUND allow",
-    "cmd appops set $P RUN_IN_BACKGROUND allow",
-    "am set-standby-bucket $P active"
-   ],
-   "codice": 1200045
-  },
-  {
-   "id": "wristmirror",
-   "nome": "WristMirror · Escosis",
-   "pkg": "it.gemini.wristmirror",
-   "icona": "wristmirror.png",
-   "versione": "1.2.0",
-   "sistemi": {
-    "telefono": {
-     "file": "https://github.com/Kkaoss969/wristmirror-it/releases/latest/download/WristMirror-it.apk",
-     "info": "https://github.com/Kkaoss969/wristmirror-it/releases/latest/download/versione.json",
-     "versione": "1.2.0"
-    }
-   },
-   "desc": {
-    "it": "WristMirror di Escosis: app per il telefono che gestisce i quadranti degli orologi Huawei (serie WATCH, GT, FIT…): legge, attiva ed elimina i quadranti e installa quadranti HWT di terze parti, anche sostituendone uno esistente. Tradotta nella lingua del telefono.",
-    "en": "WristMirror by Escosis: phone app that manages Huawei watch faces (WATCH, GT, FIT… series): it reads, activates and deletes watch faces and installs third-party HWT watch faces, also by replacing an existing one. Translated into the phone's language.",
-    "es": "WristMirror de Escosis: app para el teléfono que gestiona las esferas de los relojes Huawei (series WATCH, GT, FIT…): lee, activa y elimina esferas e instala esferas HWT de terceros, también sustituyendo una existente. Traducida al idioma del teléfono.",
-    "fr": "WristMirror d'Escosis : app pour le téléphone qui gère les cadrans des montres Huawei (séries WATCH, GT, FIT…) : elle lit, active et supprime les cadrans et installe des cadrans HWT tiers, aussi en remplaçant un cadran existant. Traduite dans la langue du téléphone.",
-    "pt-PT": "WristMirror da Escosis: app para o telemóvel que gere os mostradores dos relógios Huawei (séries WATCH, GT, FIT…): lê, ativa e elimina mostradores e instala mostradores HWT de terceiros, também substituindo um existente. Traduzida no idioma do telemóvel.",
-    "pt-BR": "WristMirror da Escosis: app para o celular que gerencia os mostradores dos relógios Huawei (séries WATCH, GT, FIT…): lê, ativa e exclui mostradores e instala mostradores HWT de terceiros, também substituindo um existente. Traduzido no idioma do celular.",
-    "bg": "WristMirror от Escosis: приложение за телефона, което управлява циферблатите на часовниците Huawei (серии WATCH, GT, FIT…): чете, активира и изтрива циферблати и инсталира HWT циферблати от трети страни, също и чрез замяна на съществуващ. Преведено на езика на телефона.",
-    "tr": "Escosis'in WristMirror uygulaması: huawei saat kadranlarını (WATCH, GT, FIT… serileri) yöneten telefon uygulaması: kadranları okur, etkinleştirir ve siler, üçüncü taraf HWT kadranları da yükler, mevcut bir kadranı değiştirerek de. Telefonun diline çevrilmiştir.",
-    "de": "WristMirror von Escosis: handy-App zum Verwalten von Huawei-Zifferblättern (Serien WATCH, GT, FIT…): liest, aktiviert und löscht Zifferblätter und installiert HWT-Zifferblätter von Drittanbietern, auch durch Ersetzen eines vorhandenen. In die Sprache des Handys übersetzt.",
-    "ru": "WristMirror от Escosis: приложение для телефона, которое управляет циферблатами Huawei (серии WATCH, GT, FIT…): читает, включает и удаляет циферблаты и устанавливает сторонние циферблаты HWT, в том числе заменяя существующий. Переведено на язык телефона."
-   },
-   "avviso": {
-    "it": "L'app è opera di Escosis (github.com/Escosis/WristMirror, open source): tutto il merito è suo. Noi la distribuiamo solo tradotta, senza affiliazione con l'autore. Prima di usarla chiudi Huawei Health.\nPrimo collegamento: 1) togli l'abbinamento dello smartwatch dal menu Bluetooth del telefono; 2) trova il tuo ID Huawei con l'apposita funzione dell'app; 3) abbina lo smartwatch dall'app, inserendo il tuo ID Huawei.\n⚠️ Importante: senza ID Huawei (o con uno sbagliato) lo smartwatch viene riportato alle impostazioni di fabbrica. Se lo smartwatch chiede di cancellare i dati, non confermare.",
-    "en": "The app is the work of Escosis (github.com/Escosis/WristMirror, open source): all credit goes to them. We only distribute it translated, not affiliated with the author. Close Huawei Health before using it.\nFirst connection: 1) unpair the smartwatch from the phone's Bluetooth menu; 2) find your Huawei ID with the app's dedicated feature; 3) pair the smartwatch from the app, entering your Huawei ID.\n⚠️ Important: without a Huawei ID (or with a wrong one) the smartwatch is reset to factory settings. If the smartwatch asks to erase its data, don't confirm.",
-    "es": "La app es obra de Escosis (github.com/Escosis/WristMirror, código abierto): todo el mérito es suyo. Nosotros solo la distribuimos traducida, sin relación con el autor. Antes de usarla cierra Huawei Health.\nPrimera conexión: 1) desempareja el reloj desde el menú Bluetooth del teléfono; 2) busca tu ID de Huawei con la función de la app; 3) empareja el reloj desde la app, introduciendo tu ID de Huawei.\n⚠️ Importante: sin ID de Huawei (o con uno incorrecto) el reloj se restablece a los ajustes de fábrica. Si el reloj pide borrar sus datos, no confirmes.",
-    "fr": "L'app est l'œuvre d'Escosis (github.com/Escosis/WristMirror, open source) : tout le mérite lui revient. Nous la distribuons seulement traduite, sans lien avec l'auteur. Fermez Huawei Health avant de l'utiliser.\nPremière connexion : 1) dissociez la montre depuis le menu Bluetooth du téléphone ; 2) trouvez votre ID Huawei avec la fonction prévue dans l'app ; 3) associez la montre depuis l'app en saisissant votre ID Huawei.\n⚠️ Important : sans ID Huawei (ou avec un ID erroné), la montre est réinitialisée aux paramètres d'usine. Si la montre demande d'effacer ses données, ne confirmez pas.",
-    "pt-PT": "A app é obra da Escosis (github.com/Escosis/WristMirror, código aberto): todo o mérito é seu. Nós só a distribuímos traduzida, sem ligação ao autor. Antes de a usar feche a Huawei Health.\nPrimeira ligação: 1) desemparelhe o relógio no menu Bluetooth do telemóvel; 2) encontre o seu ID Huawei com a função da app; 3) emparelhe o relógio a partir da app, introduzindo o seu ID Huawei.\n⚠️ Importante: sem ID Huawei (ou com um errado) o relógio é reposto nas definições de fábrica. Se o relógio pedir para apagar os dados, não confirme.",
-    "pt-BR": "O app é obra da Escosis (github.com/Escosis/WristMirror, código aberto): todo o mérito é dela. Nós só distribuímos traduzido, sem vínculo com o autor. Antes de usar feche o Huawei Health.\nPrimeira conexão: 1) desfaça o pareamento do relógio no menu Bluetooth do celular; 2) encontre seu ID Huawei com a função do app; 3) pareie o relógio pelo app, inserindo seu ID Huawei.\n⚠️ Importante: sem ID Huawei (ou com um errado) o relógio volta às configurações de fábrica. Se o relógio pedir para apagar os dados, não confirme.",
-    "bg": "Приложението е дело на Escosis (github.com/Escosis/WristMirror, с отворен код): цялата заслуга е негова. Ние само го разпространяваме преведено, без връзка с автора. Преди употреба затворете Huawei Health.\nПърво свързване: 1) разкачете часовника от менюто Bluetooth на телефона; 2) намерете своя Huawei ID с функцията на приложението; 3) сдвоете часовника от приложението, като въведете своя Huawei ID.\n⚠️ Важно: без Huawei ID (или с грешен) часовникът се връща към фабричните настройки. Ако часовникът поиска да изтрие данните си, не потвърждавайте.",
-    "tr": "Uygulama Escosis'in eseridir (github.com/Escosis/WristMirror, açık kaynak): tüm emek ona aittir. Biz yalnızca çevrilmiş olarak dağıtıyoruz, geliştiriciyle bir bağımız yok. Kullanmadan önce Huawei Health'i kapatın.\nİlk bağlantı: 1) saatin eşleştirmesini telefonun Bluetooth menüsünden kaldırın; 2) Huawei ID'nizi uygulamadaki özellikle bulun; 3) Huawei ID'nizi girerek saati uygulamadan eşleştirin.\n⚠️ Önemli: Huawei ID olmadan (veya yanlış bir ID ile) saat fabrika ayarlarına sıfırlanır. Saat verilerini silmeyi sorarsa onaylamayın.",
-    "de": "Die App ist ein Werk von Escosis (github.com/Escosis/WristMirror, Open Source): alle Anerkennung gebührt ihm. Wir verteilen sie nur übersetzt, ohne Verbindung zum Autor. Schließe vor der Nutzung Huawei Health.\nErste Verbindung: 1) entkopple die Uhr im Bluetooth-Menü des Handys; 2) finde deine Huawei-ID mit der Funktion der App; 3) kopple die Uhr über die App und gib dabei deine Huawei-ID ein.\n⚠️ Wichtig: ohne Huawei-ID (oder mit einer falschen) wird die Uhr auf die Werkseinstellungen zurückgesetzt. Wenn die Uhr fragt, ob ihre Daten gelöscht werden sollen, nicht bestätigen.",
-    "ru": "Приложение — работа Escosis (github.com/Escosis/WristMirror, открытый код): вся заслуга принадлежит автору. Мы только распространяем его в переводе и не связаны с автором. Перед использованием закройте Huawei Health.\nПервое подключение: 1) отвяжите часы в меню Bluetooth телефона; 2) найдите свой Huawei ID с помощью специальной функции приложения; 3) выполните сопряжение часов из приложения, введя свой Huawei ID.\n⚠️ Важно: без Huawei ID (или с неверным) часы сбрасываются до заводских настроек. Если часы просят стереть данные, не подтверждайте."
-   }
-  },
-  {
-   "id": "nextband",
-   "nome": "NextBand · Gateway Band",
-   "pkg": "it.gemini.band",
-   "icona": "nextband.png",
-   "versione": "0.0.92",
-   "sistemi": {
-    "xiaomi": {
-     "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayBand.apk",
-     "versione": "0.0.92",
-     "codice": 92
-    }
-   },
-   "desc": {
-    "it": "WhatsApp, Telegram e casa sulla Xiaomi Smart Band 11 NFC. Gateway Band va sul telefono: prende la chiave della band dal tuo account Xiaomi e installa NextBand sulla band, senza altri programmi.",
-    "en": "WhatsApp, Telegram and home on the Xiaomi Smart Band 11 NFC. Gateway Band goes on the phone: it gets the band key from your Xiaomi account and installs NextBand on the band, with no other programs.",
-    "es": "WhatsApp, Telegram y casa en la Xiaomi Smart Band 11 NFC. Gateway Band va en el teléfono: obtiene la clave de la pulsera de tu cuenta Xiaomi e instala NextBand en la pulsera, sin otros programas.",
-    "fr": "WhatsApp, Telegram et maison sur la Xiaomi Smart Band 11 NFC. Gateway Band va sur le téléphone : il récupère la clé du bracelet depuis ton compte Xiaomi et installe NextBand sur le bracelet, sans autre logiciel.",
-    "pt-PT": "WhatsApp, Telegram e casa na Xiaomi Smart Band 11 NFC. O Gateway Band vai no telemóvel: obtém a chave da pulseira da tua conta Xiaomi e instala o NextBand na pulseira, sem outros programas.",
-    "pt-BR": "WhatsApp, Telegram e casa na Xiaomi Smart Band 11 NFC. O Gateway Band vai no celular: pega a chave da pulseira da sua conta Xiaomi e instala o NextBand na pulseira, sem outros programas.",
-    "bg": "WhatsApp, Telegram и дом на Xiaomi Smart Band 11 NFC. Gateway Band е на телефона: взима ключа на гривната от акаунта ти в Xiaomi и инсталира NextBand на гривната, без други програми.",
-    "tr": "Xiaomi Smart Band 11 NFC'de WhatsApp, Telegram ve ev. Gateway Band telefona yüklenir: bileklik anahtarını Xiaomi hesabınızdan alır ve NextBand'i başka program olmadan bilekliğe yükler.",
-    "de": "WhatsApp, Telegram und Zuhause auf dem Xiaomi Smart Band 11 NFC. Gateway Band kommt aufs Handy: es holt den Schlüssel des Bands aus deinem Xiaomi-Konto und installiert NextBand auf dem Band, ohne weitere Programme.",
-    "ru": "WhatsApp, Telegram и дом на Xiaomi Smart Band 11 NFC. Gateway Band ставится на телефон: берёт ключ браслета из вашего аккаунта Xiaomi и устанавливает NextBand на браслет без других программ."
-   },
-   "avviso": {
-    "it": "Funziona sulla Xiaomi Smart Band 11 e sulle band con firmware cinese. Sulle Band 9, 10 e 10 Pro con firmware Global Xiaomi ha tolto l'installazione di app esterne: lì NextBand non si può installare. Serve Gateway con WhatsApp diretto (e Telegram diretto per Telegram) e Mi Fitness collegata alla band. Per installare NextBand Mi Fitness va fermata per qualche secondo: Gateway Band spiega come. La band non ha il microfono: niente vocali dalla band.",
-    "en": "Works on the Xiaomi Smart Band 11 and on bands with Chinese firmware. On Band 9, 10 and 10 Pro with Global firmware Xiaomi removed third-party app installation: NextBand cannot be installed there. Requires Gateway with Direct WhatsApp (and Direct Telegram for Telegram) and Mi Fitness connected to the band. To install NextBand, Mi Fitness must be stopped for a few seconds: Gateway Band explains how. The band has no microphone: no voice notes from the band.",
-    "es": "Funciona en la Xiaomi Smart Band 11 y en pulseras con firmware chino. En las Band 9, 10 y 10 Pro con firmware Global Xiaomi quitó la instalación de apps externas: allí NextBand no se puede instalar. Necesita Gateway con WhatsApp directo (y Telegram directo para Telegram) y Mi Fitness conectada a la pulsera. Para instalar NextBand hay que detener Mi Fitness unos segundos: Gateway Band explica cómo. La pulsera no tiene micrófono: no se envían audios desde la pulsera.",
-    "fr": "Fonctionne sur le Xiaomi Smart Band 11 et sur les bracelets au firmware chinois. Sur les Band 9, 10 et 10 Pro au firmware Global, Xiaomi a supprimé l'installation d'apps externes : NextBand ne peut pas y être installé. Nécessite Gateway avec WhatsApp direct (et Telegram direct pour Telegram) et Mi Fitness connectée au bracelet. Pour installer NextBand, Mi Fitness doit être arrêtée quelques secondes : Gateway Band explique comment. Le bracelet n'a pas de micro : pas de vocaux depuis le bracelet.",
-    "pt-PT": "Funciona na Xiaomi Smart Band 11 e nas pulseiras com firmware chinês. Nas Band 9, 10 e 10 Pro com firmware Global a Xiaomi retirou a instalação de apps externas: aí o NextBand não pode ser instalado. Precisa do Gateway com WhatsApp direto (e Telegram direto para o Telegram) e do Mi Fitness ligado à pulseira. Para instalar o NextBand é preciso parar o Mi Fitness alguns segundos: o Gateway Band explica como. A pulseira não tem microfone: não se enviam áudios a partir da pulseira.",
-    "pt-BR": "Funciona na Xiaomi Smart Band 11 e em pulseiras com firmware chinês. Nas Band 9, 10 e 10 Pro com firmware Global a Xiaomi removeu a instalação de apps externos: nelas o NextBand não pode ser instalado. Precisa do Gateway com WhatsApp direto (e Telegram direto para o Telegram) e do Mi Fitness conectado à pulseira. Para instalar o NextBand é preciso parar o Mi Fitness por alguns segundos: o Gateway Band explica como. A pulseira não tem microfone: não dá para enviar áudios pela pulseira.",
-    "bg": "Работи на Xiaomi Smart Band 11 и на гривни с китайски фърмуер. На Band 9, 10 и 10 Pro с Global фърмуер Xiaomi е премахнала инсталирането на външни приложения: там NextBand не може да се инсталира. Нужни са Gateway с директен WhatsApp (и директен Telegram за Telegram) и Mi Fitness, свързана с гривната. За да инсталираш NextBand, Mi Fitness трябва да се спре за няколко секунди: Gateway Band обяснява как. Гривната няма микрофон: без гласови съобщения от гривната.",
-    "tr": "Xiaomi Smart Band 11'de ve Çin yazılımlı bilekliklerde çalışır. Global yazılımlı Band 9, 10 ve 10 Pro'da Xiaomi harici uygulama kurulumunu kaldırdı: orada NextBand kurulamaz. Doğrudan WhatsApp (Telegram için doğrudan Telegram) açık Gateway ve bilekliğe bağlı Mi Fitness gerekir. NextBand'i yüklemek için Mi Fitness birkaç saniye durdurulmalıdır: Gateway Band nasıl yapılacağını anlatır. Bileklikte mikrofon yok: bileklikten sesli mesaj gönderilemez.",
-    "de": "Funktioniert auf dem Xiaomi Smart Band 11 und auf Bändern mit chinesischer Firmware. Auf Band 9, 10 und 10 Pro mit Global-Firmware hat Xiaomi die Installation fremder Apps entfernt: dort lässt sich NextBand nicht installieren. Benötigt Gateway mit WhatsApp direkt (und Telegram direkt für Telegram) und Mi Fitness, verbunden mit dem Band. Zum Installieren von NextBand muss Mi Fitness ein paar Sekunden beendet werden: Gateway Band erklärt, wie. Das Band hat kein Mikrofon: keine Sprachnachrichten vom Band.",
-    "ru": "Работает на Xiaomi Smart Band 11 и на браслетах с китайской прошивкой. На Band 9, 10 и 10 Pro с глобальной прошивкой Xiaomi убрала установку сторонних приложений: там NextBand не установить. Нужны Gateway с прямым WhatsApp (и прямым Telegram для Telegram) и Mi Fitness, подключённая к браслету. Чтобы установить NextBand, Mi Fitness нужно остановить на несколько секунд: Gateway Band объясняет, как. У браслета нет микрофона: голосовые с браслета не отправить."
-   },
-   "funzioni": {
-    "it": "Ultime chat di WhatsApp e Telegram insieme, con colori diversi\nChat complete di WhatsApp e Telegram, con le cartelle di Telegram\nMessaggi con le miniature delle foto\nRisposte rapide (pressione lunga)\nTastiera T9 con tasti grandi\nRisposte intelligenti proposte da Gemini\nDomande: agenda, sveglia, domande salvate\nVocali trascritti in testo o ascoltati sul telefono\nCasa: comandi rapidi e dispositivi di Google Home\nInstallazione e aggiornamento di NextBand dal telefono",
-    "en": "Latest WhatsApp and Telegram chats together, in different colors\nFull WhatsApp and Telegram chats, with Telegram folders\nMessages with photo thumbnails\nQuick replies (long press)\nT9 keypad with big keys\nSmart replies suggested by Gemini\nQuestions: agenda, alarm, saved questions\nVoice notes as text or played on the phone\nHome: quick commands and Google Home devices\nNextBand installed and updated from the phone",
-    "es": "Últimos chats de WhatsApp y Telegram juntos, con colores distintos\nChats completos de WhatsApp y Telegram, con las carpetas de Telegram\nMensajes con miniaturas de las fotos\nRespuestas rápidas (pulsación larga)\nTeclado T9 con teclas grandes\nRespuestas inteligentes de Gemini\nPreguntas: agenda, alarma, preguntas guardadas\nAudios transcritos o escuchados en el teléfono\nCasa: órdenes rápidas y dispositivos de Google Home\nInstalación y actualización de NextBand desde el teléfono",
-    "fr": "Dernières discussions WhatsApp et Telegram ensemble, en couleurs différentes\nDiscussions WhatsApp et Telegram complètes, avec les dossiers Telegram\nMessages avec miniatures des photos\nRéponses rapides (appui long)\nClavier T9 à grandes touches\nRéponses intelligentes de Gemini\nQuestions : agenda, alarme, questions enregistrées\nVocaux transcrits ou écoutés sur le téléphone\nMaison : commandes rapides et appareils Google Home\nInstallation et mise à jour de NextBand depuis le téléphone",
-    "pt-PT": "Últimas conversas de WhatsApp e Telegram juntas, com cores diferentes\nConversas completas de WhatsApp e Telegram, com as pastas do Telegram\nMensagens com miniaturas das fotos\nRespostas rápidas (toque longo)\nTeclado T9 com teclas grandes\nRespostas inteligentes do Gemini\nPerguntas: agenda, alarme, perguntas guardadas\nÁudios transcritos ou ouvidos no telemóvel\nCasa: comandos rápidos e dispositivos Google Home\nInstalação e atualização do NextBand a partir do telemóvel",
-    "pt-BR": "Últimas conversas do WhatsApp e Telegram juntas, com cores diferentes\nConversas completas do WhatsApp e Telegram, com as pastas do Telegram\nMensagens com miniaturas das fotos\nRespostas rápidas (toque longo)\nTeclado T9 com teclas grandes\nRespostas inteligentes do Gemini\nPerguntas: agenda, alarme, perguntas salvas\nÁudios transcritos ou ouvidos no celular\nCasa: comandos rápidos e dispositivos Google Home\nInstalação e atualização do NextBand pelo celular",
-    "bg": "Последните чатове в WhatsApp и Telegram заедно, в различни цветове\nПълни чатове в WhatsApp и Telegram, с папките на Telegram\nСъобщения с миниатюри на снимките\nБързи отговори (продължително натискане)\nКлавиатура T9 с големи бутони\nУмни отговори от Gemini\nВъпроси: програма, аларма, запазени въпроси\nГласови съобщения като текст или на телефона\nДом: бързи команди и устройства на Google Home\nИнсталиране и обновяване на NextBand от телефона",
-    "tr": "Son WhatsApp ve Telegram sohbetleri bir arada, farklı renklerde\nTelegram klasörleriyle eksiksiz WhatsApp ve Telegram sohbetleri\nFotoğraf küçük resimli mesajlar\nHızlı yanıtlar (uzun basma)\nBüyük tuşlu T9 klavye\nGemini'den akıllı yanıtlar\nSorular: ajanda, alarm, kayıtlı sorular\nYazıya çevrilen ya da telefonda dinlenen sesli mesajlar\nEv: hızlı komutlar ve Google Home cihazları\nNextBand'in telefondan yüklenmesi ve güncellenmesi",
-    "de": "Letzte WhatsApp- und Telegram-Chats zusammen, in verschiedenen Farben\nVollständige WhatsApp- und Telegram-Chats, mit Telegram-Ordnern\nNachrichten mit Fotovorschau\nSchnellantworten (lange drücken)\nT9-Tastatur mit großen Tasten\nIntelligente Antworten von Gemini\nFragen: Termine, Wecker, gespeicherte Fragen\nSprachnachrichten als Text oder auf dem Handy abgespielt\nZuhause: Schnellbefehle und Google-Home-Geräte\nNextBand vom Handy aus installieren und aktualisieren",
-    "ru": "Последние чаты WhatsApp и Telegram вместе, разными цветами\nПолные чаты WhatsApp и Telegram, с папками Telegram\nСообщения с миниатюрами фото\nБыстрые ответы (долгое нажатие)\nКлавиатура T9 с крупными кнопками\nУмные ответы от Gemini\nВопросы: планы, будильник, сохранённые вопросы\nГолосовые в виде текста или на телефоне\nДом: быстрые команды и устройства Google Home\nУстановка и обновление NextBand с телефона"
-   },
-   "novita": {
-    "it": "Installazione più affidabile: un'operazione alla volta, ripresa automatica se la band si ferma, Mi Fitness riaperta da sola alla fine. Pagina Notifiche con testi più grandi e «Carica altre». Un avviso per contatto e niente avvisi per le chat silenziate. Un avviso per contatto: più messaggi della stessa persona nello stesso avviso, la band vibra di nuovo solo dopo 30 secondi; l'avviso resta 30 minuti in NextBand. Emoji leggibili anche nella notifica che fa vibrare la band. Avviso con due icone: Home e Chiudi (torna al quadrante). Tasto Home più grande in ogni pagina. Nomi scritti con lettere decorative leggibili sulla band. Dopo un'installazione Gateway Band si ricollega da sola a Mi Fitness. Icone al posto delle pillole: tasto Home con la casetta in ogni pagina, pagina Telefono con le icone su due colonne e le icone vere delle app scelte e di Google Home (scaricate una volta sola). Nuova pagina Notifiche: le notifiche del telefono delle ultime 24 ore, con Rispondi e Cancella. Home con icone nuove su due colonne, così le chat si vedono subito. Avvisi dei messaggi sulla band (da accendere in Gateway Band, «Avvisi sulla band»): la band vibra con la notifica, «Ignora» porta all'avviso con Rispondi, Apri chat e Home. Sveglia del telefono sulla band con Ferma e Posticipa. Pagina Agenda (7 giorni). Emoji sulla tastiera e reazioni ai messaggi (pressione lunga). Quadranti .bin installabili da Gateway Band. Elenco delle app sulla band e disinstallazione. Collegamento diretto senza spegnere e riaccendere il Bluetooth.",
-    "en": "More reliable installation: one operation at a time, automatic resume if the band stops, Mi Fitness reopened by itself at the end. Notifications page with bigger text and \"Load more\". One alert per contact and no alerts for muted chats. One alert per contact: several messages from the same person in the same alert, the band vibrates again only after 30 seconds; the alert stays 30 minutes in NextBand. Readable emoji also in the notification that makes the band vibrate. Alert with two icons: Home and Close (back to the watch face). Bigger Home button on every page. Names written with decorative letters readable on the band. After an installation Gateway Band reconnects to Mi Fitness by itself. Icons instead of pills: Home button with the little house on every page, Phone page with icons in two columns and the real icons of the chosen apps and of Google Home (downloaded only once). New Notifications page: the phone's notifications from the last 24 hours, with Reply and Delete. Home with new icons in two columns, so chats show up right away. Message alerts on the band (turn on in Gateway Band, \"Alerts on the band\"): the band vibrates with the notification, \"Ignore\" leads to the alert with Reply, Open chat and Home. Phone alarm on the band with Stop and Snooze. Agenda page (7 days). Emoji on the keypad and reactions to messages (long press). .bin watch faces installable from Gateway Band. List of apps on the band and uninstall. Direct connection without turning Bluetooth off and on.",
-    "es": "Instalación más fiable: una operación cada vez, reanudación automática si la pulsera se detiene, Mi Fitness se vuelve a abrir sola al final. Página Notificaciones con textos más grandes y «Cargar más». Un aviso por contacto y sin avisos de chats silenciados. Un aviso por contacto: varios mensajes de la misma persona en el mismo aviso, la pulsera vuelve a vibrar solo tras 30 segundos; el aviso se queda 30 minutos en NextBand. Emojis legibles también en la notificación que hace vibrar la pulsera. Aviso con dos iconos: Inicio y Cerrar (vuelve a la esfera). Botón Inicio más grande en cada página. Nombres escritos con letras decorativas legibles en la pulsera. Tras una instalación, Gateway Band se vuelve a conectar sola a Mi Fitness. Iconos en lugar de pastillas: botón Inicio con la casita en cada página, página Teléfono con iconos en dos columnas y los iconos reales de las apps elegidas y de Google Home (se descargan una sola vez). Nueva página Notificaciones: las notificaciones del teléfono de las últimas 24 horas, con Responder y Borrar. Inicio con iconos nuevos en dos columnas, para ver los chats enseguida. Avisos de mensajes en la pulsera (se activan en Gateway Band, «Avisos en la pulsera»): la pulsera vibra con la notificación, «Ignorar» lleva al aviso con Responder, Abrir chat e Inicio. Alarma del teléfono en la pulsera con Detener y Posponer. Página Agenda (7 días). Emojis en el teclado y reacciones a los mensajes (pulsación larga). Esferas .bin instalables desde Gateway Band. Lista de apps de la pulsera y desinstalación. Conexión directa sin apagar y encender el Bluetooth.",
-    "fr": "Installation plus fiable : une opération à la fois, reprise automatique si le bracelet s'arrête, Mi Fitness rouverte toute seule à la fin. Page Notifications avec des textes plus grands et « Charger plus ». Une alerte par contact et plus d'alertes pour les discussions en sourdine. Une alerte par contact : plusieurs messages de la même personne dans la même alerte, le bracelet ne vibre à nouveau qu'après 30 secondes ; l'alerte reste 30 minutes dans NextBand. Emoji lisibles aussi dans la notification qui fait vibrer le bracelet. Alerte avec deux icônes : Accueil et Fermer (retour au cadran). Bouton Accueil plus grand sur chaque page. Noms écrits avec des lettres décoratives lisibles sur le bracelet. Après une installation, Gateway Band se reconnecte tout seul à Mi Fitness. Des icônes à la place des pilules : bouton Accueil avec la petite maison sur chaque page, page Téléphone avec des icônes sur deux colonnes et les vraies icônes des apps choisies et de Google Home (téléchargées une seule fois). Nouvelle page Notifications : les notifications du téléphone des dernières 24 heures, avec Répondre et Effacer. Accueil avec de nouvelles icônes sur deux colonnes, pour voir tout de suite les discussions. Alertes de messages sur le bracelet (à activer dans Gateway Band, « Alertes sur le bracelet ») : le bracelet vibre avec la notification, « Ignorer » mène à l'alerte avec Répondre, Ouvrir la discussion et Accueil. Alarme du téléphone sur le bracelet avec Arrêter et Répéter. Page Agenda (7 jours). Emoji sur le clavier et réactions aux messages (appui long). Cadrans .bin installables depuis Gateway Band. Liste des apps du bracelet et désinstallation. Connexion directe sans éteindre et rallumer le Bluetooth.",
-    "pt-PT": "Instalação mais fiável: uma operação de cada vez, retoma automática se a pulseira parar, Mi Fitness reaberto sozinho no fim. Página Notificações com textos maiores e «Carregar mais». Um aviso por contacto e sem avisos das conversas silenciadas. Um aviso por contacto: várias mensagens da mesma pessoa no mesmo aviso, a pulseira só volta a vibrar após 30 segundos; o aviso fica 30 minutos no NextBand. Emojis legíveis também na notificação que faz vibrar a pulseira. Aviso com dois ícones: Início e Fechar (volta ao mostrador). Botão Início maior em cada página. Nomes escritos com letras decorativas legíveis na pulseira. Depois de uma instalação, o Gateway Band volta a ligar-se sozinho ao Mi Fitness. Ícones em vez de pílulas: botão Início com a casinha em cada página, página Telefone com ícones em duas colunas e os ícones verdadeiros das apps escolhidas e do Google Home (descarregados uma só vez). Nova página Notificações: as notificações do telemóvel das últimas 24 horas, com Responder e Apagar. Início com ícones novos em duas colunas, para ver logo as conversas. Avisos de mensagens na pulseira (ativar no Gateway Band, «Avisos na pulseira»): a pulseira vibra com a notificação, «Ignorar» leva ao aviso com Responder, Abrir conversa e Início. Alarme do telemóvel na pulseira com Parar e Adiar. Página Agenda (7 dias). Emojis no teclado e reações às mensagens (toque longo). Mostradores .bin instaláveis a partir do Gateway Band. Lista das apps da pulseira e desinstalação. Ligação direta sem desligar e ligar o Bluetooth.",
-    "pt-BR": "Instalação mais confiável: uma operação por vez, retomada automática se a pulseira parar, Mi Fitness reaberto sozinho no final. Página Notificações com textos maiores e \"Carregar mais\". Um aviso por contato e sem avisos das conversas silenciadas. Um aviso por contato: várias mensagens da mesma pessoa no mesmo aviso, a pulseira só vibra de novo depois de 30 segundos; o aviso fica 30 minutos no NextBand. Emojis legíveis também na notificação que faz a pulseira vibrar. Aviso com dois ícones: Início e Fechar (volta ao mostrador). Botão Início maior em cada página. Nomes escritos com letras decorativas legíveis na pulseira. Depois de uma instalação, o Gateway Band se reconecta sozinho ao Mi Fitness. Ícones no lugar das pílulas: botão Início com a casinha em cada página, página Telefone com ícones em duas colunas e os ícones de verdade dos apps escolhidos e do Google Home (baixados uma vez só). Nova página Notificações: as notificações do celular das últimas 24 horas, com Responder e Apagar. Início com ícones novos em duas colunas, para ver as conversas logo. Avisos de mensagens na pulseira (ativar no Gateway Band, \"Avisos na pulseira\"): a pulseira vibra com a notificação, \"Ignorar\" leva ao aviso com Responder, Abrir conversa e Início. Alarme do celular na pulseira com Parar e Adiar. Página Agenda (7 dias). Emojis no teclado e reações às mensagens (toque longo). Mostradores .bin instaláveis pelo Gateway Band. Lista dos apps da pulseira e desinstalação. Conexão direta sem desligar e ligar o Bluetooth.",
-    "bg": "По-надеждно инсталиране: една операция наведнъж, автоматично продължаване, ако гривната спре, Mi Fitness се отваря сама накрая. Страница Известия с по-големи текстове и „Зареди още“. Едно известие на контакт и без известия от заглушени чатове. Едно известие на контакт: няколко съобщения от един човек в едно известие, гривната вибрира отново едва след 30 секунди; известието остава 30 минути в NextBand. Четими емоджи и в известието, което кара гривната да вибрира. Известие с две икони: Начало и Затвори (връщане към циферблата). По-голям бутон Начало на всяка страница. Имена с декоративни букви се четат на гривната. След инсталиране Gateway Band се свързва отново с Mi Fitness сам. Икони вместо хапчета: бутон Начало с къщичка на всяка страница, страница Телефон с икони в две колони и истинските икони на избраните приложения и на Google Home (изтеглят се само веднъж). Нова страница Известия: известията на телефона от последните 24 часа, с Отговори и Изтрий. Начален екран с нови икони в две колони, за да се виждат чатовете веднага. Известия за съобщения на гривната (включват се в Gateway Band, „Известия на гривната“): гривната вибрира с известието, „Игнорирай“ води до известието с Отговори, Отвори чата и Начало. Будилникът на телефона на гривната със Спри и Отложи. Страница Програма (7 дни). Емоджи на клавиатурата и реакции на съобщения (продължително натискане). Циферблати .bin, инсталирани от Gateway Band. Списък на приложенията на гривната и деинсталиране. Пряка връзка без изключване и включване на Bluetooth.",
-    "tr": "Daha güvenilir kurulum: aynı anda tek işlem, bileklik durursa otomatik devam, sonunda Mi Fitness kendiliğinden açılır. Daha büyük yazılı ve \"Daha fazla yükle\" düğmeli Bildirimler sayfası. Kişi başına bir uyarı, sessize alınmış sohbetlerden uyarı yok. Kişi başına bir uyarı: aynı kişiden gelen birden çok mesaj aynı uyarıda, bileklik ancak 30 saniye sonra yeniden titrer; uyarı NextBand'de 30 dakika kalır. Bilekliği titreten bildirimde de okunabilir emojiler. İki simgeli uyarı: Ana sayfa ve Kapat (kadrana döner). Her sayfada daha büyük Ana sayfa düğmesi. Süslü harflerle yazılmış adlar bileklikte okunur. Kurulumdan sonra Gateway Band Mi Fitness'a kendiliğinden yeniden bağlanır. Hap düğmeler yerine simgeler: her sayfada evcikli Ana sayfa düğmesi, iki sütun simgeli Telefon sayfası ve seçilen uygulamalarla Google Home'un gerçek simgeleri (yalnızca bir kez indirilir). Yeni Bildirimler sayfası: telefonun son 24 saatteki bildirimleri, Yanıtla ve Sil ile. Sohbetler hemen görünsün diye iki sütunda yeni simgeli ana sayfa. Bileklikte mesaj uyarıları (Gateway Band'de \"Bileklikte uyarılar\" ile açılır): bileklik bildirimle titrer, \"Yoksay\" Yanıtla, Sohbeti aç ve Ana sayfa içeren uyarıya götürür. Telefon alarmı bileklikte Durdur ve Ertele ile. Ajanda sayfası (7 gün). Klavyede emoji ve mesajlara tepkiler (uzun basma). Gateway Band'den yüklenebilen .bin kadranlar. Bileklikteki uygulamaların listesi ve kaldırma. Bluetooth'u kapatıp açmadan doğrudan bağlantı.",
-    "de": "Zuverlässigere Installation: eine Aktion nach der anderen, automatische Fortsetzung, wenn das Band stockt, Mi Fitness öffnet sich am Ende von selbst. Seite Mitteilungen mit größerer Schrift und „Mehr laden“. Ein Hinweis pro Kontakt und keine Hinweise für stummgeschaltete Chats. Ein Hinweis pro Kontakt: mehrere Nachrichten derselben Person im selben Hinweis, das Band vibriert erst nach 30 Sekunden erneut; der Hinweis bleibt 30 Minuten in NextBand. Lesbare Emojis auch in der Benachrichtigung, die das Band vibrieren lässt. Hinweis mit zwei Symbolen: Start und Schließen (zurück zum Zifferblatt). Größere Start-Taste auf jeder Seite. Namen mit Zierbuchstaben sind auf dem Band lesbar. Nach einer Installation verbindet sich Gateway Band von selbst wieder mit Mi Fitness. Symbole statt Pillen: Start-Taste mit dem Häuschen auf jeder Seite, Seite Telefon mit Symbolen in zwei Spalten und den echten Symbolen der gewählten Apps und von Google Home (nur einmal geladen). Neue Seite Mitteilungen: die Mitteilungen des Handys der letzten 24 Stunden, mit Antworten und Löschen. Startseite mit neuen Symbolen in zwei Spalten, damit die Chats sofort zu sehen sind. Nachrichtenhinweise auf dem Band (in Gateway Band unter „Hinweise auf dem Band“ einschalten): das Band vibriert mit der Benachrichtigung, „Ignorieren“ führt zum Hinweis mit Antworten, Chat öffnen und Start. Telefonwecker auf dem Band mit Stoppen und Schlummern. Seite Agenda (7 Tage). Emojis auf der Tastatur und Reaktionen auf Nachrichten (lange drücken). .bin-Zifferblätter aus Gateway Band installierbar. Liste der Apps auf dem Band und Deinstallation. Direktverbindung ohne Bluetooth aus- und einzuschalten.",
-    "ru": "Более надёжная установка: одна операция за раз, автоматическое продолжение, если браслет остановился, Mi Fitness открывается сама в конце. Страница «Уведомления» с более крупным текстом и «Загрузить ещё». Одно оповещение на контакт и никаких оповещений из чатов без звука. Одно оповещение на контакт: несколько сообщений от одного человека в одном оповещении, браслет снова вибрирует только через 30 секунд; оповещение остаётся в NextBand 30 минут. Читаемые эмодзи и в уведомлении, от которого вибрирует браслет. Оповещение с двумя значками: «Домой» и «Закрыть» (возврат к циферблату). Более крупная кнопка «Домой» на каждой странице. Имена, написанные декоративными буквами, читаются на браслете. После установки Gateway Band сам заново подключается к Mi Fitness. Значки вместо кнопок-таблеток: кнопка «Домой» с домиком на каждой странице, страница «Телефон» со значками в два столбца и настоящими значками выбранных приложений и Google Home (загружаются один раз). Новая страница «Уведомления»: уведомления телефона за последние 24 часа, с кнопками Ответить и Удалить. Главный экран с новыми значками в два столбца, чтобы чаты были видны сразу. Оповещения о сообщениях на браслете (включаются в Gateway Band, «Оповещения на браслете»): браслет вибрирует с уведомлением, «Игнорировать» ведёт к оповещению с кнопками Ответить, Открыть чат и Домой. Будильник телефона на браслете с кнопками Стоп и Отложить. Страница «Повестка» (7 дней). Эмодзи на клавиатуре и реакции на сообщения (долгое нажатие). Циферблаты .bin устанавливаются из Gateway Band. Список приложений на браслете и удаление. Прямое подключение без выключения и включения Bluetooth."
-   }
-  }
- ]
+  ]
 }
