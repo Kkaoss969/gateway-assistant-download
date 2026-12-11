@@ -1,0 +1,255 @@
+{
+  "modelli": [
+    {
+      "id": "balance2",
+      "nome": "Amazfit Balance 2",
+      "scade": "2026-12-18 17:45:43",
+      "fonti": [
+        9568512,
+        9568513,
+        9568515
+      ]
+    },
+    {
+      "id": "trex3pro48mm",
+      "nome": "Amazfit T-Rex 3 Pro (48mm)",
+      "scade": "2026-12-18 17:45:47",
+      "fonti": [
+        10551552,
+        10551553,
+        10551555
+      ]
+    },
+    {
+      "id": "trex3pro44mm",
+      "nome": "Amazfit T-Rex 3 Pro (44mm)",
+      "scade": "2026-12-18 17:45:52",
+      "fonti": [
+        10682624,
+        10682625,
+        10682627
+      ]
+    },
+    {
+      "id": "trex3",
+      "nome": "Amazfit T-Rex 3",
+      "scade": "2026-12-18 17:45:56",
+      "fonti": [
+        8716544,
+        8716545,
+        8716547
+      ]
+    },
+    {
+      "id": "trexultra2",
+      "nome": "Amazfit T-Rex Ultra 2",
+      "scade": "2026-12-18 17:46:00",
+      "fonti": [
+        10879232,
+        10879233,
+        10879235
+      ]
+    },
+    {
+      "id": "trexultra",
+      "nome": "Amazfit T-Rex Ultra",
+      "scade": "2026-12-18 17:46:04",
+      "fonti": [
+        6553856,
+        6553857
+      ]
+    },
+    {
+      "id": "balance3",
+      "nome": "Amazfit Balance 3",
+      "scade": "2026-12-18 17:46:08",
+      "fonti": [
+        11141376,
+        11141377,
+        11141379
+      ]
+    },
+    {
+      "id": "balance3ti",
+      "nome": "Amazfit Balance 3 Titanium",
+      "scade": "2026-12-18 17:46:12"
+    },
+    {
+      "id": "balance2xt",
+      "nome": "Amazfit Balance 2 XT",
+      "scade": "2026-12-18 17:46:16"
+    },
+    {
+      "id": "balance",
+      "nome": "Amazfit Balance",
+      "scade": "2026-12-18 17:46:21",
+      "fonti": [
+        8519936,
+        8519937,
+        8519939
+      ]
+    },
+    {
+      "id": "balanceultra",
+      "nome": "Amazfit Balance Ultra",
+      "scade": "2026-12-18 17:46:25",
+      "fonti": [
+        11075840,
+        11075841
+      ]
+    },
+    {
+      "id": "active3premium",
+      "nome": "Amazfit Active 3 Premium",
+      "scade": "2026-12-18 17:46:29"
+    },
+    {
+      "id": "active2round",
+      "nome": "Amazfit Active 2 (Round)",
+      "scade": "2026-12-18 17:46:33",
+      "fonti": [
+        8913152,
+        8913153,
+        8913155,
+        8913159
+      ]
+    },
+    {
+      "id": "active2nfcround",
+      "nome": "Amazfit Active 2 NFC (Round)",
+      "scade": "2026-12-18 17:46:37",
+      "fonti": [
+        10092800,
+        10092801,
+        10092803,
+        10092807
+      ]
+    },
+    {
+      "id": "activeedge",
+      "nome": "Amazfit Active Edge",
+      "scade": "2026-12-18 17:46:41",
+      "fonti": [
+        8388864,
+        8388865
+      ]
+    },
+    {
+      "id": "activemax",
+      "nome": "Amazfit Active Max",
+      "scade": "2026-12-18 17:46:45",
+      "fonti": [
+        10813697,
+        10813699
+      ]
+    },
+    {
+      "id": "cheetah2pro",
+      "nome": "Amazfit Cheetah 2 Pro",
+      "scade": "2026-12-18 17:46:49",
+      "fonti": [
+        11010304,
+        11010305,
+        11010307
+      ]
+    },
+    {
+      "id": "cheetah2ultra",
+      "nome": "Amazfit Cheetah 2 Ultra",
+      "scade": "2026-12-18 17:46:52",
+      "fonti": [
+        9961728,
+        9961729
+      ]
+    },
+    {
+      "id": "cheetahpro",
+      "nome": "Amazfit Cheetah Pro",
+      "scade": "2026-12-18 17:46:58",
+      "fonti": [
+        8126720,
+        8126721
+      ]
+    },
+    {
+      "id": "cheetahround",
+      "nome": "Amazfit Cheetah (Round)",
+      "scade": "2026-12-18 17:47:02",
+      "fonti": [
+        8192256,
+        8192257
+      ]
+    },
+    {
+      "id": "falcon",
+      "nome": "Amazfit Falcon",
+      "scade": "2026-12-18 17:47:07",
+      "fonti": [
+        414,
+        415
+      ]
+    },
+    {
+      "id": "bip6",
+      "nome": "Amazfit Bip 6",
+      "scade": "2026-12-18 17:47:11",
+      "fonti": [
+        9765120,
+        9765121,
+        10158337
+      ]
+    },
+    {
+      "id": "bipmax",
+      "nome": "Amazfit Bip Max",
+      "scade": "2026-12-18 17:47:15",
+      "fonti": [
+        11206915
+      ]
+    },
+    {
+      "id": "active2square",
+      "nome": "Amazfit Active 2 (Square)",
+      "scade": "2026-12-18 17:47:18",
+      "fonti": [
+        10223872,
+        10223873,
+        10223875
+      ]
+    },
+    {
+      "id": "active2nfcsquare",
+      "nome": "Amazfit Active 2 NFC (Square)",
+      "scade": "2026-12-18 17:47:22"
+    },
+    {
+      "id": "active",
+      "nome": "Amazfit Active",
+      "scade": "2026-12-18 17:47:26",
+      "fonti": [
+        8323328,
+        8323329
+      ]
+    },
+    {
+      "id": "gts4",
+      "nome": "Amazfit GTS 4",
+      "scade": "2026-12-18 17:47:31",
+      "fonti": [
+        7995648,
+        7995649
+      ]
+    },
+    {
+      "id": "cheetahsquare",
+      "nome": "Amazfit Cheetah (Square)",
+      "scade": "2026-12-18 17:47:35",
+      "fonti": [
+        8257793
+      ]
+    }
+  ],
+  "app": "Quadrante NextUp per Amazfit",
+  "versione": "0.0.1",
+  "aggiornato": "11/12/2026 18:47"
+}
