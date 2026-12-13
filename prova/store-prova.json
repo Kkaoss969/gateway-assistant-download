@@ -263,7 +263,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.1",
+     "versione": "0.0.2",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono. Prima versione di prova.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone. First test version.",
