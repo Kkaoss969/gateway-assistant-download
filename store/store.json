@@ -41,7 +41,7 @@
     },
     "amazfit": {
      "qr": true,
-     "versione": "1.3.94",
+     "versione": "1.3.97",
      "desc": {
       "it": "L'assistente vocale sull'orologio Amazfit (Zepp OS): domande con Gemini, casa, messaggi, sveglie del telefono e avvisi.",
       "en": "The voice assistant on the Amazfit watch (Zepp OS): questions with Gemini, home, messages, phone alarms and alerts.",
@@ -55,16 +55,16 @@
       "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."
      },
      "novita": {
-      "it": "Le novità di ogni aggiornamento compaiono sull'orologio, sotto il pulsante, nella lingua dell'orologio.",
-      "en": "What's new in each update now appears on the watch, under the button, in the watch's language.",
-      "es": "Las novedades de cada actualización aparecen en el reloj, bajo el botón, en el idioma del reloj.",
-      "fr": "Les nouveautés de chaque mise à jour s'affichent sur la montre, sous le bouton, dans la langue de la montre.",
-      "pt-PT": "As novidades de cada atualização aparecem no relógio, por baixo do botão, no idioma do relógio.",
-      "pt-BR": "As novidades de cada atualização aparecem no relógio, abaixo do botão, no idioma do relógio.",
-      "bg": "Новостите във всяко обновление се показват на часовника, под бутона, на езика на часовника.",
-      "tr": "Her güncellemenin yenilikleri saatte, düğmenin altında, saatin dilinde görünür.",
-      "de": "Die Neuheiten jedes Updates erscheinen auf der Uhr unter der Schaltfläche, in der Sprache der Uhr.",
-      "ru": "Новое в каждом обновлении показывается на часах под кнопкой, на языке часов."
+      "it": "• Centro notifiche: una riga per contatto, con Rispondi, reazioni, risposte intelligenti, foto e GIF\n• Scheda rapida «Notifiche Live» a destra del quadrante: si apre col tocco o con la corona\n• Icone di chi scrive nella Cronologia; l'icona della Cronologia diventa arancione con notifiche da leggere",
+      "en": "• Notification center: one row per contact, with Reply, reactions, smart replies, photos and GIFs\n• «Live Notifications» shortcut card to the right of the watch face: opens with a tap or the crown\n• Sender icons in the History; the History icon turns orange when there are unread notifications",
+      "es": "• Centro de notificaciones: una fila por contacto, con Responder, reacciones, respuestas inteligentes, fotos y GIF\n• Tarjeta rápida «Notificaciones Live» a la derecha de la esfera: se abre con un toque o con la corona\n• Iconos de quien escribe en el Historial; el icono del Historial se vuelve naranja con notificaciones sin leer",
+      "fr": "• Centre de notifications : une ligne par contact, avec Répondre, réactions, réponses intelligentes, photos et GIF\n• Carte rapide « Notifications Live » à droite du cadran : s'ouvre d'un toucher ou avec la couronne\n• Icônes des expéditeurs dans l'Historique ; l'icône de l'Historique devient orange avec des notifications non lues",
+      "pt-PT": "• Centro de notificações: uma linha por contacto, com Responder, reações, respostas inteligentes, fotos e GIF\n• Cartão rápido «Notificações Live» à direita do mostrador: abre com um toque ou com a coroa\n• Ícones de quem escreve no Histórico; o ícone do Histórico fica laranja com notificações por ler",
+      "pt-BR": "• Central de notificações: uma linha por contato, com Responder, reações, respostas inteligentes, fotos e GIFs\n• Cartão rápido «Notificações Live» à direita do mostrador: abre com um toque ou com a coroa\n• Ícones de quem escreve no Histórico; o ícone do Histórico fica laranja com notificações não lidas",
+      "bg": "• Център за известия: един ред за контакт, с Отговор, реакции, умни отговори, снимки и GIF\n• Бърза карта «Известия Live» вдясно от циферблата: отваря се с докосване или с короната\n• Икони на подателите в Историята; иконата на Историята става оранжева при непрочетени известия",
+      "tr": "• Bildirim merkezi: kişi başına bir satır; Yanıtla, tepkiler, akıllı yanıtlar, fotoğraflar ve GIF'ler\n• Saat kadranının sağında «Live Bildirimleri» kısayol kartı: dokunarak ya da kuronla açılır\n• Geçmişte gönderen simgeleri; okunmamış bildirim varken Geçmiş simgesi turuncu olur",
+      "de": "• Benachrichtigungszentrale: eine Zeile pro Kontakt, mit Antworten, Reaktionen, intelligenten Antworten, Fotos und GIFs\n• Schnellkarte «Live-Benachrichtigungen» rechts vom Zifferblatt: öffnet per Tippen oder mit der Krone\n• Absendersymbole im Verlauf; das Verlaufssymbol wird bei ungelesenen Benachrichtigungen orange",
+      "ru": "• Центр уведомлений: одна строка на контакт, с Ответом, реакциями, умными ответами, фото и GIF\n• Быстрая карточка «Уведомления Live» справа от циферблата: открывается касанием или колёсиком\n• Значки отправителей в Истории; значок Истории становится оранжевым при непрочитанных уведомлениях"
      }
     },
     "harmony": {
@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.2",
+     "versione": "0.0.3",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Video e GIF dei messaggi si guardano sull'orologio, con l'audio (tocca il ▶ sulla miniatura).",
-      "en": "Message videos and GIFs play on the watch, with sound (tap ▶ on the thumbnail).",
-      "es": "Los vídeos y GIF de los mensajes se ven en el reloj, con sonido (toca ▶ en la miniatura).",
-      "fr": "Les vidéos et GIF des messages se regardent sur la montre, avec le son (touchez ▶ sur la miniature).",
-      "pt-PT": "Os vídeos e GIF das mensagens veem-se no relógio, com som (toque em ▶ na miniatura).",
-      "pt-BR": "Vídeos e GIFs das mensagens rodam no relógio, com som (toque em ▶ na miniatura).",
-      "bg": "Видеата и GIF-овете от съобщенията се гледат на часовника, със звук (докоснете ▶ върху миниатюрата).",
-      "tr": "Mesajlardaki videolar ve GIF'ler saatte sesli oynatılır (küçük resimdeki ▶ simgesine dokunun).",
-      "de": "Videos und GIFs aus Nachrichten laufen auf der Uhr, mit Ton (▶ auf dem Vorschaubild antippen).",
-      "ru": "Видео и GIF из сообщений воспроизводятся на часах со звуком (нажмите ▶ на миниатюре)."
+      "it": "Scheda rapida «Notifiche NextUp» a destra del quadrante (tocco o corona); foto, GIF ed emoji dei messaggi anche sul quadrante NextUp.",
+      "en": "«NextUp Notifications» shortcut card to the right of the watch face (tap or crown); message photos, GIFs and emoji also on the NextUp watch face.",
+      "es": "Tarjeta rápida «Notificaciones NextUp» a la derecha de la esfera (toque o corona); fotos, GIF y emoji de los mensajes también en la esfera NextUp.",
+      "fr": "Carte rapide « Notifications NextUp » à droite du cadran (toucher ou couronne) ; photos, GIF et emoji des messages aussi sur le cadran NextUp.",
+      "pt-PT": "Cartão rápido «Notificações NextUp» à direita do mostrador (toque ou coroa); fotos, GIF e emoji das mensagens também no mostrador NextUp.",
+      "pt-BR": "Cartão rápido «Notificações NextUp» à direita do mostrador (toque ou coroa); fotos, GIFs e emojis das mensagens também no mostrador NextUp.",
+      "bg": "Бърза карта «Известия NextUp» вдясно от циферблата (докосване или корона); снимки, GIF и емоджи от съобщенията и на циферблата NextUp.",
+      "tr": "Saat kadranının sağında «NextUp Bildirimleri» kısayol kartı (dokunma veya kuron); mesaj fotoğrafları, GIF'ler ve emojiler NextUp kadranında da.",
+      "de": "Schnellkarte «NextUp-Benachrichtigungen» rechts vom Zifferblatt (Tippen oder Krone); Fotos, GIFs und Emoji der Nachrichten auch auf dem NextUp-Zifferblatt.",
+      "ru": "Быстрая карточка «Уведомления NextUp» справа от циферблата (касание или колёсико); фото, GIF и эмодзи из сообщений и на циферблате NextUp."
      }
     }
    },
