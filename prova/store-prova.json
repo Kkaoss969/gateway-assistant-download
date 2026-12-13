@@ -260,7 +260,35 @@
    "versione": "0.1.0-180",
    "sistemi": {
     "huawei": "NextGram.apk",
-    "wear": "NextGram.apk"
+    "wear": "NextGram.apk",
+    "amazfit": {
+     "qr": "prova/nextgram-amazfit/",
+     "versione": "0.0.1",
+     "desc": {
+      "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono. Prima versione di prova.",
+      "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone. First test version.",
+      "es": "Telegram en el reloj Amazfit (Zepp OS): chats y mensajes pasan por el Telegram directo de Gateway en el teléfono. Primera versión de prueba.",
+      "fr": "Telegram sur la montre Amazfit (Zepp OS) : les discussions et messages passent par le Telegram direct de Gateway sur le téléphone. Première version de test.",
+      "pt-PT": "Telegram no relógio Amazfit (Zepp OS): conversas e mensagens passam pelo Telegram direto do Gateway no telemóvel. Primeira versão de teste.",
+      "pt-BR": "Telegram no relógio Amazfit (Zepp OS): conversas e mensagens passam pelo Telegram direto do Gateway no celular. Primeira versão de teste.",
+      "bg": "Telegram на часовника Amazfit (Zepp OS): чатовете и съобщенията минават през директния Telegram на Gateway на телефона. Първа тестова версия.",
+      "tr": "Amazfit saatte Telegram (Zepp OS): sohbetler ve mesajlar telefondaki Gateway'in doğrudan Telegram'ı üzerinden geçer. İlk deneme sürümü.",
+      "de": "Telegram auf der Amazfit-Uhr (Zepp OS): Chats und Nachrichten laufen über das direkte Telegram von Gateway auf dem Telefon. Erste Testversion.",
+      "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне. Первая тестовая версия."
+     },
+     "novita": {
+      "it": "Prima versione: chat, messaggi, risposte scritte e vocali, foto, video, reazioni, avvisi e scheda «Notifiche NextGram». Serve Gateway aggiornato.",
+      "en": "First version: chats, messages, text and voice replies, photos, videos, reactions, alerts and the «NextGram Notifications» card. Needs an updated Gateway.",
+      "es": "Primera versión: chats, mensajes, respuestas escritas y de voz, fotos, vídeos, reacciones, avisos y la tarjeta «Notificaciones NextGram». Requiere Gateway actualizado.",
+      "fr": "Première version : discussions, messages, réponses écrites et vocales, photos, vidéos, réactions, alertes et carte « Notifications NextGram ». Nécessite Gateway à jour.",
+      "pt-PT": "Primeira versão: conversas, mensagens, respostas escritas e de voz, fotos, vídeos, reações, avisos e cartão «Notificações NextGram». Requer o Gateway atualizado.",
+      "pt-BR": "Primeira versão: conversas, mensagens, respostas escritas e de voz, fotos, vídeos, reações, avisos e cartão «Notificações NextGram». Requer o Gateway atualizado.",
+      "bg": "Първа версия: чатове, съобщения, писмени и гласови отговори, снимки, видеа, реакции, известия и карта «Известия NextGram». Нужен е обновен Gateway.",
+      "tr": "İlk sürüm: sohbetler, mesajlar, yazılı ve sesli yanıtlar, fotoğraflar, videolar, tepkiler, uyarılar ve «NextGram Bildirimleri» kartı. Güncel Gateway gerekir.",
+      "de": "Erste Version: Chats, Nachrichten, Text- und Sprachantworten, Fotos, Videos, Reaktionen, Hinweise und die Karte «NextGram-Benachrichtigungen». Aktuelles Gateway nötig.",
+      "ru": "Первая версия: чаты, сообщения, текстовые и голосовые ответы, фото, видео, реакции, оповещения и карточка «Уведомления NextGram». Нужен обновлённый Gateway."
+     }
+    }
    },
    "desc": {
     "it": "Telegram sull'orologio: chat, vocali, foto, sticker e avvisi, anche senza il telefono.",
