@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.87",
-    "codice": 398,
+    "versione": "4.88",
+    "codice": 399,
     "novita": {
-      "it": "• Avvisi di NextGram per Amazfit anche sul quadrante, come NextUp, con la chat giusta\n• Foto di chi scrive sul quadrante Amazfit anche da Telegram, dalla notifica del telefono o dalla rubrica\n• Telegram: la chat dell'avviso si apre anche quando Telegram manda il messaggio senza i dati di chi scrive (NextGram per Amazfit)",
-      "en": "• NextGram for Amazfit alerts also on the watch face, like NextUp, with the right chat\n• Sender photo on the Amazfit watch face also from Telegram, the phone notification or the contacts\n• Telegram: the alert's chat opens even when Telegram sends the message without the sender's details (NextGram for Amazfit)",
-      "es": "• Avisos de NextGram para Amazfit también en la esfera, como NextUp, con el chat correcto\n• Foto de quien escribe en la esfera Amazfit también desde Telegram, la notificación del teléfono o los contactos\n• Telegram: el chat del aviso se abre aunque Telegram envíe el mensaje sin los datos de quien escribe (NextGram para Amazfit)",
-      "fr": "• Alertes de NextGram pour Amazfit aussi sur le cadran, comme NextUp, avec la bonne discussion\n• Photo de l'expéditeur sur le cadran Amazfit aussi depuis Telegram, la notification du téléphone ou les contacts\n• Telegram : la discussion de l'alerte s'ouvre même quand Telegram envoie le message sans les infos de l'expéditeur (NextGram pour Amazfit)",
-      "pt-PT": "• Avisos do NextGram para Amazfit também no mostrador, como o NextUp, com a conversa certa\n• Foto de quem escreve no mostrador Amazfit também a partir do Telegram, da notificação do telemóvel ou dos contactos\n• Telegram: a conversa do aviso abre mesmo quando o Telegram envia a mensagem sem os dados de quem escreve (NextGram para Amazfit)",
-      "pt-BR": "• Avisos do NextGram para Amazfit também no mostrador, como o NextUp, com a conversa certa\n• Foto de quem escreve no mostrador Amazfit também pelo Telegram, pela notificação do celular ou pelos contatos\n• Telegram: a conversa do aviso abre mesmo quando o Telegram envia a mensagem sem os dados de quem escreve (NextGram para Amazfit)",
-      "bg": "• Известията на NextGram за Amazfit и на циферблата, като NextUp, с правилния чат\n• Снимка на подателя на циферблата Amazfit и от Telegram, от известието на телефона или от контактите\n• Telegram: чатът от известието се отваря дори когато Telegram изпрати съобщението без данните на подателя (NextGram за Amazfit)",
-      "tr": "• Amazfit için NextGram uyarıları NextUp gibi kadranda da, doğru sohbetle\n• Amazfit kadranında gönderenin fotoğrafı Telegram'dan, telefon bildiriminden veya rehberden de\n• Telegram: Telegram mesajı gönderenin bilgileri olmadan gönderse bile uyarının sohbeti açılır (Amazfit için NextGram)",
-      "de": "• Hinweise von NextGram für Amazfit auch auf dem Zifferblatt, wie bei NextUp, mit dem richtigen Chat\n• Foto des Absenders auf dem Amazfit-Zifferblatt auch aus Telegram, der Telefonbenachrichtigung oder den Kontakten\n• Telegram: Der Chat der Benachrichtigung öffnet sich auch, wenn Telegram die Nachricht ohne Absenderdaten schickt (NextGram für Amazfit)",
-      "ru": "• Оповещения NextGram для Amazfit и на циферблате, как у NextUp, с нужным чатом\n• Фото отправителя на циферблате Amazfit также из Telegram, уведомления телефона или контактов\n• Telegram: чат из уведомления открывается, даже если Telegram прислал сообщение без данных отправителя (NextGram для Amazfit)"
+      "it": "«Apri la pagina originale» dall'orologio funziona anche con lo schermo del telefono spento: prima arrivava una pagina bianca.",
+      "en": "\"Open original page\" from the watch now works with the phone screen off too: before, the page came up blank.",
+      "es": "«Abrir la página original» desde el reloj funciona también con la pantalla del teléfono apagada: antes llegaba una página en blanco.",
+      "fr": "« Ouvrir la page d'origine » depuis la montre fonctionne aussi écran du téléphone éteint : avant, la page arrivait blanche.",
+      "pt-PT": "«Abrir a página original» no relógio funciona também com o ecrã do telemóvel desligado: antes chegava uma página em branco.",
+      "pt-BR": "\"Abrir a página original\" no relógio funciona também com a tela do celular desligada: antes chegava uma página em branco.",
+      "bg": "„Отвори оригиналната страница“ от часовника работи и при изключен екран на телефона: преди страницата идваше бяла.",
+      "tr": "Saatten \"Orijinal sayfayı aç\" artık telefon ekranı kapalıyken de çalışıyor: önceden sayfa boş geliyordu.",
+      "de": "„Originalseite öffnen“ auf der Uhr funktioniert jetzt auch bei ausgeschaltetem Handybildschirm: vorher kam die Seite leer an.",
+      "ru": "«Открыть исходную страницу» с часов теперь работает и при выключенном экране телефона: раньше страница приходила пустой."
     }
   },
   "orologio": {
