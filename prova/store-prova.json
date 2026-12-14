@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Scheda rapida «Notifiche NextUp» a destra del quadrante (tocco o corona); foto, GIF ed emoji dei messaggi anche sul quadrante NextUp.",
-      "en": "«NextUp Notifications» shortcut card to the right of the watch face (tap or crown); message photos, GIFs and emoji also on the NextUp watch face.",
-      "es": "Tarjeta rápida «Notificaciones NextUp» a la derecha de la esfera (toque o corona); fotos, GIF y emoji de los mensajes también en la esfera NextUp.",
-      "fr": "Carte rapide « Notifications NextUp » à droite du cadran (toucher ou couronne) ; photos, GIF et emoji des messages aussi sur le cadran NextUp.",
-      "pt-PT": "Cartão rápido «Notificações NextUp» à direita do mostrador (toque ou coroa); fotos, GIF e emoji das mensagens também no mostrador NextUp.",
-      "pt-BR": "Cartão rápido «Notificações NextUp» à direita do mostrador (toque ou coroa); fotos, GIFs e emojis das mensagens também no mostrador NextUp.",
-      "bg": "Бърза карта «Известия NextUp» вдясно от циферблата (докосване или корона); снимки, GIF и емоджи от съобщенията и на циферблата NextUp.",
-      "tr": "Saat kadranının sağında «NextUp Bildirimleri» kısayol kartı (dokunma veya kuron); mesaj fotoğrafları, GIF'ler ve emojiler NextUp kadranında da.",
-      "de": "Schnellkarte «NextUp-Benachrichtigungen» rechts vom Zifferblatt (Tippen oder Krone); Fotos, GIFs und Emoji der Nachrichten auch auf dem NextUp-Zifferblatt.",
-      "ru": "Быстрая карточка «Уведомления NextUp» справа от циферблата (касание или колёсико); фото, GIF и эмодзи из сообщений и на циферблате NextUp."
+      "it": "Più veloce e leggera per la memoria: l'elenco si disegna mentre scorri, chat e foto salvate sull'orologio, una sola lingua in memoria. Scheda «Notifiche NextUp»; foto, GIF ed emoji sul quadrante.",
+      "en": "Faster and lighter on memory: the list is drawn as you scroll, chats and photos saved on the watch, a single language in memory. «NextUp Notifications» card; photos, GIFs and emoji on the watch face.",
+      "es": "Más rápida y ligera para la memoria: la lista se dibuja mientras te desplazas, chats y fotos guardados en el reloj, un solo idioma en memoria. Tarjeta «Notificaciones NextUp»; fotos, GIF y emoji en la esfera.",
+      "fr": "Plus rapide et plus légère en mémoire : la liste se dessine pendant le défilement, discussions et photos enregistrées sur la montre, une seule langue en mémoire. Carte « Notifications NextUp » ; photos, GIF et emoji sur le cadran.",
+      "pt-PT": "Mais rápida e leve para a memória: a lista desenha-se enquanto deslizas, conversas e fotos guardadas no relógio, um só idioma em memória. Cartão «Notificações NextUp»; fotos, GIF e emoji no mostrador.",
+      "pt-BR": "Mais rápido e leve para a memória: a lista é desenhada enquanto você rola, conversas e fotos salvas no relógio, um só idioma na memória. Cartão «Notificações NextUp»; fotos, GIFs e emojis no mostrador.",
+      "bg": "По-бърза и по-лека за паметта: списъкът се рисува, докато превърташ, чатове и снимки се пазят на часовника, само един език в паметта. Карта «Известия NextUp»; снимки, GIF и емоджи на циферблата.",
+      "tr": "Daha hızlı ve bellek için daha hafif: liste kaydırdıkça çizilir, sohbetler ve fotoğraflar saatte kaydedilir, bellekte tek dil. «NextUp Bildirimleri» kartı; kadranda fotoğraflar, GIF'ler ve emojiler.",
+      "de": "Schneller und sparsamer beim Speicher: Die Liste wird beim Scrollen gezeichnet, Chats und Fotos auf der Uhr gespeichert, nur eine Sprache im Speicher. Karte «NextUp-Benachrichtigungen»; Fotos, GIFs und Emoji auf dem Zifferblatt.",
+      "ru": "Быстрее и легче для памяти: список рисуется при прокрутке, чаты и фото сохраняются на часах, в памяти только один язык. Карточка «Уведомления NextUp»; фото, GIF и эмодзи на циферблате."
      }
     }
    },
@@ -277,16 +277,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне. Первая тестовая версия."
      },
      "novita": {
-      "it": "Cartelle e argomenti di Telegram senza chat doppie, canali e chat archiviate, foto dei gruppi, chat e foto salvate sull'orologio, più leggera per la memoria. Serve Gateway 4.85.",
-      "en": "Telegram folders and topics without duplicate chats, channels and archived chats, group photos, chats and photos saved on the watch, lighter on memory. Needs Gateway 4.85.",
-      "es": "Carpetas y temas de Telegram sin chats duplicados, canales y chats archivados, fotos de los grupos, chats y fotos guardados en el reloj, más ligera para la memoria. Requiere Gateway 4.85.",
-      "fr": "Dossiers et sujets Telegram sans discussions en double, canaux et discussions archivées, photos des groupes, discussions et photos enregistrées sur la montre, plus légère en mémoire. Nécessite Gateway 4.85.",
-      "pt-PT": "Pastas e tópicos do Telegram sem conversas repetidas, canais e conversas arquivadas, fotos dos grupos, conversas e fotos guardadas no relógio, mais leve para a memória. Requer o Gateway 4.85.",
-      "pt-BR": "Pastas e tópicos do Telegram sem conversas repetidas, canais e conversas arquivadas, fotos dos grupos, conversas e fotos salvas no relógio, mais leve para a memória. Requer o Gateway 4.85.",
-      "bg": "Папки и теми на Telegram без повторени чатове, канали и архивирани чатове, снимки на групите, чатове и снимки, запазени на часовника, по-лека за паметта. Нужен е Gateway 4.85.",
-      "tr": "Tekrarlanan sohbetler olmadan Telegram klasörleri ve konuları, kanallar ve arşivlenmiş sohbetler, grup fotoğrafları, saatte kaydedilen sohbetler ve fotoğraflar, bellek için daha hafif. Gateway 4.85 gerekir.",
-      "de": "Telegram-Ordner und -Themen ohne doppelte Chats, Kanäle und archivierte Chats, Gruppenfotos, auf der Uhr gespeicherte Chats und Fotos, sparsamer beim Speicher. Gateway 4.85 nötig.",
-      "ru": "Папки и темы Telegram без повторяющихся чатов, каналы и архивные чаты, фото групп, чаты и фото сохраняются на часах, меньше расход памяти. Нужен Gateway 4.85."
+      "it": "Prima versione per Amazfit: cartelle e argomenti di Telegram, canali e chat archiviate, risposte scritte e vocali, foto e video, avvisi e scheda «Notifiche NextGram». Serve Gateway 4.86.",
+      "en": "First version for Amazfit: Telegram folders and topics, channels and archived chats, text and voice replies, photos and videos, alerts and the «NextGram Notifications» card. Needs Gateway 4.86.",
+      "es": "Primera versión para Amazfit: carpetas y temas de Telegram, canales y chats archivados, respuestas escritas y de voz, fotos y vídeos, avisos y la tarjeta «Notificaciones NextGram». Requiere Gateway 4.86.",
+      "fr": "Première version pour Amazfit : dossiers et sujets Telegram, canaux et discussions archivées, réponses écrites et vocales, photos et vidéos, alertes et carte « Notifications NextGram ». Nécessite Gateway 4.86.",
+      "pt-PT": "Primeira versão para Amazfit: pastas e tópicos do Telegram, canais e conversas arquivadas, respostas escritas e de voz, fotos e vídeos, avisos e cartão «Notificações NextGram». Requer o Gateway 4.86.",
+      "pt-BR": "Primeira versão para Amazfit: pastas e tópicos do Telegram, canais e conversas arquivadas, respostas escritas e de voz, fotos e vídeos, avisos e cartão «Notificações NextGram». Requer o Gateway 4.86.",
+      "bg": "Първа версия за Amazfit: папки и теми на Telegram, канали и архивирани чатове, писмени и гласови отговори, снимки и видеа, известия и карта «Известия NextGram». Нужен е Gateway 4.86.",
+      "tr": "Amazfit için ilk sürüm: Telegram klasörleri ve konuları, kanallar ve arşivlenmiş sohbetler, yazılı ve sesli yanıtlar, fotoğraflar ve videolar, uyarılar ve «NextGram Bildirimleri» kartı. Gateway 4.86 gerekir.",
+      "de": "Erste Version für Amazfit: Telegram-Ordner und -Themen, Kanäle und archivierte Chats, Text- und Sprachantworten, Fotos und Videos, Hinweise und die Karte «NextGram-Benachrichtigungen». Gateway 4.86 nötig.",
+      "ru": "Первая версия для Amazfit: папки и темы Telegram, каналы и архивные чаты, текстовые и голосовые ответы, фото и видео, оповещения и карточка «Уведомления NextGram». Нужен Gateway 4.86."
      }
     }
    },
