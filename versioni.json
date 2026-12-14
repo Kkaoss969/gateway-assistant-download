@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.84",
-    "codice": 395,
+    "versione": "4.85",
+    "codice": 396,
     "novita": {
-      "it": "• Telegram per NextGram su Amazfit (Store di prova): cartelle di Telegram con le chat da leggere, argomenti dei gruppi, canali, bot e chat archiviate\n• Foto dei profili di persone, gruppi e canali, salvate sul telefono\n• Vocali dall'orologio nelle chat Telegram, anche in risposta e negli argomenti",
-      "en": "• Telegram for NextGram on Amazfit (test Store): Telegram folders with unread chats, group topics, channels, bots and archived chats\n• Profile photos of people, groups and channels, saved on the phone\n• Voice messages from the watch in Telegram chats, also as replies and in topics",
-      "es": "• Telegram para NextGram en Amazfit (Store de prueba): carpetas de Telegram con los chats sin leer, temas de los grupos, canales, bots y chats archivados\n• Fotos de perfil de personas, grupos y canales, guardadas en el teléfono\n• Mensajes de voz desde el reloj en los chats de Telegram, también como respuesta y en los temas",
-      "fr": "• Telegram pour NextGram sur Amazfit (Store de test) : dossiers Telegram avec les discussions non lues, sujets des groupes, canaux, bots et discussions archivées\n• Photos de profil des personnes, groupes et canaux, enregistrées sur le téléphone\n• Messages vocaux depuis la montre dans les discussions Telegram, aussi en réponse et dans les sujets",
-      "pt-PT": "• Telegram para o NextGram no Amazfit (Store de teste): pastas do Telegram com as conversas por ler, tópicos dos grupos, canais, bots e conversas arquivadas\n• Fotos de perfil de pessoas, grupos e canais, guardadas no telemóvel\n• Mensagens de voz a partir do relógio nas conversas do Telegram, também como resposta e nos tópicos",
-      "pt-BR": "• Telegram para o NextGram no Amazfit (Store de teste): pastas do Telegram com as conversas não lidas, tópicos dos grupos, canais, bots e conversas arquivadas\n• Fotos de perfil de pessoas, grupos e canais, salvas no celular\n• Mensagens de voz do relógio nas conversas do Telegram, também como resposta e nos tópicos",
-      "bg": "• Telegram за NextGram на Amazfit (тестов магазин): папки на Telegram с непрочетените чатове, теми на групите, канали, ботове и архивирани чатове\n• Профилни снимки на хора, групи и канали, запазени на телефона\n• Гласови съобщения от часовника в чатовете на Telegram, и като отговор, и в темите",
-      "tr": "• Amazfit'te NextGram için Telegram (deneme mağazası): okunmamış sohbetlerle Telegram klasörleri, grup konuları, kanallar, botlar ve arşivlenmiş sohbetler\n• Kişilerin, grupların ve kanalların profil fotoğrafları, telefonda kaydedilir\n• Saatten Telegram sohbetlerine sesli mesajlar, yanıt olarak ve konularda da",
-      "de": "• Telegram für NextGram auf Amazfit (Test-Store): Telegram-Ordner mit ungelesenen Chats, Gruppenthemen, Kanäle, Bots und archivierte Chats\n• Profilfotos von Personen, Gruppen und Kanälen, auf dem Telefon gespeichert\n• Sprachnachrichten von der Uhr in Telegram-Chats, auch als Antwort und in Themen",
-      "ru": "• Telegram для NextGram на Amazfit (тестовый магазин): папки Telegram с непрочитанными чатами, темы групп, каналы, боты и архивные чаты\n• Фото профиля людей, групп и каналов, сохраняются на телефоне\n• Голосовые сообщения с часов в чатах Telegram, в том числе ответом и в темах"
+      "it": "• La Home mostra anche NextGram sugli orologi Amazfit, verde se aggiornato e arancione se c'è una versione nuova nello Store\n• Cartelle di Telegram per NextGram su Amazfit senza chat doppie",
+      "en": "• The Home also shows NextGram on Amazfit watches, green when up to date and orange when a new version is in the Store\n• Telegram folders for NextGram on Amazfit without duplicate chats",
+      "es": "• La pantalla de inicio también muestra NextGram en los relojes Amazfit, verde si está actualizado y naranja si hay una versión nueva en el Store\n• Carpetas de Telegram para NextGram en Amazfit sin chats duplicados",
+      "fr": "• L'accueil affiche aussi NextGram sur les montres Amazfit, en vert s'il est à jour et en orange si une nouvelle version est dans le Store\n• Dossiers Telegram pour NextGram sur Amazfit sans discussions en double",
+      "pt-PT": "• O ecrã inicial mostra também o NextGram nos relógios Amazfit, verde se estiver atualizado e laranja se houver uma versão nova na Store\n• Pastas do Telegram para o NextGram no Amazfit sem conversas repetidas",
+      "pt-BR": "• A tela inicial mostra também o NextGram nos relógios Amazfit, verde se estiver atualizado e laranja se houver uma versão nova na Store\n• Pastas do Telegram para o NextGram no Amazfit sem conversas repetidas",
+      "bg": "• Началният екран показва и NextGram на часовниците Amazfit, в зелено ако е обновен и в оранжево ако в магазина има нова версия\n• Папки на Telegram за NextGram на Amazfit без повторени чатове",
+      "tr": "• Ana ekran Amazfit saatlerde NextGram'ı da gösterir: güncelse yeşil, Store'da yeni sürüm varsa turuncu\n• Amazfit'te NextGram için tekrarlanan sohbetler olmadan Telegram klasörleri",
+      "de": "• Die Startseite zeigt auch NextGram auf Amazfit-Uhren, grün wenn aktuell und orange wenn eine neue Version im Store ist\n• Telegram-Ordner für NextGram auf Amazfit ohne doppelte Chats",
+      "ru": "• Главный экран показывает и NextGram на часах Amazfit: зелёным, если обновлён, и оранжевым, если в магазине есть новая версия\n• Папки Telegram для NextGram на Amazfit без повторяющихся чатов"
     }
   },
   "orologio": {
