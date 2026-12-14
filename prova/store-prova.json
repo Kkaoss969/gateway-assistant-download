@@ -220,11 +220,11 @@
    "id": "quadrante",
    "nome": "Quadrante Live · NextUp",
    "icona": "quadrante.png",
-   "versione": "0.0.28",
+   "versione": "0.0.29",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/quadrante/",
-     "versione": "0.0.28",
+     "versione": "0.0.29",
      "desc": {
       "it": "Quadrante per Amazfit: ora, data, meteo, battito, passi e batteria, con le notifiche di Live e NextUp (foto, GIF ed emoji) direttamente sul quadrante. Versione di prova.",
       "en": "Watch face for Amazfit: time, date, weather, heart rate, steps and battery, with Live and NextUp notifications (photos, GIFs and emoji) right on the watch face. Test version.",
@@ -263,7 +263,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.13",
+     "versione": "0.0.14",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono. Prima versione di prova.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone. First test version.",
