@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.85",
-    "codice": 396,
+    "versione": "4.86",
+    "codice": 397,
     "novita": {
-      "it": "• La Home mostra anche NextGram sugli orologi Amazfit, verde se aggiornato e arancione se c'è una versione nuova nello Store\n• Cartelle di Telegram per NextGram su Amazfit senza chat doppie",
-      "en": "• The Home also shows NextGram on Amazfit watches, green when up to date and orange when a new version is in the Store\n• Telegram folders for NextGram on Amazfit without duplicate chats",
-      "es": "• La pantalla de inicio también muestra NextGram en los relojes Amazfit, verde si está actualizado y naranja si hay una versión nueva en el Store\n• Carpetas de Telegram para NextGram en Amazfit sin chats duplicados",
-      "fr": "• L'accueil affiche aussi NextGram sur les montres Amazfit, en vert s'il est à jour et en orange si une nouvelle version est dans le Store\n• Dossiers Telegram pour NextGram sur Amazfit sans discussions en double",
-      "pt-PT": "• O ecrã inicial mostra também o NextGram nos relógios Amazfit, verde se estiver atualizado e laranja se houver uma versão nova na Store\n• Pastas do Telegram para o NextGram no Amazfit sem conversas repetidas",
-      "pt-BR": "• A tela inicial mostra também o NextGram nos relógios Amazfit, verde se estiver atualizado e laranja se houver uma versão nova na Store\n• Pastas do Telegram para o NextGram no Amazfit sem conversas repetidas",
-      "bg": "• Началният екран показва и NextGram на часовниците Amazfit, в зелено ако е обновен и в оранжево ако в магазина има нова версия\n• Папки на Telegram за NextGram на Amazfit без повторени чатове",
-      "tr": "• Ana ekran Amazfit saatlerde NextGram'ı da gösterir: güncelse yeşil, Store'da yeni sürüm varsa turuncu\n• Amazfit'te NextGram için tekrarlanan sohbetler olmadan Telegram klasörleri",
-      "de": "• Die Startseite zeigt auch NextGram auf Amazfit-Uhren, grün wenn aktuell und orange wenn eine neue Version im Store ist\n• Telegram-Ordner für NextGram auf Amazfit ohne doppelte Chats",
-      "ru": "• Главный экран показывает и NextGram на часах Amazfit: зелёным, если обновлён, и оранжевым, если в магазине есть новая версия\n• Папки Telegram для NextGram на Amazfit без повторяющихся чатов"
+      "it": "• Avvisi di NextGram per Amazfit anche sul quadrante, come NextUp, con la chat giusta\n• Foto di chi scrive sul quadrante Amazfit anche da Telegram, dalla notifica del telefono o dalla rubrica",
+      "en": "• NextGram for Amazfit alerts also on the watch face, like NextUp, with the right chat\n• Sender photo on the Amazfit watch face also from Telegram, the phone notification or the contacts",
+      "es": "• Avisos de NextGram para Amazfit también en la esfera, como NextUp, con el chat correcto\n• Foto de quien escribe en la esfera Amazfit también desde Telegram, la notificación del teléfono o los contactos",
+      "fr": "• Alertes de NextGram pour Amazfit aussi sur le cadran, comme NextUp, avec la bonne discussion\n• Photo de l'expéditeur sur le cadran Amazfit aussi depuis Telegram, la notification du téléphone ou les contacts",
+      "pt-PT": "• Avisos do NextGram para Amazfit também no mostrador, como o NextUp, com a conversa certa\n• Foto de quem escreve no mostrador Amazfit também a partir do Telegram, da notificação do telemóvel ou dos contactos",
+      "pt-BR": "• Avisos do NextGram para Amazfit também no mostrador, como o NextUp, com a conversa certa\n• Foto de quem escreve no mostrador Amazfit também pelo Telegram, pela notificação do celular ou pelos contatos",
+      "bg": "• Известията на NextGram за Amazfit и на циферблата, като NextUp, с правилния чат\n• Снимка на подателя на циферблата Amazfit и от Telegram, от известието на телефона или от контактите",
+      "tr": "• Amazfit için NextGram uyarıları NextUp gibi kadranda da, doğru sohbetle\n• Amazfit kadranında gönderenin fotoğrafı Telegram'dan, telefon bildiriminden veya rehberden de",
+      "de": "• Hinweise von NextGram für Amazfit auch auf dem Zifferblatt, wie bei NextUp, mit dem richtigen Chat\n• Foto des Absenders auf dem Amazfit-Zifferblatt auch aus Telegram, der Telefonbenachrichtigung oder den Kontakten",
+      "ru": "• Оповещения NextGram для Amazfit и на циферблате, как у NextUp, с нужным чатом\n• Фото отправителя на циферблате Amazfit также из Telegram, уведомления телефона или контактов"
     }
   },
   "orologio": {
