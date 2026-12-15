@@ -16,7 +16,7 @@
     }
   },
   "orologio": {
-    "versione": "1.3.97",
+    "versione": "1.3.98",
     "novita": {
       "it": "Nuova voce «Testo delle notifiche» nelle impostazioni (notifica aperta, centro notifiche e cronologia più grandi), alone colorato sul bordo al primo ascolto, niente più errore della voce con le risposte brevissime, icone sul quadrante con i colori di Telegram e WhatsApp.",
       "en": "New «Notification text» setting (bigger open notification, notification center and history), colored glow on the edge at the first listen, no more voice error on very short answers, watch face icons in Telegram and WhatsApp colors.",
