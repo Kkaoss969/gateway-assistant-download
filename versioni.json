@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.92",
-    "codice": 403,
+    "versione": "4.93",
+    "codice": 404,
     "novita": {
-      "it": "Ricerca e verifica delle risposte di Live anche con la chiave Gemini gratuita: quando la ricerca Google dei modelli Gemini 3 non è disponibile, Gateway usa i modelli 2.5. Il diario spiega quale quota è finita.",
-      "en": "Live answer search and check also with the free Gemini key: when Google Search isn't available for Gemini 3 models, Gateway uses the 2.5 models. The log explains which quota ran out.",
-      "es": "Búsqueda y verificación de las respuestas de Live también con la clave gratuita de Gemini: cuando la búsqueda de Google no está disponible para los modelos Gemini 3, Gateway usa los modelos 2.5. El diario explica qué cuota se agotó.",
-      "fr": "Recherche et vérification des réponses de Live aussi avec la clé Gemini gratuite : quand la recherche Google n'est pas disponible pour les modèles Gemini 3, Gateway utilise les modèles 2.5. Le journal indique quel quota est épuisé.",
-      "pt-PT": "Pesquisa e verificação das respostas do Live também com a chave gratuita do Gemini: quando a pesquisa Google não está disponível para os modelos Gemini 3, o Gateway usa os modelos 2.5. O diário explica que quota se esgotou.",
-      "pt-BR": "Pesquisa e verificação das respostas do Live também com a chave gratuita do Gemini: quando a pesquisa Google não está disponível para os modelos Gemini 3, o Gateway usa os modelos 2.5. O diário explica qual cota acabou.",
-      "bg": "Търсене и проверка на отговорите на Live и с безплатния ключ за Gemini: когато търсенето в Google не е достъпно за моделите Gemini 3, Gateway използва моделите 2.5. Дневникът обяснява коя квота е изчерпана.",
-      "tr": "Ücretsiz Gemini anahtarıyla da Live yanıtlarının aranması ve doğrulanması: Gemini 3 modellerinde Google araması yoksa Gateway 2.5 modellerini kullanır. Günlük hangi kotanın bittiğini açıklar.",
-      "de": "Suche und Prüfung der Live-Antworten auch mit dem kostenlosen Gemini-Schlüssel: Ist die Google-Suche für Gemini-3-Modelle nicht verfügbar, nutzt Gateway die 2.5-Modelle. Das Protokoll erklärt, welches Kontingent aufgebraucht ist.",
-      "ru": "Поиск и проверка ответов Live и с бесплатным ключом Gemini: если поиск Google недоступен для моделей Gemini 3, Gateway использует модели 2.5. В журнале объясняется, какая квота закончилась."
+      "it": "Ricerca delle risposte di Live più veloce con la chiave Gemini gratuita: niente più tentativi con modelli che Google ha tolto.",
+      "en": "Faster Live answer search with the free Gemini key: no more attempts with models Google has removed.",
+      "es": "Búsqueda de respuestas de Live más rápida con la clave gratuita de Gemini: ya no se intenta con modelos que Google ha retirado.",
+      "fr": "Recherche des réponses de Live plus rapide avec la clé Gemini gratuite : plus d'essais avec des modèles retirés par Google.",
+      "pt-PT": "Pesquisa das respostas do Live mais rápida com a chave gratuita do Gemini: já não tenta modelos que a Google retirou.",
+      "pt-BR": "Pesquisa das respostas do Live mais rápida com a chave gratuita do Gemini: não tenta mais modelos que o Google removeu.",
+      "bg": "По-бързо търсене за отговорите на Live с безплатния ключ за Gemini: без опити с модели, премахнати от Google.",
+      "tr": "Ücretsiz Gemini anahtarıyla Live yanıt araması daha hızlı: Google'ın kaldırdığı modeller artık denenmiyor.",
+      "de": "Schnellere Suche für Live-Antworten mit dem kostenlosen Gemini-Schlüssel: keine Versuche mehr mit Modellen, die Google entfernt hat.",
+      "ru": "Более быстрый поиск ответов Live с бесплатным ключом Gemini: больше нет попыток с моделями, которые Google удалил."
     }
   },
   "orologio": {
