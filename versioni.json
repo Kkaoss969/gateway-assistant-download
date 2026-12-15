@@ -16,7 +16,7 @@
     }
   },
   "orologio": {
-    "versione": "1.3.98",
+    "versione": "1.3.99",
     "novita": {
       "it": "Quando la ricerca Google non è disponibile e Live risponde dai titoli delle notizie, non indovina più date e orari delle partite: li dice solo se i titoli li scrivono, altrimenti avvisa che non riesce a verificarli.",
       "en": "When Google Search isn't available and Live answers from news headlines, it no longer guesses match dates and times: it only says them if the headlines state them, otherwise it says it can't verify them.",
