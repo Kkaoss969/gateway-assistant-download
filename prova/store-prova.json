@@ -7,13 +7,13 @@
    "nome": "Live Assistant",
    "pkg": "it.gemini.live",
    "icona": "live.png",
-   "versione": "1.1.206 · 629",
+   "versione": "1.1.207 · 629",
    "sistemi": {
     "huawei": "LiveAssistant.apk",
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.131 · 628",
+     "versione": "1.1.132 · 628",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -27,21 +27,21 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Se un modello di Gemini Live non ha quota (per esempio i modelli più nuovi con la chiave gratuita), Live passa da solo al modello successivo invece di fermarsi per un'ora.",
-      "en": "If a Gemini Live model has no quota (for example the newest models with a free key), Live switches to the next model by itself instead of stopping for an hour.",
-      "es": "Si un modelo de Gemini Live no tiene cuota (por ejemplo los más nuevos con la clave gratuita), Live pasa solo al siguiente modelo en lugar de pararse una hora.",
-      "fr": "Si un modèle Gemini Live n'a pas de quota (par exemple les plus récents avec la clé gratuite), Live passe tout seul au modèle suivant au lieu de s'arrêter une heure.",
-      "pt-PT": "Se um modelo do Gemini Live não tiver quota (por exemplo os mais recentes com a chave gratuita), o Live passa sozinho para o modelo seguinte em vez de parar durante uma hora.",
-      "pt-BR": "Se um modelo do Gemini Live não tiver cota (por exemplo os mais novos com a chave gratuita), o Live passa sozinho para o próximo modelo em vez de parar por uma hora.",
-      "bg": "Ако даден модел на Gemini Live няма квота (например най-новите с безплатен ключ), Live сам минава към следващия модел, вместо да спира за един час.",
-      "tr": "Bir Gemini Live modelinin kotası yoksa (örneğin ücretsiz anahtarla en yeni modeller), Live bir saat durmak yerine kendiliğinden sonraki modele geçer.",
-      "de": "Hat ein Gemini-Live-Modell kein Kontingent (zum Beispiel die neuesten mit kostenlosem Schlüssel), wechselt Live selbst zum nächsten Modell, statt eine Stunde zu pausieren.",
-      "ru": "Если у модели Gemini Live нет квоты (например, у новейших моделей с бесплатным ключом), Live сам переходит к следующей модели, а не останавливается на час."
+      "it": "Quando la ricerca Google non è disponibile e Live risponde dai titoli delle notizie, non indovina più date e orari delle partite: li dice solo se i titoli li scrivono, altrimenti avvisa che non riesce a verificarli.",
+      "en": "When Google Search isn't available and Live answers from news headlines, it no longer guesses match dates and times: it only says them if the headlines state them, otherwise it says it can't verify them.",
+      "es": "Cuando la búsqueda de Google no está disponible y Live responde con los titulares, ya no adivina fechas y horas de los partidos: solo las dice si los titulares las indican; si no, avisa de que no puede verificarlas.",
+      "fr": "Quand la recherche Google n'est pas disponible et que Live répond à partir des titres, il ne devine plus les dates et heures des matchs : il ne les donne que si les titres les indiquent, sinon il prévient qu'il ne peut pas les vérifier.",
+      "pt-PT": "Quando a pesquisa Google não está disponível e o Live responde a partir dos títulos, já não adivinha datas e horas dos jogos: só as diz se os títulos as indicarem; caso contrário, avisa que não as consegue verificar.",
+      "pt-BR": "Quando a pesquisa Google não está disponível e o Live responde a partir das manchetes, ele não adivinha mais datas e horários dos jogos: só os diz se as manchetes os mostram; senão, avisa que não consegue verificá-los.",
+      "bg": "Когато търсенето в Google не е достъпно и Live отговаря по заглавията на новините, вече не гадае дати и часове на мачовете: казва ги само ако са в заглавията, иначе предупреждава, че не може да ги провери.",
+      "tr": "Google araması kullanılamadığında ve Live haber başlıklarından yanıt verdiğinde, maç tarih ve saatlerini artık tahmin etmez: yalnızca başlıklarda yazıyorsa söyler, yoksa doğrulayamadığını belirtir.",
+      "de": "Wenn die Google-Suche nicht verfügbar ist und Live aus Schlagzeilen antwortet, rät es keine Spieltermine und Uhrzeiten mehr: Es nennt sie nur, wenn sie in den Schlagzeilen stehen, sonst sagt es, dass es sie nicht prüfen kann.",
+      "ru": "Когда поиск Google недоступен и Live отвечает по заголовкам новостей, он больше не угадывает даты и время матчей: называет их, только если они есть в заголовках, иначе предупреждает, что не может их проверить."
      }
     },
     "amazfit": {
      "qr": true,
-     "versione": "1.3.98",
+     "versione": "1.3.99",
      "desc": {
       "it": "L'assistente vocale sull'orologio Amazfit (Zepp OS): domande con Gemini, casa, messaggi, sveglie del telefono e avvisi.",
       "en": "The voice assistant on the Amazfit watch (Zepp OS): questions with Gemini, home, messages, phone alarms and alerts.",
@@ -55,21 +55,21 @@
       "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."
      },
      "novita": {
-      "it": "Nuova voce «Testo delle notifiche» nelle impostazioni (notifica aperta, centro notifiche e cronologia più grandi), alone colorato sul bordo al primo ascolto, niente più errore della voce con le risposte brevissime, icone sul quadrante con i colori di Telegram e WhatsApp.",
-      "en": "New «Notification text» setting (bigger open notification, notification center and history), colored glow on the edge at the first listen, no more voice error on very short answers, watch face icons in Telegram and WhatsApp colors.",
-      "es": "Nuevo ajuste «Texto de las notificaciones» (notificación abierta, centro de notificaciones e historial más grandes), halo de color en el borde en la primera escucha, sin error de voz con respuestas muy cortas, iconos de la esfera con los colores de Telegram y WhatsApp.",
-      "fr": "Nouveau réglage «Texte des notifications» (notification ouverte, centre de notifications et historique plus grands), halo coloré sur le bord à la première écoute, plus d'erreur vocale avec les réponses très courtes, icônes du cadran aux couleurs de Telegram et WhatsApp.",
-      "pt-PT": "Nova opção «Texto das notificações» (notificação aberta, centro de notificações e histórico maiores), halo colorido na borda na primeira escuta, sem erro de voz nas respostas muito curtas, ícones do mostrador com as cores do Telegram e do WhatsApp.",
-      "pt-BR": "Nova opção «Texto das notificações» (notificação aberta, central de notificações e histórico maiores), halo colorido na borda na primeira escuta, sem erro de voz nas respostas muito curtas, ícones do mostrador com as cores do Telegram e do WhatsApp.",
-      "bg": "Нова настройка «Текст на известията» (по-голямо отворено известие, център за известия и хронология), цветен ореол по ръба при първото слушане, без грешка в гласа при много кратки отговори, икони на циферблата в цветовете на Telegram и WhatsApp.",
-      "tr": "Yeni «Bildirim metni» ayarı (daha büyük açık bildirim, bildirim merkezi ve geçmiş), ilk dinlemede kenarda renkli ışık, çok kısa yanıtlarda artık ses hatası yok, kadranda Telegram ve WhatsApp renklerinde simgeler.",
-      "de": "Neue Einstellung «Text der Benachrichtigungen» (größere geöffnete Benachrichtigung, Übersicht und Verlauf), farbiger Lichtrand beim ersten Zuhören, kein Sprachfehler mehr bei sehr kurzen Antworten, Zifferblatt-Symbole in den Farben von Telegram und WhatsApp.",
-      "ru": "Новая настройка «Текст уведомлений» (крупнее открытое уведомление, центр уведомлений и история), цветное свечение по краю при первом прослушивании, больше нет ошибки голоса при очень коротких ответах, значки на циферблате в цветах Telegram и WhatsApp."
+      "it": "Quando la ricerca Google non è disponibile e Live risponde dai titoli delle notizie, non indovina più date e orari delle partite: li dice solo se i titoli li scrivono, altrimenti avvisa che non riesce a verificarli.",
+      "en": "When Google Search isn't available and Live answers from news headlines, it no longer guesses match dates and times: it only says them if the headlines state them, otherwise it says it can't verify them.",
+      "es": "Cuando la búsqueda de Google no está disponible y Live responde con los titulares, ya no adivina fechas y horas de los partidos: solo las dice si los titulares las indican; si no, avisa de que no puede verificarlas.",
+      "fr": "Quand la recherche Google n'est pas disponible et que Live répond à partir des titres, il ne devine plus les dates et heures des matchs : il ne les donne que si les titres les indiquent, sinon il prévient qu'il ne peut pas les vérifier.",
+      "pt-PT": "Quando a pesquisa Google não está disponível e o Live responde a partir dos títulos, já não adivinha datas e horas dos jogos: só as diz se os títulos as indicarem; caso contrário, avisa que não as consegue verificar.",
+      "pt-BR": "Quando a pesquisa Google não está disponível e o Live responde a partir das manchetes, ele não adivinha mais datas e horários dos jogos: só os diz se as manchetes os mostram; senão, avisa que não consegue verificá-los.",
+      "bg": "Когато търсенето в Google не е достъпно и Live отговаря по заглавията на новините, вече не гадае дати и часове на мачовете: казва ги само ако са в заглавията, иначе предупреждава, че не може да ги провери.",
+      "tr": "Google araması kullanılamadığında ve Live haber başlıklarından yanıt verdiğinde, maç tarih ve saatlerini artık tahmin etmez: yalnızca başlıklarda yazıyorsa söyler, yoksa doğrulayamadığını belirtir.",
+      "de": "Wenn die Google-Suche nicht verfügbar ist und Live aus Schlagzeilen antwortet, rät es keine Spieltermine und Uhrzeiten mehr: Es nennt sie nur, wenn sie in den Schlagzeilen stehen, sonst sagt es, dass es sie nicht prüfen kann.",
+      "ru": "Когда поиск Google недоступен и Live отвечает по заголовкам новостей, он больше не угадывает даты и время матчей: называет их, только если они есть в заголовках, иначе предупреждает, что не может их проверить."
      }
     },
     "harmony": {
      "esterno": true,
-     "versione": "0.4.51",
+     "versione": "0.4.52",
      "desc": {
       "it": "L'assistente con Gemini Live sull'orologio HarmonyOS (Watch 5, Ultimate 2…): voce, casa, messaggi, sveglie del telefono e avvisi.",
       "en": "The Gemini Live assistant on the HarmonyOS watch (Watch 5, Ultimate 2…): voice, home, messages, phone alarms and alerts.",
@@ -83,16 +83,16 @@
       "ru": "Ассистент Gemini Live на часах HarmonyOS (Watch 5, Ultimate 2…): голос, умный дом, сообщения, будильники телефона и оповещения."
      },
      "novita": {
-      "it": "Se un modello di Gemini Live non ha quota (per esempio i modelli più nuovi con la chiave gratuita), Live passa da solo al modello successivo invece di fermarsi per un'ora.",
-      "en": "If a Gemini Live model has no quota (for example the newest models with a free key), Live switches to the next model by itself instead of stopping for an hour.",
-      "es": "Si un modelo de Gemini Live no tiene cuota (por ejemplo los más nuevos con la clave gratuita), Live pasa solo al siguiente modelo en lugar de pararse una hora.",
-      "fr": "Si un modèle Gemini Live n'a pas de quota (par exemple les plus récents avec la clé gratuite), Live passe tout seul au modèle suivant au lieu de s'arrêter une heure.",
-      "pt-PT": "Se um modelo do Gemini Live não tiver quota (por exemplo os mais recentes com a chave gratuita), o Live passa sozinho para o modelo seguinte em vez de parar durante uma hora.",
-      "pt-BR": "Se um modelo do Gemini Live não tiver cota (por exemplo os mais novos com a chave gratuita), o Live passa sozinho para o próximo modelo em vez de parar por uma hora.",
-      "bg": "Ако даден модел на Gemini Live няма квота (например най-новите с безплатен ключ), Live сам минава към следващия модел, вместо да спира за един час.",
-      "tr": "Bir Gemini Live modelinin kotası yoksa (örneğin ücretsiz anahtarla en yeni modeller), Live bir saat durmak yerine kendiliğinden sonraki modele geçer.",
-      "de": "Hat ein Gemini-Live-Modell kein Kontingent (zum Beispiel die neuesten mit kostenlosem Schlüssel), wechselt Live selbst zum nächsten Modell, statt eine Stunde zu pausieren.",
-      "ru": "Если у модели Gemini Live нет квоты (например, у новейших моделей с бесплатным ключом), Live сам переходит к следующей модели, а не останавливается на час."
+      "it": "Quando la ricerca Google non è disponibile e Live risponde dai titoli delle notizie, non indovina più date e orari delle partite: li dice solo se i titoli li scrivono, altrimenti avvisa che non riesce a verificarli.",
+      "en": "When Google Search isn't available and Live answers from news headlines, it no longer guesses match dates and times: it only says them if the headlines state them, otherwise it says it can't verify them.",
+      "es": "Cuando la búsqueda de Google no está disponible y Live responde con los titulares, ya no adivina fechas y horas de los partidos: solo las dice si los titulares las indican; si no, avisa de que no puede verificarlas.",
+      "fr": "Quand la recherche Google n'est pas disponible et que Live répond à partir des titres, il ne devine plus les dates et heures des matchs : il ne les donne que si les titres les indiquent, sinon il prévient qu'il ne peut pas les vérifier.",
+      "pt-PT": "Quando a pesquisa Google não está disponível e o Live responde a partir dos títulos, já não adivinha datas e horas dos jogos: só as diz se os títulos as indicarem; caso contrário, avisa que não as consegue verificar.",
+      "pt-BR": "Quando a pesquisa Google não está disponível e o Live responde a partir das manchetes, ele não adivinha mais datas e horários dos jogos: só os diz se as manchetes os mostram; senão, avisa que não consegue verificá-los.",
+      "bg": "Когато търсенето в Google не е достъпно и Live отговаря по заглавията на новините, вече не гадае дати и часове на мачовете: казва ги само ако са в заглавията, иначе предупреждава, че не може да ги провери.",
+      "tr": "Google araması kullanılamadığında ve Live haber başlıklarından yanıt verdiğinde, maç tarih ve saatlerini artık tahmin etmez: yalnızca başlıklarda yazıyorsa söyler, yoksa doğrulayamadığını belirtir.",
+      "de": "Wenn die Google-Suche nicht verfügbar ist und Live aus Schlagzeilen antwortet, rät es keine Spieltermine und Uhrzeiten mehr: Es nennt sie nur, wenn sie in den Schlagzeilen stehen, sonst sagt es, dass es sie nicht prüfen kann.",
+      "ru": "Когда поиск Google недоступен и Live отвечает по заголовкам новостей, он больше не угадывает даты и время матчей: называет их, только если они есть в заголовках, иначе предупреждает, что не может их проверить."
      }
     }
    },
@@ -110,16 +110,16 @@
    },
    "permessi": [],
    "novita": {
-    "it": "Se un modello di Gemini Live non ha quota (per esempio i modelli più nuovi con la chiave gratuita), Live passa da solo al modello successivo invece di fermarsi per un'ora.",
-    "en": "If a Gemini Live model has no quota (for example the newest models with a free key), Live switches to the next model by itself instead of stopping for an hour.",
-    "es": "Si un modelo de Gemini Live no tiene cuota (por ejemplo los más nuevos con la clave gratuita), Live pasa solo al siguiente modelo en lugar de pararse una hora.",
-    "fr": "Si un modèle Gemini Live n'a pas de quota (par exemple les plus récents avec la clé gratuite), Live passe tout seul au modèle suivant au lieu de s'arrêter une heure.",
-    "pt-PT": "Se um modelo do Gemini Live não tiver quota (por exemplo os mais recentes com a chave gratuita), o Live passa sozinho para o modelo seguinte em vez de parar durante uma hora.",
-    "pt-BR": "Se um modelo do Gemini Live não tiver cota (por exemplo os mais novos com a chave gratuita), o Live passa sozinho para o próximo modelo em vez de parar por uma hora.",
-    "bg": "Ако даден модел на Gemini Live няма квота (например най-новите с безплатен ключ), Live сам минава към следващия модел, вместо да спира за един час.",
-    "tr": "Bir Gemini Live modelinin kotası yoksa (örneğin ücretsiz anahtarla en yeni modeller), Live bir saat durmak yerine kendiliğinden sonraki modele geçer.",
-    "de": "Hat ein Gemini-Live-Modell kein Kontingent (zum Beispiel die neuesten mit kostenlosem Schlüssel), wechselt Live selbst zum nächsten Modell, statt eine Stunde zu pausieren.",
-    "ru": "Если у модели Gemini Live нет квоты (например, у новейших моделей с бесплатным ключом), Live сам переходит к следующей модели, а не останавливается на час."
+    "it": "Quando la ricerca Google non è disponibile e Live risponde dai titoli delle notizie, non indovina più date e orari delle partite: li dice solo se i titoli li scrivono, altrimenti avvisa che non riesce a verificarli.",
+    "en": "When Google Search isn't available and Live answers from news headlines, it no longer guesses match dates and times: it only says them if the headlines state them, otherwise it says it can't verify them.",
+    "es": "Cuando la búsqueda de Google no está disponible y Live responde con los titulares, ya no adivina fechas y horas de los partidos: solo las dice si los titulares las indican; si no, avisa de que no puede verificarlas.",
+    "fr": "Quand la recherche Google n'est pas disponible et que Live répond à partir des titres, il ne devine plus les dates et heures des matchs : il ne les donne que si les titres les indiquent, sinon il prévient qu'il ne peut pas les vérifier.",
+    "pt-PT": "Quando a pesquisa Google não está disponível e o Live responde a partir dos títulos, já não adivinha datas e horas dos jogos: só as diz se os títulos as indicarem; caso contrário, avisa que não as consegue verificar.",
+    "pt-BR": "Quando a pesquisa Google não está disponível e o Live responde a partir das manchetes, ele não adivinha mais datas e horários dos jogos: só os diz se as manchetes os mostram; senão, avisa que não consegue verificá-los.",
+    "bg": "Когато търсенето в Google не е достъпно и Live отговаря по заглавията на новините, вече не гадае дати и часове на мачовете: казва ги само ако са в заглавията, иначе предупреждава, че не може да ги провери.",
+    "tr": "Google araması kullanılamadığında ve Live haber başlıklarından yanıt verdiğinde, maç tarih ve saatlerini artık tahmin etmez: yalnızca başlıklarda yazıyorsa söyler, yoksa doğrulayamadığını belirtir.",
+    "de": "Wenn die Google-Suche nicht verfügbar ist und Live aus Schlagzeilen antwortet, rät es keine Spieltermine und Uhrzeiten mehr: Es nennt sie nur, wenn sie in den Schlagzeilen stehen, sonst sagt es, dass es sie nicht prüfen kann.",
+    "ru": "Когда поиск Google недоступен и Live отвечает по заголовкам новостей, он больше не угадывает даты и время матчей: называет их, только если они есть в заголовках, иначе предупреждает, что не может их проверить."
    }
   },
   {
