@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.90",
-    "codice": 401,
+    "versione": "4.91",
+    "codice": 402,
     "novita": {
-      "it": "I canali WhatsApp non mandano più avvisi all'orologio (come silenziati, restano nella cronologia; 🔔 nella chat sull'orologio per riaccenderli).",
-      "en": "WhatsApp channels no longer send alerts to the watch (treated as muted, they stay in the history; 🔔 in the chat on the watch to turn them back on).",
-      "es": "Los canales de WhatsApp ya no envían avisos al reloj (como silenciados, quedan en el historial; 🔔 en el chat del reloj para reactivarlos).",
-      "fr": "Les chaînes WhatsApp n'envoient plus d'alertes à la montre (traitées comme coupées, elles restent dans l'historique ; 🔔 dans la discussion sur la montre pour les réactiver).",
-      "pt-PT": "Os canais do WhatsApp já não enviam avisos ao relógio (como silenciados, ficam no histórico; 🔔 na conversa do relógio para os voltar a ligar).",
-      "pt-BR": "Os canais do WhatsApp não enviam mais avisos ao relógio (como silenciados, ficam no histórico; 🔔 na conversa do relógio para reativar).",
-      "bg": "Каналите в WhatsApp вече не пращат известия към часовника (като заглушени, остават в хронологията; 🔔 в чата на часовника, за да ги включите отново).",
-      "tr": "WhatsApp kanalları artık saate uyarı göndermiyor (susturulmuş gibi, geçmişte kalırlar; yeniden açmak için saatteki sohbette 🔔).",
-      "de": "WhatsApp-Kanäle senden keine Hinweise mehr an die Uhr (wie stummgeschaltet, sie bleiben im Verlauf; 🔔 im Chat auf der Uhr, um sie wieder einzuschalten).",
-      "ru": "Каналы WhatsApp больше не присылают оповещения на часы (как без звука, остаются в истории; 🔔 в чате на часах, чтобы снова включить)."
+      "it": "Ricerca e verifica delle risposte di Live: se la quota gratuita di un modello Gemini finisce, Gateway passa da solo a un altro modello, e il diario dice quale quota è finita.",
+      "en": "Live answer search and check: if a Gemini model's free quota runs out, Gateway switches to another model by itself, and the log says which quota ran out.",
+      "es": "Búsqueda y verificación de las respuestas de Live: si se agota la cuota gratuita de un modelo Gemini, Gateway pasa solo a otro modelo y el diario indica qué cuota se agotó.",
+      "fr": "Recherche et vérification des réponses de Live : si le quota gratuit d'un modèle Gemini est épuisé, Gateway passe tout seul à un autre modèle et le journal indique quel quota est épuisé.",
+      "pt-PT": "Pesquisa e verificação das respostas do Live: se a quota gratuita de um modelo Gemini se esgotar, o Gateway passa sozinho para outro modelo e o diário indica que quota se esgotou.",
+      "pt-BR": "Pesquisa e verificação das respostas do Live: se a cota gratuita de um modelo Gemini acabar, o Gateway passa sozinho para outro modelo e o diário mostra qual cota acabou.",
+      "bg": "Търсене и проверка на отговорите на Live: ако безплатната квота на модел Gemini свърши, Gateway сам минава към друг модел, а дневникът показва коя квота е изчерпана.",
+      "tr": "Live yanıtlarının aranması ve doğrulanması: bir Gemini modelinin ücretsiz kotası biterse Gateway kendiliğinden başka bir modele geçer ve günlük hangi kotanın bittiğini gösterir.",
+      "de": "Suche und Prüfung der Live-Antworten: Ist das kostenlose Kontingent eines Gemini-Modells aufgebraucht, wechselt Gateway selbst zu einem anderen Modell, und das Protokoll zeigt, welches Kontingent fehlt.",
+      "ru": "Поиск и проверка ответов Live: если бесплатная квота модели Gemini закончилась, Gateway сам переходит на другую модель, а в журнале видно, какая квота закончилась."
     }
   },
   "orologio": {
