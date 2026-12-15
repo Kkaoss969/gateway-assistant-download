@@ -41,7 +41,7 @@
     },
     "amazfit": {
      "qr": true,
-     "versione": "1.3.97",
+     "versione": "1.3.98",
      "desc": {
       "it": "L'assistente vocale sull'orologio Amazfit (Zepp OS): domande con Gemini, casa, messaggi, sveglie del telefono e avvisi.",
       "en": "The voice assistant on the Amazfit watch (Zepp OS): questions with Gemini, home, messages, phone alarms and alerts.",
@@ -55,16 +55,16 @@
       "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."
      },
      "novita": {
-      "it": "• Centro notifiche: una riga per contatto, con Rispondi, reazioni, risposte intelligenti, foto e GIF\n• Scheda rapida «Notifiche Live» a destra del quadrante: si apre col tocco o con la corona\n• Icone di chi scrive nella Cronologia; l'icona della Cronologia diventa arancione con notifiche da leggere",
-      "en": "• Notification center: one row per contact, with Reply, reactions, smart replies, photos and GIFs\n• «Live Notifications» shortcut card to the right of the watch face: opens with a tap or the crown\n• Sender icons in the History; the History icon turns orange when there are unread notifications",
-      "es": "• Centro de notificaciones: una fila por contacto, con Responder, reacciones, respuestas inteligentes, fotos y GIF\n• Tarjeta rápida «Notificaciones Live» a la derecha de la esfera: se abre con un toque o con la corona\n• Iconos de quien escribe en el Historial; el icono del Historial se vuelve naranja con notificaciones sin leer",
-      "fr": "• Centre de notifications : une ligne par contact, avec Répondre, réactions, réponses intelligentes, photos et GIF\n• Carte rapide « Notifications Live » à droite du cadran : s'ouvre d'un toucher ou avec la couronne\n• Icônes des expéditeurs dans l'Historique ; l'icône de l'Historique devient orange avec des notifications non lues",
-      "pt-PT": "• Centro de notificações: uma linha por contacto, com Responder, reações, respostas inteligentes, fotos e GIF\n• Cartão rápido «Notificações Live» à direita do mostrador: abre com um toque ou com a coroa\n• Ícones de quem escreve no Histórico; o ícone do Histórico fica laranja com notificações por ler",
-      "pt-BR": "• Central de notificações: uma linha por contato, com Responder, reações, respostas inteligentes, fotos e GIFs\n• Cartão rápido «Notificações Live» à direita do mostrador: abre com um toque ou com a coroa\n• Ícones de quem escreve no Histórico; o ícone do Histórico fica laranja com notificações não lidas",
-      "bg": "• Център за известия: един ред за контакт, с Отговор, реакции, умни отговори, снимки и GIF\n• Бърза карта «Известия Live» вдясно от циферблата: отваря се с докосване или с короната\n• Икони на подателите в Историята; иконата на Историята става оранжева при непрочетени известия",
-      "tr": "• Bildirim merkezi: kişi başına bir satır; Yanıtla, tepkiler, akıllı yanıtlar, fotoğraflar ve GIF'ler\n• Saat kadranının sağında «Live Bildirimleri» kısayol kartı: dokunarak ya da kuronla açılır\n• Geçmişte gönderen simgeleri; okunmamış bildirim varken Geçmiş simgesi turuncu olur",
-      "de": "• Benachrichtigungszentrale: eine Zeile pro Kontakt, mit Antworten, Reaktionen, intelligenten Antworten, Fotos und GIFs\n• Schnellkarte «Live-Benachrichtigungen» rechts vom Zifferblatt: öffnet per Tippen oder mit der Krone\n• Absendersymbole im Verlauf; das Verlaufssymbol wird bei ungelesenen Benachrichtigungen orange",
-      "ru": "• Центр уведомлений: одна строка на контакт, с Ответом, реакциями, умными ответами, фото и GIF\n• Быстрая карточка «Уведомления Live» справа от циферблата: открывается касанием или колёсиком\n• Значки отправителей в Истории; значок Истории становится оранжевым при непрочитанных уведомлениях"
+      "it": "Nuova voce «Testo delle notifiche» nelle impostazioni (notifica aperta, centro notifiche e cronologia più grandi), alone colorato sul bordo al primo ascolto, niente più errore della voce con le risposte brevissime, icone sul quadrante con i colori di Telegram e WhatsApp.",
+      "en": "New «Notification text» setting (bigger open notification, notification center and history), colored glow on the edge at the first listen, no more voice error on very short answers, watch face icons in Telegram and WhatsApp colors.",
+      "es": "Nuevo ajuste «Texto de las notificaciones» (notificación abierta, centro de notificaciones e historial más grandes), halo de color en el borde en la primera escucha, sin error de voz con respuestas muy cortas, iconos de la esfera con los colores de Telegram y WhatsApp.",
+      "fr": "Nouveau réglage «Texte des notifications» (notification ouverte, centre de notifications et historique plus grands), halo coloré sur le bord à la première écoute, plus d'erreur vocale avec les réponses très courtes, icônes du cadran aux couleurs de Telegram et WhatsApp.",
+      "pt-PT": "Nova opção «Texto das notificações» (notificação aberta, centro de notificações e histórico maiores), halo colorido na borda na primeira escuta, sem erro de voz nas respostas muito curtas, ícones do mostrador com as cores do Telegram e do WhatsApp.",
+      "pt-BR": "Nova opção «Texto das notificações» (notificação aberta, central de notificações e histórico maiores), halo colorido na borda na primeira escuta, sem erro de voz nas respostas muito curtas, ícones do mostrador com as cores do Telegram e do WhatsApp.",
+      "bg": "Нова настройка «Текст на известията» (по-голямо отворено известие, център за известия и хронология), цветен ореол по ръба при първото слушане, без грешка в гласа при много кратки отговори, икони на циферблата в цветовете на Telegram и WhatsApp.",
+      "tr": "Yeni «Bildirim metni» ayarı (daha büyük açık bildirim, bildirim merkezi ve geçmiş), ilk dinlemede kenarda renkli ışık, çok kısa yanıtlarda artık ses hatası yok, kadranda Telegram ve WhatsApp renklerinde simgeler.",
+      "de": "Neue Einstellung «Text der Benachrichtigungen» (größere geöffnete Benachrichtigung, Übersicht und Verlauf), farbiger Lichtrand beim ersten Zuhören, kein Sprachfehler mehr bei sehr kurzen Antworten, Zifferblatt-Symbole in den Farben von Telegram und WhatsApp.",
+      "ru": "Новая настройка «Текст уведомлений» (крупнее открытое уведомление, центр уведомлений и история), цветное свечение по краю при первом прослушивании, больше нет ошибки голоса при очень коротких ответах, значки на циферблате в цветах Telegram и WhatsApp."
      }
     },
     "harmony": {
