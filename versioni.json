@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.89",
-    "codice": 400,
+    "versione": "4.90",
+    "codice": 401,
     "novita": {
-      "it": "Meno messaggi via internet: gli avvisi non vanno più agli orologi che non si collegano da giorni, e il limite giornaliero conta le ultime 24 ore, così le risposte all'orologio non si bloccano più di notte. NextGram per Amazfit: risposte citate, inoltro e segna come letto. Archivio di WhatsApp diretto più sicuro.",
-      "en": "Fewer messages via internet: alerts no longer go to watches that haven't connected for days, and the daily limit counts the last 24 hours, so replies to the watch no longer get stuck at night. NextGram for Amazfit: quoted replies, forwarding and mark as read. Safer WhatsApp direct archive.",
-      "es": "Menos mensajes por internet: los avisos ya no van a los relojes que no se conectan desde hace días, y el límite diario cuenta las últimas 24 horas, así las respuestas al reloj ya no se bloquean de noche. NextGram para Amazfit: respuestas citadas, reenvío y marcar como leído. Archivo de WhatsApp directo más seguro.",
-      "fr": "Moins de messages par Internet : les alertes ne vont plus aux montres qui ne se connectent plus depuis des jours, et la limite quotidienne compte les dernières 24 heures, donc les réponses à la montre ne se bloquent plus la nuit. NextGram pour Amazfit : réponses citées, transfert et marquer comme lu. Archive de WhatsApp direct plus sûre.",
-      "pt-PT": "Menos mensagens pela internet: os avisos já não vão para relógios que não se ligam há dias, e o limite diário conta as últimas 24 horas, por isso as respostas ao relógio já não ficam bloqueadas à noite. NextGram para Amazfit: respostas citadas, reencaminhar e marcar como lida. Arquivo do WhatsApp direto mais seguro.",
-      "pt-BR": "Menos mensagens pela internet: os avisos não vão mais para relógios que não se conectam há dias, e o limite diário conta as últimas 24 horas, então as respostas ao relógio não travam mais à noite. NextGram para Amazfit: respostas citadas, encaminhar e marcar como lida. Arquivo do WhatsApp direto mais seguro.",
-      "bg": "По-малко съобщения през интернет: известията вече не отиват към часовници, които не са се свързвали от дни, а дневният лимит брои последните 24 часа, така отговорите към часовника вече не блокират през нощта. NextGram за Amazfit: цитирани отговори, препращане и маркиране като прочетено. По-сигурен архив на директния WhatsApp.",
-      "tr": "İnternet üzerinden daha az mesaj: uyarılar artık günlerdir bağlanmayan saatlere gitmiyor ve günlük sınır son 24 saati sayıyor, böylece saate yanıtlar artık gece takılmıyor. Amazfit için NextGram: alıntılı yanıtlar, iletme ve okundu olarak işaretleme. Doğrudan WhatsApp arşivi daha güvenli.",
-      "de": "Weniger Nachrichten über Internet: Hinweise gehen nicht mehr an Uhren, die sich seit Tagen nicht verbunden haben, und das Tageslimit zählt die letzten 24 Stunden, sodass Antworten an die Uhr nachts nicht mehr hängen. NextGram für Amazfit: zitierte Antworten, Weiterleiten und als gelesen markieren. Sichereres Archiv für WhatsApp direkt.",
-      "ru": "Меньше сообщений через интернет: оповещения больше не уходят на часы, которые не подключались несколько дней, а дневной лимит считает последние 24 часа, поэтому ответы на часы больше не застревают ночью. NextGram для Amazfit: ответы с цитатой, пересылка и отметка о прочтении. Более надёжный архив прямого WhatsApp."
+      "it": "I canali WhatsApp non mandano più avvisi all'orologio (come silenziati, restano nella cronologia; 🔔 nella chat sull'orologio per riaccenderli).",
+      "en": "WhatsApp channels no longer send alerts to the watch (treated as muted, they stay in the history; 🔔 in the chat on the watch to turn them back on).",
+      "es": "Los canales de WhatsApp ya no envían avisos al reloj (como silenciados, quedan en el historial; 🔔 en el chat del reloj para reactivarlos).",
+      "fr": "Les chaînes WhatsApp n'envoient plus d'alertes à la montre (traitées comme coupées, elles restent dans l'historique ; 🔔 dans la discussion sur la montre pour les réactiver).",
+      "pt-PT": "Os canais do WhatsApp já não enviam avisos ao relógio (como silenciados, ficam no histórico; 🔔 na conversa do relógio para os voltar a ligar).",
+      "pt-BR": "Os canais do WhatsApp não enviam mais avisos ao relógio (como silenciados, ficam no histórico; 🔔 na conversa do relógio para reativar).",
+      "bg": "Каналите в WhatsApp вече не пращат известия към часовника (като заглушени, остават в хронологията; 🔔 в чата на часовника, за да ги включите отново).",
+      "tr": "WhatsApp kanalları artık saate uyarı göndermiyor (susturulmuş gibi, geçmişte kalırlar; yeniden açmak için saatteki sohbette 🔔).",
+      "de": "WhatsApp-Kanäle senden keine Hinweise mehr an die Uhr (wie stummgeschaltet, sie bleiben im Verlauf; 🔔 im Chat auf der Uhr, um sie wieder einzuschalten).",
+      "ru": "Каналы WhatsApp больше не присылают оповещения на часы (как без звука, остаются в истории; 🔔 в чате на часах, чтобы снова включить)."
     }
   },
   "orologio": {
