@@ -18,16 +18,16 @@
   "orologio": {
     "versione": "1.3.98",
     "novita": {
-      "it": "Nuova voce «Testo delle notifiche» nelle impostazioni (notifica aperta, centro notifiche e cronologia più grandi), alone colorato sul bordo al primo ascolto, niente più errore della voce con le risposte brevissime, icone sul quadrante con i colori di Telegram e WhatsApp.",
-      "en": "New «Notification text» setting (bigger open notification, notification center and history), colored glow on the edge at the first listen, no more voice error on very short answers, watch face icons in Telegram and WhatsApp colors.",
-      "es": "Nuevo ajuste «Texto de las notificaciones» (notificación abierta, centro de notificaciones e historial más grandes), halo de color en el borde en la primera escucha, sin error de voz con respuestas muy cortas, iconos de la esfera con los colores de Telegram y WhatsApp.",
-      "fr": "Nouveau réglage «Texte des notifications» (notification ouverte, centre de notifications et historique plus grands), halo coloré sur le bord à la première écoute, plus d'erreur vocale avec les réponses très courtes, icônes du cadran aux couleurs de Telegram et WhatsApp.",
-      "pt-PT": "Nova opção «Texto das notificações» (notificação aberta, centro de notificações e histórico maiores), halo colorido na borda na primeira escuta, sem erro de voz nas respostas muito curtas, ícones do mostrador com as cores do Telegram e do WhatsApp.",
-      "pt-BR": "Nova opção «Texto das notificações» (notificação aberta, central de notificações e histórico maiores), halo colorido na borda na primeira escuta, sem erro de voz nas respostas muito curtas, ícones do mostrador com as cores do Telegram e do WhatsApp.",
-      "bg": "Нова настройка «Текст на известията» (по-голямо отворено известие, център за известия и хронология), цветен ореол по ръба при първото слушане, без грешка в гласа при много кратки отговори, икони на циферблата в цветовете на Telegram и WhatsApp.",
-      "tr": "Yeni «Bildirim metni» ayarı (daha büyük açık bildirim, bildirim merkezi ve geçmiş), ilk dinlemede kenarda renkli ışık, çok kısa yanıtlarda artık ses hatası yok, kadranda Telegram ve WhatsApp renklerinde simgeler.",
-      "de": "Neue Einstellung «Text der Benachrichtigungen» (größere geöffnete Benachrichtigung, Übersicht und Verlauf), farbiger Lichtrand beim ersten Zuhören, kein Sprachfehler mehr bei sehr kurzen Antworten, Zifferblatt-Symbole in den Farben von Telegram und WhatsApp.",
-      "ru": "Новая настройка «Текст уведомлений» (крупнее открытое уведомление, центр уведомлений и история), цветное свечение по краю при первом прослушивании, больше нет ошибки голоса при очень коротких ответах, значки на циферблате в цветах Telegram и WhatsApp."
+      "it": "Quando la ricerca Google non è disponibile e Live risponde dai titoli delle notizie, non indovina più date e orari delle partite: li dice solo se i titoli li scrivono, altrimenti avvisa che non riesce a verificarli.",
+      "en": "When Google Search isn't available and Live answers from news headlines, it no longer guesses match dates and times: it only says them if the headlines state them, otherwise it says it can't verify them.",
+      "es": "Cuando la búsqueda de Google no está disponible y Live responde con los titulares, ya no adivina fechas y horas de los partidos: solo las dice si los titulares las indican; si no, avisa de que no puede verificarlas.",
+      "fr": "Quand la recherche Google n'est pas disponible et que Live répond à partir des titres, il ne devine plus les dates et heures des matchs : il ne les donne que si les titres les indiquent, sinon il prévient qu'il ne peut pas les vérifier.",
+      "pt-PT": "Quando a pesquisa Google não está disponível e o Live responde a partir dos títulos, já não adivinha datas e horas dos jogos: só as diz se os títulos as indicarem; caso contrário, avisa que não as consegue verificar.",
+      "pt-BR": "Quando a pesquisa Google não está disponível e o Live responde a partir das manchetes, ele não adivinha mais datas e horários dos jogos: só os diz se as manchetes os mostram; senão, avisa que não consegue verificá-los.",
+      "bg": "Когато търсенето в Google не е достъпно и Live отговаря по заглавията на новините, вече не гадае дати и часове на мачовете: казва ги само ако са в заглавията, иначе предупреждава, че не може да ги провери.",
+      "tr": "Google araması kullanılamadığında ve Live haber başlıklarından yanıt verdiğinde, maç tarih ve saatlerini artık tahmin etmez: yalnızca başlıklarda yazıyorsa söyler, yoksa doğrulayamadığını belirtir.",
+      "de": "Wenn die Google-Suche nicht verfügbar ist und Live aus Schlagzeilen antwortet, rät es keine Spieltermine und Uhrzeiten mehr: Es nennt sie nur, wenn sie in den Schlagzeilen stehen, sonst sagt es, dass es sie nicht prüfen kann.",
+      "ru": "Когда поиск Google недоступен и Live отвечает по заголовкам новостей, он больше не угадывает даты и время матчей: называет их, только если они есть в заголовках, иначе предупреждает, что не может их проверить."
     }
   },
   "orologioLive": {
