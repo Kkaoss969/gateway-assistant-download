@@ -31,19 +31,19 @@
     }
   },
   "orologioLive": {
-    "versione": "1.1.205",
-    "codice": 316,
+    "versione": "1.1.206",
+    "codice": 317,
     "novita": {
-      "it": "Il diario dice quale quota di Gemini è finita (richieste, token o ricerche, modello e limite), per capire subito gli errori di quota.",
-      "en": "The log now says which Gemini quota ran out (requests, tokens or searches, model and limit), to understand quota errors right away.",
-      "es": "El diario indica qué cuota de Gemini se ha agotado (solicitudes, tokens o búsquedas, modelo y límite), para entender enseguida los errores de cuota.",
-      "fr": "Le journal indique quel quota Gemini est épuisé (requêtes, jetons ou recherches, modèle et limite), pour comprendre tout de suite les erreurs de quota.",
-      "pt-PT": "O diário indica que quota do Gemini se esgotou (pedidos, tokens ou pesquisas, modelo e limite), para perceber logo os erros de quota.",
-      "pt-BR": "O diário mostra qual cota do Gemini acabou (solicitações, tokens ou pesquisas, modelo e limite), para entender na hora os erros de cota.",
-      "bg": "Дневникът показва коя квота на Gemini е изчерпана (заявки, токени или търсения, модел и лимит), за да се разбират веднага грешките с квотата.",
-      "tr": "Günlük artık hangi Gemini kotasının bittiğini gösteriyor (istek, token veya arama, model ve sınır); kota hataları hemen anlaşılır.",
-      "de": "Das Protokoll zeigt, welches Gemini-Kontingent aufgebraucht ist (Anfragen, Tokens oder Suchen, Modell und Limit), damit Kontingentfehler sofort klar sind.",
-      "ru": "В журнале теперь видно, какая квота Gemini закончилась (запросы, токены или поиски, модель и лимит), чтобы сразу понимать ошибки квоты."
+      "it": "Se un modello di Gemini Live non ha quota (per esempio i modelli più nuovi con la chiave gratuita), Live passa da solo al modello successivo invece di fermarsi per un'ora.",
+      "en": "If a Gemini Live model has no quota (for example the newest models with a free key), Live switches to the next model by itself instead of stopping for an hour.",
+      "es": "Si un modelo de Gemini Live no tiene cuota (por ejemplo los más nuevos con la clave gratuita), Live pasa solo al siguiente modelo en lugar de pararse una hora.",
+      "fr": "Si un modèle Gemini Live n'a pas de quota (par exemple les plus récents avec la clé gratuite), Live passe tout seul au modèle suivant au lieu de s'arrêter une heure.",
+      "pt-PT": "Se um modelo do Gemini Live não tiver quota (por exemplo os mais recentes com a chave gratuita), o Live passa sozinho para o modelo seguinte em vez de parar durante uma hora.",
+      "pt-BR": "Se um modelo do Gemini Live não tiver cota (por exemplo os mais novos com a chave gratuita), o Live passa sozinho para o próximo modelo em vez de parar por uma hora.",
+      "bg": "Ако даден модел на Gemini Live няма квота (например най-новите с безплатен ключ), Live сам минава към следващия модел, вместо да спира за един час.",
+      "tr": "Bir Gemini Live modelinin kotası yoksa (örneğin ücretsiz anahtarla en yeni modeller), Live bir saat durmak yerine kendiliğinden sonraki modele geçer.",
+      "de": "Hat ein Gemini-Live-Modell kein Kontingent (zum Beispiel die neuesten mit kostenlosem Schlüssel), wechselt Live selbst zum nächsten Modell, statt eine Stunde zu pausieren.",
+      "ru": "Если у модели Gemini Live нет квоты (например, у новейших моделей с бесплатным ключом), Live сам переходит к следующей модели, а не останавливается на час."
     }
   },
   "orologioWear": {
