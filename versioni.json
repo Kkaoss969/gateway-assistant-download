@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.93",
-    "codice": 404,
+    "versione": "4.94",
+    "codice": 405,
     "novita": {
-      "it": "Ricerca delle risposte di Live più veloce con la chiave Gemini gratuita: niente più tentativi con modelli che Google ha tolto.",
-      "en": "Faster Live answer search with the free Gemini key: no more attempts with models Google has removed.",
-      "es": "Búsqueda de respuestas de Live más rápida con la clave gratuita de Gemini: ya no se intenta con modelos que Google ha retirado.",
-      "fr": "Recherche des réponses de Live plus rapide avec la clé Gemini gratuite : plus d'essais avec des modèles retirés par Google.",
-      "pt-PT": "Pesquisa das respostas do Live mais rápida com a chave gratuita do Gemini: já não tenta modelos que a Google retirou.",
-      "pt-BR": "Pesquisa das respostas do Live mais rápida com a chave gratuita do Gemini: não tenta mais modelos que o Google removeu.",
-      "bg": "По-бързо търсене за отговорите на Live с безплатния ключ за Gemini: без опити с модели, премахнати от Google.",
-      "tr": "Ücretsiz Gemini anahtarıyla Live yanıt araması daha hızlı: Google'ın kaldırdığı modeller artık denenmiyor.",
-      "de": "Schnellere Suche für Live-Antworten mit dem kostenlosen Gemini-Schlüssel: keine Versuche mehr mit Modellen, die Google entfernt hat.",
-      "ru": "Более быстрый поиск ответов Live с бесплатным ключом Gemini: больше нет попыток с моделями, которые Google удалил."
+      "it": "WhatsApp su NextUp e Live: le chat cancellate o svuotate sul telefono spariscono anche dall'orologio, e le chat lette sul telefono risultano lette anche sull'orologio.",
+      "en": "WhatsApp on NextUp and Live: chats deleted or cleared on the phone disappear from the watch too, and chats read on the phone show as read on the watch too.",
+      "es": "WhatsApp en NextUp y Live: los chats borrados o vaciados en el teléfono desaparecen también del reloj, y los chats leídos en el teléfono aparecen como leídos también en el reloj.",
+      "fr": "WhatsApp sur NextUp et Live : les discussions supprimées ou vidées sur le téléphone disparaissent aussi de la montre, et les discussions lues sur le téléphone apparaissent lues sur la montre.",
+      "pt-PT": "WhatsApp no NextUp e no Live: as conversas apagadas ou limpas no telemóvel desaparecem também do relógio, e as conversas lidas no telemóvel aparecem lidas também no relógio.",
+      "pt-BR": "WhatsApp no NextUp e no Live: as conversas apagadas ou limpas no celular somem também do relógio, e as conversas lidas no celular aparecem como lidas também no relógio.",
+      "bg": "WhatsApp в NextUp и Live: чатовете, изтрити или изчистени на телефона, изчезват и от часовника, а прочетените на телефона се показват като прочетени и на часовника.",
+      "tr": "NextUp ve Live'da WhatsApp: telefonda silinen veya temizlenen sohbetler saatten de kaybolur, telefonda okunan sohbetler saatte de okundu görünür.",
+      "de": "WhatsApp in NextUp und Live: Auf dem Handy gelöschte oder geleerte Chats verschwinden auch von der Uhr, und auf dem Handy gelesene Chats gelten auch auf der Uhr als gelesen.",
+      "ru": "WhatsApp в NextUp и Live: чаты, удалённые или очищенные на телефоне, исчезают и с часов, а прочитанные на телефоне отмечаются прочитанными и на часах."
     }
   },
   "orologio": {
