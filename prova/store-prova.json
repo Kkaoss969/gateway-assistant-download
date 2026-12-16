@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.7",
+     "versione": "0.0.8",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Pulsanti e risposte rapide più grandi: la pagina Rispondi segue il «Testo degli avvisi», e la dimensione del testo vale subito anche negli avvisi. Nuova voce «Testo degli avvisi» nelle impostazioni dell'app Zepp: avvisi e centro avvisi più grandi (fino a Enorme). App più leggera e veloce: elenco disegnato mentre scorri, testi caricati solo nella lingua in uso.",
-      "en": "Bigger buttons and quick replies: the Reply page follows «Alert text», and the text size now applies right away in alerts too. New «Alert text» setting in the Zepp app: bigger alerts and alert center (up to Huge). Lighter, faster app: the list is drawn as you scroll, texts loaded only in the language in use.",
-      "es": "Botones y respuestas rápidas más grandes: la página Responder sigue el «Texto de los avisos», y el tamaño del texto se aplica enseguida también en los avisos. Nuevo ajuste «Texto de los avisos» en la app Zepp: avisos y centro de avisos más grandes (hasta Enorme). App más ligera y rápida: la lista se dibuja al desplazarte, textos solo en el idioma en uso.",
-      "fr": "Boutons et réponses rapides plus grands : la page Répondre suit le «Texte des alertes», et la taille du texte s'applique tout de suite aussi aux alertes. Nouveau réglage «Texte des alertes» dans l'app Zepp : alertes et centre d'alertes plus grands (jusqu'à Énorme). App plus légère et rapide : liste dessinée pendant le défilement, textes chargés seulement dans la langue utilisée.",
-      "pt-PT": "Botões e respostas rápidas maiores: a página Responder segue o «Texto dos avisos», e o tamanho do texto aplica-se logo também nos avisos. Nova opção «Texto dos avisos» na app Zepp: avisos e centro de avisos maiores (até Enorme). App mais leve e rápida: lista desenhada enquanto deslizas, textos só no idioma em uso.",
-      "pt-BR": "Botões e respostas rápidas maiores: a página Responder segue o «Texto dos avisos», e o tamanho do texto vale na hora também nos avisos. Nova opção «Texto dos avisos» no app Zepp: avisos e central de avisos maiores (até Enorme). App mais leve e rápido: lista desenhada enquanto você rola, textos só no idioma em uso.",
-      "bg": "По-големи бутони и бързи отговори: страницата Отговор следва «Текст на известията», а размерът на текста важи веднага и в известията. Нова настройка «Текст на известията» в приложението Zepp: по-големи известия и център (до Огромен). По-леко и бързо приложение: списъкът се рисува при превъртане, текстове само на използвания език.",
-      "tr": "Daha büyük düğmeler ve hızlı yanıtlar: Yanıtla sayfası «Uyarı metni» ayarını izler ve metin boyutu uyarılarda da hemen uygulanır. Zepp uygulamasında yeni «Uyarı metni» ayarı: daha büyük uyarılar ve uyarı merkezi (Dev boyuta kadar). Daha hafif ve hızlı uygulama: liste kaydırırken çizilir, metinler yalnızca kullanılan dilde yüklenir.",
-      "de": "Größere Tasten und Schnellantworten: die Seite Antworten folgt «Text der Hinweise», und die Textgröße gilt sofort auch in den Hinweisen. Neue Einstellung «Text der Hinweise» in der Zepp-App: größere Hinweise und Hinweisübersicht (bis Riesig). Leichtere, schnellere App: Liste wird beim Scrollen gezeichnet, Texte nur in der verwendeten Sprache.",
-      "ru": "Крупнее кнопки и быстрые ответы: страница «Ответить» следует настройке «Текст уведомлений», а размер текста сразу действует и в уведомлениях. Новая настройка «Текст уведомлений» в приложении Zepp: крупнее уведомления и центр (до «Огромный»). Приложение легче и быстрее: список рисуется при прокрутке, тексты только на используемом языке."
+      "it": "Suono degli avvisi: nelle impostazioni dell'app Zepp puoi scegliere un suono breve (5 a scelta) quando arriva l'avviso a tutto schermo, oltre alla vibrazione.",
+      "en": "Alert sound: in the Zepp app settings you can choose a short sound (5 to pick from) when the full-screen alert arrives, besides the vibration.",
+      "es": "Sonido de los avisos: en los ajustes de la app Zepp puedes elegir un sonido breve (5 a elegir) cuando llega el aviso a pantalla completa, además de la vibración.",
+      "fr": "Son des alertes : dans les réglages de l'app Zepp, vous pouvez choisir un son bref (5 au choix) à l'arrivée de l'alerte plein écran, en plus de la vibration.",
+      "pt-PT": "Som dos avisos: nas definições da app Zepp podes escolher um som breve (5 à escolha) quando chega o aviso em ecrã inteiro, além da vibração.",
+      "pt-BR": "Som dos avisos: nas configurações do app Zepp você pode escolher um som breve (5 opções) quando chega o aviso em tela cheia, além da vibração.",
+      "bg": "Звук на известията: в настройките на приложението Zepp можеш да избереш кратък звук (5 за избор) при известие на цял екран, освен вибрацията.",
+      "tr": "Uyarı sesi: Zepp uygulaması ayarlarında, tam ekran uyarı geldiğinde titreşime ek olarak kısa bir ses (5 seçenek) seçebilirsin.",
+      "de": "Ton der Hinweise: In den Einstellungen der Zepp-App kannst du einen kurzen Ton (5 zur Auswahl) für den Vollbild-Hinweis wählen, zusätzlich zur Vibration.",
+      "ru": "Звук уведомлений: в настройках приложения Zepp можно выбрать короткий звук (5 вариантов) для полноэкранного уведомления, вдобавок к вибрации."
      }
     }
    },
@@ -263,7 +263,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.16",
+     "versione": "0.0.17",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono. Prima versione di prova.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone. First test version.",
@@ -277,16 +277,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне. Первая тестовая версия."
      },
      "novita": {
-      "it": "Pulsanti e risposte rapide più grandi: la pagina Rispondi segue il «Testo degli avvisi», e la dimensione del testo vale subito anche negli avvisi. Rispondi citando un messaggio (le risposte si vedono nelle bolle), «Inoltrato da», Inoltra come su Telegram (cartelle in alto, Messaggi salvati, chat con la foto), Segna come letta: tieni premuta una chat, un argomento o la cartella scelta. Nuova voce «Testo degli avvisi». Serve Gateway 4.89.",
-      "en": "Bigger buttons and quick replies: the Reply page follows «Alert text», and the text size now applies right away in alerts too. Reply quoting a message (replies show in the bubbles), «Forwarded from», Forward like on Telegram (folders on top, Saved Messages, chats with photo), Mark as read: long-press a chat, a topic or the selected folder. New «Alert text» setting. Needs Gateway 4.89.",
-      "es": "Botones y respuestas rápidas más grandes: la página Responder sigue el «Texto de los avisos», y el tamaño del texto se aplica enseguida también en los avisos. Responder citando un mensaje (las respuestas se ven en las burbujas), «Reenviado de», Reenviar como en Telegram (carpetas arriba, Mensajes guardados, chats con foto), Marcar como leído: mantén pulsado un chat, un tema o la carpeta elegida. Nuevo ajuste «Texto de los avisos». Requiere Gateway 4.89.",
-      "fr": "Boutons et réponses rapides plus grands : la page Répondre suit le «Texte des alertes», et la taille du texte s'applique tout de suite aussi aux alertes. Répondre en citant un message (réponses visibles dans les bulles), «Transféré de», Transférer comme sur Telegram (dossiers en haut, Messages enregistrés, discussions avec photo), Marquer comme lu : appui long sur une discussion, un sujet ou le dossier choisi. Nouveau réglage «Texte des alertes». Nécessite Gateway 4.89.",
-      "pt-PT": "Botões e respostas rápidas maiores: a página Responder segue o «Texto dos avisos», e o tamanho do texto aplica-se logo também nos avisos. Responder citando uma mensagem (as respostas aparecem nos balões), «Reencaminhada de», Reencaminhar como no Telegram (pastas em cima, Mensagens guardadas, conversas com foto), Marcar como lida: mantém premida uma conversa, um tópico ou a pasta escolhida. Nova opção «Texto dos avisos». Requer Gateway 4.89.",
-      "pt-BR": "Botões e respostas rápidas maiores: a página Responder segue o «Texto dos avisos», e o tamanho do texto vale na hora também nos avisos. Responder citando uma mensagem (as respostas aparecem nos balões), «Encaminhada de», Encaminhar como no Telegram (pastas no topo, Mensagens salvas, conversas com foto), Marcar como lida: mantenha pressionada uma conversa, um tópico ou a pasta escolhida. Nova opção «Texto dos avisos». Requer Gateway 4.89.",
-      "bg": "По-големи бутони и бързи отговори: страницата Отговор следва «Текст на известията», а размерът на текста важи веднага и в известията. Отговор с цитат (отговорите се виждат в балончетата), «Препратено от», Препращане като в Telegram (папки отгоре, Запазени съобщения, чатове със снимка), Отбележи като прочетено: задръж чат, тема или избраната папка. Нова настройка «Текст на известията». Нужен е Gateway 4.89.",
-      "tr": "Daha büyük düğmeler ve hızlı yanıtlar: Yanıtla sayfası «Uyarı metni» ayarını izler ve metin boyutu uyarılarda da hemen uygulanır. Bir mesajı alıntılayarak yanıtla (yanıtlar balonlarda görünür), «Şuradan iletildi», Telegram'daki gibi ilet (üstte klasörler, Kayıtlı Mesajlar, fotoğraflı sohbetler), Okundu işaretle: bir sohbete, konuya veya seçili klasöre uzun bas. Yeni «Uyarı metni» ayarı. Gateway 4.89 gerekir.",
-      "de": "Größere Tasten und Schnellantworten: die Seite Antworten folgt «Text der Hinweise», und die Textgröße gilt sofort auch in den Hinweisen. Mit Zitat antworten (Antworten in den Blasen sichtbar), «Weitergeleitet von», Weiterleiten wie in Telegram (Ordner oben, Gespeicherte Nachrichten, Chats mit Foto), Als gelesen markieren: Chat, Thema oder gewählten Ordner lange drücken. Neue Einstellung «Text der Hinweise». Benötigt Gateway 4.89.",
-      "ru": "Крупнее кнопки и быстрые ответы: страница «Ответить» следует настройке «Текст уведомлений», а размер текста сразу действует и в уведомлениях. Ответ с цитатой (ответы видны в пузырях), «Переслано от», пересылка как в Telegram (папки сверху, Избранное, чаты с фото), «Отметить прочитанным»: долгое нажатие на чат, тему или выбранную папку. Новая настройка «Текст уведомлений». Нужен Gateway 4.89."
+      "it": "Suono degli avvisi: nelle impostazioni dell'app Zepp puoi scegliere un suono breve (5 a scelta) quando arriva l'avviso a tutto schermo, oltre alla vibrazione.",
+      "en": "Alert sound: in the Zepp app settings you can choose a short sound (5 to pick from) when the full-screen alert arrives, besides the vibration.",
+      "es": "Sonido de los avisos: en los ajustes de la app Zepp puedes elegir un sonido breve (5 a elegir) cuando llega el aviso a pantalla completa, además de la vibración.",
+      "fr": "Son des alertes : dans les réglages de l'app Zepp, vous pouvez choisir un son bref (5 au choix) à l'arrivée de l'alerte plein écran, en plus de la vibration.",
+      "pt-PT": "Som dos avisos: nas definições da app Zepp podes escolher um som breve (5 à escolha) quando chega o aviso em ecrã inteiro, além da vibração.",
+      "pt-BR": "Som dos avisos: nas configurações do app Zepp você pode escolher um som breve (5 opções) quando chega o aviso em tela cheia, além da vibração.",
+      "bg": "Звук на известията: в настройките на приложението Zepp можеш да избереш кратък звук (5 за избор) при известие на цял екран, освен вибрацията.",
+      "tr": "Uyarı sesi: Zepp uygulaması ayarlarında, tam ekran uyarı geldiğinde titreşime ek olarak kısa bir ses (5 seçenek) seçebilirsin.",
+      "de": "Ton der Hinweise: In den Einstellungen der Zepp-App kannst du einen kurzen Ton (5 zur Auswahl) für den Vollbild-Hinweis wählen, zusätzlich zur Vibration.",
+      "ru": "Звук уведомлений: в настройках приложения Zepp можно выбрать короткий звук (5 вариантов) для полноэкранного уведомления, вдобавок к вибрации."
      }
     }
    },
