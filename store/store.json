@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.8",
+     "versione": "0.0.9",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Suono degli avvisi: nelle impostazioni dell'app Zepp puoi scegliere un suono breve (5 a scelta) quando arriva l'avviso a tutto schermo, oltre alla vibrazione.",
-      "en": "Alert sound: in the Zepp app settings you can choose a short sound (5 to pick from) when the full-screen alert arrives, besides the vibration.",
-      "es": "Sonido de los avisos: en los ajustes de la app Zepp puedes elegir un sonido breve (5 a elegir) cuando llega el aviso a pantalla completa, además de la vibración.",
-      "fr": "Son des alertes : dans les réglages de l'app Zepp, vous pouvez choisir un son bref (5 au choix) à l'arrivée de l'alerte plein écran, en plus de la vibration.",
-      "pt-PT": "Som dos avisos: nas definições da app Zepp podes escolher um som breve (5 à escolha) quando chega o aviso em ecrã inteiro, além da vibração.",
-      "pt-BR": "Som dos avisos: nas configurações do app Zepp você pode escolher um som breve (5 opções) quando chega o aviso em tela cheia, além da vibração.",
-      "bg": "Звук на известията: в настройките на приложението Zepp можеш да избереш кратък звук (5 за избор) при известие на цял екран, освен вибрацията.",
-      "tr": "Uyarı sesi: Zepp uygulaması ayarlarında, tam ekran uyarı geldiğinde titreşime ek olarak kısa bir ses (5 seçenek) seçebilirsin.",
-      "de": "Ton der Hinweise: In den Einstellungen der Zepp-App kannst du einen kurzen Ton (5 zur Auswahl) für den Vollbild-Hinweis wählen, zusätzlich zur Vibration.",
-      "ru": "Звук уведомлений: в настройках приложения Zepp можно выбрать короткий звук (5 вариантов) для полноэкранного уведомления, вдобавок к вибрации."
+      "it": "Avviso a tutto schermo: pulsanti Detta, Scrivi e Vocale diretti; resta nel centro notifiche dell'orologio finché non lo leggi e non sparisce più toccando solo Rispondi. Nuovo modo «Solo quadrante» e testo «Enorme».",
+      "en": "Full-screen alert: direct Dictate, Type and Voice message buttons; it stays in the watch's notification center until you read it and no longer disappears just by tapping Reply. New «Watch face only» mode and «Huge» text.",
+      "es": "Aviso a pantalla completa: botones directos Dictar, Escribir y Audio; se queda en el centro de notificaciones del reloj hasta que lo leas y ya no desaparece solo con tocar Responder. Nuevo modo «Solo esfera» y texto «Enorme».",
+      "fr": "Alerte plein écran : boutons directs Dicter, Écrire et Message vocal ; elle reste dans le centre de notifications de la montre jusqu'à sa lecture et ne disparaît plus en touchant seulement Répondre. Nouveau mode « Cadran seulement » et texte « Énorme ».",
+      "pt-PT": "Aviso em ecrã inteiro: botões diretos Ditar, Escrever e Mensagem de voz; fica no centro de notificações do relógio até o leres e já não desaparece só por tocar em Responder. Novo modo «Só mostrador» e texto «Enorme».",
+      "pt-BR": "Aviso em tela cheia: botões diretos Ditar, Escrever e Áudio; fica na central de notificações do relógio até você ler e não some mais só por tocar em Responder. Novo modo «Só mostrador» e texto «Enorme».",
+      "bg": "Известие на цял екран: директни бутони Диктувай, Пиши и Гласово; остава в центъра за известия на часовника, докато не го прочетеш, и вече не изчезва само при докосване на Отговори. Нов режим «Само циферблат» и текст «Огромен».",
+      "tr": "Tam ekran uyarı: doğrudan Dikte et, Yaz ve Sesli mesaj düğmeleri; okuyana kadar saatin bildirim merkezinde kalır ve yalnızca Yanıtla'ya dokununca artık kaybolmaz. Yeni «Yalnızca kadran» modu ve «Dev» metin.",
+      "de": "Vollbild-Hinweis: direkte Tasten Diktieren, Tippen und Sprachnachricht; er bleibt in der Mitteilungszentrale der Uhr, bis du ihn liest, und verschwindet nicht mehr nur durch Antippen von Antworten. Neuer Modus «Nur Zifferblatt» und Text «Riesig».",
+      "ru": "Полноэкранное уведомление: кнопки Продиктовать, Написать и Голосовое сразу; остаётся в центре уведомлений часов, пока не прочитаешь, и больше не исчезает от одного нажатия «Ответить». Новый режим «Только циферблат» и текст «Огромный»."
      }
     }
    },
@@ -226,7 +226,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.17",
+     "versione": "0.0.18",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone.",
@@ -240,16 +240,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне."
      },
      "novita": {
-      "it": "Suono degli avvisi: nelle impostazioni dell'app Zepp puoi scegliere un suono breve (5 a scelta) quando arriva l'avviso a tutto schermo, oltre alla vibrazione.",
-      "en": "Alert sound: in the Zepp app settings you can choose a short sound (5 to pick from) when the full-screen alert arrives, besides the vibration.",
-      "es": "Sonido de los avisos: en los ajustes de la app Zepp puedes elegir un sonido breve (5 a elegir) cuando llega el aviso a pantalla completa, además de la vibración.",
-      "fr": "Son des alertes : dans les réglages de l'app Zepp, vous pouvez choisir un son bref (5 au choix) à l'arrivée de l'alerte plein écran, en plus de la vibration.",
-      "pt-PT": "Som dos avisos: nas definições da app Zepp podes escolher um som breve (5 à escolha) quando chega o aviso em ecrã inteiro, além da vibração.",
-      "pt-BR": "Som dos avisos: nas configurações do app Zepp você pode escolher um som breve (5 opções) quando chega o aviso em tela cheia, além da vibração.",
-      "bg": "Звук на известията: в настройките на приложението Zepp можеш да избереш кратък звук (5 за избор) при известие на цял екран, освен вибрацията.",
-      "tr": "Uyarı sesi: Zepp uygulaması ayarlarında, tam ekran uyarı geldiğinde titreşime ek olarak kısa bir ses (5 seçenek) seçebilirsin.",
-      "de": "Ton der Hinweise: In den Einstellungen der Zepp-App kannst du einen kurzen Ton (5 zur Auswahl) für den Vollbild-Hinweis wählen, zusätzlich zur Vibration.",
-      "ru": "Звук уведомлений: в настройках приложения Zepp можно выбрать короткий звук (5 вариантов) для полноэкранного уведомления, вдобавок к вибрации."
+      "it": "Avviso a tutto schermo: pulsanti Detta, Scrivi e Vocale diretti; resta nel centro notifiche dell'orologio finché non lo leggi e non sparisce più toccando solo Rispondi. Nuovo modo «Solo quadrante» e testo «Enorme».",
+      "en": "Full-screen alert: direct Dictate, Type and Voice message buttons; it stays in the watch's notification center until you read it and no longer disappears just by tapping Reply. New «Watch face only» mode and «Huge» text.",
+      "es": "Aviso a pantalla completa: botones directos Dictar, Escribir y Audio; se queda en el centro de notificaciones del reloj hasta que lo leas y ya no desaparece solo con tocar Responder. Nuevo modo «Solo esfera» y texto «Enorme».",
+      "fr": "Alerte plein écran : boutons directs Dicter, Écrire et Message vocal ; elle reste dans le centre de notifications de la montre jusqu'à sa lecture et ne disparaît plus en touchant seulement Répondre. Nouveau mode « Cadran seulement » et texte « Énorme ».",
+      "pt-PT": "Aviso em ecrã inteiro: botões diretos Ditar, Escrever e Mensagem de voz; fica no centro de notificações do relógio até o leres e já não desaparece só por tocar em Responder. Novo modo «Só mostrador» e texto «Enorme».",
+      "pt-BR": "Aviso em tela cheia: botões diretos Ditar, Escrever e Áudio; fica na central de notificações do relógio até você ler e não some mais só por tocar em Responder. Novo modo «Só mostrador» e texto «Enorme».",
+      "bg": "Известие на цял екран: директни бутони Диктувай, Пиши и Гласово; остава в центъра за известия на часовника, докато не го прочетеш, и вече не изчезва само при докосване на Отговори. Нов режим «Само циферблат» и текст «Огромен».",
+      "tr": "Tam ekran uyarı: doğrudan Dikte et, Yaz ve Sesli mesaj düğmeleri; okuyana kadar saatin bildirim merkezinde kalır ve yalnızca Yanıtla'ya dokununca artık kaybolmaz. Yeni «Yalnızca kadran» modu ve «Dev» metin.",
+      "de": "Vollbild-Hinweis: direkte Tasten Diktieren, Tippen und Sprachnachricht; er bleibt in der Mitteilungszentrale der Uhr, bis du ihn liest, und verschwindet nicht mehr nur durch Antippen von Antworten. Neuer Modus «Nur Zifferblatt» und Text «Riesig».",
+      "ru": "Полноэкранное уведомление: кнопки Продиктовать, Написать и Голосовое сразу; остаётся в центре уведомлений часов, пока не прочитаешь, и больше не исчезает от одного нажатия «Ответить». Новый режим «Только циферблат» и текст «Огромный»."
      }
     }
    },
