@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.94",
-    "codice": 405,
+    "versione": "4.95",
+    "codice": 406,
     "novita": {
-      "it": "WhatsApp su NextUp e Live: le chat cancellate o svuotate sul telefono spariscono anche dall'orologio, e le chat lette sul telefono risultano lette anche sull'orologio.",
-      "en": "WhatsApp on NextUp and Live: chats deleted or cleared on the phone disappear from the watch too, and chats read on the phone show as read on the watch too.",
-      "es": "WhatsApp en NextUp y Live: los chats borrados o vaciados en el teléfono desaparecen también del reloj, y los chats leídos en el teléfono aparecen como leídos también en el reloj.",
-      "fr": "WhatsApp sur NextUp et Live : les discussions supprimées ou vidées sur le téléphone disparaissent aussi de la montre, et les discussions lues sur le téléphone apparaissent lues sur la montre.",
-      "pt-PT": "WhatsApp no NextUp e no Live: as conversas apagadas ou limpas no telemóvel desaparecem também do relógio, e as conversas lidas no telemóvel aparecem lidas também no relógio.",
-      "pt-BR": "WhatsApp no NextUp e no Live: as conversas apagadas ou limpas no celular somem também do relógio, e as conversas lidas no celular aparecem como lidas também no relógio.",
-      "bg": "WhatsApp в NextUp и Live: чатовете, изтрити или изчистени на телефона, изчезват и от часовника, а прочетените на телефона се показват като прочетени и на часовника.",
-      "tr": "NextUp ve Live'da WhatsApp: telefonda silinen veya temizlenen sohbetler saatten de kaybolur, telefonda okunan sohbetler saatte de okundu görünür.",
-      "de": "WhatsApp in NextUp und Live: Auf dem Handy gelöschte oder geleerte Chats verschwinden auch von der Uhr, und auf dem Handy gelesene Chats gelten auch auf der Uhr als gelesen.",
-      "ru": "WhatsApp в NextUp и Live: чаты, удалённые или очищенные на телефоне, исчезают и с часов, а прочитанные на телефоне отмечаются прочитанными и на часах."
+      "it": "Le notifiche di servizio di WhatsApp e Telegram (backup, caricamenti, chiamata in corso) non arrivano più all'orologio come messaggi.",
+      "en": "WhatsApp and Telegram service notifications (backup, uploads, ongoing call) no longer reach the watch as messages.",
+      "es": "Las notificaciones de servicio de WhatsApp y Telegram (copia de seguridad, subidas, llamada en curso) ya no llegan al reloj como mensajes.",
+      "fr": "Les notifications de service de WhatsApp et Telegram (sauvegarde, envois, appel en cours) n'arrivent plus sur la montre comme des messages.",
+      "pt-PT": "As notificações de serviço do WhatsApp e do Telegram (cópia de segurança, carregamentos, chamada em curso) já não chegam ao relógio como mensagens.",
+      "pt-BR": "As notificações de serviço do WhatsApp e do Telegram (backup, uploads, chamada em andamento) não chegam mais ao relógio como mensagens.",
+      "bg": "Служебните известия на WhatsApp и Telegram (резервно копие, качване, текущо обаждане) вече не стигат до часовника като съобщения.",
+      "tr": "WhatsApp ve Telegram'ın hizmet bildirimleri (yedekleme, yüklemeler, devam eden arama) artık saate mesaj olarak gelmiyor.",
+      "de": "Dienstbenachrichtigungen von WhatsApp und Telegram (Sicherung, Uploads, laufender Anruf) kommen nicht mehr als Nachrichten auf der Uhr an.",
+      "ru": "Служебные уведомления WhatsApp и Telegram (резервное копирование, загрузки, текущий звонок) больше не приходят на часы как сообщения."
     }
   },
   "orologio": {
