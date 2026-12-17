@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.9",
+     "versione": "0.0.10",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Avviso a tutto schermo: pulsanti Detta, Scrivi e Vocale diretti; resta nel centro notifiche dell'orologio finché non lo leggi e non sparisce più toccando solo Rispondi. Nuovo modo «Solo quadrante» e testo «Enorme».",
-      "en": "Full-screen alert: direct Dictate, Type and Voice message buttons; it stays in the watch's notification center until you read it and no longer disappears just by tapping Reply. New «Watch face only» mode and «Huge» text.",
-      "es": "Aviso a pantalla completa: botones directos Dictar, Escribir y Audio; se queda en el centro de notificaciones del reloj hasta que lo leas y ya no desaparece solo con tocar Responder. Nuevo modo «Solo esfera» y texto «Enorme».",
-      "fr": "Alerte plein écran : boutons directs Dicter, Écrire et Message vocal ; elle reste dans le centre de notifications de la montre jusqu'à sa lecture et ne disparaît plus en touchant seulement Répondre. Nouveau mode « Cadran seulement » et texte « Énorme ».",
-      "pt-PT": "Aviso em ecrã inteiro: botões diretos Ditar, Escrever e Mensagem de voz; fica no centro de notificações do relógio até o leres e já não desaparece só por tocar em Responder. Novo modo «Só mostrador» e texto «Enorme».",
-      "pt-BR": "Aviso em tela cheia: botões diretos Ditar, Escrever e Áudio; fica na central de notificações do relógio até você ler e não some mais só por tocar em Responder. Novo modo «Só mostrador» e texto «Enorme».",
-      "bg": "Известие на цял екран: директни бутони Диктувай, Пиши и Гласово; остава в центъра за известия на часовника, докато не го прочетеш, и вече не изчезва само при докосване на Отговори. Нов режим «Само циферблат» и текст «Огромен».",
-      "tr": "Tam ekran uyarı: doğrudan Dikte et, Yaz ve Sesli mesaj düğmeleri; okuyana kadar saatin bildirim merkezinde kalır ve yalnızca Yanıtla'ya dokununca artık kaybolmaz. Yeni «Yalnızca kadran» modu ve «Dev» metin.",
-      "de": "Vollbild-Hinweis: direkte Tasten Diktieren, Tippen und Sprachnachricht; er bleibt in der Mitteilungszentrale der Uhr, bis du ihn liest, und verschwindet nicht mehr nur durch Antippen von Antworten. Neuer Modus «Nur Zifferblatt» und Text «Riesig».",
-      "ru": "Полноэкранное уведомление: кнопки Продиктовать, Написать и Голосовое сразу; остаётся в центре уведомлений часов, пока не прочитаешь, и больше не исчезает от одного нажатия «Ответить». Новый режим «Только циферблат» и текст «Огромный»."
+      "it": "Le risposte rapide dell'avviso hanno sempre la stessa misura del resto, anche aprendolo dal quadrante. Avviso a tutto schermo: pulsanti Detta, Scrivi e Vocale diretti; resta nel centro notifiche dell'orologio finché non lo leggi e non sparisce più toccando solo Rispondi. Nuovo modo «Solo quadrante» e testo «Enorme».",
+      "en": "Quick replies in the alert always have the same size as the rest, also when opened from the watch face. Full-screen alert: direct Dictate, Type and Voice message buttons; it stays in the watch's notification center until you read it and no longer disappears just by tapping Reply. New «Watch face only» mode and «Huge» text.",
+      "es": "Las respuestas rápidas del aviso tienen siempre el mismo tamaño que el resto, también al abrirlo desde la esfera. Aviso a pantalla completa: botones directos Dictar, Escribir y Audio; se queda en el centro de notificaciones del reloj hasta que lo leas y ya no desaparece solo con tocar Responder. Nuevo modo «Solo esfera» y texto «Enorme».",
+      "fr": "Les réponses rapides de l'alerte ont toujours la même taille que le reste, même ouverte depuis le cadran. Alerte plein écran : boutons directs Dicter, Écrire et Message vocal ; elle reste dans le centre de notifications de la montre jusqu'à sa lecture et ne disparaît plus en touchant seulement Répondre. Nouveau mode « Cadran seulement » et texte « Énorme ».",
+      "pt-PT": "As respostas rápidas do aviso têm sempre o mesmo tamanho do resto, também ao abri-lo a partir do mostrador. Aviso em ecrã inteiro: botões diretos Ditar, Escrever e Mensagem de voz; fica no centro de notificações do relógio até o leres e já não desaparece só por tocar em Responder. Novo modo «Só mostrador» e texto «Enorme».",
+      "pt-BR": "As respostas rápidas do aviso têm sempre o mesmo tamanho do resto, também ao abrir pelo mostrador. Aviso em tela cheia: botões diretos Ditar, Escrever e Áudio; fica na central de notificações do relógio até você ler e não some mais só por tocar em Responder. Novo modo «Só mostrador» e texto «Enorme».",
+      "bg": "Бързите отговори в известието са винаги със същия размер като останалото, и при отваряне от циферблата. Известие на цял екран: директни бутони Диктувай, Пиши и Гласово; остава в центъра за известия на часовника, докато не го прочетеш, и вече не изчезва само при докосване на Отговори. Нов режим «Само циферблат» и текст «Огромен».",
+      "tr": "Uyarıdaki hızlı yanıtlar, saat kadranından açıldığında da her zaman geri kalanla aynı boyutta. Tam ekran uyarı: doğrudan Dikte et, Yaz ve Sesli mesaj düğmeleri; okuyana kadar saatin bildirim merkezinde kalır ve yalnızca Yanıtla'ya dokununca artık kaybolmaz. Yeni «Yalnızca kadran» modu ve «Dev» metin.",
+      "de": "Die Schnellantworten der Meldung haben immer dieselbe Größe wie der Rest, auch beim Öffnen vom Zifferblatt. Vollbild-Hinweis: direkte Tasten Diktieren, Tippen und Sprachnachricht; er bleibt in der Mitteilungszentrale der Uhr, bis du ihn liest, und verschwindet nicht mehr nur durch Antippen von Antworten. Neuer Modus «Nur Zifferblatt» und Text «Riesig».",
+      "ru": "Быстрые ответы в уведомлении всегда того же размера, что и остальное, в том числе при открытии с циферблата. Полноэкранное уведомление: кнопки Продиктовать, Написать и Голосовое сразу; остаётся в центре уведомлений часов, пока не прочитаешь, и больше не исчезает от одного нажатия «Ответить». Новый режим «Только циферблат» и текст «Огромный»."
      }
     }
    },
@@ -263,7 +263,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.18",
+     "versione": "0.0.19",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono. Prima versione di prova.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone. First test version.",
@@ -277,16 +277,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне. Первая тестовая версия."
      },
      "novita": {
-      "it": "Avviso a tutto schermo: pulsanti Detta, Scrivi e Vocale diretti; resta nel centro notifiche dell'orologio finché non lo leggi e non sparisce più toccando solo Rispondi. Nuovo modo «Solo quadrante» e testo «Enorme».",
-      "en": "Full-screen alert: direct Dictate, Type and Voice message buttons; it stays in the watch's notification center until you read it and no longer disappears just by tapping Reply. New «Watch face only» mode and «Huge» text.",
-      "es": "Aviso a pantalla completa: botones directos Dictar, Escribir y Audio; se queda en el centro de notificaciones del reloj hasta que lo leas y ya no desaparece solo con tocar Responder. Nuevo modo «Solo esfera» y texto «Enorme».",
-      "fr": "Alerte plein écran : boutons directs Dicter, Écrire et Message vocal ; elle reste dans le centre de notifications de la montre jusqu'à sa lecture et ne disparaît plus en touchant seulement Répondre. Nouveau mode « Cadran seulement » et texte « Énorme ».",
-      "pt-PT": "Aviso em ecrã inteiro: botões diretos Ditar, Escrever e Mensagem de voz; fica no centro de notificações do relógio até o leres e já não desaparece só por tocar em Responder. Novo modo «Só mostrador» e texto «Enorme».",
-      "pt-BR": "Aviso em tela cheia: botões diretos Ditar, Escrever e Áudio; fica na central de notificações do relógio até você ler e não some mais só por tocar em Responder. Novo modo «Só mostrador» e texto «Enorme».",
-      "bg": "Известие на цял екран: директни бутони Диктувай, Пиши и Гласово; остава в центъра за известия на часовника, докато не го прочетеш, и вече не изчезва само при докосване на Отговори. Нов режим «Само циферблат» и текст «Огромен».",
-      "tr": "Tam ekran uyarı: doğrudan Dikte et, Yaz ve Sesli mesaj düğmeleri; okuyana kadar saatin bildirim merkezinde kalır ve yalnızca Yanıtla'ya dokununca artık kaybolmaz. Yeni «Yalnızca kadran» modu ve «Dev» metin.",
-      "de": "Vollbild-Hinweis: direkte Tasten Diktieren, Tippen und Sprachnachricht; er bleibt in der Mitteilungszentrale der Uhr, bis du ihn liest, und verschwindet nicht mehr nur durch Antippen von Antworten. Neuer Modus «Nur Zifferblatt» und Text «Riesig».",
-      "ru": "Полноэкранное уведомление: кнопки Продиктовать, Написать и Голосовое сразу; остаётся в центре уведомлений часов, пока не прочитаешь, и больше не исчезает от одного нажатия «Ответить». Новый режим «Только циферблат» и текст «Огромный»."
+      "it": "Le risposte rapide dell'avviso hanno sempre la stessa misura del resto, anche aprendolo dal quadrante. Avviso a tutto schermo: pulsanti Detta, Scrivi e Vocale diretti; resta nel centro notifiche dell'orologio finché non lo leggi e non sparisce più toccando solo Rispondi. Nuovo modo «Solo quadrante» e testo «Enorme».",
+      "en": "Quick replies in the alert always have the same size as the rest, also when opened from the watch face. Full-screen alert: direct Dictate, Type and Voice message buttons; it stays in the watch's notification center until you read it and no longer disappears just by tapping Reply. New «Watch face only» mode and «Huge» text.",
+      "es": "Las respuestas rápidas del aviso tienen siempre el mismo tamaño que el resto, también al abrirlo desde la esfera. Aviso a pantalla completa: botones directos Dictar, Escribir y Audio; se queda en el centro de notificaciones del reloj hasta que lo leas y ya no desaparece solo con tocar Responder. Nuevo modo «Solo esfera» y texto «Enorme».",
+      "fr": "Les réponses rapides de l'alerte ont toujours la même taille que le reste, même ouverte depuis le cadran. Alerte plein écran : boutons directs Dicter, Écrire et Message vocal ; elle reste dans le centre de notifications de la montre jusqu'à sa lecture et ne disparaît plus en touchant seulement Répondre. Nouveau mode « Cadran seulement » et texte « Énorme ».",
+      "pt-PT": "As respostas rápidas do aviso têm sempre o mesmo tamanho do resto, também ao abri-lo a partir do mostrador. Aviso em ecrã inteiro: botões diretos Ditar, Escrever e Mensagem de voz; fica no centro de notificações do relógio até o leres e já não desaparece só por tocar em Responder. Novo modo «Só mostrador» e texto «Enorme».",
+      "pt-BR": "As respostas rápidas do aviso têm sempre o mesmo tamanho do resto, também ao abrir pelo mostrador. Aviso em tela cheia: botões diretos Ditar, Escrever e Áudio; fica na central de notificações do relógio até você ler e não some mais só por tocar em Responder. Novo modo «Só mostrador» e texto «Enorme».",
+      "bg": "Бързите отговори в известието са винаги със същия размер като останалото, и при отваряне от циферблата. Известие на цял екран: директни бутони Диктувай, Пиши и Гласово; остава в центъра за известия на часовника, докато не го прочетеш, и вече не изчезва само при докосване на Отговори. Нов режим «Само циферблат» и текст «Огромен».",
+      "tr": "Uyarıdaki hızlı yanıtlar, saat kadranından açıldığında da her zaman geri kalanla aynı boyutta. Tam ekran uyarı: doğrudan Dikte et, Yaz ve Sesli mesaj düğmeleri; okuyana kadar saatin bildirim merkezinde kalır ve yalnızca Yanıtla'ya dokununca artık kaybolmaz. Yeni «Yalnızca kadran» modu ve «Dev» metin.",
+      "de": "Die Schnellantworten der Meldung haben immer dieselbe Größe wie der Rest, auch beim Öffnen vom Zifferblatt. Vollbild-Hinweis: direkte Tasten Diktieren, Tippen und Sprachnachricht; er bleibt in der Mitteilungszentrale der Uhr, bis du ihn liest, und verschwindet nicht mehr nur durch Antippen von Antworten. Neuer Modus «Nur Zifferblatt» und Text «Riesig».",
+      "ru": "Быстрые ответы в уведомлении всегда того же размера, что и остальное, в том числе при открытии с циферблата. Полноэкранное уведомление: кнопки Продиктовать, Написать и Голосовое сразу; остаётся в центре уведомлений часов, пока не прочитаешь, и больше не исчезает от одного нажатия «Ответить». Новый режим «Только циферблат» и текст «Огромный»."
      }
     }
    },
