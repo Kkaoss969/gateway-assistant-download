@@ -16,7 +16,7 @@
     }
   },
   "orologio": {
-    "versione": "1.3.99",
+    "versione": "1.3.100",
     "novita": {
       "it": "Notifiche sul quadrante: restano finché non rispondi o le chiudi (aprire la Cronologia non le segna più lette). Emoji delle reazioni non più deformate.",
       "en": "Watch face notifications: they stay until you reply or close them (opening History no longer marks them read). Reaction emoji no longer distorted.",
