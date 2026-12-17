@@ -18,16 +18,16 @@
   "orologio": {
     "versione": "1.3.101",
     "novita": {
-      "it": "«Dimmi l'ora»: toccando la data sul quadrante NextUp, Live dice l'ora con la voce del telefono.",
-      "en": "«Tell me the time»: tap the date on the NextUp watch face and Live says the time with the phone's voice.",
-      "es": "«Dime la hora»: al tocar la fecha en la esfera NextUp, Live dice la hora con la voz del teléfono.",
-      "fr": "« Dis-moi l'heure » : en touchant la date sur le cadran NextUp, Live dit l'heure avec la voix du téléphone.",
-      "pt-PT": "«Diz-me as horas»: ao tocar na data no mostrador NextUp, o Live diz as horas com a voz do telemóvel.",
-      "pt-BR": "«Me diga a hora»: tocando na data do mostrador NextUp, o Live fala a hora com a voz do celular.",
-      "bg": "«Кажи ми часа»: при докосване на датата на циферблата NextUp Live казва часа с гласа на телефона.",
-      "tr": "«Saati söyle»: NextUp kadranında tarihe dokununca Live saati telefonun sesiyle söyler.",
-      "de": "«Sag mir die Uhrzeit»: Tippst du auf dem NextUp-Zifferblatt aufs Datum, sagt Live die Uhrzeit mit der Stimme des Handys.",
-      "ru": "«Скажи время»: нажмите на дату на циферблате NextUp, и Live назовёт время голосом телефона."
+      "it": "«Dimmi l'ora» senza schermata: toccando la data sul quadrante NextUp, Live dice l'ora e il quadrante resta a schermo.",
+      "en": "«Tell me the time» with no screen: tap the date on the NextUp watch face and Live says the time while the watch face stays on screen.",
+      "es": "«Dime la hora» sin pantalla: al tocar la fecha en la esfera NextUp, Live dice la hora y la esfera se queda en pantalla.",
+      "fr": "« Dis-moi l'heure » sans écran : en touchant la date sur le cadran NextUp, Live dit l'heure et le cadran reste affiché.",
+      "pt-PT": "«Diz-me as horas» sem ecrã: ao tocar na data no mostrador NextUp, o Live diz as horas e o mostrador fica no ecrã.",
+      "pt-BR": "«Me diga a hora» sem tela: tocando na data do mostrador NextUp, o Live fala a hora e o mostrador continua na tela.",
+      "bg": "«Кажи ми часа» без екран: при докосване на датата на циферблата NextUp Live казва часа, а циферблатът остава на екрана.",
+      "tr": "Ekransız «Saati söyle»: NextUp kadranında tarihe dokununca Live saati söyler, kadran ekranda kalır.",
+      "de": "«Sag mir die Uhrzeit» ohne Bildschirm: Tippst du auf dem NextUp-Zifferblatt aufs Datum, sagt Live die Uhrzeit und das Zifferblatt bleibt sichtbar.",
+      "ru": "«Скажи время» без экрана: нажмите на дату на циферблате NextUp, и Live назовёт время, а циферблат останется на экране."
     }
   },
   "orologioLive": {
