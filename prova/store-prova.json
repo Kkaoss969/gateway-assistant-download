@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.12",
+     "versione": "0.0.13",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Gli sticker animati si muovono (si aprono come le GIF); se l'elenco delle chat non si aggiorna lo dice in cima. Con il testo grande i messaggi con emoji nell'avviso non si tagliano più; l'elenco e la chat si aggiornano dopo un avviso.",
-      "en": "Animated stickers move (they open like GIFs); if the chat list doesn't update, it says so at the top. With large text, messages with emoji in the alert are no longer cut off; the list and the chat refresh after an alert.",
-      "es": "Los stickers animados se mueven (se abren como los GIF); si la lista de chats no se actualiza, lo indica arriba. Con texto grande, los mensajes con emoji del aviso ya no se cortan; la lista y el chat se actualizan tras un aviso.",
-      "fr": "Les stickers animés bougent (ils s'ouvrent comme les GIF) ; si la liste des discussions ne se met pas à jour, c'est indiqué en haut. Avec un texte grand, les messages avec emoji de l'alerte ne sont plus coupés ; la liste et la discussion se mettent à jour après une alerte.",
-      "pt-PT": "Os stickers animados mexem-se (abrem-se como os GIF); se a lista de conversas não se atualizar, aparece no topo. Com texto grande, as mensagens com emoji no aviso já não são cortadas; a lista e a conversa atualizam-se depois de um aviso.",
-      "pt-BR": "As figurinhas animadas se mexem (abrem como os GIFs); se a lista de conversas não atualizar, aparece no topo. Com texto grande, as mensagens com emoji no aviso não são mais cortadas; a lista e a conversa se atualizam depois de um aviso.",
-      "bg": "Анимираните стикери се движат (отварят се като GIF); ако списъкът с чатове не се обнови, това се казва горе. При голям текст съобщенията с емоджи в известието вече не се отрязват; списъкът и чатът се обновяват след известие.",
-      "tr": "Hareketli çıkartmalar hareket ediyor (GIF gibi açılıyor); sohbet listesi güncellenmezse üstte belirtiliyor. Büyük metinde uyarıdaki emojili mesajlar artık kesilmiyor; liste ve sohbet bir uyarıdan sonra yenileniyor.",
-      "de": "Animierte Sticker bewegen sich (sie öffnen sich wie GIFs); wird die Chatliste nicht aktualisiert, steht es oben. Mit großer Schrift werden Nachrichten mit Emoji in der Meldung nicht mehr abgeschnitten; Liste und Chat aktualisieren sich nach einer Meldung.",
-      "ru": "Анимированные стикеры двигаются (открываются как GIF); если список чатов не обновился, это видно вверху. При крупном тексте сообщения с эмодзи в уведомлении больше не обрезаются; список и чат обновляются после уведомления."
+      "it": "«Aggiorna» si legge bene su tutti gli orologi e mostra che sta caricando. Gli sticker animati si muovono (si aprono come le GIF); se l'elenco delle chat non si aggiorna lo dice in cima.",
+      "en": "«Refresh» reads well on every watch and shows that it is loading. Animated stickers move (they open like GIFs); if the chat list doesn't update, it says so at the top.",
+      "es": "«Actualizar» se lee bien en todos los relojes y muestra que está cargando. Los stickers animados se mueven (se abren como los GIF); si la lista de chats no se actualiza, lo indica arriba.",
+      "fr": "«Actualiser» est lisible sur toutes les montres et indique le chargement. Les stickers animés bougent (ils s'ouvrent comme les GIF) ; si la liste des discussions ne se met pas à jour, c'est indiqué en haut.",
+      "pt-PT": "«Atualizar» lê-se bem em todos os relógios e mostra que está a carregar. Os stickers animados mexem-se (abrem-se como os GIF); se a lista de conversas não se atualizar, aparece no topo.",
+      "pt-BR": "«Atualizar» aparece certo em todos os relógios e mostra que está carregando. As figurinhas animadas se mexem (abrem como os GIFs); se a lista de conversas não atualizar, aparece no topo.",
+      "bg": "«Обнови» се чете добре на всички часовници и показва, че се зарежда. Анимираните стикери се движат (отварят се като GIF); ако списъкът с чатове не се обнови, това се казва горе.",
+      "tr": "«Yenile» tüm saatlerde düzgün görünüyor ve yüklendiğini gösteriyor. Hareketli çıkartmalar hareket ediyor (GIF gibi açılıyor); sohbet listesi güncellenmezse üstte belirtiliyor.",
+      "de": "«Aktualisieren» ist auf allen Uhren gut lesbar und zeigt das Laden an. Animierte Sticker bewegen sich (sie öffnen sich wie GIFs); wird die Chatliste nicht aktualisiert, steht es oben.",
+      "ru": "«Обновить» хорошо читается на всех часах и показывает загрузку. Анимированные стикеры двигаются (открываются как GIF); если список чатов не обновился, это видно вверху."
      }
     }
    },
@@ -263,7 +263,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.21",
+     "versione": "0.0.22",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono. Prima versione di prova.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone. First test version.",
@@ -277,16 +277,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне. Первая тестовая версия."
      },
      "novita": {
-      "it": "Se l'elenco delle chat non si aggiorna lo dice in cima (tocco per riprovare). Con il testo grande i messaggi con emoji nell'avviso non si tagliano più; l'elenco e la chat si aggiornano dopo un avviso.",
-      "en": "If the chat list doesn't update, it says so at the top (tap to retry). With large text, messages with emoji in the alert are no longer cut off; the list and the chat refresh after an alert.",
-      "es": "Si la lista de chats no se actualiza, lo indica arriba (toca para reintentar). Con texto grande, los mensajes con emoji del aviso ya no se cortan; la lista y el chat se actualizan tras un aviso.",
-      "fr": "Si la liste des discussions ne se met pas à jour, c'est indiqué en haut (touchez pour réessayer). Avec un texte grand, les messages avec emoji de l'alerte ne sont plus coupés ; la liste et la discussion se mettent à jour après une alerte.",
-      "pt-PT": "Se a lista de conversas não se atualizar, aparece no topo (toque para tentar de novo). Com texto grande, as mensagens com emoji no aviso já não são cortadas; a lista e a conversa atualizam-se depois de um aviso.",
-      "pt-BR": "Se a lista de conversas não atualizar, aparece no topo (toque para tentar de novo). Com texto grande, as mensagens com emoji no aviso não são mais cortadas; a lista e a conversa se atualizam depois de um aviso.",
-      "bg": "Ако списъкът с чатове не се обнови, това се казва горе (докоснете за нов опит). При голям текст съобщенията с емоджи в известието вече не се отрязват; списъкът и чатът се обновяват след известие.",
-      "tr": "Sohbet listesi güncellenmezse üstte belirtiliyor (yeniden denemek için dokunun). Büyük metinde uyarıdaki emojili mesajlar artık kesilmiyor; liste ve sohbet bir uyarıdan sonra yenileniyor.",
-      "de": "Wird die Chatliste nicht aktualisiert, steht es oben (zum Wiederholen tippen). Mit großer Schrift werden Nachrichten mit Emoji in der Meldung nicht mehr abgeschnitten; Liste und Chat aktualisieren sich nach einer Meldung.",
-      "ru": "Если список чатов не обновился, это видно вверху (нажмите, чтобы повторить). При крупном тексте сообщения с эмодзи в уведомлении больше не обрезаются; список и чат обновляются после уведомления."
+      "it": "«Aggiorna» si legge bene su tutti gli orologi e mostra che sta caricando. Se l'elenco delle chat non si aggiorna lo dice in cima (tocco per riprovare).",
+      "en": "«Refresh» reads well on every watch and shows that it is loading. If the chat list doesn't update, it says so at the top (tap to retry).",
+      "es": "«Actualizar» se lee bien en todos los relojes y muestra que está cargando. Si la lista de chats no se actualiza, lo indica arriba (toca para reintentar).",
+      "fr": "«Actualiser» est lisible sur toutes les montres et indique le chargement. Si la liste des discussions ne se met pas à jour, c'est indiqué en haut (touchez pour réessayer).",
+      "pt-PT": "«Atualizar» lê-se bem em todos os relógios e mostra que está a carregar. Se a lista de conversas não se atualizar, aparece no topo (toque para tentar de novo).",
+      "pt-BR": "«Atualizar» aparece certo em todos os relógios e mostra que está carregando. Se a lista de conversas não atualizar, aparece no topo (toque para tentar de novo).",
+      "bg": "«Обнови» се чете добре на всички часовници и показва, че се зарежда. Ако списъкът с чатове не се обнови, това се казва горе (докоснете за нов опит).",
+      "tr": "«Yenile» tüm saatlerde düzgün görünüyor ve yüklendiğini gösteriyor. Sohbet listesi güncellenmezse üstte belirtiliyor (yeniden denemek için dokunun).",
+      "de": "«Aktualisieren» ist auf allen Uhren gut lesbar und zeigt das Laden an. Wird die Chatliste nicht aktualisiert, steht es oben (zum Wiederholen tippen).",
+      "ru": "«Обновить» хорошо читается на всех часах и показывает загрузку. Если список чатов не обновился, это видно вверху (нажмите, чтобы повторить)."
      }
     }
    },
