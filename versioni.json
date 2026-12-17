@@ -18,16 +18,16 @@
   "orologio": {
     "versione": "1.3.100",
     "novita": {
-      "it": "Notifiche sul quadrante: restano finché non rispondi o le chiudi (aprire la Cronologia non le segna più lette). Emoji delle reazioni non più deformate.",
-      "en": "Watch face notifications: they stay until you reply or close them (opening History no longer marks them read). Reaction emoji no longer distorted.",
-      "es": "Notificaciones en la esfera: se quedan hasta que respondas o las cierres (abrir el Historial ya no las marca como leídas). Emojis de las reacciones ya no deformados.",
-      "fr": "Notifications sur le cadran : elles restent jusqu'à ce que vous répondiez ou les fermiez (ouvrir l'Historique ne les marque plus lues). Emoji des réactions plus déformés.",
-      "pt-PT": "Notificações no mostrador: ficam até responderes ou as fechares (abrir o Histórico já não as marca como lidas). Emojis das reações já não deformados.",
-      "pt-BR": "Notificações no mostrador: ficam até você responder ou fechar (abrir o Histórico não as marca mais como lidas). Emojis das reações não ficam mais deformados.",
-      "bg": "Известия на циферблата: остават, докато не отговориш или не ги затвориш (отварянето на Историята вече не ги отбелязва като прочетени). Емоджитата на реакциите вече не са изкривени.",
-      "tr": "Kadran bildirimleri: yanıtlayana veya kapatana kadar kalır (Geçmiş'i açmak artık onları okundu yapmaz). Tepki emojileri artık bozuk görünmüyor.",
-      "de": "Benachrichtigungen auf dem Zifferblatt: bleiben, bis du antwortest oder sie schließt (der Verlauf markiert sie nicht mehr als gelesen). Reaktions-Emojis nicht mehr verzerrt.",
-      "ru": "Уведомления на циферблате: остаются, пока не ответишь или не закроешь (открытие Истории больше не отмечает их прочитанными). Эмодзи реакций больше не искажены."
+      "it": "«Dimmi l'ora»: toccando la data sul quadrante NextUp, Live dice l'ora con la voce del telefono.",
+      "en": "«Tell me the time»: tap the date on the NextUp watch face and Live says the time with the phone's voice.",
+      "es": "«Dime la hora»: al tocar la fecha en la esfera NextUp, Live dice la hora con la voz del teléfono.",
+      "fr": "« Dis-moi l'heure » : en touchant la date sur le cadran NextUp, Live dit l'heure avec la voix du téléphone.",
+      "pt-PT": "«Diz-me as horas»: ao tocar na data no mostrador NextUp, o Live diz as horas com a voz do telemóvel.",
+      "pt-BR": "«Me diga a hora»: tocando na data do mostrador NextUp, o Live fala a hora com a voz do celular.",
+      "bg": "«Кажи ми часа»: при докосване на датата на циферблата NextUp Live казва часа с гласа на телефона.",
+      "tr": "«Saati söyle»: NextUp kadranında tarihe dokununca Live saati telefonun sesiyle söyler.",
+      "de": "«Sag mir die Uhrzeit»: Tippst du auf dem NextUp-Zifferblatt aufs Datum, sagt Live die Uhrzeit mit der Stimme des Handys.",
+      "ru": "«Скажи время»: нажмите на дату на циферблате NextUp, и Live назовёт время голосом телефона."
     }
   },
   "orologioLive": {
