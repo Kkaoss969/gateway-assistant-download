@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.14",
+     "versione": "0.0.15",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Nella chat l'ultima GIF o sticker animato si muove da solo, senza toccarlo. «Aggiorna» si legge bene su tutti gli orologi e mostra che sta caricando.",
-      "en": "In a chat the latest GIF or animated sticker now moves on its own, no tap needed. «Refresh» reads well on every watch and shows that it is loading.",
-      "es": "En el chat el último GIF o sticker animado se mueve solo, sin tocarlo. «Actualizar» se lee bien en todos los relojes y muestra que está cargando.",
-      "fr": "Dans une discussion, le dernier GIF ou sticker animé bouge tout seul, sans le toucher. «Actualiser» est lisible sur toutes les montres et indique le chargement.",
-      "pt-PT": "Na conversa, o último GIF ou sticker animado mexe-se sozinho, sem lhe tocar. «Atualizar» lê-se bem em todos os relógios e mostra que está a carregar.",
-      "pt-BR": "Na conversa, o último GIF ou figurinha animada se mexe sozinho, sem tocar. «Atualizar» aparece certo em todos os relógios e mostra que está carregando.",
-      "bg": "В чата последният GIF или анимиран стикер се движи сам, без докосване. «Обнови» се чете добре на всички часовници и показва, че се зарежда.",
-      "tr": "Sohbette son GIF veya hareketli çıkartma dokunmadan kendiliğinden oynar. «Yenile» tüm saatlerde düzgün görünüyor ve yüklendiğini gösteriyor.",
-      "de": "Im Chat bewegt sich das letzte GIF oder animierte Sticker von selbst, ohne Tippen. «Aktualisieren» ist auf allen Uhren gut lesbar und zeigt das Laden an.",
-      "ru": "В чате последний GIF или анимированный стикер двигается сам, без нажатия. «Обновить» хорошо читается на всех часах и показывает загрузку."
+      "it": "Nell'avviso a tutto schermo il ▶ apre il video. Nella chat l'ultima GIF o sticker animato si muove da solo, senza toccarlo.",
+      "en": "In the full-screen alert, ▶ opens the video. In a chat the latest GIF or animated sticker now moves on its own, no tap needed.",
+      "es": "En el aviso a pantalla completa, ▶ abre el vídeo. En el chat el último GIF o sticker animado se mueve solo, sin tocarlo.",
+      "fr": "Dans l'alerte plein écran, ▶ ouvre la vidéo. Dans une discussion, le dernier GIF ou sticker animé bouge tout seul, sans le toucher.",
+      "pt-PT": "No aviso em ecrã inteiro, ▶ abre o vídeo. Na conversa, o último GIF ou sticker animado mexe-se sozinho, sem lhe tocar.",
+      "pt-BR": "No aviso em tela cheia, ▶ abre o vídeo. Na conversa, o último GIF ou figurinha animada se mexe sozinho, sem tocar.",
+      "bg": "В известието на цял екран ▶ отваря видеото. В чата последният GIF или анимиран стикер се движи сам, без докосване.",
+      "tr": "Tam ekran uyarıda ▶ videoyu açıyor. Sohbette son GIF veya hareketli çıkartma dokunmadan kendiliğinden oynar.",
+      "de": "In der Vollbildmeldung öffnet ▶ das Video. Im Chat bewegt sich das letzte GIF oder animierte Sticker von selbst, ohne Tippen.",
+      "ru": "В полноэкранном уведомлении ▶ открывает видео. В чате последний GIF или анимированный стикер двигается сам, без нажатия."
      }
     }
    },
@@ -226,7 +226,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.22",
+     "versione": "0.0.23",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone.",
@@ -240,16 +240,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне."
      },
      "novita": {
-      "it": "«Aggiorna» si legge bene su tutti gli orologi e mostra che sta caricando. Se l'elenco delle chat non si aggiorna lo dice in cima (tocco per riprovare).",
-      "en": "«Refresh» reads well on every watch and shows that it is loading. If the chat list doesn't update, it says so at the top (tap to retry).",
-      "es": "«Actualizar» se lee bien en todos los relojes y muestra que está cargando. Si la lista de chats no se actualiza, lo indica arriba (toca para reintentar).",
-      "fr": "«Actualiser» est lisible sur toutes les montres et indique le chargement. Si la liste des discussions ne se met pas à jour, c'est indiqué en haut (touchez pour réessayer).",
-      "pt-PT": "«Atualizar» lê-se bem em todos os relógios e mostra que está a carregar. Se a lista de conversas não se atualizar, aparece no topo (toque para tentar de novo).",
-      "pt-BR": "«Atualizar» aparece certo em todos os relógios e mostra que está carregando. Se a lista de conversas não atualizar, aparece no topo (toque para tentar de novo).",
-      "bg": "«Обнови» се чете добре на всички часовници и показва, че се зарежда. Ако списъкът с чатове не се обнови, това се казва горе (докоснете за нов опит).",
-      "tr": "«Yenile» tüm saatlerde düzgün görünüyor ve yüklendiğini gösteriyor. Sohbet listesi güncellenmezse üstte belirtiliyor (yeniden denemek için dokunun).",
-      "de": "«Aktualisieren» ist auf allen Uhren gut lesbar und zeigt das Laden an. Wird die Chatliste nicht aktualisiert, steht es oben (zum Wiederholen tippen).",
-      "ru": "«Обновить» хорошо читается на всех часах и показывает загрузку. Если список чатов не обновился, это видно вверху (нажмите, чтобы повторить)."
+      "it": "Nell'avviso a tutto schermo il ▶ apre il video. «Aggiorna» si legge bene su tutti gli orologi e mostra che sta caricando.",
+      "en": "In the full-screen alert, ▶ opens the video. «Refresh» reads well on every watch and shows that it is loading.",
+      "es": "En el aviso a pantalla completa, ▶ abre el vídeo. «Actualizar» se lee bien en todos los relojes y muestra que está cargando.",
+      "fr": "Dans l'alerte plein écran, ▶ ouvre la vidéo. «Actualiser» est lisible sur toutes les montres et indique le chargement.",
+      "pt-PT": "No aviso em ecrã inteiro, ▶ abre o vídeo. «Atualizar» lê-se bem em todos os relógios e mostra que está a carregar.",
+      "pt-BR": "No aviso em tela cheia, ▶ abre o vídeo. «Atualizar» aparece certo em todos os relógios e mostra que está carregando.",
+      "bg": "В известието на цял екран ▶ отваря видеото. «Обнови» се чете добре на всички часовници и показва, че се зарежда.",
+      "tr": "Tam ekran uyarıda ▶ videoyu açıyor. «Yenile» tüm saatlerde düzgün görünüyor ve yüklendiğini gösteriyor.",
+      "de": "In der Vollbildmeldung öffnet ▶ das Video. «Aktualisieren» ist auf allen Uhren gut lesbar und zeigt das Laden an.",
+      "ru": "В полноэкранном уведомлении ▶ открывает видео. «Обновить» хорошо читается на всех часах и показывает загрузку."
      }
     }
    },
