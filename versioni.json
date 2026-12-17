@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.98",
-    "codice": 409,
+    "versione": "4.99",
+    "codice": 410,
     "novita": {
-      "it": "Telegram diretto resta collegato anche dopo la sospensione del telefono, e il codice di accesso arriva di nuovo.",
-      "en": "Direct Telegram stays connected even after the phone sleeps, and the login code arrives again.",
-      "es": "Telegram directo sigue conectado aunque el teléfono se suspenda, y el código de acceso vuelve a llegar.",
-      "fr": "Telegram direct reste connecté même après la mise en veille du téléphone, et le code de connexion arrive de nouveau.",
-      "pt-PT": "O Telegram direto mantém-se ligado mesmo depois da suspensão do telefone, e o código de acesso volta a chegar.",
-      "pt-BR": "O Telegram direto continua conectado mesmo depois que o celular entra em repouso, e o código de acesso volta a chegar.",
-      "bg": "Директният Telegram остава свързан и след заспиване на телефона, а кодът за вход отново пристига.",
-      "tr": "Doğrudan Telegram, telefon uykuya geçtikten sonra da bağlı kalıyor ve giriş kodu yeniden geliyor.",
-      "de": "Telegram direkt bleibt auch nach dem Ruhezustand des Telefons verbunden, und der Anmeldecode kommt wieder an.",
-      "ru": "Прямой Telegram остаётся подключённым и после сна телефона, а код входа снова приходит."
+      "it": "Telegram diretto: se Telegram rifiuta la sessione salvata, Gateway ne crea una nuova da solo e il codice di accesso arriva.",
+      "en": "Direct Telegram: if Telegram rejects the saved session, Gateway creates a new one by itself and the login code arrives.",
+      "es": "Telegram directo: si Telegram rechaza la sesión guardada, Gateway crea una nueva por sí solo y llega el código de acceso.",
+      "fr": "Telegram direct : si Telegram refuse la session enregistrée, Gateway en crée une nouvelle tout seul et le code de connexion arrive.",
+      "pt-PT": "Telegram direto: se o Telegram recusar a sessão guardada, o Gateway cria uma nova sozinho e o código de acesso chega.",
+      "pt-BR": "Telegram direto: se o Telegram recusar a sessão salva, o Gateway cria uma nova sozinho e o código de acesso chega.",
+      "bg": "Директен Telegram: ако Telegram откаже запазената сесия, Gateway сам създава нова и кодът за вход пристига.",
+      "tr": "Doğrudan Telegram: Telegram kayıtlı oturumu reddederse Gateway kendiliğinden yenisini oluşturuyor ve giriş kodu geliyor.",
+      "de": "Telegram direkt: Lehnt Telegram die gespeicherte Sitzung ab, erstellt Gateway selbst eine neue und der Anmeldecode kommt an.",
+      "ru": "Прямой Telegram: если Telegram отклоняет сохранённую сессию, Gateway сам создаёт новую, и код входа приходит."
     }
   },
   "orologio": {
