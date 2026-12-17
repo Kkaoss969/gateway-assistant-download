@@ -31,19 +31,19 @@
     }
   },
   "orologioLive": {
-    "versione": "1.1.207",
-    "codice": 318,
+    "versione": "1.1.208",
+    "codice": 319,
     "novita": {
-      "it": "Quando la ricerca Google non è disponibile e Live risponde dai titoli delle notizie, non indovina più date e orari delle partite: li dice solo se i titoli li scrivono, altrimenti avvisa che non riesce a verificarli.",
-      "en": "When Google Search isn't available and Live answers from news headlines, it no longer guesses match dates and times: it only says them if the headlines state them, otherwise it says it can't verify them.",
-      "es": "Cuando la búsqueda de Google no está disponible y Live responde con los titulares, ya no adivina fechas y horas de los partidos: solo las dice si los titulares las indican; si no, avisa de que no puede verificarlas.",
-      "fr": "Quand la recherche Google n'est pas disponible et que Live répond à partir des titres, il ne devine plus les dates et heures des matchs : il ne les donne que si les titres les indiquent, sinon il prévient qu'il ne peut pas les vérifier.",
-      "pt-PT": "Quando a pesquisa Google não está disponível e o Live responde a partir dos títulos, já não adivinha datas e horas dos jogos: só as diz se os títulos as indicarem; caso contrário, avisa que não as consegue verificar.",
-      "pt-BR": "Quando a pesquisa Google não está disponível e o Live responde a partir das manchetes, ele não adivinha mais datas e horários dos jogos: só os diz se as manchetes os mostram; senão, avisa que não consegue verificá-los.",
-      "bg": "Когато търсенето в Google не е достъпно и Live отговаря по заглавията на новините, вече не гадае дати и часове на мачовете: казва ги само ако са в заглавията, иначе предупреждава, че не може да ги провери.",
-      "tr": "Google araması kullanılamadığında ve Live haber başlıklarından yanıt verdiğinde, maç tarih ve saatlerini artık tahmin etmez: yalnızca başlıklarda yazıyorsa söyler, yoksa doğrulayamadığını belirtir.",
-      "de": "Wenn die Google-Suche nicht verfügbar ist und Live aus Schlagzeilen antwortet, rät es keine Spieltermine und Uhrzeiten mehr: Es nennt sie nur, wenn sie in den Schlagzeilen stehen, sonst sagt es, dass es sie nicht prüfen kann.",
-      "ru": "Когда поиск Google недоступен и Live отвечает по заголовкам новостей, он больше не угадывает даты и время матчей: называет их, только если они есть в заголовках, иначе предупреждает, что не может их проверить."
+      "it": "Nuova opzione nelle impostazioni: «Suono con gli avvisi a schermo», il suono di notifica dell'orologio insieme alla vibrazione (non con il silenzioso).",
+      "en": "New setting: «Sound with on-screen alerts», the watch's notification sound together with the vibration (not in silent mode).",
+      "es": "Nueva opción en los ajustes: «Sonido con los avisos en pantalla», el sonido de notificación del reloj junto con la vibración (no en modo silencio).",
+      "fr": "Nouvelle option dans les réglages : « Son avec les alertes à l'écran », le son de notification de la montre avec la vibration (pas en mode silencieux).",
+      "pt-PT": "Nova opção nas definições: «Som com os avisos no ecrã», o som de notificação do relógio junto com a vibração (não no modo silencioso).",
+      "pt-BR": "Nova opção nas configurações: «Som com os avisos na tela», o som de notificação do relógio junto com a vibração (não no modo silencioso).",
+      "bg": "Нова настройка: «Звук при известията на екрана», звукът за известия на часовника заедно с вибрацията (не в тих режим).",
+      "tr": "Yeni ayar: «Ekran uyarılarında ses», titreşimle birlikte saatin bildirim sesi (sessiz modda değil).",
+      "de": "Neue Einstellung: «Ton bei Hinweisen auf dem Bildschirm», der Benachrichtigungston der Uhr zusammen mit der Vibration (nicht im Lautlos-Modus).",
+      "ru": "Новая настройка: «Звук при оповещениях на экране» — звук уведомлений часов вместе с вибрацией (не в беззвучном режиме)."
     }
   },
   "orologioWear": {
