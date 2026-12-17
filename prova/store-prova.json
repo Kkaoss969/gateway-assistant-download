@@ -41,7 +41,7 @@
     },
     "amazfit": {
      "qr": true,
-     "versione": "1.3.100",
+     "versione": "1.3.101",
      "desc": {
       "it": "L'assistente vocale sull'orologio Amazfit (Zepp OS): domande con Gemini, casa, messaggi, sveglie del telefono e avvisi.",
       "en": "The voice assistant on the Amazfit watch (Zepp OS): questions with Gemini, home, messages, phone alarms and alerts.",
@@ -55,16 +55,16 @@
       "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."
      },
      "novita": {
-      "it": "Notifiche sul quadrante: restano finché non rispondi o le chiudi (aprire la Cronologia non le segna più lette). Emoji delle reazioni non più deformate.",
-      "en": "Watch face notifications: they stay until you reply or close them (opening History no longer marks them read). Reaction emoji no longer distorted.",
-      "es": "Notificaciones en la esfera: se quedan hasta que respondas o las cierres (abrir el Historial ya no las marca como leídas). Emojis de las reacciones ya no deformados.",
-      "fr": "Notifications sur le cadran : elles restent jusqu'à ce que vous répondiez ou les fermiez (ouvrir l'Historique ne les marque plus lues). Emoji des réactions plus déformés.",
-      "pt-PT": "Notificações no mostrador: ficam até responderes ou as fechares (abrir o Histórico já não as marca como lidas). Emojis das reações já não deformados.",
-      "pt-BR": "Notificações no mostrador: ficam até você responder ou fechar (abrir o Histórico não as marca mais como lidas). Emojis das reações não ficam mais deformados.",
-      "bg": "Известия на циферблата: остават, докато не отговориш или не ги затвориш (отварянето на Историята вече не ги отбелязва като прочетени). Емоджитата на реакциите вече не са изкривени.",
-      "tr": "Kadran bildirimleri: yanıtlayana veya kapatana kadar kalır (Geçmiş'i açmak artık onları okundu yapmaz). Tepki emojileri artık bozuk görünmüyor.",
-      "de": "Benachrichtigungen auf dem Zifferblatt: bleiben, bis du antwortest oder sie schließt (der Verlauf markiert sie nicht mehr als gelesen). Reaktions-Emojis nicht mehr verzerrt.",
-      "ru": "Уведомления на циферблате: остаются, пока не ответишь или не закроешь (открытие Истории больше не отмечает их прочитанными). Эмодзи реакций больше не искажены."
+      "it": "«Dimmi l'ora»: toccando la data sul quadrante NextUp, Live dice l'ora con la voce del telefono. Notifiche sul quadrante: restano finché non rispondi o le chiudi (aprire la Cronologia non le segna più lette).",
+      "en": "«Tell me the time»: tap the date on the NextUp watch face and Live says the time with the phone's voice. Watch face notifications: they stay until you reply or close them (opening History no longer marks them read).",
+      "es": "«Dime la hora»: al tocar la fecha en la esfera NextUp, Live dice la hora con la voz del teléfono. Notificaciones en la esfera: se quedan hasta que respondas o las cierres (abrir el Historial ya no las marca como leídas).",
+      "fr": "« Dis-moi l'heure » : en touchant la date sur le cadran NextUp, Live dit l'heure avec la voix du téléphone. Notifications sur le cadran : elles restent jusqu'à ce que vous répondiez ou les fermiez (ouvrir l'Historique ne les marque plus lues).",
+      "pt-PT": "«Diz-me as horas»: ao tocar na data no mostrador NextUp, o Live diz as horas com a voz do telemóvel. Notificações no mostrador: ficam até responderes ou as fechares (abrir o Histórico já não as marca como lidas).",
+      "pt-BR": "«Me diga a hora»: tocando na data do mostrador NextUp, o Live fala a hora com a voz do celular. Notificações no mostrador: ficam até você responder ou fechar (abrir o Histórico não as marca mais como lidas).",
+      "bg": "«Кажи ми часа»: при докосване на датата на циферблата NextUp Live казва часа с гласа на телефона. Известия на циферблата: остават, докато не отговориш или не ги затвориш (отварянето на Историята вече не ги отбелязва като прочетени).",
+      "tr": "«Saati söyle»: NextUp kadranında tarihe dokununca Live saati telefonun sesiyle söyler. Kadran bildirimleri: yanıtlayana veya kapatana kadar kalır (Geçmiş'i açmak artık onları okundu yapmaz).",
+      "de": "«Sag mir die Uhrzeit»: Tippst du auf dem NextUp-Zifferblatt aufs Datum, sagt Live die Uhrzeit mit der Stimme des Handys. Benachrichtigungen auf dem Zifferblatt: bleiben, bis du antwortest oder sie schließt (der Verlauf markiert sie nicht mehr als gelesen).",
+      "ru": "«Скажи время»: нажмите на дату на циферблате NextUp, и Live назовёт время голосом телефона. Уведомления на циферблате: остаются, пока не ответишь или не закроешь (открытие Истории больше не отмечает их прочитанными)."
      }
     },
     "harmony": {
@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.13",
+     "versione": "0.0.14",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "«Aggiorna» si legge bene su tutti gli orologi e mostra che sta caricando. Gli sticker animati si muovono (si aprono come le GIF); se l'elenco delle chat non si aggiorna lo dice in cima.",
-      "en": "«Refresh» reads well on every watch and shows that it is loading. Animated stickers move (they open like GIFs); if the chat list doesn't update, it says so at the top.",
-      "es": "«Actualizar» se lee bien en todos los relojes y muestra que está cargando. Los stickers animados se mueven (se abren como los GIF); si la lista de chats no se actualiza, lo indica arriba.",
-      "fr": "«Actualiser» est lisible sur toutes les montres et indique le chargement. Les stickers animés bougent (ils s'ouvrent comme les GIF) ; si la liste des discussions ne se met pas à jour, c'est indiqué en haut.",
-      "pt-PT": "«Atualizar» lê-se bem em todos os relógios e mostra que está a carregar. Os stickers animados mexem-se (abrem-se como os GIF); se a lista de conversas não se atualizar, aparece no topo.",
-      "pt-BR": "«Atualizar» aparece certo em todos os relógios e mostra que está carregando. As figurinhas animadas se mexem (abrem como os GIFs); se a lista de conversas não atualizar, aparece no topo.",
-      "bg": "«Обнови» се чете добре на всички часовници и показва, че се зарежда. Анимираните стикери се движат (отварят се като GIF); ако списъкът с чатове не се обнови, това се казва горе.",
-      "tr": "«Yenile» tüm saatlerde düzgün görünüyor ve yüklendiğini gösteriyor. Hareketli çıkartmalar hareket ediyor (GIF gibi açılıyor); sohbet listesi güncellenmezse üstte belirtiliyor.",
-      "de": "«Aktualisieren» ist auf allen Uhren gut lesbar und zeigt das Laden an. Animierte Sticker bewegen sich (sie öffnen sich wie GIFs); wird die Chatliste nicht aktualisiert, steht es oben.",
-      "ru": "«Обновить» хорошо читается на всех часах и показывает загрузку. Анимированные стикеры двигаются (открываются как GIF); если список чатов не обновился, это видно вверху."
+      "it": "Nella chat l'ultima GIF o sticker animato si muove da solo, senza toccarlo. «Aggiorna» si legge bene su tutti gli orologi e mostra che sta caricando.",
+      "en": "In a chat the latest GIF or animated sticker now moves on its own, no tap needed. «Refresh» reads well on every watch and shows that it is loading.",
+      "es": "En el chat el último GIF o sticker animado se mueve solo, sin tocarlo. «Actualizar» se lee bien en todos los relojes y muestra que está cargando.",
+      "fr": "Dans une discussion, le dernier GIF ou sticker animé bouge tout seul, sans le toucher. «Actualiser» est lisible sur toutes les montres et indique le chargement.",
+      "pt-PT": "Na conversa, o último GIF ou sticker animado mexe-se sozinho, sem lhe tocar. «Atualizar» lê-se bem em todos os relógios e mostra que está a carregar.",
+      "pt-BR": "Na conversa, o último GIF ou figurinha animada se mexe sozinho, sem tocar. «Atualizar» aparece certo em todos os relógios e mostra que está carregando.",
+      "bg": "В чата последният GIF или анимиран стикер се движи сам, без докосване. «Обнови» се чете добре на всички часовници и показва, че се зарежда.",
+      "tr": "Sohbette son GIF veya hareketli çıkartma dokunmadan kendiliğinden oynar. «Yenile» tüm saatlerde düzgün görünüyor ve yüklendiğini gösteriyor.",
+      "de": "Im Chat bewegt sich das letzte GIF oder animierte Sticker von selbst, ohne Tippen. «Aktualisieren» ist auf allen Uhren gut lesbar und zeigt das Laden an.",
+      "ru": "В чате последний GIF или анимированный стикер двигается сам, без нажатия. «Обновить» хорошо читается на всех часах и показывает загрузку."
      }
     }
    },
@@ -220,11 +220,11 @@
    "id": "quadrante",
    "nome": "Quadrante Live · NextUp",
    "icona": "quadrante.png",
-   "versione": "0.0.29",
+   "versione": "0.0.30",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/quadrante/",
-     "versione": "0.0.29",
+     "versione": "0.0.30",
      "desc": {
       "it": "Quadrante per Amazfit: ora, data, meteo, battito, passi e batteria, con le notifiche di Live e NextUp (foto, GIF ed emoji) direttamente sul quadrante. Versione di prova.",
       "en": "Watch face for Amazfit: time, date, weather, heart rate, steps and battery, with Live and NextUp notifications (photos, GIFs and emoji) right on the watch face. Test version.",
@@ -238,16 +238,16 @@
       "ru": "Циферблат для Amazfit: время, дата, погода, пульс, шаги и батарея, с уведомлениями Live и NextUp (фото, GIF и эмодзи) прямо на циферблате. Тестовая версия."
      },
      "novita": {
-      "it": "Caratteri e icone più grandi, anello dei passi, secondi a schermo acceso, meteo e dati in AOD.",
-      "en": "Bigger text and icons, step ring, seconds with the screen on, weather and data in AOD.",
-      "es": "Textos e iconos más grandes, anillo de pasos, segundos con la pantalla encendida, tiempo y datos en AOD.",
-      "fr": "Textes et icônes plus grands, anneau des pas, secondes écran allumé, météo et données en AOD.",
-      "pt-PT": "Letras e ícones maiores, anel de passos, segundos com o ecrã ligado, meteorologia e dados em AOD.",
-      "pt-BR": "Letras e ícones maiores, anel de passos, segundos com a tela ligada, clima e dados no AOD.",
-      "bg": "По-големи надписи и икони, кръг за крачките, секунди при включен екран, време и данни в AOD.",
-      "tr": "Daha büyük yazı ve simgeler, adım halkası, ekran açıkken saniyeler, AOD'da hava ve veriler.",
-      "de": "Größere Schrift und Symbole, Schrittring, Sekunden bei eingeschaltetem Display, Wetter und Daten im AOD.",
-      "ru": "Крупнее текст и значки, кольцо шагов, секунды при включённом экране, погода и данные в AOD."
+      "it": "Tocca la data e Live ti dice l'ora ad alta voce (serve Live 1.3.101). Caratteri e icone più grandi, anello dei passi, secondi a schermo acceso, meteo e dati in AOD.",
+      "en": "Tap the date and Live tells you the time out loud (needs Live 1.3.101). Bigger text and icons, step ring, seconds with the screen on, weather and data in AOD.",
+      "es": "Toca la fecha y Live te dice la hora en voz alta (requiere Live 1.3.101). Textos e iconos más grandes, anillo de pasos, segundos con la pantalla encendida, tiempo y datos en AOD.",
+      "fr": "Touchez la date et Live vous dit l'heure à voix haute (Live 1.3.101 requis). Textes et icônes plus grands, anneau des pas, secondes écran allumé, météo et données en AOD.",
+      "pt-PT": "Toque na data e o Live diz-lhe as horas em voz alta (requer Live 1.3.101). Letras e ícones maiores, anel de passos, segundos com o ecrã ligado, meteorologia e dados em AOD.",
+      "pt-BR": "Toque na data e o Live fala a hora em voz alta (requer Live 1.3.101). Letras e ícones maiores, anel de passos, segundos com a tela ligada, clima e dados no AOD.",
+      "bg": "Докоснете датата и Live ви казва часа на глас (нужен е Live 1.3.101). По-големи надписи и икони, кръг за крачките, секунди при включен екран, време и данни в AOD.",
+      "tr": "Tarihe dokunun, Live saati sesli söylesin (Live 1.3.101 gerekir). Daha büyük yazı ve simgeler, adım halkası, ekran açıkken saniyeler, AOD'da hava ve veriler.",
+      "de": "Tippe auf das Datum und Live sagt dir die Uhrzeit laut an (Live 1.3.101 nötig). Größere Schrift und Symbole, Schrittring, Sekunden bei eingeschaltetem Display, Wetter und Daten im AOD.",
+      "ru": "Нажмите на дату, и Live скажет время вслух (нужен Live 1.3.101). Крупнее текст и значки, кольцо шагов, секунды при включённом экране, погода и данные в AOD."
      }
     }
    }
