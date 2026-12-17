@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.96",
-    "codice": 407,
+    "versione": "4.97",
+    "codice": 408,
     "novita": {
-      "it": "Tolta la diagnostica temporanea sull'app Telefono: Gateway non chiede più l'accesso ai dati di utilizzo.",
-      "en": "Removed the temporary diagnostics on the Phone app: Gateway no longer asks for usage data access.",
-      "es": "Eliminado el diagnóstico temporal de la app Teléfono: Gateway ya no pide acceso a los datos de uso.",
-      "fr": "Suppression du diagnostic temporaire sur l'app Téléphone : Gateway ne demande plus l'accès aux données d'utilisation.",
-      "pt-PT": "Removido o diagnóstico temporário da app Telefone: o Gateway já não pede acesso aos dados de utilização.",
-      "pt-BR": "Removido o diagnóstico temporário do app Telefone: o Gateway não pede mais acesso aos dados de uso.",
-      "bg": "Премахната е временната диагностика на приложението Телефон: Gateway вече не иска достъп до данните за използване.",
-      "tr": "Telefon uygulamasındaki geçici tanılama kaldırıldı: Gateway artık kullanım verilerine erişim istemiyor.",
-      "de": "Die vorübergehende Diagnose der Telefon-App wurde entfernt: Gateway fragt nicht mehr nach dem Zugriff auf Nutzungsdaten.",
-      "ru": "Удалена временная диагностика приложения «Телефон»: Gateway больше не запрашивает доступ к данным об использовании."
+      "it": "Gli sticker animati di WhatsApp si muovono su NextUp per Amazfit: si aprono come le GIF.",
+      "en": "Animated WhatsApp stickers now move in NextUp for Amazfit: they open like GIFs.",
+      "es": "Los stickers animados de WhatsApp se mueven en NextUp para Amazfit: se abren como los GIF.",
+      "fr": "Les stickers animés de WhatsApp bougent dans NextUp pour Amazfit : ils s'ouvrent comme les GIF.",
+      "pt-PT": "Os stickers animados do WhatsApp mexem-se no NextUp para Amazfit: abrem-se como os GIF.",
+      "pt-BR": "As figurinhas animadas do WhatsApp se mexem no NextUp para Amazfit: abrem como os GIFs.",
+      "bg": "Анимираните стикери от WhatsApp се движат в NextUp за Amazfit: отварят се като GIF.",
+      "tr": "WhatsApp'ın hareketli çıkartmaları Amazfit için NextUp'ta artık hareket ediyor: GIF gibi açılıyor.",
+      "de": "Animierte WhatsApp-Sticker bewegen sich jetzt in NextUp für Amazfit: sie öffnen sich wie GIFs.",
+      "ru": "Анимированные стикеры WhatsApp теперь двигаются в NextUp для Amazfit: открываются как GIF."
     }
   },
   "orologio": {
