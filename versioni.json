@@ -18,16 +18,16 @@
   "orologio": {
     "versione": "1.3.99",
     "novita": {
-      "it": "Quando la ricerca Google non è disponibile e Live risponde dai titoli delle notizie, non indovina più date e orari delle partite: li dice solo se i titoli li scrivono, altrimenti avvisa che non riesce a verificarli.",
-      "en": "When Google Search isn't available and Live answers from news headlines, it no longer guesses match dates and times: it only says them if the headlines state them, otherwise it says it can't verify them.",
-      "es": "Cuando la búsqueda de Google no está disponible y Live responde con los titulares, ya no adivina fechas y horas de los partidos: solo las dice si los titulares las indican; si no, avisa de que no puede verificarlas.",
-      "fr": "Quand la recherche Google n'est pas disponible et que Live répond à partir des titres, il ne devine plus les dates et heures des matchs : il ne les donne que si les titres les indiquent, sinon il prévient qu'il ne peut pas les vérifier.",
-      "pt-PT": "Quando a pesquisa Google não está disponível e o Live responde a partir dos títulos, já não adivinha datas e horas dos jogos: só as diz se os títulos as indicarem; caso contrário, avisa que não as consegue verificar.",
-      "pt-BR": "Quando a pesquisa Google não está disponível e o Live responde a partir das manchetes, ele não adivinha mais datas e horários dos jogos: só os diz se as manchetes os mostram; senão, avisa que não consegue verificá-los.",
-      "bg": "Когато търсенето в Google не е достъпно и Live отговаря по заглавията на новините, вече не гадае дати и часове на мачовете: казва ги само ако са в заглавията, иначе предупреждава, че не може да ги провери.",
-      "tr": "Google araması kullanılamadığında ve Live haber başlıklarından yanıt verdiğinde, maç tarih ve saatlerini artık tahmin etmez: yalnızca başlıklarda yazıyorsa söyler, yoksa doğrulayamadığını belirtir.",
-      "de": "Wenn die Google-Suche nicht verfügbar ist und Live aus Schlagzeilen antwortet, rät es keine Spieltermine und Uhrzeiten mehr: Es nennt sie nur, wenn sie in den Schlagzeilen stehen, sonst sagt es, dass es sie nicht prüfen kann.",
-      "ru": "Когда поиск Google недоступен и Live отвечает по заголовкам новостей, он больше не угадывает даты и время матчей: называет их, только если они есть в заголовках, иначе предупреждает, что не может их проверить."
+      "it": "Notifiche sul quadrante: restano finché non rispondi o le chiudi (aprire la Cronologia non le segna più lette). Emoji delle reazioni non più deformate.",
+      "en": "Watch face notifications: they stay until you reply or close them (opening History no longer marks them read). Reaction emoji no longer distorted.",
+      "es": "Notificaciones en la esfera: se quedan hasta que respondas o las cierres (abrir el Historial ya no las marca como leídas). Emojis de las reacciones ya no deformados.",
+      "fr": "Notifications sur le cadran : elles restent jusqu'à ce que vous répondiez ou les fermiez (ouvrir l'Historique ne les marque plus lues). Emoji des réactions plus déformés.",
+      "pt-PT": "Notificações no mostrador: ficam até responderes ou as fechares (abrir o Histórico já não as marca como lidas). Emojis das reações já não deformados.",
+      "pt-BR": "Notificações no mostrador: ficam até você responder ou fechar (abrir o Histórico não as marca mais como lidas). Emojis das reações não ficam mais deformados.",
+      "bg": "Известия на циферблата: остават, докато не отговориш или не ги затвориш (отварянето на Историята вече не ги отбелязва като прочетени). Емоджитата на реакциите вече не са изкривени.",
+      "tr": "Kadran bildirimleri: yanıtlayana veya kapatana kadar kalır (Geçmiş'i açmak artık onları okundu yapmaz). Tepki emojileri artık bozuk görünmüyor.",
+      "de": "Benachrichtigungen auf dem Zifferblatt: bleiben, bis du antwortest oder sie schließt (der Verlauf markiert sie nicht mehr als gelesen). Reaktions-Emojis nicht mehr verzerrt.",
+      "ru": "Уведомления на циферблате: остаются, пока не ответишь или не закроешь (открытие Истории больше не отмечает их прочитанными). Эмодзи реакций больше не искажены."
     }
   },
   "orologioLive": {
