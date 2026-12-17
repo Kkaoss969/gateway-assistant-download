@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.97",
-    "codice": 408,
+    "versione": "4.98",
+    "codice": 409,
     "novita": {
-      "it": "Gli sticker animati di WhatsApp si muovono su NextUp per Amazfit: si aprono come le GIF.",
-      "en": "Animated WhatsApp stickers now move in NextUp for Amazfit: they open like GIFs.",
-      "es": "Los stickers animados de WhatsApp se mueven en NextUp para Amazfit: se abren como los GIF.",
-      "fr": "Les stickers animés de WhatsApp bougent dans NextUp pour Amazfit : ils s'ouvrent comme les GIF.",
-      "pt-PT": "Os stickers animados do WhatsApp mexem-se no NextUp para Amazfit: abrem-se como os GIF.",
-      "pt-BR": "As figurinhas animadas do WhatsApp se mexem no NextUp para Amazfit: abrem como os GIFs.",
-      "bg": "Анимираните стикери от WhatsApp се движат в NextUp за Amazfit: отварят се като GIF.",
-      "tr": "WhatsApp'ın hareketli çıkartmaları Amazfit için NextUp'ta artık hareket ediyor: GIF gibi açılıyor.",
-      "de": "Animierte WhatsApp-Sticker bewegen sich jetzt in NextUp für Amazfit: sie öffnen sich wie GIFs.",
-      "ru": "Анимированные стикеры WhatsApp теперь двигаются в NextUp для Amazfit: открываются как GIF."
+      "it": "Telegram diretto resta collegato anche dopo la sospensione del telefono, e il codice di accesso arriva di nuovo.",
+      "en": "Direct Telegram stays connected even after the phone sleeps, and the login code arrives again.",
+      "es": "Telegram directo sigue conectado aunque el teléfono se suspenda, y el código de acceso vuelve a llegar.",
+      "fr": "Telegram direct reste connecté même après la mise en veille du téléphone, et le code de connexion arrive de nouveau.",
+      "pt-PT": "O Telegram direto mantém-se ligado mesmo depois da suspensão do telefone, e o código de acesso volta a chegar.",
+      "pt-BR": "O Telegram direto continua conectado mesmo depois que o celular entra em repouso, e o código de acesso volta a chegar.",
+      "bg": "Директният Telegram остава свързан и след заспиване на телефона, а кодът за вход отново пристига.",
+      "tr": "Doğrudan Telegram, telefon uykuya geçtikten sonra da bağlı kalıyor ve giriş kodu yeniden geliyor.",
+      "de": "Telegram direkt bleibt auch nach dem Ruhezustand des Telefons verbunden, und der Anmeldecode kommt wieder an.",
+      "ru": "Прямой Telegram остаётся подключённым и после сна телефона, а код входа снова приходит."
     }
   },
   "orologio": {
