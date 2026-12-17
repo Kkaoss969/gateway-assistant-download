@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.95",
-    "codice": 406,
+    "versione": "4.96",
+    "codice": 407,
     "novita": {
-      "it": "Le notifiche di servizio di WhatsApp e Telegram (backup, caricamenti, chiamata in corso) non arrivano più all'orologio come messaggi.",
-      "en": "WhatsApp and Telegram service notifications (backup, uploads, ongoing call) no longer reach the watch as messages.",
-      "es": "Las notificaciones de servicio de WhatsApp y Telegram (copia de seguridad, subidas, llamada en curso) ya no llegan al reloj como mensajes.",
-      "fr": "Les notifications de service de WhatsApp et Telegram (sauvegarde, envois, appel en cours) n'arrivent plus sur la montre comme des messages.",
-      "pt-PT": "As notificações de serviço do WhatsApp e do Telegram (cópia de segurança, carregamentos, chamada em curso) já não chegam ao relógio como mensagens.",
-      "pt-BR": "As notificações de serviço do WhatsApp e do Telegram (backup, uploads, chamada em andamento) não chegam mais ao relógio como mensagens.",
-      "bg": "Служебните известия на WhatsApp и Telegram (резервно копие, качване, текущо обаждане) вече не стигат до часовника като съобщения.",
-      "tr": "WhatsApp ve Telegram'ın hizmet bildirimleri (yedekleme, yüklemeler, devam eden arama) artık saate mesaj olarak gelmiyor.",
-      "de": "Dienstbenachrichtigungen von WhatsApp und Telegram (Sicherung, Uploads, laufender Anruf) kommen nicht mehr als Nachrichten auf der Uhr an.",
-      "ru": "Служебные уведомления WhatsApp и Telegram (резервное копирование, загрузки, текущий звонок) больше не приходят на часы как сообщения."
+      "it": "Tolta la diagnostica temporanea sull'app Telefono: Gateway non chiede più l'accesso ai dati di utilizzo.",
+      "en": "Removed the temporary diagnostics on the Phone app: Gateway no longer asks for usage data access.",
+      "es": "Eliminado el diagnóstico temporal de la app Teléfono: Gateway ya no pide acceso a los datos de uso.",
+      "fr": "Suppression du diagnostic temporaire sur l'app Téléphone : Gateway ne demande plus l'accès aux données d'utilisation.",
+      "pt-PT": "Removido o diagnóstico temporário da app Telefone: o Gateway já não pede acesso aos dados de utilização.",
+      "pt-BR": "Removido o diagnóstico temporário do app Telefone: o Gateway não pede mais acesso aos dados de uso.",
+      "bg": "Премахната е временната диагностика на приложението Телефон: Gateway вече не иска достъп до данните за използване.",
+      "tr": "Telefon uygulamasındaki geçici tanılama kaldırıldı: Gateway artık kullanım verilerine erişim istemiyor.",
+      "de": "Die vorübergehende Diagnose der Telefon-App wurde entfernt: Gateway fragt nicht mehr nach dem Zugriff auf Nutzungsdaten.",
+      "ru": "Удалена временная диагностика приложения «Телефон»: Gateway больше не запрашивает доступ к данным об использовании."
     }
   },
   "orologio": {
