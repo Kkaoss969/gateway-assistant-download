@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.16",
+     "versione": "0.0.17",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Nell'avviso foto e video arrivano con l'immagine anche col telefono in sospensione. Nell'avviso a tutto schermo il ▶ apre il video.",
-      "en": "In the alert, photos and videos come with the image even when the phone is asleep. In the full-screen alert, ▶ opens the video.",
-      "es": "En el aviso, fotos y vídeos llegan con la imagen aunque el teléfono esté en reposo. En el aviso a pantalla completa, ▶ abre el vídeo.",
-      "fr": "Dans l'alerte, photos et vidéos arrivent avec l'image même téléphone en veille. Dans l'alerte plein écran, ▶ ouvre la vidéo.",
-      "pt-PT": "No aviso, fotos e vídeos chegam com a imagem mesmo com o telefone em suspensão. No aviso em ecrã inteiro, ▶ abre o vídeo.",
-      "pt-BR": "No aviso, fotos e vídeos chegam com a imagem mesmo com o celular em repouso. No aviso em tela cheia, ▶ abre o vídeo.",
-      "bg": "В известието снимките и видеата идват с изображението и при заспал телефон. В известието на цял екран ▶ отваря видеото.",
-      "tr": "Uyarıda fotoğraf ve videolar telefon uykudayken de görüntüyle geliyor. Tam ekran uyarıda ▶ videoyu açıyor.",
-      "de": "In der Meldung kommen Fotos und Videos auch bei ruhendem Telefon mit Bild. In der Vollbildmeldung öffnet ▶ das Video.",
-      "ru": "В уведомлении фото и видео приходят с изображением, даже когда телефон спит. В полноэкранном уведомлении ▶ открывает видео."
+      "it": "«Chiudi» nell'avviso segna letta la chat anche sul telefono. Nell'avviso foto e video arrivano con l'immagine anche col telefono in sospensione.",
+      "en": "«Close» in the alert also marks the chat as read on the phone. In the alert, photos and videos come with the image even when the phone is asleep.",
+      "es": "«Cerrar» en el aviso también marca el chat como leído en el teléfono. En el aviso, fotos y vídeos llegan con la imagen aunque el teléfono esté en reposo.",
+      "fr": "«Fermer» dans l'alerte marque aussi la discussion comme lue sur le téléphone. Dans l'alerte, photos et vidéos arrivent avec l'image même téléphone en veille.",
+      "pt-PT": "«Fechar» no aviso também marca a conversa como lida no telefone. No aviso, fotos e vídeos chegam com a imagem mesmo com o telefone em suspensão.",
+      "pt-BR": "«Fechar» no aviso também marca a conversa como lida no celular. No aviso, fotos e vídeos chegam com a imagem mesmo com o celular em repouso.",
+      "bg": "«Затвори» в известието маркира чата като прочетен и на телефона. В известието снимките и видеата идват с изображението и при заспал телефон.",
+      "tr": "Uyarıdaki «Kapat» sohbeti telefonda da okundu olarak işaretliyor. Uyarıda fotoğraf ve videolar telefon uykudayken de görüntüyle geliyor.",
+      "de": "«Schließen» in der Meldung markiert den Chat auch auf dem Telefon als gelesen. In der Meldung kommen Fotos und Videos auch bei ruhendem Telefon mit Bild.",
+      "ru": "«Закрыть» в уведомлении отмечает чат прочитанным и на телефоне. В уведомлении фото и видео приходят с изображением, даже когда телефон спит."
      }
     }
    },
