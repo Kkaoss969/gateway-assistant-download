@@ -41,7 +41,7 @@
     },
     "amazfit": {
      "qr": true,
-     "versione": "1.3.102",
+     "versione": "1.3.103",
      "desc": {
       "it": "L'assistente vocale sull'orologio Amazfit (Zepp OS): domande con Gemini, casa, messaggi, sveglie del telefono e avvisi.",
       "en": "The voice assistant on the Amazfit watch (Zepp OS): questions with Gemini, home, messages, phone alarms and alerts.",
@@ -55,16 +55,16 @@
       "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."
      },
      "novita": {
-      "it": "«Dimmi l'ora» senza schermata: toccando la data sul quadrante NextUp, Live dice l'ora e il quadrante resta a schermo. «Dimmi l'ora»: toccando la data sul quadrante NextUp, Live dice l'ora con la voce del telefono.",
-      "en": "«Tell me the time» with no screen: tap the date on the NextUp watch face and Live says the time while the watch face stays on screen. «Tell me the time»: tap the date on the NextUp watch face and Live says the time with the phone's voice.",
-      "es": "«Dime la hora» sin pantalla: al tocar la fecha en la esfera NextUp, Live dice la hora y la esfera se queda en pantalla. «Dime la hora»: al tocar la fecha en la esfera NextUp, Live dice la hora con la voz del teléfono.",
-      "fr": "« Dis-moi l'heure » sans écran : en touchant la date sur le cadran NextUp, Live dit l'heure et le cadran reste affiché. « Dis-moi l'heure » : en touchant la date sur le cadran NextUp, Live dit l'heure avec la voix du téléphone.",
-      "pt-PT": "«Diz-me as horas» sem ecrã: ao tocar na data no mostrador NextUp, o Live diz as horas e o mostrador fica no ecrã. «Diz-me as horas»: ao tocar na data no mostrador NextUp, o Live diz as horas com a voz do telemóvel.",
-      "pt-BR": "«Me diga a hora» sem tela: tocando na data do mostrador NextUp, o Live fala a hora e o mostrador continua na tela. «Me diga a hora»: tocando na data do mostrador NextUp, o Live fala a hora com a voz do celular.",
-      "bg": "«Кажи ми часа» без екран: при докосване на датата на циферблата NextUp Live казва часа, а циферблатът остава на екрана. «Кажи ми часа»: при докосване на датата на циферблата NextUp Live казва часа с гласа на телефона.",
-      "tr": "Ekransız «Saati söyle»: NextUp kadranında tarihe dokununca Live saati söyler, kadran ekranda kalır. «Saati söyle»: NextUp kadranında tarihe dokununca Live saati telefonun sesiyle söyler.",
-      "de": "«Sag mir die Uhrzeit» ohne Bildschirm: Tippst du auf dem NextUp-Zifferblatt aufs Datum, sagt Live die Uhrzeit und das Zifferblatt bleibt sichtbar. «Sag mir die Uhrzeit»: Tippst du auf dem NextUp-Zifferblatt aufs Datum, sagt Live die Uhrzeit mit der Stimme des Handys.",
-      "ru": "«Скажи время» без экрана: нажмите на дату на циферблате NextUp, и Live назовёт время, а циферблат останется на экране. «Скажи время»: нажмите на дату на циферблате NextUp, и Live назовёт время голосом телефона."
+      "it": "«Dimmi il meteo»: toccando l'icona del meteo sul quadrante NextUp, Live dice il meteo di oggi senza aprire schermate. Voce più naturale con Gateway 4.100. «Dimmi l'ora» senza schermata: toccando la data sul quadrante NextUp, Live dice l'ora e il quadrante resta a schermo.",
+      "en": "«Tell me the weather»: tap the weather icon on the NextUp watch face and Live says today's weather without opening any screen. More natural voice with Gateway 4.100. «Tell me the time» with no screen: tap the date on the NextUp watch face and Live says the time while the watch face stays on screen.",
+      "es": "«Dime el tiempo»: al tocar el icono del tiempo en la esfera NextUp, Live dice el tiempo de hoy sin abrir pantallas. Voz más natural con Gateway 4.100. «Dime la hora» sin pantalla: al tocar la fecha en la esfera NextUp, Live dice la hora y la esfera se queda en pantalla.",
+      "fr": "« Dis-moi la météo » : en touchant l'icône météo sur le cadran NextUp, Live dit la météo du jour sans ouvrir d'écran. Voix plus naturelle avec Gateway 4.100. « Dis-moi l'heure » sans écran : en touchant la date sur le cadran NextUp, Live dit l'heure et le cadran reste affiché.",
+      "pt-PT": "«Diz-me o tempo»: ao tocar no ícone do tempo no mostrador NextUp, o Live diz o tempo de hoje sem abrir ecrãs. Voz mais natural com o Gateway 4.100. «Diz-me as horas» sem ecrã: ao tocar na data no mostrador NextUp, o Live diz as horas e o mostrador fica no ecrã.",
+      "pt-BR": "«Me diga o tempo»: tocando no ícone do tempo no mostrador NextUp, o Live fala a previsão de hoje sem abrir telas. Voz mais natural com o Gateway 4.100. «Me diga a hora» sem tela: tocando na data do mostrador NextUp, o Live fala a hora e o mostrador continua na tela.",
+      "bg": "«Кажи ми времето»: при докосване на иконата за времето на циферблата NextUp Live казва времето за днес, без да отваря екрани. По-естествен глас с Gateway 4.100. «Кажи ми часа» без екран: при докосване на датата на циферблата NextUp Live казва часа, а циферблатът остава на екрана.",
+      "tr": "«Hava durumunu söyle»: NextUp kadranında hava durumu simgesine dokununca Live, ekran açmadan bugünün havasını söyler. Gateway 4.100 ile daha doğal ses. Ekransız «Saati söyle»: NextUp kadranında tarihe dokununca Live saati söyler, kadran ekranda kalır.",
+      "de": "«Sag mir das Wetter»: Tippst du auf dem NextUp-Zifferblatt auf das Wettersymbol, sagt Live das heutige Wetter, ohne einen Bildschirm zu öffnen. Natürlichere Stimme mit Gateway 4.100. «Sag mir die Uhrzeit» ohne Bildschirm: Tippst du auf dem NextUp-Zifferblatt aufs Datum, sagt Live die Uhrzeit und das Zifferblatt bleibt sichtbar.",
+      "ru": "«Скажи погоду»: нажмите на значок погоды на циферблате NextUp, и Live скажет погоду на сегодня, не открывая экранов. Более естественный голос с Gateway 4.100. «Скажи время» без экрана: нажмите на дату на циферблате NextUp, и Live назовёт время, а циферблат останется на экране."
      }
     },
     "harmony": {
