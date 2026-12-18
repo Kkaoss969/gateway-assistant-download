@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.100",
-    "codice": 411,
+    "versione": "5.00",
+    "codice": 412,
     "novita": {
-      "it": "Foto di WhatsApp sempre visibili sull'orologio: se non si sono scaricate all'arrivo si scaricano quando le apri. Nel diario i messaggi che WhatsApp diretto non riesce a leggere.",
-      "en": "WhatsApp photos always visible on the watch: if they didn't download on arrival, they download when you open them. The log shows messages that direct WhatsApp can't read.",
-      "es": "Fotos de WhatsApp siempre visibles en el reloj: si no se descargaron al llegar, se descargan al abrirlas. En el registro, los mensajes que WhatsApp directo no puede leer.",
-      "fr": "Photos WhatsApp toujours visibles sur la montre : si elles ne se sont pas téléchargées à l'arrivée, elles se téléchargent à l'ouverture. Le journal indique les messages que WhatsApp direct ne peut pas lire.",
-      "pt-PT": "Fotos do WhatsApp sempre visíveis no relógio: se não foram transferidas ao chegar, são transferidas quando as abre. No registo, as mensagens que o WhatsApp direto não consegue ler.",
-      "pt-BR": "Fotos do WhatsApp sempre visíveis no relógio: se não baixaram ao chegar, baixam quando você abre. No registro, as mensagens que o WhatsApp direto não consegue ler.",
-      "bg": "Снимките от WhatsApp винаги се виждат на часовника: ако не са се изтеглили при пристигане, се изтеглят при отваряне. В дневника – съобщенията, които директният WhatsApp не може да прочете.",
-      "tr": "WhatsApp fotoğrafları saatte her zaman görünür: gelişte inmediyse açtığınızda iner. Günlükte doğrudan WhatsApp'ın okuyamadığı mesajlar.",
-      "de": "WhatsApp-Fotos immer auf der Uhr sichtbar: wurden sie beim Eintreffen nicht geladen, werden sie beim Öffnen geladen. Im Protokoll stehen Nachrichten, die WhatsApp direkt nicht lesen kann.",
-      "ru": "Фото WhatsApp всегда видны на часах: если не загрузились при получении, загружаются при открытии. В журнале — сообщения, которые прямой WhatsApp не может прочитать."
+      "it": "Voce del telefono più naturale: Gateway usa le voci online di Google oppure il motore di sintesi vocale che scegli nelle impostazioni di Android.",
+      "en": "More natural phone voice: Gateway uses Google's online voices or the text-to-speech engine you choose in Android settings.",
+      "es": "Voz del teléfono más natural: Gateway usa las voces online de Google o el motor de síntesis de voz que elijas en los ajustes de Android.",
+      "fr": "Voix du téléphone plus naturelle : Gateway utilise les voix en ligne de Google ou le moteur de synthèse vocale choisi dans les paramètres d'Android.",
+      "pt-PT": "Voz do telemóvel mais natural: o Gateway usa as vozes online da Google ou o motor de síntese de voz que escolher nas definições do Android.",
+      "pt-BR": "Voz do celular mais natural: o Gateway usa as vozes online do Google ou o mecanismo de síntese de voz que você escolher nas configurações do Android.",
+      "bg": "По-естествен глас на телефона: Gateway използва онлайн гласовете на Google или машината за синтез на реч, избрана в настройките на Android.",
+      "tr": "Daha doğal telefon sesi: Gateway, Google'ın çevrimiçi seslerini veya Android ayarlarında seçtiğiniz metin okuma motorunu kullanır.",
+      "de": "Natürlichere Telefonstimme: Gateway nutzt die Online-Stimmen von Google oder die Sprachausgabe, die du in den Android-Einstellungen wählst.",
+      "ru": "Более естественный голос телефона: Gateway использует онлайн-голоса Google или движок синтеза речи, выбранный в настройках Android."
     }
   },
   "orologio": {
