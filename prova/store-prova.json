@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.15",
+     "versione": "0.0.16",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Nell'avviso a tutto schermo il ▶ apre il video. Nella chat l'ultima GIF o sticker animato si muove da solo, senza toccarlo.",
-      "en": "In the full-screen alert, ▶ opens the video. In a chat the latest GIF or animated sticker now moves on its own, no tap needed.",
-      "es": "En el aviso a pantalla completa, ▶ abre el vídeo. En el chat el último GIF o sticker animado se mueve solo, sin tocarlo.",
-      "fr": "Dans l'alerte plein écran, ▶ ouvre la vidéo. Dans une discussion, le dernier GIF ou sticker animé bouge tout seul, sans le toucher.",
-      "pt-PT": "No aviso em ecrã inteiro, ▶ abre o vídeo. Na conversa, o último GIF ou sticker animado mexe-se sozinho, sem lhe tocar.",
-      "pt-BR": "No aviso em tela cheia, ▶ abre o vídeo. Na conversa, o último GIF ou figurinha animada se mexe sozinho, sem tocar.",
-      "bg": "В известието на цял екран ▶ отваря видеото. В чата последният GIF или анимиран стикер се движи сам, без докосване.",
-      "tr": "Tam ekran uyarıda ▶ videoyu açıyor. Sohbette son GIF veya hareketli çıkartma dokunmadan kendiliğinden oynar.",
-      "de": "In der Vollbildmeldung öffnet ▶ das Video. Im Chat bewegt sich das letzte GIF oder animierte Sticker von selbst, ohne Tippen.",
-      "ru": "В полноэкранном уведомлении ▶ открывает видео. В чате последний GIF или анимированный стикер двигается сам, без нажатия."
+      "it": "Nell'avviso foto e video arrivano con l'immagine anche col telefono in sospensione. Nell'avviso a tutto schermo il ▶ apre il video.",
+      "en": "In the alert, photos and videos come with the image even when the phone is asleep. In the full-screen alert, ▶ opens the video.",
+      "es": "En el aviso, fotos y vídeos llegan con la imagen aunque el teléfono esté en reposo. En el aviso a pantalla completa, ▶ abre el vídeo.",
+      "fr": "Dans l'alerte, photos et vidéos arrivent avec l'image même téléphone en veille. Dans l'alerte plein écran, ▶ ouvre la vidéo.",
+      "pt-PT": "No aviso, fotos e vídeos chegam com a imagem mesmo com o telefone em suspensão. No aviso em ecrã inteiro, ▶ abre o vídeo.",
+      "pt-BR": "No aviso, fotos e vídeos chegam com a imagem mesmo com o celular em repouso. No aviso em tela cheia, ▶ abre o vídeo.",
+      "bg": "В известието снимките и видеата идват с изображението и при заспал телефон. В известието на цял екран ▶ отваря видеото.",
+      "tr": "Uyarıda fotoğraf ve videolar telefon uykudayken de görüntüyle geliyor. Tam ekran uyarıda ▶ videoyu açıyor.",
+      "de": "In der Meldung kommen Fotos und Videos auch bei ruhendem Telefon mit Bild. In der Vollbildmeldung öffnet ▶ das Video.",
+      "ru": "В уведомлении фото и видео приходят с изображением, даже когда телефон спит. В полноэкранном уведомлении ▶ открывает видео."
      }
     }
    },
