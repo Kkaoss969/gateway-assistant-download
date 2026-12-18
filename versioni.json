@@ -18,16 +18,16 @@
   "orologio": {
     "versione": "1.3.102",
     "novita": {
-      "it": "«Dimmi l'ora» senza schermata: toccando la data sul quadrante NextUp, Live dice l'ora e il quadrante resta a schermo.",
-      "en": "«Tell me the time» with no screen: tap the date on the NextUp watch face and Live says the time while the watch face stays on screen.",
-      "es": "«Dime la hora» sin pantalla: al tocar la fecha en la esfera NextUp, Live dice la hora y la esfera se queda en pantalla.",
-      "fr": "« Dis-moi l'heure » sans écran : en touchant la date sur le cadran NextUp, Live dit l'heure et le cadran reste affiché.",
-      "pt-PT": "«Diz-me as horas» sem ecrã: ao tocar na data no mostrador NextUp, o Live diz as horas e o mostrador fica no ecrã.",
-      "pt-BR": "«Me diga a hora» sem tela: tocando na data do mostrador NextUp, o Live fala a hora e o mostrador continua na tela.",
-      "bg": "«Кажи ми часа» без екран: при докосване на датата на циферблата NextUp Live казва часа, а циферблатът остава на екрана.",
-      "tr": "Ekransız «Saati söyle»: NextUp kadranında tarihe dokununca Live saati söyler, kadran ekranda kalır.",
-      "de": "«Sag mir die Uhrzeit» ohne Bildschirm: Tippst du auf dem NextUp-Zifferblatt aufs Datum, sagt Live die Uhrzeit und das Zifferblatt bleibt sichtbar.",
-      "ru": "«Скажи время» без экрана: нажмите на дату на циферблате NextUp, и Live назовёт время, а циферблат останется на экране."
+      "it": "«Dimmi il meteo»: toccando l'icona del meteo sul quadrante NextUp, Live dice il meteo di oggi senza aprire schermate. Voce più naturale con Gateway 4.100.",
+      "en": "«Tell me the weather»: tap the weather icon on the NextUp watch face and Live says today's weather without opening any screen. More natural voice with Gateway 4.100.",
+      "es": "«Dime el tiempo»: al tocar el icono del tiempo en la esfera NextUp, Live dice el tiempo de hoy sin abrir pantallas. Voz más natural con Gateway 4.100.",
+      "fr": "« Dis-moi la météo » : en touchant l'icône météo sur le cadran NextUp, Live dit la météo du jour sans ouvrir d'écran. Voix plus naturelle avec Gateway 4.100.",
+      "pt-PT": "«Diz-me o tempo»: ao tocar no ícone do tempo no mostrador NextUp, o Live diz o tempo de hoje sem abrir ecrãs. Voz mais natural com o Gateway 4.100.",
+      "pt-BR": "«Me diga o tempo»: tocando no ícone do tempo no mostrador NextUp, o Live fala a previsão de hoje sem abrir telas. Voz mais natural com o Gateway 4.100.",
+      "bg": "«Кажи ми времето»: при докосване на иконата за времето на циферблата NextUp Live казва времето за днес, без да отваря екрани. По-естествен глас с Gateway 4.100.",
+      "tr": "«Hava durumunu söyle»: NextUp kadranında hava durumu simgesine dokununca Live, ekran açmadan bugünün havasını söyler. Gateway 4.100 ile daha doğal ses.",
+      "de": "«Sag mir das Wetter»: Tippst du auf dem NextUp-Zifferblatt auf das Wettersymbol, sagt Live das heutige Wetter, ohne einen Bildschirm zu öffnen. Natürlichere Stimme mit Gateway 4.100.",
+      "ru": "«Скажи погоду»: нажмите на значок погоды на циферблате NextUp, и Live скажет погоду на сегодня, не открывая экранов. Более естественный голос с Gateway 4.100."
     }
   },
   "orologioLive": {
