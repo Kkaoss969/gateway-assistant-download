@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.17",
+     "versione": "0.0.18",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "«Chiudi» nell'avviso segna letta la chat anche sul telefono. Nell'avviso foto e video arrivano con l'immagine anche col telefono in sospensione.",
-      "en": "«Close» in the alert also marks the chat as read on the phone. In the alert, photos and videos come with the image even when the phone is asleep.",
-      "es": "«Cerrar» en el aviso también marca el chat como leído en el teléfono. En el aviso, fotos y vídeos llegan con la imagen aunque el teléfono esté en reposo.",
-      "fr": "«Fermer» dans l'alerte marque aussi la discussion comme lue sur le téléphone. Dans l'alerte, photos et vidéos arrivent avec l'image même téléphone en veille.",
-      "pt-PT": "«Fechar» no aviso também marca a conversa como lida no telefone. No aviso, fotos e vídeos chegam com a imagem mesmo com o telefone em suspensão.",
-      "pt-BR": "«Fechar» no aviso também marca a conversa como lida no celular. No aviso, fotos e vídeos chegam com a imagem mesmo com o celular em repouso.",
-      "bg": "«Затвори» в известието маркира чата като прочетен и на телефона. В известието снимките и видеата идват с изображението и при заспал телефон.",
-      "tr": "Uyarıdaki «Kapat» sohbeti telefonda da okundu olarak işaretliyor. Uyarıda fotoğraf ve videolar telefon uykudayken de görüntüyle geliyor.",
-      "de": "«Schließen» in der Meldung markiert den Chat auch auf dem Telefon als gelesen. In der Meldung kommen Fotos und Videos auch bei ruhendem Telefon mit Bild.",
-      "ru": "«Закрыть» в уведомлении отмечает чат прочитанным и на телефоне. В уведомлении фото и видео приходят с изображением, даже когда телефон спит."
+      "it": "Gli avvisi a tutto schermo ripartono da soli dopo un aggiornamento dell'app. «Chiudi» nell'avviso segna letta la chat anche sul telefono.",
+      "en": "Full-screen alerts restart by themselves after an app update. «Close» in the alert also marks the chat as read on the phone.",
+      "es": "Los avisos a pantalla completa vuelven a funcionar solos tras una actualización. «Cerrar» en el aviso también marca el chat como leído en el teléfono.",
+      "fr": "Les alertes plein écran repartent toutes seules après une mise à jour. «Fermer» dans l'alerte marque aussi la discussion comme lue sur le téléphone.",
+      "pt-PT": "Os avisos em ecrã inteiro voltam a funcionar sozinhos depois de uma atualização. «Fechar» no aviso também marca a conversa como lida no telefone.",
+      "pt-BR": "Os avisos em tela cheia voltam a funcionar sozinhos depois de uma atualização. «Fechar» no aviso também marca a conversa como lida no celular.",
+      "bg": "Известията на цял екран тръгват отново сами след обновяване. «Затвори» в известието маркира чата като прочетен и на телефона.",
+      "tr": "Tam ekran uyarılar uygulama güncellemesinden sonra kendiliğinden yeniden başlıyor. Uyarıdaki «Kapat» sohbeti telefonda da okundu olarak işaretliyor.",
+      "de": "Vollbildmeldungen starten nach einem App-Update von selbst wieder. «Schließen» in der Meldung markiert den Chat auch auf dem Telefon als gelesen.",
+      "ru": "Полноэкранные уведомления снова работают сами после обновления приложения. «Закрыть» в уведомлении отмечает чат прочитанным и на телефоне."
      }
     }
    },
@@ -299,7 +299,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.23",
+     "versione": "0.0.24",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono. Prima versione di prova.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone. First test version.",
@@ -313,16 +313,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне. Первая тестовая версия."
      },
      "novita": {
-      "it": "Nell'avviso a tutto schermo il ▶ apre il video. «Aggiorna» si legge bene su tutti gli orologi e mostra che sta caricando.",
-      "en": "In the full-screen alert, ▶ opens the video. «Refresh» reads well on every watch and shows that it is loading.",
-      "es": "En el aviso a pantalla completa, ▶ abre el vídeo. «Actualizar» se lee bien en todos los relojes y muestra que está cargando.",
-      "fr": "Dans l'alerte plein écran, ▶ ouvre la vidéo. «Actualiser» est lisible sur toutes les montres et indique le chargement.",
-      "pt-PT": "No aviso em ecrã inteiro, ▶ abre o vídeo. «Atualizar» lê-se bem em todos os relógios e mostra que está a carregar.",
-      "pt-BR": "No aviso em tela cheia, ▶ abre o vídeo. «Atualizar» aparece certo em todos os relógios e mostra que está carregando.",
-      "bg": "В известието на цял екран ▶ отваря видеото. «Обнови» се чете добре на всички часовници и показва, че се зарежда.",
-      "tr": "Tam ekran uyarıda ▶ videoyu açıyor. «Yenile» tüm saatlerde düzgün görünüyor ve yüklendiğini gösteriyor.",
-      "de": "In der Vollbildmeldung öffnet ▶ das Video. «Aktualisieren» ist auf allen Uhren gut lesbar und zeigt das Laden an.",
-      "ru": "В полноэкранном уведомлении ▶ открывает видео. «Обновить» хорошо читается на всех часах и показывает загрузку."
+      "it": "Gli avvisi a tutto schermo ripartono da soli dopo un aggiornamento dell'app. Nell'avviso a tutto schermo il ▶ apre il video.",
+      "en": "Full-screen alerts restart by themselves after an app update. In the full-screen alert, ▶ opens the video.",
+      "es": "Los avisos a pantalla completa vuelven a funcionar solos tras una actualización. En el aviso a pantalla completa, ▶ abre el vídeo.",
+      "fr": "Les alertes plein écran repartent toutes seules après une mise à jour. Dans l'alerte plein écran, ▶ ouvre la vidéo.",
+      "pt-PT": "Os avisos em ecrã inteiro voltam a funcionar sozinhos depois de uma atualização. No aviso em ecrã inteiro, ▶ abre o vídeo.",
+      "pt-BR": "Os avisos em tela cheia voltam a funcionar sozinhos depois de uma atualização. No aviso em tela cheia, ▶ abre o vídeo.",
+      "bg": "Известията на цял екран тръгват отново сами след обновяване. В известието на цял екран ▶ отваря видеото.",
+      "tr": "Tam ekran uyarılar uygulama güncellemesinden sonra kendiliğinden yeniden başlıyor. Tam ekran uyarıda ▶ videoyu açıyor.",
+      "de": "Vollbildmeldungen starten nach einem App-Update von selbst wieder. In der Vollbildmeldung öffnet ▶ das Video.",
+      "ru": "Полноэкранные уведомления снова работают сами после обновления приложения. В полноэкранном уведомлении ▶ открывает видео."
      }
     }
    },
