@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "4.99",
-    "codice": 410,
+    "versione": "4.100",
+    "codice": 411,
     "novita": {
-      "it": "Telegram diretto: se Telegram rifiuta la sessione salvata, Gateway ne crea una nuova da solo e il codice di accesso arriva.",
-      "en": "Direct Telegram: if Telegram rejects the saved session, Gateway creates a new one by itself and the login code arrives.",
-      "es": "Telegram directo: si Telegram rechaza la sesión guardada, Gateway crea una nueva por sí solo y llega el código de acceso.",
-      "fr": "Telegram direct : si Telegram refuse la session enregistrée, Gateway en crée une nouvelle tout seul et le code de connexion arrive.",
-      "pt-PT": "Telegram direto: se o Telegram recusar a sessão guardada, o Gateway cria uma nova sozinho e o código de acesso chega.",
-      "pt-BR": "Telegram direto: se o Telegram recusar a sessão salva, o Gateway cria uma nova sozinho e o código de acesso chega.",
-      "bg": "Директен Telegram: ако Telegram откаже запазената сесия, Gateway сам създава нова и кодът за вход пристига.",
-      "tr": "Doğrudan Telegram: Telegram kayıtlı oturumu reddederse Gateway kendiliğinden yenisini oluşturuyor ve giriş kodu geliyor.",
-      "de": "Telegram direkt: Lehnt Telegram die gespeicherte Sitzung ab, erstellt Gateway selbst eine neue und der Anmeldecode kommt an.",
-      "ru": "Прямой Telegram: если Telegram отклоняет сохранённую сессию, Gateway сам создаёт новую, и код входа приходит."
+      "it": "Foto di WhatsApp sempre visibili sull'orologio: se non si sono scaricate all'arrivo si scaricano quando le apri. Nel diario i messaggi che WhatsApp diretto non riesce a leggere.",
+      "en": "WhatsApp photos always visible on the watch: if they didn't download on arrival, they download when you open them. The log shows messages that direct WhatsApp can't read.",
+      "es": "Fotos de WhatsApp siempre visibles en el reloj: si no se descargaron al llegar, se descargan al abrirlas. En el registro, los mensajes que WhatsApp directo no puede leer.",
+      "fr": "Photos WhatsApp toujours visibles sur la montre : si elles ne se sont pas téléchargées à l'arrivée, elles se téléchargent à l'ouverture. Le journal indique les messages que WhatsApp direct ne peut pas lire.",
+      "pt-PT": "Fotos do WhatsApp sempre visíveis no relógio: se não foram transferidas ao chegar, são transferidas quando as abre. No registo, as mensagens que o WhatsApp direto não consegue ler.",
+      "pt-BR": "Fotos do WhatsApp sempre visíveis no relógio: se não baixaram ao chegar, baixam quando você abre. No registro, as mensagens que o WhatsApp direto não consegue ler.",
+      "bg": "Снимките от WhatsApp винаги се виждат на часовника: ако не са се изтеглили при пристигане, се изтеглят при отваряне. В дневника – съобщенията, които директният WhatsApp не може да прочете.",
+      "tr": "WhatsApp fotoğrafları saatte her zaman görünür: gelişte inmediyse açtığınızda iner. Günlükte doğrudan WhatsApp'ın okuyamadığı mesajlar.",
+      "de": "WhatsApp-Fotos immer auf der Uhr sichtbar: wurden sie beim Eintreffen nicht geladen, werden sie beim Öffnen geladen. Im Protokoll stehen Nachrichten, die WhatsApp direkt nicht lesen kann.",
+      "ru": "Фото WhatsApp всегда видны на часах: если не загрузились при получении, загружаются при открытии. В журнале — сообщения, которые прямой WhatsApp не может прочитать."
     }
   },
   "orologio": {
