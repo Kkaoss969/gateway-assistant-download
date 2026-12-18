@@ -253,6 +253,42 @@
    }
   },
   {
+   "id": "anello",
+   "nome": "Quadrante NextUp Anello",
+   "icona": "anello.png",
+   "versione": "0.0.1",
+   "sistemi": {
+    "amazfit": {
+     "qr": "prova/nextup-amazfit/anello/",
+     "versione": "0.0.1",
+     "desc": {
+      "it": "Come il quadrante Live · NextUp (ora, data, meteo, battito, passi, batteria, notifiche con foto, ora e meteo detti da Live), ma il testo delle notifiche scorre lungo il bordo in basso. Versione di prova.",
+      "en": "Like the Live · NextUp watch face (time, date, weather, heart rate, steps, battery, notifications with photos, time and weather spoken by Live), but the notification text scrolls along the bottom edge. Test version.",
+      "es": "Como la esfera Live · NextUp (hora, fecha, tiempo, pulso, pasos, batería, notificaciones con fotos, hora y tiempo dichos por Live), pero el texto de las notificaciones se desplaza por el borde inferior. Versión de prueba.",
+      "fr": "Comme le cadran Live · NextUp (heure, date, météo, pouls, pas, batterie, notifications avec photos, heure et météo dites par Live), mais le texte des notifications défile le long du bord inférieur. Version de test.",
+      "pt-PT": "Como o mostrador Live · NextUp (hora, data, meteorologia, batimentos, passos, bateria, notificações com fotos, horas e tempo ditos pelo Live), mas o texto das notificações desliza ao longo da margem inferior. Versão de teste.",
+      "pt-BR": "Como o mostrador Live · NextUp (hora, data, clima, batimentos, passos, bateria, notificações com fotos, hora e clima falados pelo Live), mas o texto das notificações rola pela borda de baixo. Versão de teste.",
+      "bg": "Като циферблата Live · NextUp (час, дата, време, пулс, крачки, батерия, известия със снимки, час и време, казани от Live), но текстът на известията се движи по долния ръб. Тестова версия.",
+      "tr": "Live · NextUp kadranı gibi (saat, tarih, hava, nabız, adım, pil, fotoğraflı bildirimler, Live'ın söylediği saat ve hava), ama bildirim metni alt kenar boyunca kayar. Test sürümü.",
+      "de": "Wie das Zifferblatt Live · NextUp (Uhrzeit, Datum, Wetter, Puls, Schritte, Akku, Benachrichtigungen mit Fotos, von Live angesagte Uhrzeit und Wetter), aber der Benachrichtigungstext läuft am unteren Rand entlang. Testversion.",
+      "ru": "Как циферблат Live · NextUp (время, дата, погода, пульс, шаги, батарея, уведомления с фото, время и погода голосом Live), но текст уведомлений бежит по нижнему краю. Тестовая версия."
+     },
+     "novita": {
+      "it": "Prima versione.",
+      "en": "First version.",
+      "es": "Primera versión.",
+      "fr": "Première version.",
+      "pt-PT": "Primeira versão.",
+      "pt-BR": "Primeira versão.",
+      "bg": "Първа версия.",
+      "tr": "İlk sürüm.",
+      "de": "Erste Version.",
+      "ru": "Первая версия."
+     }
+    }
+   }
+  },
+  {
    "id": "nextgram",
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
