@@ -16,7 +16,7 @@
     }
   },
   "orologio": {
-    "versione": "1.3.103",
+    "versione": "1.3.104",
     "novita": {
       "it": "Notifiche sul quadrante più affidabili: Live tiene meno dati sull'orologio, così le notifiche non spariscono più.",
       "en": "More reliable watch-face notifications: Live keeps less data on the watch, so notifications no longer disappear.",
