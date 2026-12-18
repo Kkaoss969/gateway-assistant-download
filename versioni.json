@@ -18,16 +18,16 @@
   "orologio": {
     "versione": "1.3.103",
     "novita": {
-      "it": "«Dimmi il meteo»: toccando l'icona del meteo sul quadrante NextUp, Live dice il meteo di oggi senza aprire schermate. Voce più naturale con Gateway 4.100.",
-      "en": "«Tell me the weather»: tap the weather icon on the NextUp watch face and Live says today's weather without opening any screen. More natural voice with Gateway 4.100.",
-      "es": "«Dime el tiempo»: al tocar el icono del tiempo en la esfera NextUp, Live dice el tiempo de hoy sin abrir pantallas. Voz más natural con Gateway 4.100.",
-      "fr": "« Dis-moi la météo » : en touchant l'icône météo sur le cadran NextUp, Live dit la météo du jour sans ouvrir d'écran. Voix plus naturelle avec Gateway 4.100.",
-      "pt-PT": "«Diz-me o tempo»: ao tocar no ícone do tempo no mostrador NextUp, o Live diz o tempo de hoje sem abrir ecrãs. Voz mais natural com o Gateway 4.100.",
-      "pt-BR": "«Me diga o tempo»: tocando no ícone do tempo no mostrador NextUp, o Live fala a previsão de hoje sem abrir telas. Voz mais natural com o Gateway 4.100.",
-      "bg": "«Кажи ми времето»: при докосване на иконата за времето на циферблата NextUp Live казва времето за днес, без да отваря екрани. По-естествен глас с Gateway 4.100.",
-      "tr": "«Hava durumunu söyle»: NextUp kadranında hava durumu simgesine dokununca Live, ekran açmadan bugünün havasını söyler. Gateway 4.100 ile daha doğal ses.",
-      "de": "«Sag mir das Wetter»: Tippst du auf dem NextUp-Zifferblatt auf das Wettersymbol, sagt Live das heutige Wetter, ohne einen Bildschirm zu öffnen. Natürlichere Stimme mit Gateway 4.100.",
-      "ru": "«Скажи погоду»: нажмите на значок погоды на циферблате NextUp, и Live скажет погоду на сегодня, не открывая экранов. Более естественный голос с Gateway 4.100."
+      "it": "Notifiche sul quadrante più affidabili: Live tiene meno dati sull'orologio, così le notifiche non spariscono più.",
+      "en": "More reliable watch-face notifications: Live keeps less data on the watch, so notifications no longer disappear.",
+      "es": "Notificaciones en la esfera más fiables: Live guarda menos datos en el reloj, así las notificaciones ya no desaparecen.",
+      "fr": "Notifications sur le cadran plus fiables : Live garde moins de données sur la montre, les notifications ne disparaissent plus.",
+      "pt-PT": "Notificações no mostrador mais fiáveis: o Live guarda menos dados no relógio, assim as notificações já não desaparecem.",
+      "pt-BR": "Notificações no mostrador mais confiáveis: o Live guarda menos dados no relógio, assim as notificações não somem mais.",
+      "bg": "По-надеждни известия на циферблата: Live пази по-малко данни на часовника и известията вече не изчезват.",
+      "tr": "Saat kadranında daha güvenilir bildirimler: Live saatte daha az veri tutuyor, bildirimler artık kaybolmuyor.",
+      "de": "Zuverlässigere Benachrichtigungen auf dem Zifferblatt: Live speichert weniger Daten auf der Uhr, Benachrichtigungen verschwinden nicht mehr.",
+      "ru": "Более надёжные уведомления на циферблате: Live хранит меньше данных на часах, уведомления больше не пропадают."
     }
   },
   "orologioLive": {
