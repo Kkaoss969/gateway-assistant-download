@@ -294,11 +294,11 @@
    "id": "pujie",
    "nome": "Quadrante NextUp Pujie",
    "icona": "pujie.png",
-   "versione": "0.0.6",
+   "versione": "0.0.7",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujie/",
-     "versione": "0.0.6",
+     "versione": "0.0.7",
      "desc": {
       "it": "Il quadrante Pujie di Antonio (rosso, lunetta con tacche, giorni della settimana, ora grande Michroma) rifatto per Amazfit: batteria dell'orologio e del telefono, meteo, temperatura, passi, calorie, distanza, battito e le notifiche di NextUp, NextGram e Live al posto dei dati quando arrivano. Ora e meteo detti da Live; le scritte della lunetta aprono NextUp, Live, NextGram e gli avvisi. Versione di prova.",
       "en": "Antonio's Pujie watch face (red, ticked bezel, weekdays, big Michroma time) remade for Amazfit: watch and phone battery, weather, temperature, steps, calories, distance, heart rate, and NextUp, NextGram and Live notifications in place of the data when they arrive. Time and weather spoken by Live; the bezel labels open NextUp, Live, NextGram and the alerts. Test version.",
@@ -312,16 +312,16 @@
       "ru": "Циферблат Pujie Антонио (красный, безель с делениями, дни недели, крупное время шрифтом Michroma), переделанный для Amazfit: батарея часов и телефона, погода, температура, шаги, калории, расстояние, пульс и уведомления NextUp, NextGram и Live на месте данных, когда они приходят. Время и погода голосом Live; надписи на безеле открывают NextUp, Live, NextGram и оповещения. Тестовая версия."
      },
      "novita": {
-      "it": "L'icona di chi scrive, sui due punti dell'ora, è più grande (1,5 volte) con un cerchio del colore dell'app: verde WhatsApp, azzurro Telegram, bianco le altre. Il nome scorre se è troppo lungo.",
-      "en": "The sender's icon, on the colon of the time, is bigger (1.5×) with a ring in the app's colour: green WhatsApp, light blue Telegram, white for the others. The name scrolls if it's too long.",
-      "es": "El icono de quien escribe, sobre los dos puntos de la hora, es más grande (1,5 veces) con un círculo del color de la app: verde WhatsApp, azul claro Telegram, blanco las demás. El nombre se desplaza si es demasiado largo.",
-      "fr": "L'icône de l'expéditeur, sur les deux-points de l'heure, est plus grande (1,5 fois) avec un cercle de la couleur de l'app : vert WhatsApp, bleu clair Telegram, blanc pour les autres. Le nom défile s'il est trop long.",
-      "pt-PT": "O ícone de quem escreve, sobre os dois pontos das horas, está maior (1,5 vezes) com um círculo da cor da app: verde WhatsApp, azul-claro Telegram, branco as outras. O nome desliza se for demasiado longo.",
-      "pt-BR": "O ícone de quem escreve, sobre os dois-pontos da hora, está maior (1,5 vez) com um círculo da cor do app: verde WhatsApp, azul-claro Telegram, branco os outros. O nome rola se for longo demais.",
-      "bg": "Иконата на подателя, върху двоеточието на часа, е по-голяма (1,5 пъти) с кръг в цвета на приложението: зелено WhatsApp, светлосиньо Telegram, бяло за другите. Името се превърта, ако е твърде дълго.",
-      "tr": "Saatin iki noktası üzerindeki gönderen simgesi daha büyük (1,5 kat) ve uygulamanın renginde bir halkayla: yeşil WhatsApp, açık mavi Telegram, diğerleri beyaz. Ad çok uzunsa kayar.",
-      "de": "Das Absendersymbol auf dem Doppelpunkt der Uhrzeit ist größer (1,5-fach) mit einem Ring in der Farbe der App: grün WhatsApp, hellblau Telegram, weiß die anderen. Der Name läuft, wenn er zu lang ist.",
-      "ru": "Значок отправителя на двоеточии времени крупнее (в 1,5 раза) и в кольце цвета приложения: зелёный WhatsApp, голубой Telegram, белый для остальных. Имя прокручивается, если оно слишком длинное."
+      "it": "Le scritte rosse in basso (NextGram, Avvisi) restano visibili anche con una notifica; le righe del messaggio seguono la forma tonda dello schermo. Se NextUp, NextGram o Live sono in spagnolo, giorni e scritte sono in spagnolo.",
+      "en": "The red labels at the bottom (NextGram, Alerts) stay visible even with a notification; the message lines follow the round screen. If NextUp, NextGram or Live are in Spanish, weekdays and labels are in Spanish.",
+      "es": "Los textos rojos de abajo (NextGram, Avisos) siguen visibles aunque haya una notificación; las líneas del mensaje siguen la forma redonda de la pantalla. Si NextUp, NextGram o Live están en español, los días y los textos están en español.",
+      "fr": "Les libellés rouges du bas (NextGram, Alertes) restent visibles même avec une notification ; les lignes du message suivent l'écran rond. Si NextUp, NextGram ou Live sont en espagnol, jours et libellés sont en espagnol.",
+      "pt-PT": "Os textos vermelhos em baixo (NextGram, Avisos) continuam visíveis mesmo com uma notificação; as linhas da mensagem seguem a forma redonda do ecrã. Se o NextUp, NextGram ou Live estiverem em espanhol, os dias e os textos ficam em espanhol.",
+      "pt-BR": "Os textos vermelhos embaixo (NextGram, Avisos) continuam visíveis mesmo com uma notificação; as linhas da mensagem seguem a forma redonda da tela. Se o NextUp, NextGram ou Live estiverem em espanhol, os dias e os textos ficam em espanhol.",
+      "bg": "Червените надписи долу (NextGram, Известия) остават видими и при известие; редовете на съобщението следват кръглия екран. Ако NextUp, NextGram или Live са на испански, дните и надписите са на испански.",
+      "tr": "Alttaki kırmızı yazılar (NextGram, Uyarılar) bildirim varken de görünür kalır; mesaj satırları yuvarlak ekranı izler. NextUp, NextGram veya Live İspanyolcaysa günler ve yazılar İspanyolca olur.",
+      "de": "Die roten Beschriftungen unten (NextGram, Hinweise) bleiben auch bei einer Benachrichtigung sichtbar; die Zeilen der Nachricht folgen dem runden Display. Sind NextUp, NextGram oder Live auf Spanisch, sind Wochentage und Beschriftungen spanisch.",
+      "ru": "Красные надписи внизу (NextGram, Оповещения) остаются видны и при уведомлении; строки сообщения повторяют круглую форму экрана. Если NextUp, NextGram или Live на испанском, дни недели и надписи на испанском."
      }
     }
    },
