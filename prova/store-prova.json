@@ -220,11 +220,11 @@
    "id": "quadrante",
    "nome": "Quadrante Live · NextUp",
    "icona": "quadrante.png",
-   "versione": "0.0.31",
+   "versione": "0.0.32",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/quadrante/",
-     "versione": "0.0.31",
+     "versione": "0.0.32",
      "desc": {
       "it": "Quadrante per Amazfit: ora, data, meteo, battito, passi e batteria, con le notifiche di Live e NextUp (foto, GIF ed emoji) direttamente sul quadrante. Versione di prova.",
       "en": "Watch face for Amazfit: time, date, weather, heart rate, steps and battery, with Live and NextUp notifications (photos, GIFs and emoji) right on the watch face. Test version.",
@@ -238,16 +238,16 @@
       "ru": "Циферблат для Amazfit: время, дата, погода, пульс, шаги и батарея, с уведомлениями Live и NextUp (фото, GIF и эмодзи) прямо на циферблате. Тестовая версия."
      },
      "novita": {
-      "it": "Tocca l'ora e Live te la dice, tocca il meteo e Live dice il tempo di oggi, senza aprire schermate; il colore dell'ora ora si cambia toccando la data. Tocca la data e Live ti dice l'ora ad alta voce (serve Live 1.3.101).",
-      "en": "Tap the time and Live says it, tap the weather and Live says today's forecast, without opening any screen; the time colour now changes by tapping the date. Tap the date and Live tells you the time out loud (needs Live 1.3.101).",
-      "es": "Toca la hora y Live te la dice, toca el tiempo y Live dice el pronóstico de hoy, sin abrir pantallas; el color de la hora ahora se cambia tocando la fecha. Toca la fecha y Live te dice la hora en voz alta (requiere Live 1.3.101).",
-      "fr": "Touchez l'heure et Live vous la dit, touchez la météo et Live dit celle du jour, sans ouvrir d'écran ; la couleur de l'heure se change maintenant en touchant la date. Touchez la date et Live vous dit l'heure à voix haute (Live 1.3.101 requis).",
-      "pt-PT": "Toque nas horas e o Live diz-lhas, toque no tempo e o Live diz a previsão de hoje, sem abrir ecrãs; a cor das horas muda agora tocando na data. Toque na data e o Live diz-lhe as horas em voz alta (requer Live 1.3.101).",
-      "pt-BR": "Toque na hora e o Live fala, toque no tempo e o Live fala a previsão de hoje, sem abrir telas; a cor da hora agora muda tocando na data. Toque na data e o Live fala a hora em voz alta (requer Live 1.3.101).",
-      "bg": "Докоснете часа и Live го казва, докоснете времето и Live казва прогнозата за днес, без да отваря екрани; цветът на часа вече се сменя с докосване на датата. Докоснете датата и Live ви казва часа на глас (нужен е Live 1.3.101).",
-      "tr": "Saate dokunun Live söylesin, hava durumuna dokunun Live bugünün havasını söylesin, ekran açmadan; saatin rengi artık tarihe dokunarak değişir. Tarihe dokunun, Live saati sesli söylesin (Live 1.3.101 gerekir).",
-      "de": "Tippe auf die Uhrzeit und Live sagt sie an, tippe aufs Wetter und Live sagt die heutige Vorhersage, ohne Bildschirm; die Farbe der Uhrzeit wechselst du jetzt per Tipp aufs Datum. Tippe auf das Datum und Live sagt dir die Uhrzeit laut an (Live 1.3.101 nötig).",
-      "ru": "Нажмите на время — Live его скажет, нажмите на погоду — Live скажет прогноз на сегодня, без открытия экранов; цвет времени теперь меняется нажатием на дату. Нажмите на дату, и Live скажет время вслух (нужен Live 1.3.101)."
+      "it": "Anteprima del quadrante al posto del logo, sull'orologio (scelta del quadrante) e nello Store.",
+      "en": "Watch face preview instead of the logo, on the watch (face picker) and in the Store.",
+      "es": "Vista previa de la esfera en lugar del logotipo, en el reloj (selector de esferas) y en la Store.",
+      "fr": "Aperçu du cadran à la place du logo, sur la montre (choix du cadran) et dans le Store.",
+      "pt-PT": "Pré-visualização do mostrador em vez do logótipo, no relógio (escolha do mostrador) e na Store.",
+      "pt-BR": "Prévia do mostrador no lugar do logotipo, no relógio (escolha do mostrador) e na Store.",
+      "bg": "Визуализация на циферблата вместо логото, на часовника (избор на циферблат) и в Store.",
+      "tr": "Logo yerine kadran önizlemesi, saatte (kadran seçimi) ve Store'da.",
+      "de": "Vorschau des Zifferblatts statt des Logos, auf der Uhr (Zifferblattauswahl) und im Store.",
+      "ru": "Превью циферблата вместо логотипа — на часах (выбор циферблата) и в Store."
      }
     }
    },
@@ -257,11 +257,11 @@
    "id": "anello",
    "nome": "Quadrante NextUp Arco",
    "icona": "anello.png",
-   "versione": "0.0.11",
+   "versione": "0.0.12",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/anello/",
-     "versione": "0.0.11",
+     "versione": "0.0.12",
      "desc": {
       "it": "Come il quadrante Live · NextUp (ora, data, meteo, battito, passi, batteria, ora e meteo detti da Live), ma le notifiche corrono su due archi lungo il bordo in basso: fuori il messaggio, che scorre, dentro chi scrive, con la sua icona rotonda al centro. Anche con lo schermo sempre acceso. Versione di prova.",
       "en": "Like the Live · NextUp watch face (time, date, weather, heart rate, steps, battery, time and weather spoken by Live), but notifications run along two arcs at the bottom edge: the scrolling message outside, the sender inside, with their round icon in the middle. Also on the always-on display. Test version.",
@@ -275,16 +275,16 @@
       "ru": "Как циферблат Live · NextUp (время, дата, погода, пульс, шаги, батарея, время и погода голосом Live), но уведомления идут по двум дугам вдоль нижнего края: снаружи бегущее сообщение, внутри отправитель, с его круглым значком в центре. Также на постоянно включённом экране. Тестовая версия."
      },
      "novita": {
-      "it": "Icona di chi scrive nitida (48×48) anche per i messaggi di NextUp e NextGram (servono NextUp 0.0.19 e NextGram 0.0.25) e per le notifiche di Live (Live dal codice QR).",
-      "en": "Sharp sender icon (48×48) also for NextUp and NextGram messages (needs NextUp 0.0.19 and NextGram 0.0.25) and for Live notifications (Live from the QR code).",
-      "es": "Icono de quien escribe nítido (48×48) también para los mensajes de NextUp y NextGram (hacen falta NextUp 0.0.19 y NextGram 0.0.25) y para las notificaciones de Live (Live desde el código QR).",
-      "fr": "Icône de l'expéditeur nette (48×48) aussi pour les messages NextUp et NextGram (NextUp 0.0.19 et NextGram 0.0.25 requis) et pour les notifications Live (Live depuis le code QR).",
-      "pt-PT": "Ícone de quem escreve nítido (48×48) também para as mensagens do NextUp e NextGram (são precisos NextUp 0.0.19 e NextGram 0.0.25) e para as notificações do Live (Live pelo código QR).",
-      "pt-BR": "Ícone de quem escreve nítido (48×48) também para as mensagens do NextUp e NextGram (precisa do NextUp 0.0.19 e NextGram 0.0.25) e para as notificações do Live (Live pelo QR code).",
-      "bg": "Ясна икона на подателя (48×48) и за съобщенията от NextUp и NextGram (нужни са NextUp 0.0.19 и NextGram 0.0.25), и за известията от Live (Live от QR кода).",
-      "tr": "NextUp ve NextGram mesajları (NextUp 0.0.19 ve NextGram 0.0.25 gerekir) ve Live bildirimleri (QR koddan Live) için de net gönderen simgesi (48×48).",
-      "de": "Scharfes Absendersymbol (48×48) auch für Nachrichten von NextUp und NextGram (NextUp 0.0.19 und NextGram 0.0.25 nötig) und für Live-Benachrichtigungen (Live per QR-Code).",
-      "ru": "Чёткий значок отправителя (48×48) также для сообщений NextUp и NextGram (нужны NextUp 0.0.19 и NextGram 0.0.25) и для уведомлений Live (Live по QR-коду)."
+      "it": "Anteprima del quadrante al posto del logo, sull'orologio (scelta del quadrante) e nello Store.",
+      "en": "Watch face preview instead of the logo, on the watch (face picker) and in the Store.",
+      "es": "Vista previa de la esfera en lugar del logotipo, en el reloj (selector de esferas) y en la Store.",
+      "fr": "Aperçu du cadran à la place du logo, sur la montre (choix du cadran) et dans le Store.",
+      "pt-PT": "Pré-visualização do mostrador em vez do logótipo, no relógio (escolha do mostrador) e na Store.",
+      "pt-BR": "Prévia do mostrador no lugar do logotipo, no relógio (escolha do mostrador) e na Store.",
+      "bg": "Визуализация на циферблата вместо логото, на часовника (избор на циферблат) и в Store.",
+      "tr": "Logo yerine kadran önizlemesi, saatte (kadran seçimi) ve Store'da.",
+      "de": "Vorschau des Zifferblatts statt des Logos, auf der Uhr (Zifferblattauswahl) und im Store.",
+      "ru": "Превью циферблата вместо логотипа — на часах (выбор циферблата) и в Store."
      }
     }
    },
