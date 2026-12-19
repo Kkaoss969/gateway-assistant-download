@@ -292,11 +292,11 @@
    "id": "pujie",
    "nome": "Quadrante NextUp Pujie",
    "icona": "pujie.png",
-   "versione": "0.0.2",
+   "versione": "0.0.3",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujie/",
-     "versione": "0.0.2",
+     "versione": "0.0.3",
      "desc": {
       "it": "Il quadrante Pujie di Antonio (rosso, lunetta con tacche, giorni della settimana, ora grande Michroma) rifatto per Amazfit: batteria dell'orologio e del telefono, meteo, temperatura, passi, calorie, distanza, battito e le notifiche di NextUp, NextGram e Live al posto dei dati quando arrivano. Ora e meteo detti da Live; le scritte della lunetta aprono NextUp, Live, NextGram e gli avvisi. Versione di prova.",
       "en": "Antonio's Pujie watch face (red, ticked bezel, weekdays, big Michroma time) remade for Amazfit: watch and phone battery, weather, temperature, steps, calories, distance, heart rate, and NextUp, NextGram and Live notifications in place of the data when they arrive. Time and weather spoken by Live; the bezel labels open NextUp, Live, NextGram and the alerts. Test version.",
@@ -310,16 +310,16 @@
       "ru": "Циферблат Pujie Антонио (красный, безель с делениями, дни недели, крупное время шрифтом Michroma), переделанный для Amazfit: батарея часов и телефона, погода, температура, шаги, калории, расстояние, пульс и уведомления NextUp, NextGram и Live на месте данных, когда они приходят. Время и погода голосом Live; надписи на безеле открывают NextUp, Live, NextGram и оповещения. Тестовая версия."
      },
      "novita": {
-      "it": "I secondi fanno il giro sulle tacche esterne (via la capsula in alto). L'icona di chi scrive, nitida e rotonda, prende il posto del meteo. Notifica su fondo nero, con il nome nel colore dell'app: verde WhatsApp, azzurro Telegram, bianco le altre.",
-      "en": "Seconds go round the outer ticks (top capsule removed). The sender's icon, sharp and round, takes the weather's place. Notification on a black background, with the name in the app's colour: green WhatsApp, light blue Telegram, white for the others.",
-      "es": "Los segundos dan la vuelta por las marcas exteriores (fuera la cápsula de arriba). El icono de quien escribe, nítido y redondo, ocupa el lugar del tiempo. Notificación sobre fondo negro, con el nombre en el color de la app: verde WhatsApp, azul claro Telegram, blanco las demás.",
-      "fr": "Les secondes font le tour sur les graduations extérieures (plus de capsule en haut). L'icône de l'expéditeur, nette et ronde, prend la place de la météo. Notification sur fond noir, avec le nom dans la couleur de l'app : vert WhatsApp, bleu clair Telegram, blanc pour les autres.",
-      "pt-PT": "Os segundos dão a volta pelas marcas exteriores (sem a cápsula de cima). O ícone de quem escreve, nítido e redondo, ocupa o lugar da meteorologia. Notificação em fundo preto, com o nome na cor da app: verde WhatsApp, azul-claro Telegram, branco as outras.",
-      "pt-BR": "Os segundos dão a volta pelas marcas externas (sem a cápsula de cima). O ícone de quem escreve, nítido e redondo, fica no lugar do clima. Notificação com fundo preto, com o nome na cor do app: verde WhatsApp, azul-claro Telegram, branco os outros.",
-      "bg": "Секундите обикалят по външните деления (капсулата горе е махната). Иконата на подателя, ясна и кръгла, заема мястото на времето. Известие на черен фон, с името в цвета на приложението: зелено WhatsApp, светлосиньо Telegram, бяло за другите.",
-      "tr": "Saniyeler dış çentiklerde döner (üstteki kapsül kaldırıldı). Gönderenin net ve yuvarlak simgesi havanın yerini alır. Bildirim siyah zeminde, ad uygulamanın renginde: yeşil WhatsApp, açık mavi Telegram, diğerleri beyaz.",
-      "de": "Die Sekunden laufen über die äußeren Striche (Kapsel oben entfernt). Das Absendersymbol, scharf und rund, ersetzt das Wetter. Benachrichtigung auf schwarzem Grund, mit dem Namen in der Farbe der App: grün WhatsApp, hellblau Telegram, weiß die anderen.",
-      "ru": "Секунды бегут по внешним делениям (капсула сверху убрана). Значок отправителя, чёткий и круглый, занимает место погоды. Уведомление на чёрном фоне, имя в цвете приложения: зелёный WhatsApp, голубой Telegram, белый для остальных."
+      "it": "Più spazio per i messaggi: la notifica parte subito sotto le due righe orizzontali e il testo va a capo su tre righe. L'icona di chi scrive sta sui due punti dell'ora.",
+      "en": "More room for messages: the notification starts right below the two horizontal lines and the text wraps over three lines. The sender's icon sits on the colon of the time.",
+      "es": "Más espacio para los mensajes: la notificación empieza justo debajo de las dos líneas horizontales y el texto ocupa hasta tres líneas. El icono de quien escribe está sobre los dos puntos de la hora.",
+      "fr": "Plus de place pour les messages : la notification commence juste sous les deux lignes horizontales et le texte passe sur trois lignes. L'icône de l'expéditeur est sur les deux-points de l'heure.",
+      "pt-PT": "Mais espaço para as mensagens: a notificação começa logo abaixo das duas linhas horizontais e o texto ocupa até três linhas. O ícone de quem escreve fica sobre os dois pontos das horas.",
+      "pt-BR": "Mais espaço para as mensagens: a notificação começa logo abaixo das duas linhas horizontais e o texto ocupa até três linhas. O ícone de quem escreve fica sobre os dois-pontos da hora.",
+      "bg": "Повече място за съобщенията: известието започва точно под двете хоризонтални линии, а текстът е на три реда. Иконата на подателя е върху двоеточието на часа.",
+      "tr": "Mesajlar için daha fazla yer: bildirim iki yatay çizginin hemen altından başlar ve metin üç satıra yayılır. Gönderen simgesi saatin iki noktası üzerinde.",
+      "de": "Mehr Platz für Nachrichten: Die Benachrichtigung beginnt direkt unter den beiden waagerechten Linien, der Text läuft über drei Zeilen. Das Absendersymbol sitzt auf dem Doppelpunkt der Uhrzeit.",
+      "ru": "Больше места для сообщений: уведомление начинается сразу под двумя горизонтальными линиями, текст занимает три строки. Значок отправителя стоит на двоеточии времени."
      }
     }
    }
