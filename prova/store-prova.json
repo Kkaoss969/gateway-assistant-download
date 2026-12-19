@@ -256,11 +256,11 @@
    "id": "anello",
    "nome": "Quadrante NextUp Anello",
    "icona": "anello.png",
-   "versione": "0.0.2",
+   "versione": "0.0.3",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/anello/",
-     "versione": "0.0.2",
+     "versione": "0.0.3",
      "desc": {
       "it": "Come il quadrante Live · NextUp (ora, data, meteo, battito, passi, batteria, notifiche con foto, ora e meteo detti da Live), ma il testo delle notifiche scorre lungo il bordo in basso. Versione di prova.",
       "en": "Like the Live · NextUp watch face (time, date, weather, heart rate, steps, battery, notifications with photos, time and weather spoken by Live), but the notification text scrolls along the bottom edge. Test version.",
