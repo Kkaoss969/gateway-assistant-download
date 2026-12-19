@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.18",
+     "versione": "0.0.20",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Gli avvisi a tutto schermo ripartono da soli dopo un aggiornamento dell'app. «Chiudi» nell'avviso segna letta la chat anche sul telefono.",
-      "en": "Full-screen alerts restart by themselves after an app update. «Close» in the alert also marks the chat as read on the phone.",
-      "es": "Los avisos a pantalla completa vuelven a funcionar solos tras una actualización. «Cerrar» en el aviso también marca el chat como leído en el teléfono.",
-      "fr": "Les alertes plein écran repartent toutes seules après une mise à jour. «Fermer» dans l'alerte marque aussi la discussion comme lue sur le téléphone.",
-      "pt-PT": "Os avisos em ecrã inteiro voltam a funcionar sozinhos depois de uma atualização. «Fechar» no aviso também marca a conversa como lida no telefone.",
-      "pt-BR": "Os avisos em tela cheia voltam a funcionar sozinhos depois de uma atualização. «Fechar» no aviso também marca a conversa como lida no celular.",
-      "bg": "Известията на цял екран тръгват отново сами след обновяване. «Затвори» в известието маркира чата като прочетен и на телефона.",
-      "tr": "Tam ekran uyarılar uygulama güncellemesinden sonra kendiliğinden yeniden başlıyor. Uyarıdaki «Kapat» sohbeti telefonda da okundu olarak işaretliyor.",
-      "de": "Vollbildmeldungen starten nach einem App-Update von selbst wieder. «Schließen» in der Meldung markiert den Chat auch auf dem Telefon als gelesen.",
-      "ru": "Полноэкранные уведомления снова работают сами после обновления приложения. «Закрыть» в уведомлении отмечает чат прочитанным и на телефоне."
+      "it": "Torna l'icona di chi scrive sui quadranti NextUp Arco e NextUp Pujie: l'icona grande ora arriva dopo l'anteprima, senza farla saltare.",
+      "en": "The sender's icon is back on the NextUp Arco and NextUp Pujie watch faces: the big icon now arrives after the preview, without making it fail.",
+      "es": "Vuelve el icono de quien escribe en las esferas NextUp Arco y NextUp Pujie: el icono grande llega ahora después de la vista previa, sin hacerla fallar.",
+      "fr": "L'icône de l'expéditeur revient sur les cadrans NextUp Arco et NextUp Pujie : la grande icône arrive maintenant après l'aperçu, sans le faire échouer.",
+      "pt-PT": "Volta o ícone de quem escreve nos mostradores NextUp Arco e NextUp Pujie: o ícone grande chega agora depois da pré-visualização, sem a fazer falhar.",
+      "pt-BR": "Volta o ícone de quem escreve nos mostradores NextUp Arco e NextUp Pujie: o ícone grande agora chega depois da prévia, sem fazê-la falhar.",
+      "bg": "Иконата на подателя се връща на циферблатите NextUp Arco и NextUp Pujie: голямата икона вече идва след визуализацията, без да я проваля.",
+      "tr": "NextUp Arco ve NextUp Pujie kadranlarında gönderen simgesi geri geldi: büyük simge artık önizlemeden sonra geliyor ve onu bozmuyor.",
+      "de": "Das Absendersymbol ist auf den Zifferblättern NextUp Arco und NextUp Pujie zurück: Das große Symbol kommt jetzt nach der Vorschau, ohne sie scheitern zu lassen.",
+      "ru": "Значок отправителя вернулся на циферблаты NextUp Arco и NextUp Pujie: большой значок теперь приходит после превью и не мешает ему."
      }
     }
    },
@@ -226,7 +226,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.24",
+     "versione": "0.0.26",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone.",
@@ -240,16 +240,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне."
      },
      "novita": {
-      "it": "Gli avvisi a tutto schermo ripartono da soli dopo un aggiornamento dell'app. Nell'avviso a tutto schermo il ▶ apre il video.",
-      "en": "Full-screen alerts restart by themselves after an app update. In the full-screen alert, ▶ opens the video.",
-      "es": "Los avisos a pantalla completa vuelven a funcionar solos tras una actualización. En el aviso a pantalla completa, ▶ abre el vídeo.",
-      "fr": "Les alertes plein écran repartent toutes seules après une mise à jour. Dans l'alerte plein écran, ▶ ouvre la vidéo.",
-      "pt-PT": "Os avisos em ecrã inteiro voltam a funcionar sozinhos depois de uma atualização. No aviso em ecrã inteiro, ▶ abre o vídeo.",
-      "pt-BR": "Os avisos em tela cheia voltam a funcionar sozinhos depois de uma atualização. No aviso em tela cheia, ▶ abre o vídeo.",
-      "bg": "Известията на цял екран тръгват отново сами след обновяване. В известието на цял екран ▶ отваря видеото.",
-      "tr": "Tam ekran uyarılar uygulama güncellemesinden sonra kendiliğinden yeniden başlıyor. Tam ekran uyarıda ▶ videoyu açıyor.",
-      "de": "Vollbildmeldungen starten nach einem App-Update von selbst wieder. In der Vollbildmeldung öffnet ▶ das Video.",
-      "ru": "Полноэкранные уведомления снова работают сами после обновления приложения. В полноэкранном уведомлении ▶ открывает видео."
+      "it": "Torna l'icona di chi scrive sui quadranti NextUp Arco e NextUp Pujie: l'icona grande ora arriva dopo l'anteprima, senza farla saltare.",
+      "en": "The sender's icon is back on the NextUp Arco and NextUp Pujie watch faces: the big icon now arrives after the preview, without making it fail.",
+      "es": "Vuelve el icono de quien escribe en las esferas NextUp Arco y NextUp Pujie: el icono grande llega ahora después de la vista previa, sin hacerla fallar.",
+      "fr": "L'icône de l'expéditeur revient sur les cadrans NextUp Arco et NextUp Pujie : la grande icône arrive maintenant après l'aperçu, sans le faire échouer.",
+      "pt-PT": "Volta o ícone de quem escreve nos mostradores NextUp Arco e NextUp Pujie: o ícone grande chega agora depois da pré-visualização, sem a fazer falhar.",
+      "pt-BR": "Volta o ícone de quem escreve nos mostradores NextUp Arco e NextUp Pujie: o ícone grande agora chega depois da prévia, sem fazê-la falhar.",
+      "bg": "Иконата на подателя се връща на циферблатите NextUp Arco и NextUp Pujie: голямата икона вече идва след визуализацията, без да я проваля.",
+      "tr": "NextUp Arco ve NextUp Pujie kadranlarında gönderen simgesi geri geldi: büyük simge artık önizlemeden sonra geliyor ve onu bozmuyor.",
+      "de": "Das Absendersymbol ist auf den Zifferblättern NextUp Arco und NextUp Pujie zurück: Das große Symbol kommt jetzt nach der Vorschau, ohne sie scheitern zu lassen.",
+      "ru": "Значок отправителя вернулся на циферблаты NextUp Arco и NextUp Pujie: большой значок теперь приходит после превью и не мешает ему."
      }
     }
    },
