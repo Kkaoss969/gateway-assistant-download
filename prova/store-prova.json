@@ -329,7 +329,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-180",
+   "versione": "0.1.0-184",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk",
@@ -393,18 +393,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 180,
+   "codice": 184,
    "novita": {
-    "it": "Wear OS: installando un'app ricevuta in una chat, la conferma di Android si apre di nuovo e alla fine compare «Installata» o l'errore (prima restava fermo su «Conferma l'installazione»).",
-    "en": "Wear OS: when installing an app received in a chat, Android's confirmation opens again and at the end you see «Installed» or the error (before it got stuck on «Confirm the installation»).",
-    "es": "Wear OS: al instalar una app recibida en un chat, la confirmación de Android vuelve a abrirse y al final aparece «Instalada» o el error (antes se quedaba en «Confirma la instalación»).",
-    "fr": "Wear OS : en installant une app reçue dans une discussion, la confirmation d'Android s'ouvre de nouveau et à la fin s'affiche « Installée » ou l'erreur (avant, cela restait bloqué sur « Confirmez l'installation »).",
-    "pt-PT": "Wear OS: ao instalar uma app recebida num chat, a confirmação do Android volta a abrir e no fim aparece «Instalada» ou o erro (antes ficava parado em «Confirme a instalação»).",
-    "pt-BR": "Wear OS: ao instalar um app recebido em um chat, a confirmação do Android volta a abrir e no fim aparece «Instalado» ou o erro (antes ficava parado em «Confirme a instalação»).",
-    "bg": "Wear OS: при инсталиране на приложение, получено в чат, потвърждението на Android отново се отваря и накрая се показва «Инсталирано» или грешката (преди спираше на «Потвърдете инсталирането»).",
-    "tr": "Wear OS: bir sohbette gelen uygulama yüklenirken Android onayı yeniden açılıyor ve sonunda «Yüklendi» ya da hata görünüyor (önceden «Yüklemeyi onaylayın» ekranında takılıyordu).",
-    "de": "Wear OS: Beim Installieren einer in einem Chat erhaltenen App öffnet sich die Bestätigung von Android wieder, und am Ende erscheint «Installiert» oder der Fehler (vorher blieb es bei «Bestätige die Installation» hängen).",
-    "ru": "Wear OS: при установке приложения, полученного в чате, подтверждение Android снова открывается, а в конце видно «Установлено» или ошибку (раньше всё застревало на «Подтвердите установку»)."
+    "it": "Il numero dei messaggi da leggere dei gruppi con gli argomenti ora è come su Telegram: non resta più acceso quando è tutto letto.",
+    "en": "The unread count of groups with topics now matches Telegram: it no longer stays on when everything is read.",
+    "es": "El número de no leídos de los grupos con temas ahora coincide con Telegram: ya no se queda encendido cuando todo está leído.",
+    "fr": "Le nombre de non-lus des groupes avec sujets correspond maintenant à Telegram : il ne reste plus affiché quand tout est lu.",
+    "pt-PT": "O número de não lidas dos grupos com tópicos agora é igual ao do Telegram: já não fica aceso quando está tudo lido.",
+    "pt-BR": "O número de não lidas dos grupos com tópicos agora é igual ao do Telegram: não fica mais aceso quando está tudo lido.",
+    "bg": "Броят непрочетени в групите с теми вече съвпада с Telegram: не остава светнат, когато всичко е прочетено.",
+    "tr": "Konulu grupların okunmamış sayısı artık Telegram ile aynı: her şey okunduğunda artık yanık kalmıyor.",
+    "de": "Die Zahl der ungelesenen Nachrichten in Gruppen mit Themen entspricht jetzt Telegram: Sie bleibt nicht mehr stehen, wenn alles gelesen ist.",
+    "ru": "Число непрочитанных в группах с темами теперь совпадает с Telegram: оно больше не горит, когда всё прочитано."
    }
   },
   {
