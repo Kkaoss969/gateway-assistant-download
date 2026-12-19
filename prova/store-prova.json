@@ -254,24 +254,24 @@
   },
   {
    "id": "anello",
-   "nome": "Quadrante NextUp Anello",
+   "nome": "Quadrante NextUp Arco",
    "icona": "anello.png",
-   "versione": "0.0.5",
+   "versione": "0.0.6",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/anello/",
-     "versione": "0.0.5",
+     "versione": "0.0.6",
      "desc": {
-      "it": "Come il quadrante Live · NextUp (ora, data, meteo, battito, passi, batteria, notifiche con foto, ora e meteo detti da Live), ma il testo delle notifiche scorre lungo il bordo in basso. Versione di prova.",
-      "en": "Like the Live · NextUp watch face (time, date, weather, heart rate, steps, battery, notifications with photos, time and weather spoken by Live), but the notification text scrolls along the bottom edge. Test version.",
-      "es": "Como la esfera Live · NextUp (hora, fecha, tiempo, pulso, pasos, batería, notificaciones con fotos, hora y tiempo dichos por Live), pero el texto de las notificaciones se desplaza por el borde inferior. Versión de prueba.",
-      "fr": "Comme le cadran Live · NextUp (heure, date, météo, pouls, pas, batterie, notifications avec photos, heure et météo dites par Live), mais le texte des notifications défile le long du bord inférieur. Version de test.",
-      "pt-PT": "Como o mostrador Live · NextUp (hora, data, meteorologia, batimentos, passos, bateria, notificações com fotos, horas e tempo ditos pelo Live), mas o texto das notificações desliza ao longo da margem inferior. Versão de teste.",
-      "pt-BR": "Como o mostrador Live · NextUp (hora, data, clima, batimentos, passos, bateria, notificações com fotos, hora e clima falados pelo Live), mas o texto das notificações rola pela borda de baixo. Versão de teste.",
-      "bg": "Като циферблата Live · NextUp (час, дата, време, пулс, крачки, батерия, известия със снимки, час и време, казани от Live), но текстът на известията се движи по долния ръб. Тестова версия.",
-      "tr": "Live · NextUp kadranı gibi (saat, tarih, hava, nabız, adım, pil, fotoğraflı bildirimler, Live'ın söylediği saat ve hava), ama bildirim metni alt kenar boyunca kayar. Test sürümü.",
-      "de": "Wie das Zifferblatt Live · NextUp (Uhrzeit, Datum, Wetter, Puls, Schritte, Akku, Benachrichtigungen mit Fotos, von Live angesagte Uhrzeit und Wetter), aber der Benachrichtigungstext läuft am unteren Rand entlang. Testversion.",
-      "ru": "Как циферблат Live · NextUp (время, дата, погода, пульс, шаги, батарея, уведомления с фото, время и погода голосом Live), но текст уведомлений бежит по нижнему краю. Тестовая версия."
+      "it": "Come il quadrante Live · NextUp (ora, data, meteo, battito, passi, batteria, ora e meteo detti da Live), ma le notifiche corrono su due archi lungo il bordo in basso: fuori il messaggio, che scorre, dentro chi scrive, con la sua icona rotonda al centro. Anche con lo schermo sempre acceso. Versione di prova.",
+      "en": "Like the Live · NextUp watch face (time, date, weather, heart rate, steps, battery, time and weather spoken by Live), but notifications run along two arcs at the bottom edge: the scrolling message outside, the sender inside, with their round icon in the middle. Also on the always-on display. Test version.",
+      "es": "Como la esfera Live · NextUp (hora, fecha, tiempo, pulso, pasos, batería, hora y tiempo dichos por Live), pero las notificaciones van por dos arcos en el borde inferior: fuera el mensaje, que se desplaza, dentro quien escribe, con su icono redondo en el centro. También con la pantalla siempre activa. Versión de prueba.",
+      "fr": "Comme le cadran Live · NextUp (heure, date, météo, pouls, pas, batterie, heure et météo dites par Live), mais les notifications suivent deux arcs le long du bord inférieur : à l'extérieur le message, qui défile, à l'intérieur l'expéditeur, avec son icône ronde au centre. Aussi avec l'écran toujours allumé. Version de test.",
+      "pt-PT": "Como o mostrador Live · NextUp (hora, data, meteorologia, batimentos, passos, bateria, horas e tempo ditos pelo Live), mas as notificações correm em dois arcos ao longo da margem inferior: fora a mensagem, que desliza, dentro quem escreve, com o seu ícone redondo ao centro. Também com o ecrã sempre ligado. Versão de teste.",
+      "pt-BR": "Como o mostrador Live · NextUp (hora, data, clima, batimentos, passos, bateria, hora e clima falados pelo Live), mas as notificações correm em dois arcos pela borda de baixo: por fora a mensagem, que rola, por dentro quem escreve, com o ícone redondo no centro. Também com a tela sempre ligada. Versão de teste.",
+      "bg": "Като циферблата Live · NextUp (час, дата, време, пулс, крачки, батерия, час и време, казани от Live), но известията вървят по две дъги по долния ръб: отвън съобщението, което се превърта, отвътре подателят, с кръглата му икона в средата. И при винаги включен екран. Тестова версия.",
+      "tr": "Live · NextUp kadranı gibi (saat, tarih, hava, nabız, adım, pil, Live tarafından söylenen saat ve hava), ama bildirimler alt kenar boyunca iki yay üzerinde akar: dışta kayan mesaj, içte gönderen, ortada yuvarlak simgesiyle. Her zaman açık ekranda da. Test sürümü.",
+      "de": "Wie das Zifferblatt Live · NextUp (Uhrzeit, Datum, Wetter, Puls, Schritte, Akku, Uhrzeit und Wetter von Live angesagt), aber die Benachrichtigungen laufen auf zwei Bögen am unteren Rand: außen die laufende Nachricht, innen der Absender, mit seinem runden Symbol in der Mitte. Auch im Always-on-Display. Testversion.",
+      "ru": "Как циферблат Live · NextUp (время, дата, погода, пульс, шаги, батарея, время и погода голосом Live), но уведомления идут по двум дугам вдоль нижнего края: снаружи бегущее сообщение, внутри отправитель, с его круглым значком в центре. Также на постоянно включённом экране. Тестовая версия."
      },
      "novita": {
       "it": "Prima versione.",
