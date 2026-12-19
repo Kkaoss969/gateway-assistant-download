@@ -292,11 +292,11 @@
    "id": "pujie",
    "nome": "Quadrante NextUp Pujie",
    "icona": "pujie.png",
-   "versione": "0.0.3",
+   "versione": "0.0.5",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujie/",
-     "versione": "0.0.3",
+     "versione": "0.0.5",
      "desc": {
       "it": "Il quadrante Pujie di Antonio (rosso, lunetta con tacche, giorni della settimana, ora grande Michroma) rifatto per Amazfit: batteria dell'orologio e del telefono, meteo, temperatura, passi, calorie, distanza, battito e le notifiche di NextUp, NextGram e Live al posto dei dati quando arrivano. Ora e meteo detti da Live; le scritte della lunetta aprono NextUp, Live, NextGram e gli avvisi. Versione di prova.",
       "en": "Antonio's Pujie watch face (red, ticked bezel, weekdays, big Michroma time) remade for Amazfit: watch and phone battery, weather, temperature, steps, calories, distance, heart rate, and NextUp, NextGram and Live notifications in place of the data when they arrive. Time and weather spoken by Live; the bezel labels open NextUp, Live, NextGram and the alerts. Test version.",
@@ -310,16 +310,16 @@
       "ru": "Циферблат Pujie Антонио (красный, безель с делениями, дни недели, крупное время шрифтом Michroma), переделанный для Amazfit: батарея часов и телефона, погода, температура, шаги, калории, расстояние, пульс и уведомления NextUp, NextGram и Live на месте данных, когда они приходят. Время и погода голосом Live; надписи на безеле открывают NextUp, Live, NextGram и оповещения. Тестовая версия."
      },
      "novita": {
-      "it": "Più spazio per i messaggi: la notifica parte subito sotto le due righe orizzontali e il testo va a capo su tre righe. L'icona di chi scrive sta sui due punti dell'ora.",
-      "en": "More room for messages: the notification starts right below the two horizontal lines and the text wraps over three lines. The sender's icon sits on the colon of the time.",
-      "es": "Más espacio para los mensajes: la notificación empieza justo debajo de las dos líneas horizontales y el texto ocupa hasta tres líneas. El icono de quien escribe está sobre los dos puntos de la hora.",
-      "fr": "Plus de place pour les messages : la notification commence juste sous les deux lignes horizontales et le texte passe sur trois lignes. L'icône de l'expéditeur est sur les deux-points de l'heure.",
-      "pt-PT": "Mais espaço para as mensagens: a notificação começa logo abaixo das duas linhas horizontais e o texto ocupa até três linhas. O ícone de quem escreve fica sobre os dois pontos das horas.",
-      "pt-BR": "Mais espaço para as mensagens: a notificação começa logo abaixo das duas linhas horizontais e o texto ocupa até três linhas. O ícone de quem escreve fica sobre os dois-pontos da hora.",
-      "bg": "Повече място за съобщенията: известието започва точно под двете хоризонтални линии, а текстът е на три реда. Иконата на подателя е върху двоеточието на часа.",
-      "tr": "Mesajlar için daha fazla yer: bildirim iki yatay çizginin hemen altından başlar ve metin üç satıra yayılır. Gönderen simgesi saatin iki noktası üzerinde.",
-      "de": "Mehr Platz für Nachrichten: Die Benachrichtigung beginnt direkt unter den beiden waagerechten Linien, der Text läuft über drei Zeilen. Das Absendersymbol sitzt auf dem Doppelpunkt der Uhrzeit.",
-      "ru": "Больше места для сообщений: уведомление начинается сразу под двумя горизонтальными линиями, текст занимает три строки. Значок отправителя стоит на двоеточии времени."
+      "it": "La notifica sale fino a sotto l'ora e il messaggio va a capo su 4 righe; se è più lungo, l'ultima riga scorre. La foto sta al centro, senza la scritta «Foto». L'icona di chi scrive sta sui due punti dell'ora.",
+      "en": "The notification now reaches up to just below the time and the message wraps over 4 lines; if it's longer, the last line scrolls. The photo sits in the middle, without the word “Photo”. The sender's icon sits on the colon of the time.",
+      "es": "La notificación sube hasta debajo de la hora y el mensaje ocupa 4 líneas; si es más largo, la última línea se desplaza. La foto va en el centro, sin el texto «Foto». El icono de quien escribe está sobre los dos puntos de la hora.",
+      "fr": "La notification monte jusque sous l'heure et le message passe sur 4 lignes ; s'il est plus long, la dernière ligne défile. La photo est au centre, sans le mot « Photo ». L'icône de l'expéditeur est sur les deux-points de l'heure.",
+      "pt-PT": "A notificação sobe até por baixo das horas e a mensagem ocupa 4 linhas; se for mais longa, a última linha desliza. A foto fica ao centro, sem o texto «Foto». O ícone de quem escreve fica sobre os dois pontos das horas.",
+      "pt-BR": "A notificação sobe até logo abaixo da hora e a mensagem ocupa 4 linhas; se for mais longa, a última linha rola. A foto fica no centro, sem o texto “Foto”. O ícone de quem escreve fica sobre os dois-pontos da hora.",
+      "bg": "Известието стига до под часа, а съобщението е на 4 реда; ако е по-дълго, последният ред се превърта. Снимката е в средата, без надписа „Снимка“. Иконата на подателя е върху двоеточието на часа.",
+      "tr": "Bildirim saatin hemen altına kadar çıkar ve mesaj 4 satıra yayılır; daha uzunsa son satır kayar. Fotoğraf ortada, «Fotoğraf» yazısı olmadan. Gönderen simgesi saatin iki noktası üzerinde.",
+      "de": "Die Benachrichtigung reicht bis unter die Uhrzeit, die Nachricht läuft über 4 Zeilen; ist sie länger, läuft die letzte Zeile. Das Foto steht in der Mitte, ohne das Wort „Foto“. Das Absendersymbol sitzt auf dem Doppelpunkt der Uhrzeit.",
+      "ru": "Уведомление поднимается до самого времени, сообщение занимает 4 строки; если оно длиннее, последняя строка прокручивается. Фото по центру, без надписи «Фото». Значок отправителя стоит на двоеточии времени."
      }
     }
    }
