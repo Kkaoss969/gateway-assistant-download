@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "5.03",
-    "codice": 415,
+    "versione": "5.04",
+    "codice": 416,
     "novita": {
-      "it": "Ricerche anche con la chiave Gemini gratuita: il meteo arriva da Open-Meteo (senza chiavi) e le altre domande e le verifiche passano a Groq, se hai la sua chiave. Store: con un Amazfit il controllo delle versioni non dice più «nessun orologio collegato».",
-      "en": "Searches also work with the free Gemini key: weather comes from Open-Meteo (no keys needed) and other questions and checks go to Groq, if you have its key. Store: with an Amazfit the version check no longer says «no watch connected».",
-      "es": "Búsquedas también con la clave gratuita de Gemini: el tiempo llega de Open-Meteo (sin claves) y las demás preguntas y verificaciones pasan a Groq, si tienes su clave. Store: con un Amazfit la comprobación de versiones ya no dice «ningún reloj conectado».",
-      "fr": "Recherches aussi avec la clé Gemini gratuite : la météo vient d'Open-Meteo (sans clé) et les autres questions et vérifications passent par Groq, si vous avez sa clé. Store : avec une Amazfit, la vérification des versions ne dit plus « aucune montre connectée ».",
-      "pt-PT": "Pesquisas também com a chave gratuita do Gemini: o tempo vem do Open-Meteo (sem chaves) e as outras perguntas e verificações passam para o Groq, se tiver a chave dele. Store: com um Amazfit a verificação de versões já não diz «nenhum relógio ligado».",
-      "pt-BR": "Pesquisas também com a chave gratuita do Gemini: o clima vem do Open-Meteo (sem chaves) e as outras perguntas e verificações passam para o Groq, se você tiver a chave dele. Store: com um Amazfit a verificação de versões não diz mais «nenhum relógio conectado».",
-      "bg": "Търсене и с безплатния ключ за Gemini: времето идва от Open-Meteo (без ключове), а другите въпроси и проверки минават през Groq, ако имате неговия ключ. Store: с Amazfit проверката на версиите вече не казва «няма свързан часовник».",
-      "tr": "Ücretsiz Gemini anahtarıyla da arama: hava durumu Open-Meteo'dan gelir (anahtar gerekmez), diğer sorular ve doğrulamalar Groq anahtarınız varsa Groq'a gider. Store: Amazfit ile sürüm kontrolü artık «bağlı saat yok» demiyor.",
-      "de": "Suchen auch mit dem kostenlosen Gemini-Schlüssel: Das Wetter kommt von Open-Meteo (ohne Schlüssel), andere Fragen und Prüfungen gehen an Groq, wenn du dessen Schlüssel hast. Store: Mit einer Amazfit sagt die Versionsprüfung nicht mehr «keine Uhr verbunden».",
-      "ru": "Поиск работает и с бесплатным ключом Gemini: погода берётся из Open-Meteo (без ключей), а остальные вопросы и проверки идут через Groq, если у вас есть его ключ. Store: с Amazfit проверка версий больше не пишет «часы не подключены»."
+      "it": "Nello Store i quadranti hanno una sezione a parte, sotto le app.",
+      "en": "In the Store, watch faces have their own section, below the apps.",
+      "es": "En la Store, las esferas tienen una sección propia, debajo de las apps.",
+      "fr": "Dans le Store, les cadrans ont leur propre section, sous les applications.",
+      "pt-PT": "Na Store, os mostradores têm uma secção própria, por baixo das apps.",
+      "pt-BR": "Na Store, os mostradores têm uma seção própria, abaixo dos apps.",
+      "bg": "В Store циферблатите имат отделен раздел, под приложенията.",
+      "tr": "Store'da kadranların uygulamaların altında ayrı bir bölümü var.",
+      "de": "Im Store haben Zifferblätter einen eigenen Bereich unter den Apps.",
+      "ru": "В Store у циферблатов свой раздел — под приложениями."
     }
   },
   "orologio": {
