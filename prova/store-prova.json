@@ -256,11 +256,11 @@
    "id": "anello",
    "nome": "Quadrante NextUp Arco",
    "icona": "anello.png",
-   "versione": "0.0.9",
+   "versione": "0.0.10",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/anello/",
-     "versione": "0.0.9",
+     "versione": "0.0.10",
      "desc": {
       "it": "Come il quadrante Live · NextUp (ora, data, meteo, battito, passi, batteria, ora e meteo detti da Live), ma le notifiche corrono su due archi lungo il bordo in basso: fuori il messaggio, che scorre, dentro chi scrive, con la sua icona rotonda al centro. Anche con lo schermo sempre acceso. Versione di prova.",
       "en": "Like the Live · NextUp watch face (time, date, weather, heart rate, steps, battery, time and weather spoken by Live), but notifications run along two arcs at the bottom edge: the scrolling message outside, the sender inside, with their round icon in the middle. Also on the always-on display. Test version.",
@@ -274,16 +274,16 @@
       "ru": "Как циферблат Live · NextUp (время, дата, погода, пульс, шаги, батарея, время и погода голосом Live), но уведомления идут по двум дугам вдоль нижнего края: снаружи бегущее сообщение, внутри отправитель, с его круглым значком в центре. Также на постоянно включённом экране. Тестовая версия."
      },
      "novita": {
-      "it": "Con lo schermo sempre acceso le scritte degli archi sono più chiare. Dalla 0.0.8: messaggio su due archi, icona di chi scrive più grande.",
-      "en": "On the always-on display the arc text is brighter. Since 0.0.8: message on two arcs, bigger sender icon.",
-      "es": "Con la pantalla siempre activa los textos de los arcos son más claros. Desde la 0.0.8: mensaje en dos arcos, icono de quien escribe más grande.",
-      "fr": "Avec l'écran toujours allumé, le texte des arcs est plus clair. Depuis la 0.0.8 : message sur deux arcs, icône de l'expéditeur plus grande.",
-      "pt-PT": "Com o ecrã sempre ligado os textos dos arcos estão mais claros. Desde a 0.0.8: mensagem em dois arcos, ícone de quem escreve maior.",
-      "pt-BR": "Com a tela sempre ligada os textos dos arcos estão mais claros. Desde a 0.0.8: mensagem em dois arcos, ícone de quem escreve maior.",
-      "bg": "При винаги включен екран текстът по дъгите е по-светъл. От 0.0.8: съобщение на две дъги, по-голяма икона на подателя.",
-      "tr": "Her zaman açık ekranda yaylardaki yazılar daha parlak. 0.0.8'den beri: mesaj iki yayda, gönderen simgesi daha büyük.",
-      "de": "Im Always-on-Display ist der Text auf den Bögen heller. Seit 0.0.8: Nachricht auf zwei Bögen, größeres Absendersymbol.",
-      "ru": "На постоянно включённом экране текст на дугах ярче. С 0.0.8: сообщение на двух дугах, значок отправителя крупнее."
+      "it": "Icona di chi scrive nitida (48×48 invece di 20×20 ingrandita), con Live aggiornato dal codice QR. Scritte degli archi più chiare con lo schermo sempre acceso.",
+      "en": "Sharp sender icon (48×48 instead of an enlarged 20×20), with Live updated from the QR code. Brighter arc text on the always-on display.",
+      "es": "Icono de quien escribe nítido (48×48 en lugar de 20×20 ampliado), con Live actualizado desde el código QR. Textos de los arcos más claros con la pantalla siempre activa.",
+      "fr": "Icône de l'expéditeur nette (48×48 au lieu de 20×20 agrandie), avec Live mis à jour depuis le code QR. Texte des arcs plus clair avec l'écran toujours allumé.",
+      "pt-PT": "Ícone de quem escreve nítido (48×48 em vez de 20×20 ampliado), com o Live atualizado pelo código QR. Textos dos arcos mais claros com o ecrã sempre ligado.",
+      "pt-BR": "Ícone de quem escreve nítido (48×48 em vez de 20×20 ampliado), com o Live atualizado pelo código QR. Textos dos arcos mais claros com a tela sempre ligada.",
+      "bg": "Ясна икона на подателя (48×48 вместо увеличена 20×20), с Live, обновен от QR кода. По-светъл текст по дъгите при винаги включен екран.",
+      "tr": "Net gönderen simgesi (büyütülmüş 20×20 yerine 48×48), QR koddan güncellenmiş Live ile. Her zaman açık ekranda yay yazıları daha parlak.",
+      "de": "Scharfes Absendersymbol (48×48 statt vergrößerter 20×20), mit Live aktualisiert per QR-Code. Hellerer Text auf den Bögen im Always-on-Display.",
+      "ru": "Чёткий значок отправителя (48×48 вместо увеличенного 20×20), с Live, обновлённым по QR-коду. Более яркий текст на дугах на постоянно включённом экране."
      }
     }
    }
