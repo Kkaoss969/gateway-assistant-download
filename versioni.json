@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "5.02",
-    "codice": 414,
+    "versione": "5.03",
+    "codice": 415,
     "novita": {
-      "it": "Risposte WhatsApp da NextUp di nuovo funzionanti con i numeri spagnoli e di altri paesi (prefisso non più ripetuto). NextGram: il numero dei non letti dei gruppi con gli argomenti ora è come su Telegram, e i nomi scritti con lettere decorate si leggono.",
-      "en": "WhatsApp replies from NextUp work again with Spanish and other countries' numbers (no more repeated country code). NextGram: the unread count of groups with topics now matches Telegram, and names written with decorated letters are readable.",
-      "es": "Las respuestas de WhatsApp desde NextUp vuelven a funcionar con números españoles y de otros países (ya no se repite el prefijo). NextGram: el número de no leídos de los grupos con temas ahora coincide con Telegram, y los nombres escritos con letras decoradas se leen bien.",
-      "fr": "Les réponses WhatsApp depuis NextUp fonctionnent de nouveau avec les numéros espagnols et d'autres pays (l'indicatif n'est plus répété). NextGram : le nombre de non-lus des groupes avec sujets correspond maintenant à Telegram, et les noms écrits avec des lettres décorées sont lisibles.",
-      "pt-PT": "As respostas de WhatsApp a partir do NextUp voltam a funcionar com números espanhóis e de outros países (o indicativo já não se repete). NextGram: o número de não lidas dos grupos com tópicos agora é igual ao do Telegram, e os nomes escritos com letras decoradas leem-se bem.",
-      "pt-BR": "As respostas de WhatsApp pelo NextUp voltaram a funcionar com números espanhóis e de outros países (o código do país não se repete mais). NextGram: o número de não lidas dos grupos com tópicos agora é igual ao do Telegram, e os nomes escritos com letras decoradas aparecem certinho.",
-      "bg": "Отговорите в WhatsApp от NextUp отново работят с испански номера и номера от други държави (кодът на държавата вече не се повтаря). NextGram: броят непрочетени в групите с теми вече съвпада с Telegram, а имената с декоративни букви се четат.",
-      "tr": "NextUp'tan WhatsApp yanıtları İspanyol ve diğer ülke numaralarıyla yeniden çalışıyor (ülke kodu artık tekrarlanmıyor). NextGram: konulu grupların okunmamış sayısı artık Telegram ile aynı ve süslü harflerle yazılmış adlar okunabiliyor.",
-      "de": "WhatsApp-Antworten aus NextUp funktionieren wieder mit spanischen und anderen ausländischen Nummern (die Ländervorwahl wird nicht mehr doppelt gesetzt). NextGram: Die Zahl der ungelesenen Nachrichten in Gruppen mit Themen entspricht jetzt Telegram, und Namen mit verzierten Buchstaben sind lesbar.",
-      "ru": "Ответы в WhatsApp из NextUp снова работают с испанскими и другими зарубежными номерами (код страны больше не повторяется). NextGram: число непрочитанных в группах с темами теперь совпадает с Telegram, а имена из декоративных букв читаются нормально."
+      "it": "Ricerche anche con la chiave Gemini gratuita: il meteo arriva da Open-Meteo (senza chiavi) e le altre domande e le verifiche passano a Groq, se hai la sua chiave. Store: con un Amazfit il controllo delle versioni non dice più «nessun orologio collegato».",
+      "en": "Searches also work with the free Gemini key: weather comes from Open-Meteo (no keys needed) and other questions and checks go to Groq, if you have its key. Store: with an Amazfit the version check no longer says «no watch connected».",
+      "es": "Búsquedas también con la clave gratuita de Gemini: el tiempo llega de Open-Meteo (sin claves) y las demás preguntas y verificaciones pasan a Groq, si tienes su clave. Store: con un Amazfit la comprobación de versiones ya no dice «ningún reloj conectado».",
+      "fr": "Recherches aussi avec la clé Gemini gratuite : la météo vient d'Open-Meteo (sans clé) et les autres questions et vérifications passent par Groq, si vous avez sa clé. Store : avec une Amazfit, la vérification des versions ne dit plus « aucune montre connectée ».",
+      "pt-PT": "Pesquisas também com a chave gratuita do Gemini: o tempo vem do Open-Meteo (sem chaves) e as outras perguntas e verificações passam para o Groq, se tiver a chave dele. Store: com um Amazfit a verificação de versões já não diz «nenhum relógio ligado».",
+      "pt-BR": "Pesquisas também com a chave gratuita do Gemini: o clima vem do Open-Meteo (sem chaves) e as outras perguntas e verificações passam para o Groq, se você tiver a chave dele. Store: com um Amazfit a verificação de versões não diz mais «nenhum relógio conectado».",
+      "bg": "Търсене и с безплатния ключ за Gemini: времето идва от Open-Meteo (без ключове), а другите въпроси и проверки минават през Groq, ако имате неговия ключ. Store: с Amazfit проверката на версиите вече не казва «няма свързан часовник».",
+      "tr": "Ücretsiz Gemini anahtarıyla da arama: hava durumu Open-Meteo'dan gelir (anahtar gerekmez), diğer sorular ve doğrulamalar Groq anahtarınız varsa Groq'a gider. Store: Amazfit ile sürüm kontrolü artık «bağlı saat yok» demiyor.",
+      "de": "Suchen auch mit dem kostenlosen Gemini-Schlüssel: Das Wetter kommt von Open-Meteo (ohne Schlüssel), andere Fragen und Prüfungen gehen an Groq, wenn du dessen Schlüssel hast. Store: Mit einer Amazfit sagt die Versionsprüfung nicht mehr «keine Uhr verbunden».",
+      "ru": "Поиск работает и с бесплатным ключом Gemini: погода берётся из Open-Meteo (без ключей), а остальные вопросы и проверки идут через Groq, если у вас есть его ключ. Store: с Amazfit проверка версий больше не пишет «часы не подключены»."
     }
   },
   "orologio": {
