@@ -328,6 +328,31 @@
    "tipo": "quadrante"
   },
   {
+   "id": "pujiemulti",
+   "nome": "Quadrante NextUp Pujie Multicolore",
+   "icona": "pujie-multi.png",
+   "versione": "0.0.1",
+   "sistemi": {
+    "amazfit": {
+     "qr": "prova/nextup-amazfit/pujiemulti/",
+     "versione": "0.0.1",
+     "desc": {
+      "it": "Come il quadrante NextUp Pujie, ma multicolore: toccando la data cambi il colore di tacche, scritte, arco e ora (rosso, arancio, giallo, verde, azzurro, viola). Batteria del telefono più grande, simbolo rosso quando il Bluetooth è scollegato, città e regione del meteo sotto l'ora. Versione di prova.",
+      "en": "Like the NextUp Pujie watch face, but multicolour: tap the date to change the colour of ticks, labels, arc and time (red, orange, yellow, green, light blue, purple). Bigger phone battery, red symbol when Bluetooth is disconnected, weather city and region below the time. Test version.",
+      "es": "Como la esfera NextUp Pujie, pero multicolor: tocando la fecha cambias el color de marcas, textos, arco y hora (rojo, naranja, amarillo, verde, azul claro, violeta). Batería del teléfono más grande, símbolo rojo cuando el Bluetooth está desconectado, ciudad y región del tiempo debajo de la hora. Versión de prueba.",
+      "fr": "Comme le cadran NextUp Pujie, mais multicolore : touchez la date pour changer la couleur des graduations, libellés, arc et heure (rouge, orange, jaune, vert, bleu clair, violet). Batterie du téléphone plus grande, symbole rouge quand le Bluetooth est déconnecté, ville et région de la météo sous l'heure. Version de test.",
+      "pt-PT": "Como o mostrador NextUp Pujie, mas multicolor: tocando na data mudas a cor das marcas, textos, arco e horas (vermelho, laranja, amarelo, verde, azul-claro, violeta). Bateria do telemóvel maior, símbolo vermelho quando o Bluetooth está desligado, cidade e região da meteorologia por baixo das horas. Versão de teste.",
+      "pt-BR": "Como o mostrador NextUp Pujie, mas multicolor: tocando na data você muda a cor das marcas, textos, arco e hora (vermelho, laranja, amarelo, verde, azul-claro, roxo). Bateria do celular maior, símbolo vermelho quando o Bluetooth está desconectado, cidade e região do clima abaixo da hora. Versão de teste.",
+      "bg": "Като циферблата NextUp Pujie, но многоцветен: с докосване на датата сменяш цвета на деленията, надписите, дъгата и часа (червено, оранжево, жълто, зелено, светлосиньо, лилаво). По-голяма батерия на телефона, червен символ при изключен Bluetooth, град и регион на времето под часа. Тестова версия.",
+      "tr": "NextUp Pujie kadranı gibi ama çok renkli: tarihe dokunarak çentiklerin, yazıların, yayın ve saatin rengini değiştirirsin (kırmızı, turuncu, sarı, yeşil, açık mavi, mor). Daha büyük telefon pili, Bluetooth bağlı değilken kırmızı simge, saatin altında hava durumunun şehri ve bölgesi. Test sürümü.",
+      "de": "Wie das Zifferblatt NextUp Pujie, aber mehrfarbig: Tippe auf das Datum, um die Farbe von Strichen, Beschriftungen, Bogen und Uhrzeit zu wechseln (Rot, Orange, Gelb, Grün, Hellblau, Lila). Größerer Handy-Akku, rotes Symbol bei getrenntem Bluetooth, Stadt und Region des Wetters unter der Uhrzeit. Testversion.",
+      "ru": "Как циферблат NextUp Pujie, но разноцветный: касанием даты меняешь цвет делений, надписей, дуги и времени (красный, оранжевый, жёлтый, зелёный, голубой, фиолетовый). Крупнее батарея телефона, красный значок при отключённом Bluetooth, город и регион погоды под временем. Тестовая версия."
+     }
+    }
+   },
+   "tipo": "quadrante"
+  },
+  {
    "id": "nextgram",
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
