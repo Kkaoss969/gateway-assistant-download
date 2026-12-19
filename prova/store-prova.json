@@ -331,11 +331,11 @@
    "id": "pujiemulti",
    "nome": "Quadrante Pujie Multi",
    "icona": "pujie-multi.png",
-   "versione": "0.0.3",
+   "versione": "0.0.4",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujiemulti/",
-     "versione": "0.0.3",
+     "versione": "0.0.4",
      "desc": {
       "it": "Come il quadrante NextUp Pujie, ma multicolore: toccando la data cambi il colore di tacche, scritte, arco e ora (rosso, arancio, giallo, verde, azzurro, viola). Batteria del telefono più grande, simbolo rosso quando il Bluetooth è scollegato, città e regione del meteo sotto l'ora. Versione di prova.",
       "en": "Like the NextUp Pujie watch face, but multicolour: tap the date to change the colour of ticks, labels, arc and time (red, orange, yellow, green, light blue, purple). Bigger phone battery, red symbol when Bluetooth is disconnected, weather city and region below the time. Test version.",
