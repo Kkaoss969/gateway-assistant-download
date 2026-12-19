@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.18",
+     "versione": "0.0.19",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Gli avvisi a tutto schermo ripartono da soli dopo un aggiornamento dell'app. «Chiudi» nell'avviso segna letta la chat anche sul telefono.",
-      "en": "Full-screen alerts restart by themselves after an app update. «Close» in the alert also marks the chat as read on the phone.",
-      "es": "Los avisos a pantalla completa vuelven a funcionar solos tras una actualización. «Cerrar» en el aviso también marca el chat como leído en el teléfono.",
-      "fr": "Les alertes plein écran repartent toutes seules après une mise à jour. «Fermer» dans l'alerte marque aussi la discussion comme lue sur le téléphone.",
-      "pt-PT": "Os avisos em ecrã inteiro voltam a funcionar sozinhos depois de uma atualização. «Fechar» no aviso também marca a conversa como lida no telefone.",
-      "pt-BR": "Os avisos em tela cheia voltam a funcionar sozinhos depois de uma atualização. «Fechar» no aviso também marca a conversa como lida no celular.",
-      "bg": "Известията на цял екран тръгват отново сами след обновяване. «Затвори» в известието маркира чата като прочетен и на телефона.",
-      "tr": "Tam ekran uyarılar uygulama güncellemesinden sonra kendiliğinden yeniden başlıyor. Uyarıdaki «Kapat» sohbeti telefonda da okundu olarak işaretliyor.",
-      "de": "Vollbildmeldungen starten nach einem App-Update von selbst wieder. «Schließen» in der Meldung markiert den Chat auch auf dem Telefon als gelesen.",
-      "ru": "Полноэкранные уведомления снова работают сами после обновления приложения. «Закрыть» в уведомлении отмечает чат прочитанным и на телефоне."
+      "it": "Icona di chi scrive nitida sul quadrante NextUp Arco (48×48 invece di 20×20 ingrandita).",
+      "en": "Sharp sender icon on the NextUp Arco watch face (48×48 instead of an enlarged 20×20).",
+      "es": "Icono de quien escribe nítido en la esfera NextUp Arco (48×48 en lugar de 20×20 ampliado).",
+      "fr": "Icône de l'expéditeur nette sur le cadran NextUp Arco (48×48 au lieu de 20×20 agrandie).",
+      "pt-PT": "Ícone de quem escreve nítido no mostrador NextUp Arco (48×48 em vez de 20×20 ampliado).",
+      "pt-BR": "Ícone de quem escreve nítido no mostrador NextUp Arco (48×48 em vez de 20×20 ampliado).",
+      "bg": "Ясна икона на подателя на циферблата NextUp Arco (48×48 вместо увеличена 20×20).",
+      "tr": "NextUp Arco kadranında net gönderen simgesi (büyütülmüş 20×20 yerine 48×48).",
+      "de": "Scharfes Absendersymbol auf dem Zifferblatt NextUp Arco (48×48 statt vergrößerter 20×20).",
+      "ru": "Чёткий значок отправителя на циферблате NextUp Arco (48×48 вместо увеличенного 20×20)."
      }
     }
    },
@@ -256,11 +256,11 @@
    "id": "anello",
    "nome": "Quadrante NextUp Arco",
    "icona": "anello.png",
-   "versione": "0.0.10",
+   "versione": "0.0.11",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/anello/",
-     "versione": "0.0.10",
+     "versione": "0.0.11",
      "desc": {
       "it": "Come il quadrante Live · NextUp (ora, data, meteo, battito, passi, batteria, ora e meteo detti da Live), ma le notifiche corrono su due archi lungo il bordo in basso: fuori il messaggio, che scorre, dentro chi scrive, con la sua icona rotonda al centro. Anche con lo schermo sempre acceso. Versione di prova.",
       "en": "Like the Live · NextUp watch face (time, date, weather, heart rate, steps, battery, time and weather spoken by Live), but notifications run along two arcs at the bottom edge: the scrolling message outside, the sender inside, with their round icon in the middle. Also on the always-on display. Test version.",
@@ -274,16 +274,16 @@
       "ru": "Как циферблат Live · NextUp (время, дата, погода, пульс, шаги, батарея, время и погода голосом Live), но уведомления идут по двум дугам вдоль нижнего края: снаружи бегущее сообщение, внутри отправитель, с его круглым значком в центре. Также на постоянно включённом экране. Тестовая версия."
      },
      "novita": {
-      "it": "Icona di chi scrive nitida (48×48 invece di 20×20 ingrandita), con Live aggiornato dal codice QR. Scritte degli archi più chiare con lo schermo sempre acceso.",
-      "en": "Sharp sender icon (48×48 instead of an enlarged 20×20), with Live updated from the QR code. Brighter arc text on the always-on display.",
-      "es": "Icono de quien escribe nítido (48×48 en lugar de 20×20 ampliado), con Live actualizado desde el código QR. Textos de los arcos más claros con la pantalla siempre activa.",
-      "fr": "Icône de l'expéditeur nette (48×48 au lieu de 20×20 agrandie), avec Live mis à jour depuis le code QR. Texte des arcs plus clair avec l'écran toujours allumé.",
-      "pt-PT": "Ícone de quem escreve nítido (48×48 em vez de 20×20 ampliado), com o Live atualizado pelo código QR. Textos dos arcos mais claros com o ecrã sempre ligado.",
-      "pt-BR": "Ícone de quem escreve nítido (48×48 em vez de 20×20 ampliado), com o Live atualizado pelo código QR. Textos dos arcos mais claros com a tela sempre ligada.",
-      "bg": "Ясна икона на подателя (48×48 вместо увеличена 20×20), с Live, обновен от QR кода. По-светъл текст по дъгите при винаги включен екран.",
-      "tr": "Net gönderen simgesi (büyütülmüş 20×20 yerine 48×48), QR koddan güncellenmiş Live ile. Her zaman açık ekranda yay yazıları daha parlak.",
-      "de": "Scharfes Absendersymbol (48×48 statt vergrößerter 20×20), mit Live aktualisiert per QR-Code. Hellerer Text auf den Bögen im Always-on-Display.",
-      "ru": "Чёткий значок отправителя (48×48 вместо увеличенного 20×20), с Live, обновлённым по QR-коду. Более яркий текст на дугах на постоянно включённом экране."
+      "it": "Icona di chi scrive nitida (48×48) anche per i messaggi di NextUp e NextGram (servono NextUp 0.0.19 e NextGram 0.0.25) e per le notifiche di Live (Live dal codice QR).",
+      "en": "Sharp sender icon (48×48) also for NextUp and NextGram messages (needs NextUp 0.0.19 and NextGram 0.0.25) and for Live notifications (Live from the QR code).",
+      "es": "Icono de quien escribe nítido (48×48) también para los mensajes de NextUp y NextGram (hacen falta NextUp 0.0.19 y NextGram 0.0.25) y para las notificaciones de Live (Live desde el código QR).",
+      "fr": "Icône de l'expéditeur nette (48×48) aussi pour les messages NextUp et NextGram (NextUp 0.0.19 et NextGram 0.0.25 requis) et pour les notifications Live (Live depuis le code QR).",
+      "pt-PT": "Ícone de quem escreve nítido (48×48) também para as mensagens do NextUp e NextGram (são precisos NextUp 0.0.19 e NextGram 0.0.25) e para as notificações do Live (Live pelo código QR).",
+      "pt-BR": "Ícone de quem escreve nítido (48×48) também para as mensagens do NextUp e NextGram (precisa do NextUp 0.0.19 e NextGram 0.0.25) e para as notificações do Live (Live pelo QR code).",
+      "bg": "Ясна икона на подателя (48×48) и за съобщенията от NextUp и NextGram (нужни са NextUp 0.0.19 и NextGram 0.0.25), и за известията от Live (Live от QR кода).",
+      "tr": "NextUp ve NextGram mesajları (NextUp 0.0.19 ve NextGram 0.0.25 gerekir) ve Live bildirimleri (QR koddan Live) için de net gönderen simgesi (48×48).",
+      "de": "Scharfes Absendersymbol (48×48) auch für Nachrichten von NextUp und NextGram (NextUp 0.0.19 und NextGram 0.0.25 nötig) und für Live-Benachrichtigungen (Live per QR-Code).",
+      "ru": "Чёткий значок отправителя (48×48) также для сообщений NextUp и NextGram (нужны NextUp 0.0.19 и NextGram 0.0.25) и для уведомлений Live (Live по QR-коду)."
      }
     }
    }
@@ -335,7 +335,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.24",
+     "versione": "0.0.25",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono. Prima versione di prova.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone. First test version.",
@@ -349,16 +349,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне. Первая тестовая версия."
      },
      "novita": {
-      "it": "Gli avvisi a tutto schermo ripartono da soli dopo un aggiornamento dell'app. Nell'avviso a tutto schermo il ▶ apre il video.",
-      "en": "Full-screen alerts restart by themselves after an app update. In the full-screen alert, ▶ opens the video.",
-      "es": "Los avisos a pantalla completa vuelven a funcionar solos tras una actualización. En el aviso a pantalla completa, ▶ abre el vídeo.",
-      "fr": "Les alertes plein écran repartent toutes seules après une mise à jour. Dans l'alerte plein écran, ▶ ouvre la vidéo.",
-      "pt-PT": "Os avisos em ecrã inteiro voltam a funcionar sozinhos depois de uma atualização. No aviso em ecrã inteiro, ▶ abre o vídeo.",
-      "pt-BR": "Os avisos em tela cheia voltam a funcionar sozinhos depois de uma atualização. No aviso em tela cheia, ▶ abre o vídeo.",
-      "bg": "Известията на цял екран тръгват отново сами след обновяване. В известието на цял екран ▶ отваря видеото.",
-      "tr": "Tam ekran uyarılar uygulama güncellemesinden sonra kendiliğinden yeniden başlıyor. Tam ekran uyarıda ▶ videoyu açıyor.",
-      "de": "Vollbildmeldungen starten nach einem App-Update von selbst wieder. In der Vollbildmeldung öffnet ▶ das Video.",
-      "ru": "Полноэкранные уведомления снова работают сами после обновления приложения. В полноэкранном уведомлении ▶ открывает видео."
+      "it": "Icona di chi scrive nitida sul quadrante NextUp Arco (48×48 invece di 20×20 ingrandita).",
+      "en": "Sharp sender icon on the NextUp Arco watch face (48×48 instead of an enlarged 20×20).",
+      "es": "Icono de quien escribe nítido en la esfera NextUp Arco (48×48 en lugar de 20×20 ampliado).",
+      "fr": "Icône de l'expéditeur nette sur le cadran NextUp Arco (48×48 au lieu de 20×20 agrandie).",
+      "pt-PT": "Ícone de quem escreve nítido no mostrador NextUp Arco (48×48 em vez de 20×20 ampliado).",
+      "pt-BR": "Ícone de quem escreve nítido no mostrador NextUp Arco (48×48 em vez de 20×20 ampliado).",
+      "bg": "Ясна икона на подателя на циферблата NextUp Arco (48×48 вместо увеличена 20×20).",
+      "tr": "NextUp Arco kadranında net gönderen simgesi (büyütülmüş 20×20 yerine 48×48).",
+      "de": "Scharfes Absendersymbol auf dem Zifferblatt NextUp Arco (48×48 statt vergrößerter 20×20).",
+      "ru": "Чёткий значок отправителя на циферблате NextUp Arco (48×48 вместо увеличенного 20×20)."
      }
     }
    },
