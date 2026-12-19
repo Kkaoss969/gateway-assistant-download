@@ -256,11 +256,11 @@
    "id": "anello",
    "nome": "Quadrante NextUp Arco",
    "icona": "anello.png",
-   "versione": "0.0.8",
+   "versione": "0.0.9",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/anello/",
-     "versione": "0.0.8",
+     "versione": "0.0.9",
      "desc": {
       "it": "Come il quadrante Live · NextUp (ora, data, meteo, battito, passi, batteria, ora e meteo detti da Live), ma le notifiche corrono su due archi lungo il bordo in basso: fuori il messaggio, che scorre, dentro chi scrive, con la sua icona rotonda al centro. Anche con lo schermo sempre acceso. Versione di prova.",
       "en": "Like the Live · NextUp watch face (time, date, weather, heart rate, steps, battery, time and weather spoken by Live), but notifications run along two arcs at the bottom edge: the scrolling message outside, the sender inside, with their round icon in the middle. Also on the always-on display. Test version.",
@@ -274,16 +274,16 @@
       "ru": "Как циферблат Live · NextUp (время, дата, погода, пульс, шаги, батарея, время и погода голосом Live), но уведомления идут по двум дугам вдоль нижнего края: снаружи бегущее сообщение, внутри отправитель, с его круглым значком в центре. Также на постоянно включённом экране. Тестовая версия."
      },
      "novita": {
-      "it": "Il messaggio va su due archi (con chi scrive sono tre righe) e scorre solo se non basta; icona di chi scrive più grande e più in basso.",
-      "en": "The message uses two arcs (three lines with the sender) and scrolls only if it doesn't fit; bigger sender icon, placed lower.",
-      "es": "El mensaje ocupa dos arcos (con quien escribe son tres líneas) y solo se desplaza si no cabe; icono de quien escribe más grande y más abajo.",
-      "fr": "Le message occupe deux arcs (trois lignes avec l'expéditeur) et ne défile que s'il ne tient pas ; icône de l'expéditeur plus grande et plus bas.",
-      "pt-PT": "A mensagem ocupa dois arcos (com quem escreve são três linhas) e só desliza se não couber; ícone de quem escreve maior e mais abaixo.",
-      "pt-BR": "A mensagem ocupa dois arcos (com quem escreve são três linhas) e só rola se não couber; ícone de quem escreve maior e mais abaixo.",
-      "bg": "Съобщението заема две дъги (с подателя са три реда) и се превърта само ако не се побира; по-голяма икона на подателя, по-ниско.",
-      "tr": "Mesaj iki yay kullanır (gönderenle üç satır) ve yalnızca sığmazsa kayar; gönderen simgesi daha büyük ve daha aşağıda.",
-      "de": "Die Nachricht nutzt zwei Bögen (mit dem Absender drei Zeilen) und läuft nur, wenn sie nicht passt; größeres Absendersymbol, weiter unten.",
-      "ru": "Сообщение занимает две дуги (с отправителем три строки) и прокручивается, только если не помещается; значок отправителя больше и ниже."
+      "it": "Con lo schermo sempre acceso le scritte degli archi sono più chiare. Dalla 0.0.8: messaggio su due archi, icona di chi scrive più grande.",
+      "en": "On the always-on display the arc text is brighter. Since 0.0.8: message on two arcs, bigger sender icon.",
+      "es": "Con la pantalla siempre activa los textos de los arcos son más claros. Desde la 0.0.8: mensaje en dos arcos, icono de quien escribe más grande.",
+      "fr": "Avec l'écran toujours allumé, le texte des arcs est plus clair. Depuis la 0.0.8 : message sur deux arcs, icône de l'expéditeur plus grande.",
+      "pt-PT": "Com o ecrã sempre ligado os textos dos arcos estão mais claros. Desde a 0.0.8: mensagem em dois arcos, ícone de quem escreve maior.",
+      "pt-BR": "Com a tela sempre ligada os textos dos arcos estão mais claros. Desde a 0.0.8: mensagem em dois arcos, ícone de quem escreve maior.",
+      "bg": "При винаги включен екран текстът по дъгите е по-светъл. От 0.0.8: съобщение на две дъги, по-голяма икона на подателя.",
+      "tr": "Her zaman açık ekranda yaylardaki yazılar daha parlak. 0.0.8'den beri: mesaj iki yayda, gönderen simgesi daha büyük.",
+      "de": "Im Always-on-Display ist der Text auf den Bögen heller. Seit 0.0.8: Nachricht auf zwei Bögen, größeres Absendersymbol.",
+      "ru": "На постоянно включённом экране текст на дугах ярче. С 0.0.8: сообщение на двух дугах, значок отправителя крупнее."
      }
     }
    }
