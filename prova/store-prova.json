@@ -289,6 +289,42 @@
    }
   },
   {
+   "id": "pujie",
+   "nome": "Quadrante NextUp Pujie",
+   "icona": "pujie.png",
+   "versione": "0.0.1",
+   "sistemi": {
+    "amazfit": {
+     "qr": "prova/nextup-amazfit/pujie/",
+     "versione": "0.0.1",
+     "desc": {
+      "it": "Il quadrante Pujie di Antonio (rosso, lunetta con tacche, giorni della settimana, ora grande Michroma) rifatto per Amazfit: batteria dell'orologio e del telefono, meteo, temperatura, passi, calorie, distanza, battito e le notifiche di NextUp, NextGram e Live al posto dei dati quando arrivano. Ora e meteo detti da Live; le scritte della lunetta aprono NextUp, Live, NextGram e gli avvisi. Versione di prova.",
+      "en": "Antonio's Pujie watch face (red, ticked bezel, weekdays, big Michroma time) remade for Amazfit: watch and phone battery, weather, temperature, steps, calories, distance, heart rate, and NextUp, NextGram and Live notifications in place of the data when they arrive. Time and weather spoken by Live; the bezel labels open NextUp, Live, NextGram and the alerts. Test version.",
+      "es": "La esfera Pujie de Antonio (roja, bisel con marcas, días de la semana, hora grande Michroma) rehecha para Amazfit: batería del reloj y del teléfono, tiempo, temperatura, pasos, calorías, distancia, pulso y las notificaciones de NextUp, NextGram y Live en lugar de los datos cuando llegan. Hora y tiempo dichos por Live; los textos del bisel abren NextUp, Live, NextGram y los avisos. Versión de prueba.",
+      "fr": "Le cadran Pujie d'Antonio (rouge, lunette graduée, jours de la semaine, grande heure Michroma) refait pour Amazfit : batterie de la montre et du téléphone, météo, température, pas, calories, distance, pouls et les notifications de NextUp, NextGram et Live à la place des données quand elles arrivent. Heure et météo dites par Live ; les textes de la lunette ouvrent NextUp, Live, NextGram et les alertes. Version de test.",
+      "pt-PT": "O mostrador Pujie do Antonio (vermelho, luneta com marcas, dias da semana, hora grande Michroma) refeito para Amazfit: bateria do relógio e do telemóvel, meteorologia, temperatura, passos, calorias, distância, batimentos e as notificações do NextUp, NextGram e Live no lugar dos dados quando chegam. Horas e tempo ditos pelo Live; os textos da luneta abrem o NextUp, Live, NextGram e os avisos. Versão de teste.",
+      "pt-BR": "O mostrador Pujie do Antonio (vermelho, aro com marcas, dias da semana, hora grande Michroma) refeito para Amazfit: bateria do relógio e do celular, clima, temperatura, passos, calorias, distância, batimentos e as notificações do NextUp, NextGram e Live no lugar dos dados quando chegam. Hora e clima falados pelo Live; os textos do aro abrem o NextUp, Live, NextGram e os avisos. Versão de teste.",
+      "bg": "Циферблатът Pujie на Антонио (червен, рамка с деления, дни от седмицата, голям час Michroma), преработен за Amazfit: батерия на часовника и телефона, време, температура, крачки, калории, разстояние, пулс и известията от NextUp, NextGram и Live на мястото на данните, когато пристигнат. Час и време, казани от Live; надписите по рамката отварят NextUp, Live, NextGram и известията. Тестова версия.",
+      "tr": "Antonio'nun Pujie kadranı (kırmızı, çentikli çerçeve, haftanın günleri, büyük Michroma saat) Amazfit için yeniden yapıldı: saat ve telefon pili, hava, sıcaklık, adım, kalori, mesafe, nabız ve geldiklerinde verilerin yerine NextUp, NextGram ve Live bildirimleri. Saat ve hava Live tarafından söylenir; çerçevedeki yazılar NextUp, Live, NextGram ve uyarıları açar. Test sürümü.",
+      "de": "Antonios Pujie-Zifferblatt (rot, Lünette mit Strichen, Wochentage, große Michroma-Uhrzeit) neu für Amazfit: Akku von Uhr und Handy, Wetter, Temperatur, Schritte, Kalorien, Strecke, Puls und die Benachrichtigungen von NextUp, NextGram und Live anstelle der Daten, wenn sie eintreffen. Uhrzeit und Wetter von Live angesagt; die Beschriftungen der Lünette öffnen NextUp, Live, NextGram und die Hinweise. Testversion.",
+      "ru": "Циферблат Pujie Антонио (красный, безель с делениями, дни недели, крупное время шрифтом Michroma), переделанный для Amazfit: батарея часов и телефона, погода, температура, шаги, калории, расстояние, пульс и уведомления NextUp, NextGram и Live на месте данных, когда они приходят. Время и погода голосом Live; надписи на безеле открывают NextUp, Live, NextGram и оповещения. Тестовая версия."
+     },
+     "novita": {
+      "it": "Prima versione.",
+      "en": "First version.",
+      "es": "Primera versión.",
+      "fr": "Première version.",
+      "pt-PT": "Primeira versão.",
+      "pt-BR": "Primeira versão.",
+      "bg": "Първа версия.",
+      "tr": "İlk sürüm.",
+      "de": "Erste Version.",
+      "ru": "Первая версия."
+     }
+    }
+   }
+  },
+  {
    "id": "nextgram",
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
