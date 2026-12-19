@@ -292,11 +292,11 @@
    "id": "pujie",
    "nome": "Quadrante NextUp Pujie",
    "icona": "pujie.png",
-   "versione": "0.0.5",
+   "versione": "0.0.6",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujie/",
-     "versione": "0.0.5",
+     "versione": "0.0.6",
      "desc": {
       "it": "Il quadrante Pujie di Antonio (rosso, lunetta con tacche, giorni della settimana, ora grande Michroma) rifatto per Amazfit: batteria dell'orologio e del telefono, meteo, temperatura, passi, calorie, distanza, battito e le notifiche di NextUp, NextGram e Live al posto dei dati quando arrivano. Ora e meteo detti da Live; le scritte della lunetta aprono NextUp, Live, NextGram e gli avvisi. Versione di prova.",
       "en": "Antonio's Pujie watch face (red, ticked bezel, weekdays, big Michroma time) remade for Amazfit: watch and phone battery, weather, temperature, steps, calories, distance, heart rate, and NextUp, NextGram and Live notifications in place of the data when they arrive. Time and weather spoken by Live; the bezel labels open NextUp, Live, NextGram and the alerts. Test version.",
@@ -310,16 +310,16 @@
       "ru": "Циферблат Pujie Антонио (красный, безель с делениями, дни недели, крупное время шрифтом Michroma), переделанный для Amazfit: батарея часов и телефона, погода, температура, шаги, калории, расстояние, пульс и уведомления NextUp, NextGram и Live на месте данных, когда они приходят. Время и погода голосом Live; надписи на безеле открывают NextUp, Live, NextGram и оповещения. Тестовая версия."
      },
      "novita": {
-      "it": "La notifica sale fino a sotto l'ora e il messaggio va a capo su 4 righe; se è più lungo, l'ultima riga scorre. La foto sta al centro, senza la scritta «Foto». L'icona di chi scrive sta sui due punti dell'ora.",
-      "en": "The notification now reaches up to just below the time and the message wraps over 4 lines; if it's longer, the last line scrolls. The photo sits in the middle, without the word “Photo”. The sender's icon sits on the colon of the time.",
-      "es": "La notificación sube hasta debajo de la hora y el mensaje ocupa 4 líneas; si es más largo, la última línea se desplaza. La foto va en el centro, sin el texto «Foto». El icono de quien escribe está sobre los dos puntos de la hora.",
-      "fr": "La notification monte jusque sous l'heure et le message passe sur 4 lignes ; s'il est plus long, la dernière ligne défile. La photo est au centre, sans le mot « Photo ». L'icône de l'expéditeur est sur les deux-points de l'heure.",
-      "pt-PT": "A notificação sobe até por baixo das horas e a mensagem ocupa 4 linhas; se for mais longa, a última linha desliza. A foto fica ao centro, sem o texto «Foto». O ícone de quem escreve fica sobre os dois pontos das horas.",
-      "pt-BR": "A notificação sobe até logo abaixo da hora e a mensagem ocupa 4 linhas; se for mais longa, a última linha rola. A foto fica no centro, sem o texto “Foto”. O ícone de quem escreve fica sobre os dois-pontos da hora.",
-      "bg": "Известието стига до под часа, а съобщението е на 4 реда; ако е по-дълго, последният ред се превърта. Снимката е в средата, без надписа „Снимка“. Иконата на подателя е върху двоеточието на часа.",
-      "tr": "Bildirim saatin hemen altına kadar çıkar ve mesaj 4 satıra yayılır; daha uzunsa son satır kayar. Fotoğraf ortada, «Fotoğraf» yazısı olmadan. Gönderen simgesi saatin iki noktası üzerinde.",
-      "de": "Die Benachrichtigung reicht bis unter die Uhrzeit, die Nachricht läuft über 4 Zeilen; ist sie länger, läuft die letzte Zeile. Das Foto steht in der Mitte, ohne das Wort „Foto“. Das Absendersymbol sitzt auf dem Doppelpunkt der Uhrzeit.",
-      "ru": "Уведомление поднимается до самого времени, сообщение занимает 4 строки; если оно длиннее, последняя строка прокручивается. Фото по центру, без надписи «Фото». Значок отправителя стоит на двоеточии времени."
+      "it": "L'icona di chi scrive, sui due punti dell'ora, è più grande (1,5 volte) con un cerchio del colore dell'app: verde WhatsApp, azzurro Telegram, bianco le altre. Il nome scorre se è troppo lungo.",
+      "en": "The sender's icon, on the colon of the time, is bigger (1.5×) with a ring in the app's colour: green WhatsApp, light blue Telegram, white for the others. The name scrolls if it's too long.",
+      "es": "El icono de quien escribe, sobre los dos puntos de la hora, es más grande (1,5 veces) con un círculo del color de la app: verde WhatsApp, azul claro Telegram, blanco las demás. El nombre se desplaza si es demasiado largo.",
+      "fr": "L'icône de l'expéditeur, sur les deux-points de l'heure, est plus grande (1,5 fois) avec un cercle de la couleur de l'app : vert WhatsApp, bleu clair Telegram, blanc pour les autres. Le nom défile s'il est trop long.",
+      "pt-PT": "O ícone de quem escreve, sobre os dois pontos das horas, está maior (1,5 vezes) com um círculo da cor da app: verde WhatsApp, azul-claro Telegram, branco as outras. O nome desliza se for demasiado longo.",
+      "pt-BR": "O ícone de quem escreve, sobre os dois-pontos da hora, está maior (1,5 vez) com um círculo da cor do app: verde WhatsApp, azul-claro Telegram, branco os outros. O nome rola se for longo demais.",
+      "bg": "Иконата на подателя, върху двоеточието на часа, е по-голяма (1,5 пъти) с кръг в цвета на приложението: зелено WhatsApp, светлосиньо Telegram, бяло за другите. Името се превърта, ако е твърде дълго.",
+      "tr": "Saatin iki noktası üzerindeki gönderen simgesi daha büyük (1,5 kat) ve uygulamanın renginde bir halkayla: yeşil WhatsApp, açık mavi Telegram, diğerleri beyaz. Ad çok uzunsa kayar.",
+      "de": "Das Absendersymbol auf dem Doppelpunkt der Uhrzeit ist größer (1,5-fach) mit einem Ring in der Farbe der App: grün WhatsApp, hellblau Telegram, weiß die anderen. Der Name läuft, wenn er zu lang ist.",
+      "ru": "Значок отправителя на двоеточии времени крупнее (в 1,5 раза) и в кольце цвета приложения: зелёный WhatsApp, голубой Telegram, белый для остальных. Имя прокручивается, если оно слишком длинное."
      }
     }
    }
