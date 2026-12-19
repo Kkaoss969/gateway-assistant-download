@@ -274,16 +274,16 @@
       "ru": "Как циферблат Live · NextUp (время, дата, погода, пульс, шаги, батарея, время и погода голосом Live), но уведомления идут по двум дугам вдоль нижнего края: снаружи бегущее сообщение, внутри отправитель, с его круглым значком в центре. Также на постоянно включённом экране. Тестовая версия."
      },
      "novita": {
-      "it": "Prima versione.",
-      "en": "First version.",
-      "es": "Primera versión.",
-      "fr": "Première version.",
-      "pt-PT": "Primeira versão.",
-      "pt-BR": "Primeira versão.",
-      "bg": "Първа версия.",
-      "tr": "İlk sürüm.",
-      "de": "Erste Version.",
-      "ru": "Первая версия."
+      "it": "Nuovo nome: NextUp Arco. Il messaggio e chi scrive corrono su due archi dalle ore 9 alle ore 3, più vicini al bordo e più ampi; icona rotonda di chi scrive al centro; anche con lo schermo sempre acceso.",
+      "en": "New name: NextUp Arco. The message and the sender run on two arcs from 9 to 3 o'clock, closer to the edge and wider; round sender icon in the middle; also on the always-on display.",
+      "es": "Nuevo nombre: NextUp Arco. El mensaje y quien escribe van por dos arcos de las 9 a las 3, más cerca del borde y más amplios; icono redondo de quien escribe en el centro; también con la pantalla siempre activa.",
+      "fr": "Nouveau nom : NextUp Arco. Le message et l'expéditeur suivent deux arcs de 9 h à 3 h, plus près du bord et plus larges ; icône ronde de l'expéditeur au centre ; aussi avec l'écran toujours allumé.",
+      "pt-PT": "Novo nome: NextUp Arco. A mensagem e quem escreve correm em dois arcos das 9 às 3 horas, mais perto da margem e mais amplos; ícone redondo de quem escreve ao centro; também com o ecrã sempre ligado.",
+      "pt-BR": "Novo nome: NextUp Arco. A mensagem e quem escreve correm em dois arcos das 9 às 3 horas, mais perto da borda e mais amplos; ícone redondo de quem escreve no centro; também com a tela sempre ligada.",
+      "bg": "Ново име: NextUp Arco. Съобщението и подателят вървят по две дъги от 9 до 3 часа, по-близо до ръба и по-широки; кръгла икона на подателя в средата; и при винаги включен екран.",
+      "tr": "Yeni ad: NextUp Arco. Mesaj ve gönderen saat 9'dan 3'e iki yay üzerinde akar, kenara daha yakın ve daha geniş; ortada gönderenin yuvarlak simgesi; her zaman açık ekranda da.",
+      "de": "Neuer Name: NextUp Arco. Nachricht und Absender laufen auf zwei Bögen von 9 bis 3 Uhr, näher am Rand und breiter; rundes Absendersymbol in der Mitte; auch im Always-on-Display.",
+      "ru": "Новое название: NextUp Arco. Сообщение и отправитель идут по двум дугам от 9 до 3 часов, ближе к краю и шире; круглый значок отправителя в центре; также на постоянно включённом экране."
      }
     }
    }
