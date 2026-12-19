@@ -219,7 +219,7 @@
   {
    "id": "quadrante",
    "nome": "Quadrante Live · NextUp",
-   "icona": "prova/quadrante-anteprima.png",
+   "icona": "quadrante-anteprima.png",
    "versione": "0.0.32",
    "sistemi": {
     "amazfit": {
@@ -256,7 +256,7 @@
   {
    "id": "anello",
    "nome": "Quadrante NextUp Arco",
-   "icona": "prova/arco-anteprima.png",
+   "icona": "arco-anteprima.png",
    "versione": "0.0.12",
    "sistemi": {
     "amazfit": {
