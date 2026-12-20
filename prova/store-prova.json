@@ -353,6 +353,31 @@
    "tipo": "quadrante"
   },
   {
+   "id": "pujie3",
+   "nome": "Quadrante Pujie 3",
+   "icona": "pujie3-anteprima.png",
+   "versione": "0.0.1",
+   "sistemi": {
+    "amazfit": {
+     "qr": "prova/nextup-amazfit/pujie3/",
+     "versione": "0.0.1",
+     "desc": {
+      "it": "Il quadrante Pujie 3 di Antonio rifatto per Amazfit: ora grande, secondi che girano sul bordo, batteria, battito e passi negli anelli colorati, data. In alto, al posto di «Nessuna notifica», le notifiche di NextUp, NextGram e Live: chi scrive sull'arco nel colore dell'app, la sua icona e il messaggio su tre righe. Versione di prova.",
+      "en": "Antonio's Pujie 3 watch face remade for Amazfit: big time, seconds running around the edge, battery, heart rate and steps in coloured rings, date. At the top, instead of «No notifications», notifications from NextUp, NextGram and Live: the sender on the arc in the app's colour, their icon and the message on three lines. Test version.",
+      "es": "La esfera Pujie 3 de Antonio rehecha para Amazfit: hora grande, segundos que giran por el borde, batería, pulso y pasos en anillos de colores, fecha. Arriba, en lugar de «Sin notificaciones», las notificaciones de NextUp, NextGram y Live: quien escribe en el arco con el color de la app, su icono y el mensaje en tres líneas. Versión de prueba.",
+      "fr": "Le cadran Pujie 3 d'Antonio refait pour Amazfit : grande heure, secondes qui tournent sur le bord, batterie, pouls et pas dans des anneaux colorés, date. En haut, à la place de « Aucune notification », les notifications de NextUp, NextGram et Live : l'expéditeur sur l'arc dans la couleur de l'app, son icône et le message sur trois lignes. Version de test.",
+      "pt-PT": "O mostrador Pujie 3 do Antonio refeito para Amazfit: horas grandes, segundos a rodar no rebordo, bateria, batimento e passos em anéis coloridos, data. Em cima, em vez de «Sem notificações», as notificações do NextUp, NextGram e Live: quem escreve no arco com a cor da app, o seu ícone e a mensagem em três linhas. Versão de teste.",
+      "pt-BR": "O mostrador Pujie 3 do Antonio refeito para Amazfit: hora grande, segundos girando na borda, bateria, batimentos e passos em anéis coloridos, data. Em cima, no lugar de «Sem notificações», as notificações do NextUp, NextGram e Live: quem escreve no arco com a cor do app, o ícone e a mensagem em três linhas. Versão de teste.",
+      "bg": "Циферблатът Pujie 3 на Антонио, преработен за Amazfit: голям час, секунди по ръба, батерия, пулс и стъпки в цветни пръстени, дата. Горе, вместо «Няма известия», известията от NextUp, NextGram и Live: подателят върху дъгата в цвета на приложението, иконата му и съобщението на три реда. Тестова версия.",
+      "tr": "Antonio'nun Pujie 3 kadranı Amazfit için yeniden yapıldı: büyük saat, kenarda dönen saniyeler, renkli halkalarda pil, nabız ve adımlar, tarih. Üstte «Bildirim yok» yerine NextUp, NextGram ve Live bildirimleri: yayın üzerinde uygulamanın renginde gönderen, simgesi ve üç satırda mesaj. Test sürümü.",
+      "de": "Antonios Zifferblatt Pujie 3, neu gemacht für Amazfit: große Uhrzeit, Sekunden am Rand, Akku, Puls und Schritte in farbigen Ringen, Datum. Oben statt «Keine Benachrichtigungen» die Benachrichtigungen von NextUp, NextGram und Live: der Absender auf dem Bogen in der Farbe der App, sein Symbol und die Nachricht in drei Zeilen. Testversion.",
+      "ru": "Циферблат Pujie 3 Антонио, переделанный для Amazfit: крупное время, секунды по краю, батарея, пульс и шаги в цветных кольцах, дата. Вверху вместо «Нет уведомлений» уведомления NextUp, NextGram и Live: отправитель на дуге цветом приложения, его значок и сообщение в три строки. Тестовая версия."
+     }
+    }
+   },
+   "tipo": "quadrante"
+  },
+  {
    "id": "nextgram",
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
