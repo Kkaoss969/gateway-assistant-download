@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "5.04",
-    "codice": 416,
+    "versione": "5.05",
+    "codice": 417,
     "novita": {
-      "it": "Nello Store i quadranti hanno una sezione a parte, sotto le app.",
-      "en": "In the Store, watch faces have their own section, below the apps.",
-      "es": "En la Store, las esferas tienen una sección propia, debajo de las apps.",
-      "fr": "Dans le Store, les cadrans ont leur propre section, sous les applications.",
-      "pt-PT": "Na Store, os mostradores têm uma secção própria, por baixo das apps.",
-      "pt-BR": "Na Store, os mostradores têm uma seção própria, abaixo dos apps.",
-      "bg": "В Store циферблатите имат отделен раздел, под приложенията.",
-      "tr": "Store'da kadranların uygulamaların altında ayrı bir bölümü var.",
-      "de": "Im Store haben Zifferblätter einen eigenen Bereich unter den Apps.",
-      "ru": "В Store у циферблатов свой раздел — под приложениями."
+      "it": "Casa più veloce sugli orologi e sulla band: la pagina Dispositivi mostra subito l'ultimo elenco se Google Home è lento. Un comando che non riesce viene riprovato una volta. Con il telefono bloccato Google Home non accetta comandi: ora l'orologio lo dice («sblocca il telefono»).",
+      "en": "Faster Home on watches and the band: the Devices page shows the last list right away if Google Home is slow. A failed command is retried once. Google Home doesn't accept commands while the phone is locked: now the watch says so («unlock the phone»).",
+      "es": "Casa más rápida en relojes y pulsera: la página Dispositivos muestra enseguida la última lista si Google Home va lento. Una orden que falla se reintenta una vez. Con el teléfono bloqueado Google Home no acepta órdenes: ahora el reloj lo dice («desbloquea el teléfono»).",
+      "fr": "Maison plus rapide sur les montres et le bracelet : la page Appareils affiche tout de suite la dernière liste si Google Home est lent. Une commande qui échoue est réessayée une fois. Téléphone verrouillé, Google Home n'accepte pas de commandes : la montre le dit maintenant (« déverrouillez le téléphone »).",
+      "pt-PT": "Casa mais rápida nos relógios e na pulseira: a página Dispositivos mostra logo a última lista se o Google Home estiver lento. Um comando que falha é repetido uma vez. Com o telemóvel bloqueado o Google Home não aceita comandos: agora o relógio diz isso («desbloqueie o telemóvel»).",
+      "pt-BR": "Casa mais rápida nos relógios e na pulseira: a página Dispositivos mostra na hora a última lista se o Google Home estiver lento. Um comando que falha é repetido uma vez. Com o celular bloqueado o Google Home não aceita comandos: agora o relógio avisa («desbloqueie o celular»).",
+      "bg": "По-бърз Дом на часовниците и гривната: страницата Устройства показва веднага последния списък, ако Google Home е бавен. Неуспешна команда се опитва още веднъж. При заключен телефон Google Home не приема команди: сега часовникът го казва («отключете телефона»).",
+      "tr": "Saatlerde ve bileklikte daha hızlı Ev: Google Home yavaşsa Cihazlar sayfası son listeyi hemen gösterir. Başarısız bir komut bir kez daha denenir. Telefon kilitliyken Google Home komut kabul etmez: artık saat bunu söylüyor («telefonun kilidini açın»).",
+      "de": "Schnelleres Zuhause auf Uhren und Band: Die Seite Geräte zeigt sofort die letzte Liste, wenn Google Home langsam ist. Ein fehlgeschlagener Befehl wird einmal wiederholt. Bei gesperrtem Telefon nimmt Google Home keine Befehle an: jetzt sagt die Uhr das («Entsperre das Telefon»).",
+      "ru": "Дом быстрее на часах и браслете: если Google Home медлит, страница «Устройства» сразу показывает последний список. Неудачная команда повторяется один раз. При заблокированном телефоне Google Home не принимает команды: теперь часы об этом говорят («разблокируйте телефон»)."
     }
   },
   "orologio": {
