@@ -356,11 +356,11 @@
    "id": "pujie3",
    "nome": "Quadrante Pujie 3",
    "icona": "pujie3-anteprima.png",
-   "versione": "0.0.5",
+   "versione": "0.0.6",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujie3/",
-     "versione": "0.0.5",
+     "versione": "0.0.6",
      "desc": {
       "it": "Il quadrante Pujie 3 di Antonio rifatto per Amazfit: ora grande, secondi che girano sul bordo, batteria, battito e passi negli anelli colorati, data. In alto, al posto di «Nessuna notifica», le notifiche di NextUp, NextGram e Live: chi scrive sull'arco nel colore dell'app, la sua icona e il messaggio su tre righe. Versione di prova.",
       "en": "Antonio's Pujie 3 watch face remade for Amazfit: big time, seconds running around the edge, battery, heart rate and steps in coloured rings, date. At the top, instead of «No notifications», notifications from NextUp, NextGram and Live: the sender on the arc in the app's colour, their icon and the message on three lines. Test version.",
