@@ -378,6 +378,31 @@
    "tipo": "quadrante"
   },
   {
+   "id": "retrolcd",
+   "nome": "Quadrante Retro LCD",
+   "icona": "retrolcd-anteprima.png",
+   "versione": "0.0.1",
+   "sistemi": {
+    "amazfit": {
+     "qr": "prova/nextup-amazfit/lcd/",
+     "versione": "0.0.1",
+     "desc": {
+      "it": "Il quadrante LCD retrò di Antonio (fatto con Pujie) per Amazfit: cifre a segmenti con le cifre spente dietro, secondi, giorno e data, batteria, temperatura e tempo, passi con la barra dell'obiettivo. Le notifiche di NextUp, NextGram e Live compaiono sull'LCD al posto dei passi, con il messaggio che scorre. Versione di prova.",
+      "en": "Antonio's retro LCD watch face (made with Pujie) for Amazfit: segment digits with the unlit digits behind, seconds, day and date, battery, temperature and weather, steps with the goal bar. Notifications from NextUp, NextGram and Live appear on the LCD in place of the steps, with the message scrolling. Test version.",
+      "es": "La esfera LCD retro de Antonio (hecha con Pujie) para Amazfit: dígitos de segmentos con los apagados detrás, segundos, día y fecha, batería, temperatura y tiempo, pasos con la barra del objetivo. Las notificaciones de NextUp, NextGram y Live aparecen en la LCD en lugar de los pasos, con el mensaje desplazándose. Versión de prueba.",
+      "fr": "Le cadran LCD rétro d'Antonio (fait avec Pujie) pour Amazfit : chiffres à segments avec les segments éteints derrière, secondes, jour et date, batterie, température et météo, pas avec la barre d'objectif. Les notifications de NextUp, NextGram et Live s'affichent sur le LCD à la place des pas, avec le message qui défile. Version de test.",
+      "pt-PT": "O mostrador LCD retro do Antonio (feito com Pujie) para Amazfit: dígitos de segmentos com os apagados por trás, segundos, dia e data, bateria, temperatura e tempo, passos com a barra do objetivo. As notificações do NextUp, NextGram e Live aparecem no LCD no lugar dos passos, com a mensagem a deslizar. Versão de teste.",
+      "pt-BR": "O mostrador LCD retrô do Antonio (feito com Pujie) para Amazfit: dígitos de segmentos com os apagados atrás, segundos, dia e data, bateria, temperatura e clima, passos com a barra da meta. As notificações do NextUp, NextGram e Live aparecem no LCD no lugar dos passos, com a mensagem rolando. Versão de teste.",
+      "bg": "Ретро LCD циферблатът на Антонио (направен с Pujie) за Amazfit: сегментни цифри с изгасените отзад, секунди, ден и дата, батерия, температура и време, стъпки с лента на целта. Известията от NextUp, NextGram и Live се показват на LCD вместо стъпките, със съобщението, което се превърта. Тестова версия.",
+      "tr": "Antonio'nun retro LCD kadranı (Pujie ile yapıldı) Amazfit için: arkasında sönük rakamlarla segment rakamlar, saniye, gün ve tarih, pil, sıcaklık ve hava, hedef çubuklu adımlar. NextUp, NextGram ve Live bildirimleri adımların yerine LCD'de, kayan mesajla görünür. Test sürümü.",
+      "de": "Antonios Retro-LCD-Zifferblatt (mit Pujie gemacht) für Amazfit: Segmentziffern mit den unbeleuchteten dahinter, Sekunden, Tag und Datum, Akku, Temperatur und Wetter, Schritte mit Zielbalken. Benachrichtigungen von NextUp, NextGram und Live erscheinen auf dem LCD anstelle der Schritte, mit laufender Nachricht. Testversion.",
+      "ru": "Ретро-LCD циферблат Антонио (сделан в Pujie) для Amazfit: сегментные цифры с погашенными сегментами позади, секунды, день и дата, батарея, температура и погода, шаги с полосой цели. Уведомления NextUp, NextGram и Live появляются на LCD вместо шагов, с бегущим сообщением. Тестовая версия."
+     }
+    }
+   },
+   "tipo": "quadrante"
+  },
+  {
    "id": "nextgram",
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
