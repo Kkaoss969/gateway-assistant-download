@@ -439,6 +439,43 @@
    "tipo": "quadrante"
   },
   {
+   "id": "schede",
+   "nome": "Quadrante Schede",
+   "icona": "schede-anteprima.png",
+   "versione": "0.0.1",
+   "sistemi": {
+    "amazfit": {
+     "qr": "prova/nextup-amazfit/schede/",
+     "versione": "0.0.1",
+     "desc": {
+      "it": "Quadrante a schede per Amazfit: data, ora con i secondi, una scheda con i passi e la distanza, una con il meteo (temperatura, umidità, alba, vento; tocca e Live te lo dice), tre anelli con battito, batteria dell'orologio e del telefono. Con una notifica di NextUp, NextGram o Live le schede diventano una sola, nel colore dell'app, con l'icona di chi scrive e il messaggio. Versione di prova.",
+      "en": "Card watch face for Amazfit: date, time with seconds, a card with steps and distance, one with the weather (temperature, humidity, sunrise, wind; tap and Live tells you), three rings with heart rate, watch and phone battery. With a notification from NextUp, NextGram or Live the cards become one, in the app's colour, with the sender's icon and the message. Test version.",
+      "es": "Esfera de tarjetas para Amazfit: fecha, hora con segundos, una tarjeta con pasos y distancia, otra con el tiempo (temperatura, humedad, amanecer, viento; tócala y Live te lo dice), tres anillos con pulso, batería del reloj y del teléfono. Con una notificación de NextUp, NextGram o Live las tarjetas se vuelven una sola, del color de la app, con el icono de quien escribe y el mensaje. Versión de prueba.",
+      "fr": "Cadran à cartes pour Amazfit : date, heure avec secondes, une carte avec les pas et la distance, une avec la météo (température, humidité, lever du soleil, vent ; touchez et Live vous la dit), trois anneaux avec pouls, batterie de la montre et du téléphone. Avec une notification de NextUp, NextGram ou Live les cartes n'en font qu'une, à la couleur de l'app, avec l'icône de l'expéditeur et le message. Version de test.",
+      "pt-PT": "Mostrador de cartões para Amazfit: data, horas com segundos, um cartão com passos e distância, outro com o tempo (temperatura, humidade, nascer do sol, vento; toque e o Live diz-lho), três anéis com batimento, bateria do relógio e do telefone. Com uma notificação do NextUp, NextGram ou Live os cartões passam a um só, na cor da app, com o ícone de quem escreve e a mensagem. Versão de teste.",
+      "pt-BR": "Mostrador de cartões para Amazfit: data, hora com segundos, um cartão com passos e distância, outro com o clima (temperatura, umidade, nascer do sol, vento; toque e o Live fala), três anéis com batimentos, bateria do relógio e do celular. Com uma notificação do NextUp, NextGram ou Live os cartões viram um só, na cor do app, com o ícone de quem escreve e a mensagem. Versão de teste.",
+      "bg": "Циферблат с карти за Amazfit: дата, час със секунди, карта със стъпки и разстояние, карта с времето (температура, влажност, изгрев, вятър; докоснете и Live ще го каже), три пръстена с пулс, батерия на часовника и на телефона. При известие от NextUp, NextGram или Live картите стават една, в цвета на приложението, с иконата на подателя и съобщението. Тестова версия.",
+      "tr": "Amazfit için kartlı kadran: tarih, saniyeli saat, adım ve mesafe kartı, hava durumu kartı (sıcaklık, nem, gün doğumu, rüzgâr; dokunun, Live söylesin), nabız, saat ve telefon pili halkaları. NextUp, NextGram veya Live bildiriminde kartlar uygulamanın renginde tek karta dönüşür; gönderenin simgesi ve mesaj. Test sürümü.",
+      "de": "Karten-Zifferblatt für Amazfit: Datum, Uhrzeit mit Sekunden, eine Karte mit Schritten und Distanz, eine mit dem Wetter (Temperatur, Luftfeuchtigkeit, Sonnenaufgang, Wind; antippen und Live sagt es), drei Ringe mit Puls, Akku der Uhr und des Telefons. Bei einer Benachrichtigung von NextUp, NextGram oder Live werden die Karten zu einer, in der Farbe der App, mit dem Symbol des Absenders und der Nachricht. Testversion.",
+      "ru": "Циферблат с карточками для Amazfit: дата, время с секундами, карточка с шагами и расстоянием, карточка с погодой (температура, влажность, восход, ветер; нажмите, и Live её озвучит), три кольца: пульс, батарея часов и телефона. При уведомлении NextUp, NextGram или Live карточки становятся одной, цвета приложения, со значком отправителя и сообщением. Тестовая версия."
+     },
+     "novita": {
+      "it": "Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
+      "en": "WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
+      "es": "Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
+      "fr": "Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
+      "pt-PT": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "pt-BR": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "bg": "Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
+      "tr": "WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
+      "de": "WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
+      "ru": "Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
+     }
+    }
+   },
+   "tipo": "quadrante"
+  },
+  {
    "id": "nextgram",
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
