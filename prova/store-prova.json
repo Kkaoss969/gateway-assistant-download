@@ -442,11 +442,11 @@
    "id": "schede",
    "nome": "Quadrante Schede",
    "icona": "schede-anteprima.png",
-   "versione": "0.0.1",
+   "versione": "0.0.2",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/schede/",
-     "versione": "0.0.1",
+     "versione": "0.0.2",
      "desc": {
       "it": "Quadrante a schede per Amazfit: data, ora con i secondi, una scheda con i passi e la distanza, una con il meteo (temperatura, umidità, alba, vento; tocca e Live te lo dice), tre anelli con battito, batteria dell'orologio e del telefono. Con una notifica di NextUp, NextGram o Live le schede diventano una sola, nel colore dell'app, con l'icona di chi scrive e il messaggio. Versione di prova.",
       "en": "Card watch face for Amazfit: date, time with seconds, a card with steps and distance, one with the weather (temperature, humidity, sunrise, wind; tap and Live tells you), three rings with heart rate, watch and phone battery. With a notification from NextUp, NextGram or Live the cards become one, in the app's colour, with the sender's icon and the message. Test version.",
