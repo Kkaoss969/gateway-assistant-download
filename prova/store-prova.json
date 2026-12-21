@@ -220,11 +220,11 @@
    "id": "quadrante",
    "nome": "Quadrante Live · NextUp",
    "icona": "quadrante-anteprima.png",
-   "versione": "0.0.32",
+   "versione": "0.0.33",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/quadrante/",
-     "versione": "0.0.32",
+     "versione": "0.0.33",
      "desc": {
       "it": "Quadrante per Amazfit: ora, data, meteo, battito, passi e batteria, con le notifiche di Live e NextUp (foto, GIF ed emoji) direttamente sul quadrante. Versione di prova.",
       "en": "Watch face for Amazfit: time, date, weather, heart rate, steps and battery, with Live and NextUp notifications (photos, GIFs and emoji) right on the watch face. Test version.",
@@ -238,16 +238,16 @@
       "ru": "Циферблат для Amazfit: время, дата, погода, пульс, шаги и батарея, с уведомлениями Live и NextUp (фото, GIF и эмодзи) прямо на циферблате. Тестовая версия."
      },
      "novita": {
-      "it": "Anteprima del quadrante al posto del logo, sull'orologio (scelta del quadrante) e nello Store.",
-      "en": "Watch face preview instead of the logo, on the watch (face picker) and in the Store.",
-      "es": "Vista previa de la esfera en lugar del logotipo, en el reloj (selector de esferas) y en la Store.",
-      "fr": "Aperçu du cadran à la place du logo, sur la montre (choix du cadran) et dans le Store.",
-      "pt-PT": "Pré-visualização do mostrador em vez do logótipo, no relógio (escolha do mostrador) e na Store.",
-      "pt-BR": "Prévia do mostrador no lugar do logotipo, no relógio (escolha do mostrador) e na Store.",
-      "bg": "Визуализация на циферблата вместо логото, на часовника (избор на циферблат) и в Store.",
-      "tr": "Logo yerine kadran önizlemesi, saatte (kadran seçimi) ve Store'da.",
-      "de": "Vorschau des Zifferblatts statt des Logos, auf der Uhr (Zifferblattauswahl) und im Store.",
-      "ru": "Превью циферблата вместо логотипа — на часах (выбор циферблата) и в Store."
+      "it": "Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
+      "en": "WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
+      "es": "Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
+      "fr": "Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
+      "pt-PT": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "pt-BR": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "bg": "Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
+      "tr": "WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
+      "de": "WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
+      "ru": "Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
      }
     }
    },
@@ -257,11 +257,11 @@
    "id": "anello",
    "nome": "Quadrante NextUp Arco",
    "icona": "arco-anteprima.png",
-   "versione": "0.0.12",
+   "versione": "0.0.13",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/anello/",
-     "versione": "0.0.12",
+     "versione": "0.0.13",
      "desc": {
       "it": "Come il quadrante Live · NextUp (ora, data, meteo, battito, passi, batteria, ora e meteo detti da Live), ma le notifiche corrono su due archi lungo il bordo in basso: fuori il messaggio, che scorre, dentro chi scrive, con la sua icona rotonda al centro. Anche con lo schermo sempre acceso. Versione di prova.",
       "en": "Like the Live · NextUp watch face (time, date, weather, heart rate, steps, battery, time and weather spoken by Live), but notifications run along two arcs at the bottom edge: the scrolling message outside, the sender inside, with their round icon in the middle. Also on the always-on display. Test version.",
@@ -275,16 +275,16 @@
       "ru": "Как циферблат Live · NextUp (время, дата, погода, пульс, шаги, батарея, время и погода голосом Live), но уведомления идут по двум дугам вдоль нижнего края: снаружи бегущее сообщение, внутри отправитель, с его круглым значком в центре. Также на постоянно включённом экране. Тестовая версия."
      },
      "novita": {
-      "it": "Anteprima del quadrante al posto del logo, sull'orologio (scelta del quadrante) e nello Store.",
-      "en": "Watch face preview instead of the logo, on the watch (face picker) and in the Store.",
-      "es": "Vista previa de la esfera en lugar del logotipo, en el reloj (selector de esferas) y en la Store.",
-      "fr": "Aperçu du cadran à la place du logo, sur la montre (choix du cadran) et dans le Store.",
-      "pt-PT": "Pré-visualização do mostrador em vez do logótipo, no relógio (escolha do mostrador) e na Store.",
-      "pt-BR": "Prévia do mostrador no lugar do logotipo, no relógio (escolha do mostrador) e na Store.",
-      "bg": "Визуализация на циферблата вместо логото, на часовника (избор на циферблат) и в Store.",
-      "tr": "Logo yerine kadran önizlemesi, saatte (kadran seçimi) ve Store'da.",
-      "de": "Vorschau des Zifferblatts statt des Logos, auf der Uhr (Zifferblattauswahl) und im Store.",
-      "ru": "Превью циферблата вместо логотипа — на часах (выбор циферблата) и в Store."
+      "it": "Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
+      "en": "WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
+      "es": "Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
+      "fr": "Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
+      "pt-PT": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "pt-BR": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "bg": "Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
+      "tr": "WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
+      "de": "WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
+      "ru": "Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
      }
     }
    },
@@ -294,11 +294,11 @@
    "id": "pujie",
    "nome": "Quadrante NextUp Pujie",
    "icona": "pujie.png",
-   "versione": "0.0.7",
+   "versione": "0.0.8",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujie/",
-     "versione": "0.0.7",
+     "versione": "0.0.8",
      "desc": {
       "it": "Il quadrante Pujie di Antonio (rosso, lunetta con tacche, giorni della settimana, ora grande Michroma) rifatto per Amazfit: batteria dell'orologio e del telefono, meteo, temperatura, passi, calorie, distanza, battito e le notifiche di NextUp, NextGram e Live al posto dei dati quando arrivano. Ora e meteo detti da Live; le scritte della lunetta aprono NextUp, Live, NextGram e gli avvisi. Versione di prova.",
       "en": "Antonio's Pujie watch face (red, ticked bezel, weekdays, big Michroma time) remade for Amazfit: watch and phone battery, weather, temperature, steps, calories, distance, heart rate, and NextUp, NextGram and Live notifications in place of the data when they arrive. Time and weather spoken by Live; the bezel labels open NextUp, Live, NextGram and the alerts. Test version.",
@@ -312,16 +312,16 @@
       "ru": "Циферблат Pujie Антонио (красный, безель с делениями, дни недели, крупное время шрифтом Michroma), переделанный для Amazfit: батарея часов и телефона, погода, температура, шаги, калории, расстояние, пульс и уведомления NextUp, NextGram и Live на месте данных, когда они приходят. Время и погода голосом Live; надписи на безеле открывают NextUp, Live, NextGram и оповещения. Тестовая версия."
      },
      "novita": {
-      "it": "Le scritte rosse in basso (NextGram, Avvisi) restano visibili anche con una notifica; le righe del messaggio seguono la forma tonda dello schermo. Se NextUp, NextGram o Live sono in spagnolo, giorni e scritte sono in spagnolo.",
-      "en": "The red labels at the bottom (NextGram, Alerts) stay visible even with a notification; the message lines follow the round screen. If NextUp, NextGram or Live are in Spanish, weekdays and labels are in Spanish.",
-      "es": "Los textos rojos de abajo (NextGram, Avisos) siguen visibles aunque haya una notificación; las líneas del mensaje siguen la forma redonda de la pantalla. Si NextUp, NextGram o Live están en español, los días y los textos están en español.",
-      "fr": "Les libellés rouges du bas (NextGram, Alertes) restent visibles même avec une notification ; les lignes du message suivent l'écran rond. Si NextUp, NextGram ou Live sont en espagnol, jours et libellés sont en espagnol.",
-      "pt-PT": "Os textos vermelhos em baixo (NextGram, Avisos) continuam visíveis mesmo com uma notificação; as linhas da mensagem seguem a forma redonda do ecrã. Se o NextUp, NextGram ou Live estiverem em espanhol, os dias e os textos ficam em espanhol.",
-      "pt-BR": "Os textos vermelhos embaixo (NextGram, Avisos) continuam visíveis mesmo com uma notificação; as linhas da mensagem seguem a forma redonda da tela. Se o NextUp, NextGram ou Live estiverem em espanhol, os dias e os textos ficam em espanhol.",
-      "bg": "Червените надписи долу (NextGram, Известия) остават видими и при известие; редовете на съобщението следват кръглия екран. Ако NextUp, NextGram или Live са на испански, дните и надписите са на испански.",
-      "tr": "Alttaki kırmızı yazılar (NextGram, Uyarılar) bildirim varken de görünür kalır; mesaj satırları yuvarlak ekranı izler. NextUp, NextGram veya Live İspanyolcaysa günler ve yazılar İspanyolca olur.",
-      "de": "Die roten Beschriftungen unten (NextGram, Hinweise) bleiben auch bei einer Benachrichtigung sichtbar; die Zeilen der Nachricht folgen dem runden Display. Sind NextUp, NextGram oder Live auf Spanisch, sind Wochentage und Beschriftungen spanisch.",
-      "ru": "Красные надписи внизу (NextGram, Оповещения) остаются видны и при уведомлении; строки сообщения повторяют круглую форму экрана. Если NextUp, NextGram или Live на испанском, дни недели и надписи на испанском."
+      "it": "Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
+      "en": "WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
+      "es": "Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
+      "fr": "Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
+      "pt-PT": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "pt-BR": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "bg": "Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
+      "tr": "WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
+      "de": "WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
+      "ru": "Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
      }
     }
    },
@@ -331,11 +331,11 @@
    "id": "pujiemulti",
    "nome": "Quadrante Pujie Multi",
    "icona": "pujie-multi.png",
-   "versione": "0.0.4",
+   "versione": "0.0.5",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujiemulti/",
-     "versione": "0.0.4",
+     "versione": "0.0.5",
      "desc": {
       "it": "Come il quadrante NextUp Pujie, ma multicolore: toccando la data cambi il colore di tacche, scritte, arco e ora (rosso, arancio, giallo, verde, azzurro, viola). Batteria del telefono più grande, simbolo rosso quando il Bluetooth è scollegato, città e regione del meteo sotto l'ora. Versione di prova.",
       "en": "Like the NextUp Pujie watch face, but multicolour: tap the date to change the colour of ticks, labels, arc and time (red, orange, yellow, green, light blue, purple). Bigger phone battery, red symbol when Bluetooth is disconnected, weather city and region below the time. Test version.",
@@ -347,6 +347,18 @@
       "tr": "NextUp Pujie kadranı gibi ama çok renkli: tarihe dokunarak çentiklerin, yazıların, yayın ve saatin rengini değiştirirsin (kırmızı, turuncu, sarı, yeşil, açık mavi, mor). Daha büyük telefon pili, Bluetooth bağlı değilken kırmızı simge, saatin altında hava durumunun şehri ve bölgesi. Test sürümü.",
       "de": "Wie das Zifferblatt NextUp Pujie, aber mehrfarbig: Tippe auf das Datum, um die Farbe von Strichen, Beschriftungen, Bogen und Uhrzeit zu wechseln (Rot, Orange, Gelb, Grün, Hellblau, Lila). Größerer Handy-Akku, rotes Symbol bei getrenntem Bluetooth, Stadt und Region des Wetters unter der Uhrzeit. Testversion.",
       "ru": "Как циферблат NextUp Pujie, но разноцветный: касанием даты меняешь цвет делений, надписей, дуги и времени (красный, оранжевый, жёлтый, зелёный, голубой, фиолетовый). Крупнее батарея телефона, красный значок при отключённом Bluetooth, город и регион погоды под временем. Тестовая версия."
+     },
+     "novita": {
+      "it": "Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
+      "en": "WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
+      "es": "Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
+      "fr": "Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
+      "pt-PT": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "pt-BR": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "bg": "Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
+      "tr": "WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
+      "de": "WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
+      "ru": "Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
      }
     }
    },
@@ -356,11 +368,11 @@
    "id": "pujie3",
    "nome": "Quadrante Pujie 3",
    "icona": "pujie3-anteprima.png",
-   "versione": "0.0.9",
+   "versione": "0.0.10",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujie3/",
-     "versione": "0.0.9",
+     "versione": "0.0.10",
      "desc": {
       "it": "Il quadrante Pujie 3 di Antonio rifatto per Amazfit: ora grande, secondi che girano sul bordo, batteria, battito e passi negli anelli colorati, data. In alto il meteo (icona animata, temperatura, città e regione; tocca e Live te lo dice). Con una notifica di NextUp, NextGram o Live: chi scrive e il messaggio su due archi, l'icona al centro. Versione di prova.",
       "en": "Antonio's Pujie 3 watch face remade for Amazfit: big time, seconds running around the edge, battery, heart rate and steps in coloured rings, date. At the top the weather (animated icon, temperature, city and region; tap and Live tells you). With a notification from NextUp, NextGram or Live: the sender and the message on two arcs, the icon in the middle. Test version.",
@@ -372,6 +384,18 @@
       "tr": "Antonio'nun Pujie 3 kadranı Amazfit için yeniden yapıldı: büyük saat, kenarda dönen saniyeler, renkli halkalarda pil, nabız ve adımlar, tarih. Üstte hava durumu (hareketli simge, sıcaklık, şehir ve bölge; dokunun, Live söylesin). NextUp, NextGram veya Live bildiriminde: gönderen ve mesaj iki yay üzerinde, simge ortada. Test sürümü.",
       "de": "Antonios Zifferblatt Pujie 3, neu gemacht für Amazfit: große Uhrzeit, Sekunden am Rand, Akku, Puls und Schritte in farbigen Ringen, Datum. Oben das Wetter (animiertes Symbol, Temperatur, Stadt und Region; antippen und Live sagt es). Bei einer Benachrichtigung von NextUp, NextGram oder Live: Absender und Nachricht auf zwei Bögen, das Symbol in der Mitte. Testversion.",
       "ru": "Циферблат Pujie 3 Антонио, переделанный для Amazfit: крупное время, секунды по краю, батарея, пульс и шаги в цветных кольцах, дата. Вверху погода (анимированный значок, температура, город и регион; нажмите, и Live её озвучит). При уведомлении NextUp, NextGram или Live: отправитель и сообщение на двух дугах, значок в центре. Тестовая версия."
+     },
+     "novita": {
+      "it": "Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
+      "en": "WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
+      "es": "Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
+      "fr": "Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
+      "pt-PT": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "pt-BR": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "bg": "Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
+      "tr": "WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
+      "de": "WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
+      "ru": "Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
      }
     }
    },
@@ -381,11 +405,11 @@
    "id": "retrolcd",
    "nome": "Quadrante Retro LCD",
    "icona": "retrolcd-anteprima.png",
-   "versione": "0.0.2",
+   "versione": "0.0.3",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/lcd/",
-     "versione": "0.0.2",
+     "versione": "0.0.3",
      "desc": {
       "it": "Il quadrante LCD retrò di Antonio (fatto con Pujie) per Amazfit: cifre a segmenti con le cifre spente dietro, secondi, giorno e data, batteria, temperatura e tempo, passi con la barra dell'obiettivo. Le notifiche di NextUp, NextGram e Live compaiono sull'LCD al posto dei passi, con il messaggio che scorre. Versione di prova.",
       "en": "Antonio's retro LCD watch face (made with Pujie) for Amazfit: segment digits with the unlit digits behind, seconds, day and date, battery, temperature and weather, steps with the goal bar. Notifications from NextUp, NextGram and Live appear on the LCD in place of the steps, with the message scrolling. Test version.",
@@ -397,6 +421,18 @@
       "tr": "Antonio'nun retro LCD kadranı (Pujie ile yapıldı) Amazfit için: arkasında sönük rakamlarla segment rakamlar, saniye, gün ve tarih, pil, sıcaklık ve hava, hedef çubuklu adımlar. NextUp, NextGram ve Live bildirimleri adımların yerine LCD'de, kayan mesajla görünür. Test sürümü.",
       "de": "Antonios Retro-LCD-Zifferblatt (mit Pujie gemacht) für Amazfit: Segmentziffern mit den unbeleuchteten dahinter, Sekunden, Tag und Datum, Akku, Temperatur und Wetter, Schritte mit Zielbalken. Benachrichtigungen von NextUp, NextGram und Live erscheinen auf dem LCD anstelle der Schritte, mit laufender Nachricht. Testversion.",
       "ru": "Ретро-LCD циферблат Антонио (сделан в Pujie) для Amazfit: сегментные цифры с погашенными сегментами позади, секунды, день и дата, батарея, температура и погода, шаги с полосой цели. Уведомления NextUp, NextGram и Live появляются на LCD вместо шагов, с бегущим сообщением. Тестовая версия."
+     },
+     "novita": {
+      "it": "Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
+      "en": "WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
+      "es": "Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
+      "fr": "Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
+      "pt-PT": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "pt-BR": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "bg": "Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
+      "tr": "WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
+      "de": "WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
+      "ru": "Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
      }
     }
    },
