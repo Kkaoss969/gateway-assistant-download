@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.21",
+     "versione": "0.0.22",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Con «Tutto schermo» niente più doppio avviso: arriva solo l'avviso a tutto schermo. Se lo chiudi senza leggere, il messaggio resta nelle notifiche dell'orologio.",
-      "en": "With «Full screen» no more double alert: only the full-screen alert arrives. If you close it without reading, the message stays in the watch notifications.",
-      "es": "Con «Pantalla completa» ya no hay aviso doble: solo llega el aviso a pantalla completa. Si lo cierras sin leer, el mensaje queda en las notificaciones del reloj.",
-      "fr": "Avec « Plein écran », plus de double alerte : seule l'alerte plein écran arrive. Si vous la fermez sans lire, le message reste dans les notifications de la montre.",
-      "pt-PT": "Com «Ecrã inteiro» deixa de haver aviso duplo: chega só o aviso em ecrã inteiro. Se o fechares sem ler, a mensagem fica nas notificações do relógio.",
-      "pt-BR": "Com «Tela cheia» não tem mais aviso duplo: chega só o aviso em tela cheia. Se você fechar sem ler, a mensagem fica nas notificações do relógio.",
-      "bg": "С «Цял екран» вече няма двойно известие: идва само известието на цял екран. Ако го затвориш, без да прочетеш, съобщението остава в известията на часовника.",
-      "tr": "«Tam ekran» ile artık çift uyarı yok: yalnızca tam ekran uyarı gelir. Okumadan kapatırsan mesaj saatin bildirimlerinde kalır.",
-      "de": "Mit «Vollbild» keine doppelte Meldung mehr: Es kommt nur die Vollbildmeldung. Wenn du sie ungelesen schließt, bleibt die Nachricht in den Benachrichtigungen der Uhr.",
-      "ru": "В режиме «Весь экран» больше нет двойного уведомления: приходит только полноэкранное. Если закрыть его, не прочитав, сообщение останется в уведомлениях часов."
+      "it": "Con «Tutto schermo» arriva solo l'avviso a tutto schermo, senza notifica di Zepp in più (anche con più messaggi di seguito). Se vuoi che i messaggi non letti restino anche nelle notifiche di Zepp, scegli «Non letto anche nelle notifiche di Zepp» nelle impostazioni.",
+      "en": "With «Full screen» only the full-screen alert arrives, with no extra Zepp notification (even with several messages in a row). If you want unread messages to stay in Zepp notifications too, choose «Unread also in Zepp notifications» in the settings.",
+      "es": "Con «Pantalla completa» solo llega el aviso a pantalla completa, sin notificación de Zepp extra (también con varios mensajes seguidos). Si quieres que los no leídos queden también en las notificaciones de Zepp, elige «No leído también en las notificaciones de Zepp» en los ajustes.",
+      "fr": "Avec « Plein écran », seule l'alerte plein écran arrive, sans notification Zepp en plus (même avec plusieurs messages à la suite). Si tu veux que les non-lus restent aussi dans les notifications Zepp, choisis « Non lu aussi dans les notifications Zepp » dans les réglages.",
+      "pt-PT": "Com «Ecrã inteiro» chega só o aviso em ecrã inteiro, sem notificação do Zepp a mais (também com várias mensagens seguidas). Se quiseres que as mensagens por ler fiquem também nas notificações do Zepp, escolhe «Por ler também nas notificações do Zepp» nas definições.",
+      "pt-BR": "Com «Tela cheia» chega só o aviso em tela cheia, sem notificação do Zepp a mais (também com várias mensagens seguidas). Se quiser que as não lidas fiquem também nas notificações do Zepp, escolha «Não lido também nas notificações do Zepp» nas configurações.",
+      "bg": "С «Цял екран» идва само известието на цял екран, без допълнително известие на Zepp (и при няколко съобщения подред). Ако искаш непрочетените да остават и в известията на Zepp, избери «Непрочетено и в известията на Zepp» в настройките.",
+      "tr": "«Tam ekran» ile yalnızca tam ekran uyarı gelir, fazladan Zepp bildirimi olmaz (arka arkaya birkaç mesajda da). Okunmamışların Zepp bildirimlerinde de kalmasını istiyorsan ayarlarda «Okunmamış Zepp bildirimlerinde de» seçeneğini seç.",
+      "de": "Mit «Vollbild» kommt nur die Vollbildmeldung, ohne zusätzliche Zepp-Benachrichtigung (auch bei mehreren Nachrichten hintereinander). Wenn ungelesene Nachrichten auch in den Zepp-Benachrichtigungen bleiben sollen, wähle in den Einstellungen «Ungelesen auch in Zepp-Benachrichtigungen».",
+      "ru": "В режиме «Весь экран» приходит только полноэкранное уведомление, без лишнего уведомления Zepp (и при нескольких сообщениях подряд). Если хотите, чтобы непрочитанные оставались и в уведомлениях Zepp, выберите в настройках «Непрочитанное и в уведомлениях Zepp»."
      }
     }
    },
@@ -486,7 +486,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.27",
+     "versione": "0.0.28",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono. Prima versione di prova.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone. First test version.",
@@ -500,16 +500,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне. Первая тестовая версия."
      },
      "novita": {
-      "it": "Con «Tutto schermo» niente più doppio avviso: arriva solo l'avviso a tutto schermo. Se lo chiudi senza leggere, il messaggio resta nelle notifiche dell'orologio.",
-      "en": "With «Full screen» no more double alert: only the full-screen alert arrives. If you close it without reading, the message stays in the watch notifications.",
-      "es": "Con «Pantalla completa» ya no hay aviso doble: solo llega el aviso a pantalla completa. Si lo cierras sin leer, el mensaje queda en las notificaciones del reloj.",
-      "fr": "Avec « Plein écran », plus de double alerte : seule l'alerte plein écran arrive. Si vous la fermez sans lire, le message reste dans les notifications de la montre.",
-      "pt-PT": "Com «Ecrã inteiro» deixa de haver aviso duplo: chega só o aviso em ecrã inteiro. Se o fechares sem ler, a mensagem fica nas notificações do relógio.",
-      "pt-BR": "Com «Tela cheia» não tem mais aviso duplo: chega só o aviso em tela cheia. Se você fechar sem ler, a mensagem fica nas notificações do relógio.",
-      "bg": "С «Цял екран» вече няма двойно известие: идва само известието на цял екран. Ако го затвориш, без да прочетеш, съобщението остава в известията на часовника.",
-      "tr": "«Tam ekran» ile artık çift uyarı yok: yalnızca tam ekran uyarı gelir. Okumadan kapatırsan mesaj saatin bildirimlerinde kalır.",
-      "de": "Mit «Vollbild» keine doppelte Meldung mehr: Es kommt nur die Vollbildmeldung. Wenn du sie ungelesen schließt, bleibt die Nachricht in den Benachrichtigungen der Uhr.",
-      "ru": "В режиме «Весь экран» больше нет двойного уведомления: приходит только полноэкранное. Если закрыть его, не прочитав, сообщение останется в уведомлениях часов."
+      "it": "Con «Tutto schermo» arriva solo l'avviso a tutto schermo, senza notifica di Zepp in più (anche con più messaggi di seguito). Se vuoi che i messaggi non letti restino anche nelle notifiche di Zepp, scegli «Non letto anche nelle notifiche di Zepp» nelle impostazioni.",
+      "en": "With «Full screen» only the full-screen alert arrives, with no extra Zepp notification (even with several messages in a row). If you want unread messages to stay in Zepp notifications too, choose «Unread also in Zepp notifications» in the settings.",
+      "es": "Con «Pantalla completa» solo llega el aviso a pantalla completa, sin notificación de Zepp extra (también con varios mensajes seguidos). Si quieres que los no leídos queden también en las notificaciones de Zepp, elige «No leído también en las notificaciones de Zepp» en los ajustes.",
+      "fr": "Avec « Plein écran », seule l'alerte plein écran arrive, sans notification Zepp en plus (même avec plusieurs messages à la suite). Si tu veux que les non-lus restent aussi dans les notifications Zepp, choisis « Non lu aussi dans les notifications Zepp » dans les réglages.",
+      "pt-PT": "Com «Ecrã inteiro» chega só o aviso em ecrã inteiro, sem notificação do Zepp a mais (também com várias mensagens seguidas). Se quiseres que as mensagens por ler fiquem também nas notificações do Zepp, escolhe «Por ler também nas notificações do Zepp» nas definições.",
+      "pt-BR": "Com «Tela cheia» chega só o aviso em tela cheia, sem notificação do Zepp a mais (também com várias mensagens seguidas). Se quiser que as não lidas fiquem também nas notificações do Zepp, escolha «Não lido também nas notificações do Zepp» nas configurações.",
+      "bg": "С «Цял екран» идва само известието на цял екран, без допълнително известие на Zepp (и при няколко съобщения подред). Ако искаш непрочетените да остават и в известията на Zepp, избери «Непрочетено и в известията на Zepp» в настройките.",
+      "tr": "«Tam ekran» ile yalnızca tam ekran uyarı gelir, fazladan Zepp bildirimi olmaz (arka arkaya birkaç mesajda da). Okunmamışların Zepp bildirimlerinde de kalmasını istiyorsan ayarlarda «Okunmamış Zepp bildirimlerinde de» seçeneğini seç.",
+      "de": "Mit «Vollbild» kommt nur die Vollbildmeldung, ohne zusätzliche Zepp-Benachrichtigung (auch bei mehreren Nachrichten hintereinander). Wenn ungelesene Nachrichten auch in den Zepp-Benachrichtigungen bleiben sollen, wähle in den Einstellungen «Ungelesen auch in Zepp-Benachrichtigungen».",
+      "ru": "В режиме «Весь экран» приходит только полноэкранное уведомление, без лишнего уведомления Zepp (и при нескольких сообщениях подряд). Если хотите, чтобы непрочитанные оставались и в уведомлениях Zepp, выберите в настройках «Непрочитанное и в уведомлениях Zepp»."
      }
     }
    },
