@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.23",
+     "versione": "0.0.24",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Con «Tutto schermo» arriva solo l'avviso a tutto schermo, senza notifica di Zepp in più (anche con più messaggi di seguito). Se vuoi che i messaggi non letti restino anche nelle notifiche di Zepp, scegli «Non letto anche nelle notifiche di Zepp» nelle impostazioni.",
-      "en": "With «Full screen» only the full-screen alert arrives, with no extra Zepp notification (even with several messages in a row). If you want unread messages to stay in Zepp notifications too, choose «Unread also in Zepp notifications» in the settings.",
-      "es": "Con «Pantalla completa» solo llega el aviso a pantalla completa, sin notificación de Zepp extra (también con varios mensajes seguidos). Si quieres que los no leídos queden también en las notificaciones de Zepp, elige «No leído también en las notificaciones de Zepp» en los ajustes.",
-      "fr": "Avec « Plein écran », seule l'alerte plein écran arrive, sans notification Zepp en plus (même avec plusieurs messages à la suite). Si tu veux que les non-lus restent aussi dans les notifications Zepp, choisis « Non lu aussi dans les notifications Zepp » dans les réglages.",
-      "pt-PT": "Com «Ecrã inteiro» chega só o aviso em ecrã inteiro, sem notificação do Zepp a mais (também com várias mensagens seguidas). Se quiseres que as mensagens por ler fiquem também nas notificações do Zepp, escolhe «Por ler também nas notificações do Zepp» nas definições.",
-      "pt-BR": "Com «Tela cheia» chega só o aviso em tela cheia, sem notificação do Zepp a mais (também com várias mensagens seguidas). Se quiser que as não lidas fiquem também nas notificações do Zepp, escolha «Não lido também nas notificações do Zepp» nas configurações.",
-      "bg": "С «Цял екран» идва само известието на цял екран, без допълнително известие на Zepp (и при няколко съобщения подред). Ако искаш непрочетените да остават и в известията на Zepp, избери «Непрочетено и в известията на Zepp» в настройките.",
-      "tr": "«Tam ekran» ile yalnızca tam ekran uyarı gelir, fazladan Zepp bildirimi olmaz (arka arkaya birkaç mesajda da). Okunmamışların Zepp bildirimlerinde de kalmasını istiyorsan ayarlarda «Okunmamış Zepp bildirimlerinde de» seçeneğini seç.",
-      "de": "Mit «Vollbild» kommt nur die Vollbildmeldung, ohne zusätzliche Zepp-Benachrichtigung (auch bei mehreren Nachrichten hintereinander). Wenn ungelesene Nachrichten auch in den Zepp-Benachrichtigungen bleiben sollen, wähle in den Einstellungen «Ungelesen auch in Zepp-Benachrichtigungen».",
-      "ru": "В режиме «Весь экран» приходит только полноэкранное уведомление, без лишнего уведомления Zepp (и при нескольких сообщениях подряд). Если хотите, чтобы непрочитанные оставались и в уведомлениях Zepp, выберите в настройках «Непрочитанное и в уведомлениях Zepp»."
+      "it": "I messaggi fatti solo di emoji (per esempio un 👍 in risposta al tuo stato) si vedono grandi e al centro dell'avviso, come su WhatsApp. Con «Tutto schermo» arriva solo l'avviso, senza notifica di Zepp in più.",
+      "en": "Messages made only of emoji (for example a 👍 replying to your status) appear large and centred in the alert, as in WhatsApp. With «Full screen» only the alert arrives, with no extra Zepp notification.",
+      "es": "Los mensajes que son solo emojis (por ejemplo un 👍 en respuesta a tu estado) se ven grandes y centrados en el aviso, como en WhatsApp. Con «Pantalla completa» solo llega el aviso, sin notificación de Zepp extra.",
+      "fr": "Les messages composés uniquement d'emoji (par exemple un 👍 en réponse à ton statut) s'affichent en grand et centrés dans l'alerte, comme sur WhatsApp. Avec « Plein écran », seule l'alerte arrive, sans notification Zepp en plus.",
+      "pt-PT": "As mensagens feitas só de emojis (por exemplo um 👍 em resposta ao teu estado) veem-se grandes e ao centro do aviso, como no WhatsApp. Com «Ecrã inteiro» chega só o aviso, sem notificação do Zepp a mais.",
+      "pt-BR": "As mensagens feitas só de emojis (por exemplo um 👍 respondendo ao seu status) aparecem grandes e no centro do aviso, como no WhatsApp. Com «Tela cheia» chega só o aviso, sem notificação do Zepp a mais.",
+      "bg": "Съобщенията само с емоджи (например 👍 в отговор на статуса ти) се виждат големи и в средата на известието, както в WhatsApp. С «Цял екран» идва само известието, без допълнително известие на Zepp.",
+      "tr": "Yalnızca emojiden oluşan mesajlar (örneğin durumuna yanıt olarak bir 👍) uyarıda WhatsApp'taki gibi büyük ve ortada görünür. «Tam ekran» ile yalnızca uyarı gelir, fazladan Zepp bildirimi olmaz.",
+      "de": "Nachrichten nur aus Emoji (zum Beispiel ein 👍 als Antwort auf deinen Status) erscheinen groß und mittig in der Meldung, wie in WhatsApp. Mit «Vollbild» kommt nur die Meldung, ohne zusätzliche Zepp-Benachrichtigung.",
+      "ru": "Сообщения только из эмодзи (например, 👍 в ответ на ваш статус) показываются крупно и по центру уведомления, как в WhatsApp. В режиме «Весь экран» приходит только уведомление, без лишнего уведомления Zepp."
      }
     }
    },
@@ -486,7 +486,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.28",
+     "versione": "0.0.29",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono. Prima versione di prova.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone. First test version.",
@@ -500,16 +500,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне. Первая тестовая версия."
      },
      "novita": {
-      "it": "Con «Tutto schermo» arriva solo l'avviso a tutto schermo, senza notifica di Zepp in più (anche con più messaggi di seguito). Se vuoi che i messaggi non letti restino anche nelle notifiche di Zepp, scegli «Non letto anche nelle notifiche di Zepp» nelle impostazioni.",
-      "en": "With «Full screen» only the full-screen alert arrives, with no extra Zepp notification (even with several messages in a row). If you want unread messages to stay in Zepp notifications too, choose «Unread also in Zepp notifications» in the settings.",
-      "es": "Con «Pantalla completa» solo llega el aviso a pantalla completa, sin notificación de Zepp extra (también con varios mensajes seguidos). Si quieres que los no leídos queden también en las notificaciones de Zepp, elige «No leído también en las notificaciones de Zepp» en los ajustes.",
-      "fr": "Avec « Plein écran », seule l'alerte plein écran arrive, sans notification Zepp en plus (même avec plusieurs messages à la suite). Si tu veux que les non-lus restent aussi dans les notifications Zepp, choisis « Non lu aussi dans les notifications Zepp » dans les réglages.",
-      "pt-PT": "Com «Ecrã inteiro» chega só o aviso em ecrã inteiro, sem notificação do Zepp a mais (também com várias mensagens seguidas). Se quiseres que as mensagens por ler fiquem também nas notificações do Zepp, escolhe «Por ler também nas notificações do Zepp» nas definições.",
-      "pt-BR": "Com «Tela cheia» chega só o aviso em tela cheia, sem notificação do Zepp a mais (também com várias mensagens seguidas). Se quiser que as não lidas fiquem também nas notificações do Zepp, escolha «Não lido também nas notificações do Zepp» nas configurações.",
-      "bg": "С «Цял екран» идва само известието на цял екран, без допълнително известие на Zepp (и при няколко съобщения подред). Ако искаш непрочетените да остават и в известията на Zepp, избери «Непрочетено и в известията на Zepp» в настройките.",
-      "tr": "«Tam ekran» ile yalnızca tam ekran uyarı gelir, fazladan Zepp bildirimi olmaz (arka arkaya birkaç mesajda da). Okunmamışların Zepp bildirimlerinde de kalmasını istiyorsan ayarlarda «Okunmamış Zepp bildirimlerinde de» seçeneğini seç.",
-      "de": "Mit «Vollbild» kommt nur die Vollbildmeldung, ohne zusätzliche Zepp-Benachrichtigung (auch bei mehreren Nachrichten hintereinander). Wenn ungelesene Nachrichten auch in den Zepp-Benachrichtigungen bleiben sollen, wähle in den Einstellungen «Ungelesen auch in Zepp-Benachrichtigungen».",
-      "ru": "В режиме «Весь экран» приходит только полноэкранное уведомление, без лишнего уведомления Zepp (и при нескольких сообщениях подряд). Если хотите, чтобы непрочитанные оставались и в уведомлениях Zepp, выберите в настройках «Непрочитанное и в уведомлениях Zepp»."
+      "it": "I messaggi fatti solo di emoji (per esempio un 👍) si vedono grandi e al centro dell'avviso, come su WhatsApp. Con «Tutto schermo» arriva solo l'avviso, senza notifica di Zepp in più.",
+      "en": "Messages made only of emoji (for example a 👍 ) appear large and centred in the alert, as in WhatsApp. With «Full screen» only the alert arrives, with no extra Zepp notification.",
+      "es": "Los mensajes que son solo emojis (por ejemplo un 👍 en respuesta a tu estado) se ven grandes y centrados en el aviso, como en WhatsApp. Con «Pantalla completa» solo llega el aviso, sin notificación de Zepp extra.",
+      "fr": "Les messages composés uniquement d'emoji (par exemple un 👍 en réponse à ton statut) s'affichent en grand et centrés dans l'alerte, comme sur WhatsApp. Avec « Plein écran », seule l'alerte arrive, sans notification Zepp en plus.",
+      "pt-PT": "As mensagens feitas só de emojis (por exemplo um 👍 em resposta ao teu estado) veem-se grandes e ao centro do aviso, como no WhatsApp. Com «Ecrã inteiro» chega só o aviso, sem notificação do Zepp a mais.",
+      "pt-BR": "As mensagens feitas só de emojis (por exemplo um 👍 respondendo ao seu status) aparecem grandes e no centro do aviso, como no WhatsApp. Com «Tela cheia» chega só o aviso, sem notificação do Zepp a mais.",
+      "bg": "Съобщенията само с емоджи (например 👍 в отговор на статуса ти) се виждат големи и в средата на известието, както в WhatsApp. С «Цял екран» идва само известието, без допълнително известие на Zepp.",
+      "tr": "Yalnızca emojiden oluşan mesajlar (örneğin durumuna yanıt olarak bir 👍) uyarıda WhatsApp'taki gibi büyük ve ortada görünür. «Tam ekran» ile yalnızca uyarı gelir, fazladan Zepp bildirimi olmaz.",
+      "de": "Nachrichten nur aus Emoji (zum Beispiel ein 👍 als Antwort auf deinen Status) erscheinen groß und mittig in der Meldung, wie in WhatsApp. Mit «Vollbild» kommt nur die Meldung, ohne zusätzliche Zepp-Benachrichtigung.",
+      "ru": "Сообщения только из эмодзи (например, 👍 в ответ на ваш статус) показываются крупно и по центру уведомления, как в WhatsApp. В режиме «Весь экран» приходит только уведомление, без лишнего уведомления Zepp."
      }
     }
    },
