@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.20",
+     "versione": "0.0.21",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Torna l'icona di chi scrive sui quadranti NextUp Arco e NextUp Pujie: l'icona grande ora arriva dopo l'anteprima, senza farla saltare.",
-      "en": "The sender's icon is back on the NextUp Arco and NextUp Pujie watch faces: the big icon now arrives after the preview, without making it fail.",
-      "es": "Vuelve el icono de quien escribe en las esferas NextUp Arco y NextUp Pujie: el icono grande llega ahora después de la vista previa, sin hacerla fallar.",
-      "fr": "L'icône de l'expéditeur revient sur les cadrans NextUp Arco et NextUp Pujie : la grande icône arrive maintenant après l'aperçu, sans le faire échouer.",
-      "pt-PT": "Volta o ícone de quem escreve nos mostradores NextUp Arco e NextUp Pujie: o ícone grande chega agora depois da pré-visualização, sem a fazer falhar.",
-      "pt-BR": "Volta o ícone de quem escreve nos mostradores NextUp Arco e NextUp Pujie: o ícone grande agora chega depois da prévia, sem fazê-la falhar.",
-      "bg": "Иконата на подателя се връща на циферблатите NextUp Arco и NextUp Pujie: голямата икона вече идва след визуализацията, без да я проваля.",
-      "tr": "NextUp Arco ve NextUp Pujie kadranlarında gönderen simgesi geri geldi: büyük simge artık önizlemeden sonra geliyor ve onu bozmuyor.",
-      "de": "Das Absendersymbol ist auf den Zifferblättern NextUp Arco und NextUp Pujie zurück: Das große Symbol kommt jetzt nach der Vorschau, ohne sie scheitern zu lassen.",
-      "ru": "Значок отправителя вернулся на циферблаты NextUp Arco и NextUp Pujie: большой значок теперь приходит после превью и не мешает ему."
+      "it": "Con «Tutto schermo» niente più doppio avviso: arriva solo l'avviso a tutto schermo. Se lo chiudi senza leggere, il messaggio resta nelle notifiche dell'orologio.",
+      "en": "With «Full screen» no more double alert: only the full-screen alert arrives. If you close it without reading, the message stays in the watch notifications.",
+      "es": "Con «Pantalla completa» ya no hay aviso doble: solo llega el aviso a pantalla completa. Si lo cierras sin leer, el mensaje queda en las notificaciones del reloj.",
+      "fr": "Avec « Plein écran », plus de double alerte : seule l'alerte plein écran arrive. Si vous la fermez sans lire, le message reste dans les notifications de la montre.",
+      "pt-PT": "Com «Ecrã inteiro» deixa de haver aviso duplo: chega só o aviso em ecrã inteiro. Se o fechares sem ler, a mensagem fica nas notificações do relógio.",
+      "pt-BR": "Com «Tela cheia» não tem mais aviso duplo: chega só o aviso em tela cheia. Se você fechar sem ler, a mensagem fica nas notificações do relógio.",
+      "bg": "С «Цял екран» вече няма двойно известие: идва само известието на цял екран. Ако го затвориш, без да прочетеш, съобщението остава в известията на часовника.",
+      "tr": "«Tam ekran» ile artık çift uyarı yok: yalnızca tam ekran uyarı gelir. Okumadan kapatırsan mesaj saatin bildirimlerinde kalır.",
+      "de": "Mit «Vollbild» keine doppelte Meldung mehr: Es kommt nur die Vollbildmeldung. Wenn du sie ungelesen schließt, bleibt die Nachricht in den Benachrichtigungen der Uhr.",
+      "ru": "В режиме «Весь экран» больше нет двойного уведомления: приходит только полноэкранное. Если закрыть его, не прочитав, сообщение останется в уведомлениях часов."
      }
     }
    },
