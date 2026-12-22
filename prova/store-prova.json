@@ -405,11 +405,11 @@
    "id": "retrolcd",
    "nome": "Quadrante Retro LCD",
    "icona": "retrolcd-anteprima.png",
-   "versione": "0.0.8",
+   "versione": "0.0.9",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/lcd/",
-     "versione": "0.0.8",
+     "versione": "0.0.9",
      "desc": {
       "it": "Il quadrante LCD retrò di Antonio (fatto con Pujie) per Amazfit: cifre a segmenti con le cifre spente dietro, secondi, giorno e data, batteria, temperatura e tempo, passi con la barra dell'obiettivo. Le notifiche di NextUp, NextGram e Live compaiono sull'LCD al posto dei passi, con il messaggio che scorre. Versione di prova.",
       "en": "Antonio's retro LCD watch face (made with Pujie) for Amazfit: segment digits with the unlit digits behind, seconds, day and date, battery, temperature and weather, steps with the goal bar. Notifications from NextUp, NextGram and Live appear on the LCD in place of the steps, with the message scrolling. Test version.",
