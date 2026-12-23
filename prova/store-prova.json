@@ -534,11 +534,11 @@
    "id": "pannello",
    "nome": "Quadrante Pannello",
    "icona": "pannello-anteprima.png",
-   "versione": "0.0.4",
+   "versione": "0.0.5",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pannello/",
-     "versione": "0.0.4",
+     "versione": "0.0.5",
      "desc": {
       "it": "Quadrante a pannello per Amazfit: giorno, ora con i secondi, scheda della data, meteo (tocca e Live te lo dice), batterie di orologio e telefono e un pannello con 6 collegamenti. I collegamenti li scegli tu: tieni premuta la data, poi tocca le icone per cambiarle (NextUp, NextGram, Live, Cronologia, battito, meteo, attività, sveglia, sonno, SpO2). Le notifiche di NextUp, NextGram e Live compaiono nel pannello. Versione di prova.",
       "en": "Panel watch face for Amazfit: day, time with seconds, date card, weather (tap and Live tells you), watch and phone battery and a panel with 6 shortcuts. You choose the shortcuts: hold the date, then tap the icons to change them (NextUp, NextGram, Live, History, heart rate, weather, activity, alarm, sleep, SpO2). Notifications from NextUp, NextGram and Live appear in the panel. Test version.",
@@ -552,16 +552,16 @@
       "ru": "Циферблат с панелью для Amazfit: день, время с секундами, карточка даты, погода (нажмите, и Live её озвучит), батарея часов и телефона и панель с 6 ярлыками. Ярлыки выбираете вы: удерживайте дату, затем касайтесь значков, чтобы сменить их (NextUp, NextGram, Live, История, пульс, погода, активность, будильник, сон, SpO2). Уведомления NextUp, NextGram и Live появляются в панели. Тестовая версия."
      },
      "novita": {
-      "it": "Tocca la scheda della data per aprire il calendario di Live (se Live è sull'orologio); tienila premuta per scegliere i collegamenti. Meteo animato in alto, battito sotto la data, AOD con tutti gli elementi attenuati. Riquadro delle sei icone più marcato.",
-      "en": "Tap the date card to open Live's calendar (if Live is on the watch); hold it to choose the shortcuts. Animated weather at the top, heart rate under the date, AOD with every element dimmed. The six-icon panel is more visible.",
-      "es": "Toca la tarjeta de la fecha para abrir el calendario de Live (si Live está en el reloj); mantenla pulsada para elegir los accesos. Tiempo animado arriba, pulso bajo la fecha, AOD con todos los elementos atenuados. El recuadro de los seis iconos está más marcado.",
-      "fr": "Touchez la carte de la date pour ouvrir le calendrier de Live (si Live est sur la montre) ; maintenez-la pour choisir les raccourcis. Météo animée en haut, pouls sous la date, AOD avec tous les éléments atténués. Le cadre des six icônes est plus marqué.",
-      "pt-PT": "Toque no cartão da data para abrir o calendário do Live (se o Live estiver no relógio); mantenha-o premido para escolher os atalhos. Tempo animado no topo, batimento por baixo da data, AOD com todos os elementos atenuados. O quadro dos seis ícones está mais marcado.",
-      "pt-BR": "Toque no cartão da data para abrir o calendário do Live (se o Live estiver no relógio); segure para escolher os atalhos. Clima animado no topo, batimentos abaixo da data, AOD com todos os elementos atenuados. O quadro dos seis ícones está mais destacado.",
-      "bg": "Докоснете картата с датата, за да отворите календара на Live (ако Live е на часовника); задръжте я, за да изберете преките пътища. Анимирано време горе, пулс под датата, AOD с всички елементи приглушени. Рамката с шестте икони е по-отчетлива.",
-      "tr": "Live takvimini açmak için tarih kartına dokunun (Live saatte yüklüyse); kısayolları seçmek için basılı tutun. Üstte animasyonlu hava durumu, tarihin altında nabız, tüm öğeleri soluk AOD. Altı simgeli çerçeve daha belirgin.",
-      "de": "Tippe auf die Datumskarte, um den Kalender von Live zu öffnen (wenn Live auf der Uhr ist); halte sie gedrückt, um die Verknüpfungen zu wählen. Animiertes Wetter oben, Puls unter dem Datum, AOD mit allen Elementen gedimmt. Der Rahmen mit den sechs Symbolen ist deutlicher.",
-      "ru": "Нажмите на карточку даты, чтобы открыть календарь Live (если Live есть на часах); удерживайте её, чтобы выбрать ярлыки. Анимированная погода вверху, пульс под датой, AOD со всеми элементами в приглушённом виде. Рамка с шестью значками стала заметнее."
+      "it": "Novità di prova: nella modifica dei collegamenti (tieni premuta la data) compaiono anche le app installate dallo Store di Zepp, con le iniziali su un cerchio colorato; il nome dell'app scelta appare in basso. Se le app non si trovano, il quadrante scrive dove le ha cercate: mandaci una foto. Tocco sulla data = calendario di Live; riquadro delle icone più marcato.",
+      "en": "Test feature: when editing the shortcuts (hold the date), apps installed from the Zepp Store appear too, with their initials on a coloured circle; the chosen app's name shows at the bottom. If no apps are found, the face shows where it looked: send us a photo. Tap the date for Live's calendar; more visible icon panel.",
+      "es": "Novedad de prueba: al editar los accesos (mantén pulsada la fecha) aparecen también las apps instaladas desde la tienda de Zepp, con sus iniciales en un círculo de color; el nombre de la app elegida aparece abajo. Si no se encuentran, la esfera indica dónde buscó: envíanos una foto. Toque en la fecha = calendario de Live; recuadro de iconos más marcado.",
+      "fr": "Nouveauté de test : en modifiant les raccourcis (maintenez la date), les apps installées depuis le Store Zepp apparaissent aussi, avec leurs initiales sur un cercle coloré ; le nom de l'app choisie s'affiche en bas. Si aucune app n'est trouvée, le cadran indique où il a cherché : envoyez-nous une photo. Toucher la date = calendrier de Live ; cadre des icônes plus marqué.",
+      "pt-PT": "Novidade de teste: ao editar os atalhos (mantenha a data premida) aparecem também as apps instaladas pela loja da Zepp, com as iniciais num círculo colorido; o nome da app escolhida aparece em baixo. Se não forem encontradas, o mostrador indica onde procurou: envie-nos uma foto. Toque na data = calendário do Live; quadro dos ícones mais marcado.",
+      "pt-BR": "Novidade de teste: ao editar os atalhos (segure a data) aparecem também os apps instalados pela loja da Zepp, com as iniciais num círculo colorido; o nome do app escolhido aparece embaixo. Se não forem encontrados, o mostrador indica onde procurou: mande uma foto. Toque na data = calendário do Live; quadro dos ícones mais destacado.",
+      "bg": "Тестова новост: при редакция на преките пътища (задръжте датата) се показват и приложенията от магазина на Zepp, с инициалите им върху цветен кръг; името на избраното приложение се вижда долу. Ако не се намерят, циферблатът показва къде е търсил: изпратете ни снимка. Докосване на датата = календарът на Live; по-отчетлива рамка на иконите.",
+      "tr": "Deneme özelliği: kısayolları düzenlerken (tarihe basılı tutun) Zepp mağazasından yüklenen uygulamalar da renkli bir dairede baş harfleriyle görünür; seçilen uygulamanın adı altta çıkar. Bulunamazsa kadran nerede aradığını yazar: bize fotoğraf gönderin. Tarihe dokunma = Live takvimi; daha belirgin simge çerçevesi.",
+      "de": "Testfunktion: Beim Bearbeiten der Verknüpfungen (Datum gedrückt halten) erscheinen auch die aus dem Zepp-Store installierten Apps, mit ihren Initialen auf einem farbigen Kreis; der Name der gewählten App steht unten. Werden keine gefunden, zeigt das Zifferblatt, wo es gesucht hat: schick uns ein Foto. Tippen aufs Datum = Kalender von Live; deutlicherer Symbolrahmen.",
+      "ru": "Тестовая новинка: при настройке ярлыков (удерживайте дату) появляются и приложения из магазина Zepp — с инициалами на цветном круге; название выбранного приложения видно внизу. Если приложения не найдены, циферблат покажет, где искал: пришлите нам фото. Касание даты = календарь Live; рамка значков заметнее."
      }
     }
    },
