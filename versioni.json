@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "5.05",
-    "codice": 417,
+    "versione": "5.06",
+    "codice": 418,
     "novita": {
-      "it": "Casa più veloce sugli orologi e sulla band: la pagina Dispositivi mostra subito l'ultimo elenco se Google Home è lento. Un comando che non riesce viene riprovato una volta. Con il telefono bloccato Google Home non accetta comandi: ora l'orologio lo dice («sblocca il telefono»).",
-      "en": "Faster Home on watches and the band: the Devices page shows the last list right away if Google Home is slow. A failed command is retried once. Google Home doesn't accept commands while the phone is locked: now the watch says so («unlock the phone»).",
-      "es": "Casa más rápida en relojes y pulsera: la página Dispositivos muestra enseguida la última lista si Google Home va lento. Una orden que falla se reintenta una vez. Con el teléfono bloqueado Google Home no acepta órdenes: ahora el reloj lo dice («desbloquea el teléfono»).",
-      "fr": "Maison plus rapide sur les montres et le bracelet : la page Appareils affiche tout de suite la dernière liste si Google Home est lent. Une commande qui échoue est réessayée une fois. Téléphone verrouillé, Google Home n'accepte pas de commandes : la montre le dit maintenant (« déverrouillez le téléphone »).",
-      "pt-PT": "Casa mais rápida nos relógios e na pulseira: a página Dispositivos mostra logo a última lista se o Google Home estiver lento. Um comando que falha é repetido uma vez. Com o telemóvel bloqueado o Google Home não aceita comandos: agora o relógio diz isso («desbloqueie o telemóvel»).",
-      "pt-BR": "Casa mais rápida nos relógios e na pulseira: a página Dispositivos mostra na hora a última lista se o Google Home estiver lento. Um comando que falha é repetido uma vez. Com o celular bloqueado o Google Home não aceita comandos: agora o relógio avisa («desbloqueie o celular»).",
-      "bg": "По-бърз Дом на часовниците и гривната: страницата Устройства показва веднага последния списък, ако Google Home е бавен. Неуспешна команда се опитва още веднъж. При заключен телефон Google Home не приема команди: сега часовникът го казва («отключете телефона»).",
-      "tr": "Saatlerde ve bileklikte daha hızlı Ev: Google Home yavaşsa Cihazlar sayfası son listeyi hemen gösterir. Başarısız bir komut bir kez daha denenir. Telefon kilitliyken Google Home komut kabul etmez: artık saat bunu söylüyor («telefonun kilidini açın»).",
-      "de": "Schnelleres Zuhause auf Uhren und Band: Die Seite Geräte zeigt sofort die letzte Liste, wenn Google Home langsam ist. Ein fehlgeschlagener Befehl wird einmal wiederholt. Bei gesperrtem Telefon nimmt Google Home keine Befehle an: jetzt sagt die Uhr das («Entsperre das Telefon»).",
-      "ru": "Дом быстрее на часах и браслете: если Google Home медлит, страница «Устройства» сразу показывает последний список. Неудачная команда повторяется один раз. При заблокированном телефоне Google Home не принимает команды: теперь часы об этом говорят («разблокируйте телефон»)."
+      "it": "Store: ora si installano anche i nostri quadranti per Wear OS. Prima il quadrante Natale si fermava con «app non riconosciuta».",
+      "en": "Store: our Wear OS watch faces can now be installed too. Before, the Christmas watch face stopped with an «app not recognised» error.",
+      "es": "Store: ahora también se instalan nuestras esferas para Wear OS. Antes la esfera de Navidad se detenía con el error «app no reconocida».",
+      "fr": "Store : nos cadrans pour Wear OS s'installent désormais aussi. Avant, le cadran de Noël s'arrêtait avec l'erreur « app non reconnue ».",
+      "pt-PT": "Store: agora também se instalam os nossos mostradores para Wear OS. Antes, o mostrador de Natal parava com o erro «app não reconhecida».",
+      "pt-BR": "Store: agora também dá para instalar nossos mostradores para Wear OS. Antes, o mostrador de Natal parava com o erro «app não reconhecido».",
+      "bg": "Store: вече се инсталират и нашите циферблати за Wear OS. Преди коледният циферблат спираше с грешка «неразпознато приложение».",
+      "tr": "Store: artık Wear OS kadranlarımız da yükleniyor. Önceden Noel kadranı «uygulama tanınmadı» hatasıyla duruyordu.",
+      "de": "Store: Jetzt lassen sich auch unsere Zifferblätter für Wear OS installieren. Vorher brach das Weihnachts-Zifferblatt mit dem Fehler «App nicht erkannt» ab.",
+      "ru": "Store: теперь устанавливаются и наши циферблаты для Wear OS. Раньше рождественский циферблат останавливался с ошибкой «приложение не распознано»."
     }
   },
   "orologio": {
