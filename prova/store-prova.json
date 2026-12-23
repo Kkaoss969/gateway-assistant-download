@@ -476,6 +476,43 @@
    "tipo": "quadrante"
   },
   {
+   "id": "natale",
+   "nome": "Quadrante Natale",
+   "icona": "natale-anteprima.png",
+   "versione": "0.0.1",
+   "sistemi": {
+    "amazfit": {
+     "qr": "prova/nextup-amazfit/natale/",
+     "versione": "0.0.1",
+     "desc": {
+      "it": "Quadrante di Natale per Amazfit: notte stellata con la neve che cade, ghirlanda con palline rosse e oro e un albero con le lucine che si accendono. Conto alla rovescia a Natale e a Capodanno, ora grande, data, meteo (tocca e Live te lo dice), passi, battito, batterie di orologio e telefono. Le notifiche di NextUp, NextGram e Live arrivano su un biglietto rosso e oro. Versione di prova.",
+      "en": "Christmas watch face for Amazfit: a starry night with falling snow, a garland with red and gold baubles and a tree whose lights twinkle. Countdown to Christmas and New Year, big time, date, weather (tap and Live tells you), steps, heart rate, watch and phone battery. Notifications from NextUp, NextGram and Live arrive on a red and gold tag. Test version.",
+      "es": "Esfera navideña para Amazfit: noche estrellada con nieve que cae, guirnalda con bolas rojas y doradas y un árbol con lucecitas que se encienden. Cuenta atrás para Navidad y Año Nuevo, hora grande, fecha, tiempo (tócalo y Live te lo dice), pasos, pulso, batería del reloj y del teléfono. Las notificaciones de NextUp, NextGram y Live llegan en una tarjeta roja y dorada. Versión de prueba.",
+      "fr": "Cadran de Noël pour Amazfit : nuit étoilée avec la neige qui tombe, guirlande avec des boules rouges et dorées et un sapin dont les lumières scintillent. Compte à rebours jusqu'à Noël et au Nouvel An, grande heure, date, météo (touchez et Live vous la dit), pas, pouls, batterie de la montre et du téléphone. Les notifications de NextUp, NextGram et Live arrivent sur une étiquette rouge et or. Version de test.",
+      "pt-PT": "Mostrador de Natal para Amazfit: noite estrelada com neve a cair, grinalda com bolas vermelhas e douradas e uma árvore com luzinhas que acendem. Contagem decrescente para o Natal e o Ano Novo, horas grandes, data, tempo (toque e o Live diz-lho), passos, batimento, bateria do relógio e do telefone. As notificações do NextUp, NextGram e Live chegam num cartão vermelho e dourado. Versão de teste.",
+      "pt-BR": "Mostrador de Natal para Amazfit: noite estrelada com neve caindo, guirlanda com bolas vermelhas e douradas e uma árvore com luzinhas que acendem. Contagem regressiva para o Natal e o Ano Novo, hora grande, data, clima (toque e o Live fala), passos, batimentos, bateria do relógio e do celular. As notificações do NextUp, NextGram e Live chegam num cartão vermelho e dourado. Versão de teste.",
+      "bg": "Коледен циферблат за Amazfit: звездна нощ с падащ сняг, венец с червени и златни топки и елха със светлинки. Обратно броене до Коледа и Нова година, голям час, дата, време (докоснете и Live ще го каже), стъпки, пулс, батерия на часовника и на телефона. Известията от NextUp, NextGram и Live идват върху червено-златна картичка. Тестова версия.",
+      "tr": "Amazfit için Noel kadranı: kar yağan yıldızlı gece, kırmızı ve altın toplarla çelenk ve ışıkları yanıp sönen bir ağaç. Noel ve yılbaşına geri sayım, büyük saat, tarih, hava durumu (dokunun, Live söylesin), adım, nabız, saat ve telefon pili. NextUp, NextGram ve Live bildirimleri kırmızı-altın bir kartta gelir. Test sürümü.",
+      "de": "Weihnachts-Zifferblatt für Amazfit: Sternennacht mit fallendem Schnee, ein Kranz mit roten und goldenen Kugeln und ein Baum mit funkelnden Lichtern. Countdown bis Weihnachten und Neujahr, große Uhrzeit, Datum, Wetter (antippen und Live sagt es), Schritte, Puls, Akku der Uhr und des Telefons. Benachrichtigungen von NextUp, NextGram und Live kommen auf einem rot-goldenen Kärtchen. Testversion.",
+      "ru": "Рождественский циферблат для Amazfit: звёздная ночь с падающим снегом, венок с красными и золотыми шарами и ёлка с мерцающими огоньками. Обратный отсчёт до Рождества и Нового года, крупное время, дата, погода (нажмите, и Live её озвучит), шаги, пульс, батарея часов и телефона. Уведомления NextUp, NextGram и Live приходят на красно-золотой открытке. Тестовая версия."
+     },
+     "novita": {
+      "it": "Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
+      "en": "WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
+      "es": "Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
+      "fr": "Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
+      "pt-PT": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "pt-BR": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "bg": "Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
+      "tr": "WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
+      "de": "WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
+      "ru": "Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
+     }
+    }
+   },
+   "tipo": "quadrante"
+  },
+  {
    "id": "nextgram",
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
