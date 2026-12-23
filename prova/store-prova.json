@@ -534,11 +534,11 @@
    "id": "pannello",
    "nome": "Quadrante Pannello",
    "icona": "pannello-anteprima.png",
-   "versione": "0.0.6",
+   "versione": "0.0.7",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pannello/",
-     "versione": "0.0.6",
+     "versione": "0.0.7",
      "desc": {
       "it": "Quadrante a pannello per Amazfit: giorno, ora con i secondi, scheda della data, meteo (tocca e Live te lo dice), batterie di orologio e telefono e un pannello con 6 collegamenti. I collegamenti li scegli tu: tieni premuta la data, poi tocca le icone per cambiarle (NextUp, NextGram, Live, Cronologia, battito, meteo, attività, sveglia, sonno, SpO2). Le notifiche di NextUp, NextGram e Live compaiono nel pannello. Versione di prova.",
       "en": "Panel watch face for Amazfit: day, time with seconds, date card, weather (tap and Live tells you), watch and phone battery and a panel with 6 shortcuts. You choose the shortcuts: hold the date, then tap the icons to change them (NextUp, NextGram, Live, History, heart rate, weather, activity, alarm, sleep, SpO2). Notifications from NextUp, NextGram and Live appear in the panel. Test version.",
