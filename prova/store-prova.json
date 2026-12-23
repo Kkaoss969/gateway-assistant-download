@@ -516,11 +516,11 @@
    "id": "pannello",
    "nome": "Quadrante Pannello",
    "icona": "pannello-anteprima.png",
-   "versione": "0.0.2",
+   "versione": "0.0.3",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pannello/",
-     "versione": "0.0.2",
+     "versione": "0.0.3",
      "desc": {
       "it": "Quadrante a pannello per Amazfit: giorno, ora con i secondi, scheda della data, meteo (tocca e Live te lo dice), batterie di orologio e telefono e un pannello con 6 collegamenti. I collegamenti li scegli tu: tieni premuta la data, poi tocca le icone per cambiarle (NextUp, NextGram, Live, Cronologia, battito, meteo, attività, sveglia, sonno, SpO2). Le notifiche di NextUp, NextGram e Live compaiono nel pannello. Versione di prova.",
       "en": "Panel watch face for Amazfit: day, time with seconds, date card, weather (tap and Live tells you), watch and phone battery and a panel with 6 shortcuts. You choose the shortcuts: hold the date, then tap the icons to change them (NextUp, NextGram, Live, History, heart rate, weather, activity, alarm, sleep, SpO2). Notifications from NextUp, NextGram and Live appear in the panel. Test version.",
@@ -534,16 +534,16 @@
       "ru": "Циферблат с панелью для Amazfit: день, время с секундами, карточка даты, погода (нажмите, и Live её озвучит), батарея часов и телефона и панель с 6 ярлыками. Ярлыки выбираете вы: удерживайте дату, затем касайтесь значков, чтобы сменить их (NextUp, NextGram, Live, История, пульс, погода, активность, будильник, сон, SpO2). Уведомления NextUp, NextGram и Live появляются в панели. Тестовая версия."
      },
      "novita": {
-      "it": "Meteo animato in alto sopra l'ora con città e regione, battito sotto la data, AOD con tutti gli elementi attenuati.",
-      "en": "Animated weather at the top above the time with city and region, heart rate under the date, AOD with every element dimmed.",
-      "es": "Tiempo animado arriba sobre la hora con ciudad y región, pulso bajo la fecha, AOD con todos los elementos atenuados.",
-      "fr": "Météo animée en haut au-dessus de l'heure avec ville et région, fréquence cardiaque sous la date, AOD avec tous les éléments atténués.",
-      "pt-PT": "Meteorologia animada no topo, acima da hora, com cidade e região, ritmo cardíaco por baixo da data, AOD com todos os elementos atenuados.",
-      "pt-BR": "Clima animado no topo, acima da hora, com cidade e região, batimentos abaixo da data, AOD com todos os elementos atenuados.",
-      "bg": "Анимирано време горе над часа с град и регион, пулс под датата, AOD с всички елементи приглушени.",
-      "tr": "Saatin üstünde şehir ve bölgeyle animasyonlu hava durumu, tarihin altında nabız, tüm öğeleri soluk AOD.",
-      "de": "Animiertes Wetter oben über der Uhrzeit mit Stadt und Region, Puls unter dem Datum, AOD mit allen Elementen gedimmt.",
-      "ru": "Анимированная погода вверху над временем с городом и регионом, пульс под датой, AOD со всеми элементами в приглушённом виде."
+      "it": "Tocca la scheda della data per aprire il calendario di Live (se Live è sull'orologio); tienila premuta per scegliere i collegamenti. Meteo animato in alto, battito sotto la data, AOD con tutti gli elementi attenuati.",
+      "en": "Tap the date card to open Live's calendar (if Live is on the watch); hold it to choose the shortcuts. Animated weather at the top, heart rate under the date, AOD with every element dimmed.",
+      "es": "Toca la tarjeta de la fecha para abrir el calendario de Live (si Live está en el reloj); mantenla pulsada para elegir los accesos. Tiempo animado arriba, pulso bajo la fecha, AOD con todos los elementos atenuados.",
+      "fr": "Touchez la carte de la date pour ouvrir le calendrier de Live (si Live est sur la montre) ; maintenez-la pour choisir les raccourcis. Météo animée en haut, pouls sous la date, AOD avec tous les éléments atténués.",
+      "pt-PT": "Toque no cartão da data para abrir o calendário do Live (se o Live estiver no relógio); mantenha-o premido para escolher os atalhos. Tempo animado no topo, batimento por baixo da data, AOD com todos os elementos atenuados.",
+      "pt-BR": "Toque no cartão da data para abrir o calendário do Live (se o Live estiver no relógio); segure para escolher os atalhos. Clima animado no topo, batimentos abaixo da data, AOD com todos os elementos atenuados.",
+      "bg": "Докоснете картата с датата, за да отворите календара на Live (ако Live е на часовника); задръжте я, за да изберете преките пътища. Анимирано време горе, пулс под датата, AOD с всички елементи приглушени.",
+      "tr": "Live takvimini açmak için tarih kartına dokunun (Live saatte yüklüyse); kısayolları seçmek için basılı tutun. Üstte animasyonlu hava durumu, tarihin altında nabız, tüm öğeleri soluk AOD.",
+      "de": "Tippe auf die Datumskarte, um den Kalender von Live zu öffnen (wenn Live auf der Uhr ist); halte sie gedrückt, um die Verknüpfungen zu wählen. Animiertes Wetter oben, Puls unter dem Datum, AOD mit allen Elementen gedimmt.",
+      "ru": "Нажмите на карточку даты, чтобы открыть календарь Live (если Live есть на часах); удерживайте её, чтобы выбрать ярлыки. Анимированная погода вверху, пульс под датой, AOD со всеми элементами в приглушённом виде."
      }
     }
    },
