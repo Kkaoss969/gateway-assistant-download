@@ -513,6 +513,43 @@
    "tipo": "quadrante"
   },
   {
+   "id": "pannello",
+   "nome": "Quadrante Pannello",
+   "icona": "pannello-anteprima.png",
+   "versione": "0.0.1",
+   "sistemi": {
+    "amazfit": {
+     "qr": "prova/nextup-amazfit/pannello/",
+     "versione": "0.0.1",
+     "desc": {
+      "it": "Quadrante a pannello per Amazfit: giorno, ora con i secondi, scheda della data, meteo (tocca e Live te lo dice), batterie di orologio e telefono e un pannello con 6 collegamenti. I collegamenti li scegli tu: tieni premuta la data, poi tocca le icone per cambiarle (NextUp, NextGram, Live, Cronologia, battito, meteo, attività, sveglia, sonno, SpO2). Le notifiche di NextUp, NextGram e Live compaiono nel pannello. Versione di prova.",
+      "en": "Panel watch face for Amazfit: day, time with seconds, date card, weather (tap and Live tells you), watch and phone battery and a panel with 6 shortcuts. You choose the shortcuts: hold the date, then tap the icons to change them (NextUp, NextGram, Live, History, heart rate, weather, activity, alarm, sleep, SpO2). Notifications from NextUp, NextGram and Live appear in the panel. Test version.",
+      "es": "Esfera con panel para Amazfit: día, hora con segundos, tarjeta de la fecha, tiempo (tócalo y Live te lo dice), batería del reloj y del teléfono y un panel con 6 accesos. Los accesos los eliges tú: mantén pulsada la fecha y toca los iconos para cambiarlos (NextUp, NextGram, Live, Historial, pulso, tiempo, actividad, alarma, sueño, SpO2). Las notificaciones de NextUp, NextGram y Live aparecen en el panel. Versión de prueba.",
+      "fr": "Cadran à panneau pour Amazfit : jour, heure avec secondes, carte de la date, météo (touchez et Live vous la dit), batterie de la montre et du téléphone et un panneau avec 6 raccourcis. Vous choisissez les raccourcis : maintenez la date, puis touchez les icônes pour les changer (NextUp, NextGram, Live, Historique, pouls, météo, activité, alarme, sommeil, SpO2). Les notifications de NextUp, NextGram et Live s'affichent dans le panneau. Version de test.",
+      "pt-PT": "Mostrador com painel para Amazfit: dia, horas com segundos, cartão da data, tempo (toque e o Live diz-lho), bateria do relógio e do telefone e um painel com 6 atalhos. Os atalhos escolhe-os você: mantenha a data premida e toque nos ícones para os mudar (NextUp, NextGram, Live, Histórico, batimento, tempo, atividade, alarme, sono, SpO2). As notificações do NextUp, NextGram e Live aparecem no painel. Versão de teste.",
+      "pt-BR": "Mostrador com painel para Amazfit: dia, hora com segundos, cartão da data, clima (toque e o Live fala), bateria do relógio e do celular e um painel com 6 atalhos. Você escolhe os atalhos: segure a data e toque nos ícones para trocar (NextUp, NextGram, Live, Histórico, batimentos, clima, atividade, alarme, sono, SpO2). As notificações do NextUp, NextGram e Live aparecem no painel. Versão de teste.",
+      "bg": "Циферблат с панел за Amazfit: ден, час със секунди, карта с датата, време (докоснете и Live ще го каже), батерия на часовника и телефона и панел с 6 преки пътя. Пътищата ги избирате вие: задръжте датата и докоснете иконите, за да ги смените (NextUp, NextGram, Live, История, пулс, време, активност, будилник, сън, SpO2). Известията от NextUp, NextGram и Live се показват в панела. Тестова версия.",
+      "tr": "Amazfit için panelli kadran: gün, saniyeli saat, tarih kartı, hava durumu (dokunun, Live söylesin), saat ve telefon pili ve 6 kısayollu bir panel. Kısayolları siz seçersiniz: tarihe basılı tutun, sonra değiştirmek için simgelere dokunun (NextUp, NextGram, Live, Geçmiş, nabız, hava, aktivite, alarm, uyku, SpO2). NextUp, NextGram ve Live bildirimleri panelde görünür. Test sürümü.",
+      "de": "Panel-Zifferblatt für Amazfit: Tag, Uhrzeit mit Sekunden, Datumskarte, Wetter (antippen und Live sagt es), Akku von Uhr und Telefon und ein Panel mit 6 Verknüpfungen. Die Verknüpfungen wählst du selbst: Datum gedrückt halten, dann die Symbole antippen, um sie zu ändern (NextUp, NextGram, Live, Verlauf, Puls, Wetter, Aktivität, Wecker, Schlaf, SpO2). Benachrichtigungen von NextUp, NextGram und Live erscheinen im Panel. Testversion.",
+      "ru": "Циферблат с панелью для Amazfit: день, время с секундами, карточка даты, погода (нажмите, и Live её озвучит), батарея часов и телефона и панель с 6 ярлыками. Ярлыки выбираете вы: удерживайте дату, затем касайтесь значков, чтобы сменить их (NextUp, NextGram, Live, История, пульс, погода, активность, будильник, сон, SpO2). Уведомления NextUp, NextGram и Live появляются в панели. Тестовая версия."
+     },
+     "novita": {
+      "it": "Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
+      "en": "WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
+      "es": "Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
+      "fr": "Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
+      "pt-PT": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "pt-BR": "Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
+      "bg": "Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
+      "tr": "WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
+      "de": "WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
+      "ru": "Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
+     }
+    }
+   },
+   "tipo": "quadrante"
+  },
+  {
    "id": "nextgram",
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
