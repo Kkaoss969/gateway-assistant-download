@@ -41,7 +41,7 @@
     },
     "amazfit": {
      "qr": true,
-     "versione": "1.3.104",
+     "versione": "1.3.105",
      "desc": {
       "it": "L'assistente vocale sull'orologio Amazfit (Zepp OS): domande con Gemini, casa, messaggi, sveglie del telefono e avvisi.",
       "en": "The voice assistant on the Amazfit watch (Zepp OS): questions with Gemini, home, messages, phone alarms and alerts.",
@@ -55,16 +55,16 @@
       "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."
      },
      "novita": {
-      "it": "Notifiche sul quadrante più affidabili: Live tiene meno dati sull'orologio, così le notifiche non spariscono più. «Dimmi il meteo»: toccando l'icona del meteo sul quadrante NextUp, Live dice il meteo di oggi senza aprire schermate.",
-      "en": "More reliable watch-face notifications: Live keeps less data on the watch, so notifications no longer disappear. «Tell me the weather»: tap the weather icon on the NextUp watch face and Live says today's weather without opening any screen.",
-      "es": "Notificaciones en la esfera más fiables: Live guarda menos datos en el reloj, así las notificaciones ya no desaparecen. «Dime el tiempo»: al tocar el icono del tiempo en la esfera NextUp, Live dice el tiempo de hoy sin abrir pantallas.",
-      "fr": "Notifications sur le cadran plus fiables : Live garde moins de données sur la montre, les notifications ne disparaissent plus. « Dis-moi la météo » : en touchant l'icône météo sur le cadran NextUp, Live dit la météo du jour sans ouvrir d'écran.",
-      "pt-PT": "Notificações no mostrador mais fiáveis: o Live guarda menos dados no relógio, assim as notificações já não desaparecem. «Diz-me o tempo»: ao tocar no ícone do tempo no mostrador NextUp, o Live diz o tempo de hoje sem abrir ecrãs.",
-      "pt-BR": "Notificações no mostrador mais confiáveis: o Live guarda menos dados no relógio, assim as notificações não somem mais. «Me diga o tempo»: tocando no ícone do tempo no mostrador NextUp, o Live fala a previsão de hoje sem abrir telas.",
-      "bg": "По-надеждни известия на циферблата: Live пази по-малко данни на часовника и известията вече не изчезват. «Кажи ми времето»: при докосване на иконата за времето на циферблата NextUp Live казва времето за днес, без да отваря екрани.",
-      "tr": "Saat kadranında daha güvenilir bildirimler: Live saatte daha az veri tutuyor, bildirimler artık kaybolmuyor. «Hava durumunu söyle»: NextUp kadranında hava durumu simgesine dokununca Live, ekran açmadan bugünün havasını söyler.",
-      "de": "Zuverlässigere Benachrichtigungen auf dem Zifferblatt: Live speichert weniger Daten auf der Uhr, Benachrichtigungen verschwinden nicht mehr. «Sag mir das Wetter»: Tippst du auf dem NextUp-Zifferblatt auf das Wettersymbol, sagt Live das heutige Wetter, ohne einen Bildschirm zu öffnen.",
-      "ru": "Более надёжные уведомления на циферблате: Live хранит меньше данных на часах, уведомления больше не пропадают. «Скажи погоду»: нажмите на значок погоды на циферблате NextUp, и Live скажет погоду на сегодня, не открывая экранов."
+      "it": "Le impostazioni di Live non si azzerano più da sole dopo un messaggio con foto: l'anteprima per il quadrante ora sta in uno spazio a parte e i dati di Live restano piccoli.",
+      "en": "Live settings no longer reset by themselves after a message with a photo: the watch face preview is now kept in a separate space and Live's data stays small.",
+      "es": "Los ajustes de Live ya no se borran solos tras un mensaje con foto: la vista previa para la esfera ahora está en un espacio aparte y los datos de Live se quedan pequeños.",
+      "fr": "Les réglages de Live ne se réinitialisent plus tout seuls après un message avec photo : l'aperçu pour le cadran est maintenant rangé à part et les données de Live restent petites.",
+      "pt-PT": "As definições do Live já não se apagam sozinhas depois de uma mensagem com foto: a pré-visualização para o mostrador fica agora num espaço à parte e os dados do Live ficam pequenos.",
+      "pt-BR": "As configurações do Live não se apagam mais sozinhas depois de uma mensagem com foto: a prévia para o mostrador agora fica num espaço separado e os dados do Live ficam pequenos.",
+      "bg": "Настройките на Live вече не се нулират сами след съобщение със снимка: прегледът за циферблата вече е на отделно място и данните на Live остават малки.",
+      "tr": "Live ayarları artık fotoğraflı bir mesajdan sonra kendi kendine sıfırlanmıyor: kadran önizlemesi artık ayrı bir yerde duruyor ve Live verileri küçük kalıyor.",
+      "de": "Die Einstellungen von Live setzen sich nach einer Nachricht mit Foto nicht mehr von selbst zurück: Die Vorschau für das Zifferblatt liegt jetzt in einem eigenen Bereich und die Daten von Live bleiben klein.",
+      "ru": "Настройки Live больше не сбрасываются сами после сообщения с фото: превью для циферблата теперь хранится отдельно, и данные Live остаются небольшими."
      }
     },
     "harmony": {
