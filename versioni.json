@@ -18,16 +18,16 @@
   "orologio": {
     "versione": "1.3.104",
     "novita": {
-      "it": "Notifiche sul quadrante più affidabili: Live tiene meno dati sull'orologio, così le notifiche non spariscono più.",
-      "en": "More reliable watch-face notifications: Live keeps less data on the watch, so notifications no longer disappear.",
-      "es": "Notificaciones en la esfera más fiables: Live guarda menos datos en el reloj, así las notificaciones ya no desaparecen.",
-      "fr": "Notifications sur le cadran plus fiables : Live garde moins de données sur la montre, les notifications ne disparaissent plus.",
-      "pt-PT": "Notificações no mostrador mais fiáveis: o Live guarda menos dados no relógio, assim as notificações já não desaparecem.",
-      "pt-BR": "Notificações no mostrador mais confiáveis: o Live guarda menos dados no relógio, assim as notificações não somem mais.",
-      "bg": "По-надеждни известия на циферблата: Live пази по-малко данни на часовника и известията вече не изчезват.",
-      "tr": "Saat kadranında daha güvenilir bildirimler: Live saatte daha az veri tutuyor, bildirimler artık kaybolmuyor.",
-      "de": "Zuverlässigere Benachrichtigungen auf dem Zifferblatt: Live speichert weniger Daten auf der Uhr, Benachrichtigungen verschwinden nicht mehr.",
-      "ru": "Более надёжные уведомления на циферблате: Live хранит меньше данных на часах, уведомления больше не пропадают."
+      "it": "Le impostazioni di Live non si azzerano più da sole dopo un messaggio con foto: l'anteprima per il quadrante ora sta in uno spazio a parte e i dati di Live restano piccoli.",
+      "en": "Live settings no longer reset by themselves after a message with a photo: the watch face preview is now kept in a separate space and Live's data stays small.",
+      "es": "Los ajustes de Live ya no se borran solos tras un mensaje con foto: la vista previa para la esfera ahora está en un espacio aparte y los datos de Live se quedan pequeños.",
+      "fr": "Les réglages de Live ne se réinitialisent plus tout seuls après un message avec photo : l'aperçu pour le cadran est maintenant rangé à part et les données de Live restent petites.",
+      "pt-PT": "As definições do Live já não se apagam sozinhas depois de uma mensagem com foto: a pré-visualização para o mostrador fica agora num espaço à parte e os dados do Live ficam pequenos.",
+      "pt-BR": "As configurações do Live não se apagam mais sozinhas depois de uma mensagem com foto: a prévia para o mostrador agora fica num espaço separado e os dados do Live ficam pequenos.",
+      "bg": "Настройките на Live вече не се нулират сами след съобщение със снимка: прегледът за циферблата вече е на отделно място и данните на Live остават малки.",
+      "tr": "Live ayarları artık fotoğraflı bir mesajdan sonra kendi kendine sıfırlanmıyor: kadran önizlemesi artık ayrı bir yerde duruyor ve Live verileri küçük kalıyor.",
+      "de": "Die Einstellungen von Live setzen sich nach einer Nachricht mit Foto nicht mehr von selbst zurück: Die Vorschau für das Zifferblatt liegt jetzt in einem eigenen Bereich und die Daten von Live bleiben klein.",
+      "ru": "Настройки Live больше не сбрасываются сами после сообщения с фото: превью для циферблата теперь хранится отдельно, и данные Live остаются небольшими."
     }
   },
   "orologioLive": {
