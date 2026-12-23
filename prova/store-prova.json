@@ -479,11 +479,11 @@
    "id": "natale",
    "nome": "Quadrante Natale",
    "icona": "natale-anteprima.png",
-   "versione": "0.0.1",
+   "versione": "0.0.2",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/natale/",
-     "versione": "0.0.1",
+     "versione": "0.0.2",
      "desc": {
       "it": "Quadrante di Natale per Amazfit: notte stellata con la neve che cade, ghirlanda con palline rosse e oro e un albero con le lucine che si accendono. Conto alla rovescia a Natale e a Capodanno, ora grande, data, meteo (tocca e Live te lo dice), passi, battito, batterie di orologio e telefono. Le notifiche di NextUp, NextGram e Live arrivano su un biglietto rosso e oro. Versione di prova.",
       "en": "Christmas watch face for Amazfit: a starry night with falling snow, a garland with red and gold baubles and a tree whose lights twinkle. Countdown to Christmas and New Year, big time, date, weather (tap and Live tells you), steps, heart rate, watch and phone battery. Notifications from NextUp, NextGram and Live arrive on a red and gold tag. Test version.",
