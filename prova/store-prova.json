@@ -331,11 +331,11 @@
    "id": "pujiemulti",
    "nome": "Quadrante Pujie Multi",
    "icona": "pujie-multi.png",
-   "versione": "0.0.6",
+   "versione": "0.0.7",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujiemulti/",
-     "versione": "0.0.6",
+     "versione": "0.0.7",
      "desc": {
       "it": "Come il quadrante NextUp Pujie, ma multicolore: toccando la data cambi il colore di tacche, scritte, arco e ora (rosso, arancio, giallo, verde, azzurro, viola). Batteria del telefono più grande, simbolo rosso quando il Bluetooth è scollegato, città e regione del meteo sotto l'ora. Versione di prova.",
       "en": "Like the NextUp Pujie watch face, but multicolour: tap the date to change the colour of ticks, labels, arc and time (red, orange, yellow, green, light blue, purple). Bigger phone battery, red symbol when Bluetooth is disconnected, weather city and region below the time. Test version.",
@@ -349,16 +349,16 @@
       "ru": "Как циферблат NextUp Pujie, но разноцветный: касанием даты меняешь цвет делений, надписей, дуги и времени (красный, оранжевый, жёлтый, зелёный, голубой, фиолетовый). Крупнее батарея телефона, красный значок при отключённом Bluetooth, город и регион погоды под временем. Тестовая версия."
      },
      "novita": {
-      "it": "Notifiche delle app (calendario, posta…): in alto solo il nome dell'app e il titolo intero nel messaggio, non più tagliato. Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
-      "en": "App notifications (calendar, mail…): only the app name at the top and the full title in the message, no longer cut off. WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
-      "es": "Notificaciones de las apps (calendario, correo…): arriba solo el nombre de la app y el título completo en el mensaje, ya sin cortarse. Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
-      "fr": "Notifications des apps (agenda, e-mail…) : en haut seulement le nom de l'app et le titre entier dans le message, qui n'est plus coupé. Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
-      "pt-PT": "Notificações das apps (calendário, correio…): em cima só o nome da app e o título completo na mensagem, já sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "pt-BR": "Notificações dos apps (calendário, e-mail…): em cima só o nome do app e o título completo na mensagem, sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "bg": "Известия от приложенията (календар, поща…): горе само името на приложението, а цялото заглавие е в съобщението и вече не се отрязва. Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
-      "tr": "Uygulama bildirimleri (takvim, e-posta…): üstte yalnızca uygulamanın adı, başlığın tamamı mesajda; artık kesilmiyor. WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
-      "de": "App-Benachrichtigungen (Kalender, Mail…): oben nur der App-Name, der ganze Titel steht in der Nachricht und wird nicht mehr abgeschnitten. WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
-      "ru": "Уведомления приложений (календарь, почта…): вверху только название приложения, а полный заголовок — в сообщении и больше не обрезается. Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
+      "it": "Lo schermo sempre acceso (AOD) segue il colore scelto: ora anche le tacche, la scritta «Amazfit» e l'arco in basso.",
+      "en": "The always-on display (AOD) follows the chosen color: now also the ticks, the “Amazfit” text and the arc at the bottom.",
+      "es": "La pantalla siempre activa (AOD) sigue el color elegido: ahora también las marcas, el texto «Amazfit» y el arco de abajo.",
+      "fr": "L'écran toujours actif (AOD) suit la couleur choisie : maintenant aussi les repères, le texte « Amazfit » et l'arc du bas.",
+      "pt-PT": "O ecrã sempre ligado (AOD) segue a cor escolhida: agora também os traços, o texto «Amazfit» e o arco em baixo.",
+      "pt-BR": "A tela sempre ativa (AOD) segue a cor escolhida: agora também os traços, o texto “Amazfit” e o arco embaixo.",
+      "bg": "Постоянно включеният екран (AOD) следва избрания цвят: вече и чертичките, надписът „Amazfit“ и дъгата долу.",
+      "tr": "Her zaman açık ekran (AOD) seçilen rengi izliyor: artık çizgiler, “Amazfit” yazısı ve alttaki yay da.",
+      "de": "Das Always-on-Display (AOD) folgt der gewählten Farbe: jetzt auch die Striche, der Schriftzug „Amazfit“ und der Bogen unten.",
+      "ru": "Постоянно включённый экран (AOD) повторяет выбранный цвет: теперь и деления, надпись «Amazfit» и дуга внизу."
      }
     }
    },
