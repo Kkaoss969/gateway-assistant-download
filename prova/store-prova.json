@@ -479,7 +479,7 @@
    "id": "natale",
    "nome": "Quadrante Natale",
    "icona": "natale-anteprima.png",
-   "versione": "0.0.2",
+   "versione": "0.0.3",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/natale/",
@@ -512,8 +512,8 @@
     "wear": {
      "file": "QuadranteNataleWear.apk",
      "pkg": "it.gemini.quadrante.natale",
-     "versione": "0.0.2",
-     "codice": 2,
+     "versione": "0.0.3",
+     "codice": 3,
      "desc": {
       "it": "Il quadrante di Natale per Wear OS (Wear OS 5 o successivo): notte con la neve che cade, ghirlanda con le palline che cambiano colore, albero con le lucine, conto alla rovescia a Natale e a Capodanno, ora, data, meteo, passi, battito e batteria. Le notifiche di Live compaiono nel biglietto rosso (complicazione di Live Assistant); a destra dell'albero una complicazione a scelta, per esempio la batteria del telefono. Dopo l'installazione: tieni premuto il quadrante sull'orologio e scegli «Natale». Versione di prova.",
       "en": "The Christmas watch face for Wear OS (Wear OS 5 or later): snowy night, garland with colour-changing baubles, tree with lights, countdown to Christmas and New Year, time, date, weather, steps, heart rate and battery. Live notifications appear in the red card (Live Assistant complication); right of the tree, a complication of your choice, for example the phone battery. After installing: long-press the watch face and choose «Natale». Test version.",
@@ -527,16 +527,16 @@
       "ru": "Рождественский циферблат для Wear OS (Wear OS 5 или новее): снежная ночь, гирлянда с шарами, меняющими цвет, ёлка с огоньками, обратный отсчёт до Рождества и Нового года, время, дата, погода, шаги, пульс и батарея. Уведомления Live появляются в красной карточке (усложнение Live Assistant); справа от ёлки — усложнение на выбор, например батарея телефона. После установки: удерживайте циферблат и выберите «Natale». Тестовая версия."
      },
      "novita": {
-      "it": "Scritta in alto più corta, che non tocca più la ghirlanda. Icone di passi, battito e batteria più grandi.",
-      "en": "Shorter text at the top, no longer touching the garland. Larger steps, heart rate and battery icons.",
-      "es": "Texto de arriba más corto, ya no toca la guirnalda. Iconos de pasos, pulso y batería más grandes.",
-      "fr": "Texte du haut plus court, il ne touche plus la guirlande. Icônes des pas, du pouls et de la batterie plus grandes.",
-      "pt-PT": "Texto de cima mais curto, já não toca na grinalda. Ícones de passos, batimento e bateria maiores.",
-      "pt-BR": "Texto de cima mais curto, não encosta mais na guirlanda. Ícones de passos, batimentos e bateria maiores.",
-      "bg": "По-къс текст горе, който вече не докосва гирляндата. По-големи икони за крачки, пулс и батерия.",
-      "tr": "Üstteki yazı kısaldı, artık çelenge değmiyor. Adım, nabız ve pil simgeleri büyüdü.",
-      "de": "Kürzerer Text oben, der die Girlande nicht mehr berührt. Größere Symbole für Schritte, Puls und Akku.",
-      "ru": "Надпись сверху короче и больше не касается гирлянды. Значки шагов, пульса и батареи крупнее."
+      "it": "Corretta la scritta «Error» che compariva in alto il 24 dicembre.",
+      "en": "Fixed the “Error” text shown at the top on 24 December.",
+      "es": "Corregido el texto «Error» que aparecía arriba el 24 de diciembre.",
+      "fr": "Corrigé le texte « Error » affiché en haut le 24 décembre.",
+      "pt-PT": "Corrigido o texto «Error» que aparecia em cima a 24 de dezembro.",
+      "pt-BR": "Corrigido o texto “Error” que aparecia no topo em 24 de dezembro.",
+      "bg": "Поправен е надписът „Error“, който се показваше горе на 24 декември.",
+      "tr": "24 Aralık'ta üstte görünen “Error” yazısı düzeltildi.",
+      "de": "Der Text „Error“ oben am 24. Dezember ist behoben.",
+      "ru": "Исправлена надпись «Error», появлявшаяся сверху 24 декабря."
      }
     }
    },
