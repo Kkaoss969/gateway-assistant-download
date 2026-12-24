@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "5.06",
-    "codice": 418,
+    "versione": "5.07",
+    "codice": 419,
     "novita": {
-      "it": "Store: ora si installano anche i nostri quadranti per Wear OS. Prima il quadrante Natale si fermava con «app non riconosciuta».",
-      "en": "Store: our Wear OS watch faces can now be installed too. Before, the Christmas watch face stopped with an «app not recognised» error.",
-      "es": "Store: ahora también se instalan nuestras esferas para Wear OS. Antes la esfera de Navidad se detenía con el error «app no reconocida».",
-      "fr": "Store : nos cadrans pour Wear OS s'installent désormais aussi. Avant, le cadran de Noël s'arrêtait avec l'erreur « app non reconnue ».",
-      "pt-PT": "Store: agora também se instalam os nossos mostradores para Wear OS. Antes, o mostrador de Natal parava com o erro «app não reconhecida».",
-      "pt-BR": "Store: agora também dá para instalar nossos mostradores para Wear OS. Antes, o mostrador de Natal parava com o erro «app não reconhecido».",
-      "bg": "Store: вече се инсталират и нашите циферблати за Wear OS. Преди коледният циферблат спираше с грешка «неразпознато приложение».",
-      "tr": "Store: artık Wear OS kadranlarımız da yükleniyor. Önceden Noel kadranı «uygulama tanınmadı» hatasıyla duruyordu.",
-      "de": "Store: Jetzt lassen sich auch unsere Zifferblätter für Wear OS installieren. Vorher brach das Weihnachts-Zifferblatt mit dem Fehler «App nicht erkannt» ab.",
-      "ru": "Store: теперь устанавливаются и наши циферблаты для Wear OS. Раньше рождественский циферблат останавливался с ошибкой «приложение не распознано»."
+      "it": "Interfaccia in serbo. Live non chiude più gli avvisi di NextUp e NextGram sull'Amazfit. I messaggi WhatsApp mandati da una lista broadcast arrivano nella chat di chi scrive. Dalla Band: Rispondi anche senza WhatsApp diretto, «A che altitudine mi trovo?» e domande «vicino a me» con la posizione del telefono.",
+      "en": "Interface in Serbian. Live no longer closes NextUp and NextGram alerts on the Amazfit. WhatsApp messages sent from a broadcast list now arrive in the sender's chat. From the Band: Reply also without direct WhatsApp, “What altitude am I at?” and “near me” questions using the phone's location.",
+      "es": "Interfaz en serbio. Live ya no cierra los avisos de NextUp y NextGram en el Amazfit. Los mensajes de WhatsApp enviados desde una lista de difusión llegan al chat de quien escribe. Desde la Band: Responder también sin WhatsApp directo, «¿A qué altitud estoy?» y preguntas «cerca de mí» con la ubicación del teléfono.",
+      "fr": "Interface en serbe. Live ne ferme plus les alertes de NextUp et NextGram sur l'Amazfit. Les messages WhatsApp envoyés depuis une liste de diffusion arrivent dans la discussion de l'expéditeur. Depuis la Band : Répondre même sans WhatsApp direct, « À quelle altitude suis-je ? » et questions « près de moi » avec la position du téléphone.",
+      "pt-PT": "Interface em sérvio. O Live já não fecha os avisos do NextUp e do NextGram no Amazfit. As mensagens de WhatsApp enviadas de uma lista de difusão chegam à conversa de quem escreve. Na Band: Responder também sem WhatsApp direto, «A que altitude estou?» e perguntas «perto de mim» com a localização do telemóvel.",
+      "pt-BR": "Interface em sérvio. O Live não fecha mais os avisos do NextUp e do NextGram no Amazfit. As mensagens de WhatsApp enviadas de uma lista de transmissão chegam na conversa de quem escreve. Na Band: Responder também sem WhatsApp direto, “A que altitude estou?” e perguntas “perto de mim” com a localização do celular.",
+      "bg": "Интерфейс на сръбски. Live вече не затваря известията на NextUp и NextGram на Amazfit. Съобщенията в WhatsApp, изпратени от списък за разпространение, идват в чата на подателя. От Band: отговор и без директен WhatsApp, «На каква надморска височина се намирам?» и въпроси «близо до мен» с местоположението на телефона.",
+      "tr": "Sırpça arayüz. Live artık Amazfit'te NextUp ve NextGram uyarılarını kapatmıyor. Toplu mesaj listesinden gönderilen WhatsApp mesajları gönderenin sohbetine geliyor. Band'den: doğrudan WhatsApp olmadan da yanıtlama, rakım sorusu ve telefonun konumuyla “yakınımda” soruları.",
+      "de": "Oberfläche auf Serbisch. Live schließt die Hinweise von NextUp und NextGram auf der Amazfit nicht mehr. WhatsApp-Nachrichten aus einer Broadcast-Liste kommen im Chat des Absenders an. Vom Band aus: Antworten auch ohne direktes WhatsApp, „Auf welcher Höhe bin ich?“ und Fragen „in meiner Nähe“ mit dem Standort des Telefons.",
+      "ru": "Интерфейс на сербском. Live больше не закрывает уведомления NextUp и NextGram на Amazfit. Сообщения WhatsApp из списка рассылки приходят в чат отправителя. С Band: ответ и без прямого WhatsApp, «На какой высоте я нахожусь?» и вопросы «рядом со мной» с геопозицией телефона."
     }
   },
   "orologio": {
