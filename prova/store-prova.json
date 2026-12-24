@@ -331,11 +331,11 @@
    "id": "pujiemulti",
    "nome": "Quadrante Pujie Multi",
    "icona": "pujie-multi.png",
-   "versione": "0.0.7",
+   "versione": "0.0.8",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujiemulti/",
-     "versione": "0.0.7",
+     "versione": "0.0.8",
      "desc": {
       "it": "Come il quadrante NextUp Pujie, ma multicolore: toccando la data cambi il colore di tacche, scritte, arco e ora (rosso, arancio, giallo, verde, azzurro, viola). Batteria del telefono più grande, simbolo rosso quando il Bluetooth è scollegato, città e regione del meteo sotto l'ora. Versione di prova.",
       "en": "Like the NextUp Pujie watch face, but multicolour: tap the date to change the colour of ticks, labels, arc and time (red, orange, yellow, green, light blue, purple). Bigger phone battery, red symbol when Bluetooth is disconnected, weather city and region below the time. Test version.",
@@ -349,16 +349,16 @@
       "ru": "Как циферблат NextUp Pujie, но разноцветный: касанием даты меняешь цвет делений, надписей, дуги и времени (красный, оранжевый, жёлтый, зелёный, голубой, фиолетовый). Крупнее батарея телефона, красный значок при отключённом Bluetooth, город и регион погоды под временем. Тестовая версия."
      },
      "novita": {
-      "it": "Lo schermo sempre acceso (AOD) segue il colore scelto: ora anche le tacche, la scritta «Amazfit» e l'arco in basso.",
-      "en": "The always-on display (AOD) follows the chosen color: now also the ticks, the “Amazfit” text and the arc at the bottom.",
-      "es": "La pantalla siempre activa (AOD) sigue el color elegido: ahora también las marcas, el texto «Amazfit» y el arco de abajo.",
-      "fr": "L'écran toujours actif (AOD) suit la couleur choisie : maintenant aussi les repères, le texte « Amazfit » et l'arc du bas.",
-      "pt-PT": "O ecrã sempre ligado (AOD) segue a cor escolhida: agora também os traços, o texto «Amazfit» e o arco em baixo.",
-      "pt-BR": "A tela sempre ativa (AOD) segue a cor escolhida: agora também os traços, o texto “Amazfit” e o arco embaixo.",
-      "bg": "Постоянно включеният екран (AOD) следва избрания цвят: вече и чертичките, надписът „Amazfit“ и дъгата долу.",
-      "tr": "Her zaman açık ekran (AOD) seçilen rengi izliyor: artık çizgiler, “Amazfit” yazısı ve alttaki yay da.",
-      "de": "Das Always-on-Display (AOD) folgt der gewählten Farbe: jetzt auch die Striche, der Schriftzug „Amazfit“ und der Bogen unten.",
-      "ru": "Постоянно включённый экран (AOD) повторяет выбранный цвет: теперь и деления, надпись «Amazfit» и дуга внизу."
+      "it": "Corretto lo schermo sempre acceso (AOD) che restava rosso: ora usa il colore scelto toccando la data.",
+      "en": "Fixed the always-on display (AOD) staying red: it now uses the color chosen by tapping the date.",
+      "es": "Corregida la pantalla siempre activa (AOD) que se quedaba en rojo: ahora usa el color elegido tocando la fecha.",
+      "fr": "Corrigé l'écran toujours actif (AOD) qui restait rouge : il utilise maintenant la couleur choisie en touchant la date.",
+      "pt-PT": "Corrigido o ecrã sempre ligado (AOD) que ficava vermelho: agora usa a cor escolhida ao tocar na data.",
+      "pt-BR": "Corrigida a tela sempre ativa (AOD) que ficava vermelha: agora usa a cor escolhida ao tocar na data.",
+      "bg": "Поправен е постоянно включеният екран (AOD), който оставаше червен: вече използва цвета, избран с докосване на датата.",
+      "tr": "Kırmızı kalan her zaman açık ekran (AOD) düzeltildi: artık tarihe dokunarak seçilen rengi kullanıyor.",
+      "de": "Das Always-on-Display (AOD) blieb rot, das ist behoben: Es nutzt jetzt die durch Tippen auf das Datum gewählte Farbe.",
+      "ru": "Исправлен постоянно включённый экран (AOD), который оставался красным: теперь он использует цвет, выбранный касанием даты."
      }
     }
    },
