@@ -584,7 +584,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-184",
+   "versione": "0.1.0-186",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk",
@@ -648,18 +648,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 184,
+   "codice": 186,
    "novita": {
-    "it": "Il numero dei messaggi da leggere dei gruppi con gli argomenti ora è come su Telegram: non resta più acceso quando è tutto letto.",
-    "en": "The unread count of groups with topics now matches Telegram: it no longer stays on when everything is read.",
-    "es": "El número de no leídos de los grupos con temas ahora coincide con Telegram: ya no se queda encendido cuando todo está leído.",
-    "fr": "Le nombre de non-lus des groupes avec sujets correspond maintenant à Telegram : il ne reste plus affiché quand tout est lu.",
-    "pt-PT": "O número de não lidas dos grupos com tópicos agora é igual ao do Telegram: já não fica aceso quando está tudo lido.",
-    "pt-BR": "O número de não lidas dos grupos com tópicos agora é igual ao do Telegram: não fica mais aceso quando está tudo lido.",
-    "bg": "Броят непрочетени в групите с теми вече съвпада с Telegram: не остава светнат, когато всичко е прочетено.",
-    "tr": "Konulu grupların okunmamış sayısı artık Telegram ile aynı: her şey okunduğunda artık yanık kalmıyor.",
-    "de": "Die Zahl der ungelesenen Nachrichten in Gruppen mit Themen entspricht jetzt Telegram: Sie bleibt nicht mehr stehen, wenn alles gelesen ist.",
-    "ru": "Число непрочитанных в группах с темами теперь совпадает с Telegram: оно больше не горит, когда всё прочитано."
+    "it": "Aperta la chat (o dopo una risposta, «Letto» o una reazione) l'avviso sparisce da solo. La foto della chat nell'avviso ha un cerchio azzurro. Se Telegram non prende subito il «letto», NextGram riprova da solo.",
+    "en": "Once you open the chat (or after a reply, “Read” or a reaction) the alert goes away by itself. The chat photo in the alert has a light blue ring. If Telegram doesn't accept the read status right away, NextGram tries again by itself.",
+    "es": "Al abrir el chat (o tras una respuesta, «Leído» o una reacción) el aviso desaparece solo. La foto del chat en el aviso tiene un círculo azul claro. Si Telegram no registra enseguida la lectura, NextGram lo reintenta solo.",
+    "fr": "Une fois la discussion ouverte (ou après une réponse, « Lu » ou une réaction), l'alerte disparaît toute seule. La photo de la discussion dans l'alerte a un cercle bleu clair. Si Telegram n'enregistre pas tout de suite la lecture, NextGram réessaie tout seul.",
+    "pt-PT": "Ao abrir a conversa (ou depois de uma resposta, «Lido» ou uma reação) o aviso desaparece sozinho. A foto da conversa no aviso tem um círculo azul-claro. Se o Telegram não registar logo a leitura, o NextGram tenta de novo sozinho.",
+    "pt-BR": "Ao abrir a conversa (ou depois de uma resposta, “Lido” ou uma reação) o aviso some sozinho. A foto da conversa no aviso tem um círculo azul-claro. Se o Telegram não registrar a leitura na hora, o NextGram tenta de novo sozinho.",
+    "bg": "Щом отворите чата (или след отговор, «Прочетено» или реакция), известието изчезва само. Снимката на чата в известието има светлосин кръг. Ако Telegram не приеме веднага прочитането, NextGram опитва отново сам.",
+    "tr": "Sohbeti açınca (ya da yanıt, “Okundu” veya tepkiden sonra) uyarı kendiliğinden kaybolur. Uyarıdaki sohbet fotoğrafının açık mavi bir halkası vardır. Telegram okundu bilgisini hemen almazsa NextGram kendisi yeniden dener.",
+    "de": "Nach dem Öffnen des Chats (oder nach einer Antwort, „Gelesen“ oder einer Reaktion) verschwindet der Hinweis von selbst. Das Chatfoto im Hinweis hat einen hellblauen Ring. Nimmt Telegram den Lesestatus nicht sofort an, versucht NextGram es selbst erneut.",
+    "ru": "После открытия чата (а также ответа, «Прочитано» или реакции) уведомление исчезает само. У фото чата в уведомлении есть голубой круг. Если Telegram не сразу принимает отметку о прочтении, NextGram повторяет попытку сам."
    }
   },
   {
