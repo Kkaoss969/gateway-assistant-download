@@ -127,7 +127,7 @@
    "nome": "NextUp",
    "pkg": "it.gemini.nextup",
    "icona": "nextup.png",
-   "versione": "0.1.0-124",
+   "versione": "0.1.0-126",
    "sistemi": {
     "huawei": "NextUp.apk",
     "wear": "NextUp.apk",
@@ -202,18 +202,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 124,
+   "codice": 126,
    "novita": {
-    "it": "I vocali scaricati in anticipo per la notifica non risultano più ascoltati su WhatsApp (e la notifica resta sul telefono). Le menzioni nei gruppi silenziati arrivano anche con gli avvisi dei gruppi spenti.",
-    "en": "Voice messages downloaded in advance for the notification no longer show as played on WhatsApp (and the notification stays on the phone). Mentions in muted groups arrive even with group alerts off.",
-    "es": "Los audios descargados por adelantado para la notificación ya no aparecen como escuchados en WhatsApp (y la notificación sigue en el teléfono). Las menciones en grupos silenciados llegan aunque los avisos de grupos estén apagados.",
-    "fr": "Les messages vocaux téléchargés à l'avance pour la notification n'apparaissent plus comme écoutés sur WhatsApp (et la notification reste sur le téléphone). Les mentions dans les groupes en sourdine arrivent même avec les alertes de groupe désactivées.",
-    "pt-PT": "As mensagens de voz descarregadas antecipadamente para a notificação já não aparecem como ouvidas no WhatsApp (e a notificação fica no telemóvel). As menções em grupos silenciados chegam mesmo com os avisos de grupos desligados.",
-    "pt-BR": "Os áudios baixados antecipadamente para a notificação não aparecem mais como ouvidos no WhatsApp (e a notificação continua no celular). As menções em grupos silenciados chegam mesmo com os avisos de grupos desligados.",
-    "bg": "Гласовите съобщения, изтеглени предварително за известието, вече не се показват като изслушани в WhatsApp (и известието остава на телефона). Споменаванията в заглушени групи пристигат и при изключени известия за групи.",
-    "tr": "Bildirim için önceden indirilen sesli mesajlar artık WhatsApp'ta dinlenmiş görünmüyor (ve bildirim telefonda kalıyor). Sessize alınmış gruplardaki bahsetmeler, grup uyarıları kapalıyken de geliyor.",
-    "de": "Für die Benachrichtigung vorab geladene Sprachnachrichten erscheinen in WhatsApp nicht mehr als abgespielt (und die Benachrichtigung bleibt auf dem Telefon). Erwähnungen in stummgeschalteten Gruppen kommen auch bei ausgeschalteten Gruppenhinweisen an.",
-    "ru": "Голосовые сообщения, заранее загруженные для уведомления, больше не отмечаются в WhatsApp как прослушанные (и уведомление остаётся на телефоне). Упоминания в заглушённых группах приходят даже при выключенных оповещениях групп."
+    "it": "I messaggi mandati a una lista broadcast (per esempio gli auguri a tanti insieme) ora si vedono nella chat di chi li ha scritti: prima si perdevano. Le chat aperte dalla notifica risultano lette anche se WhatsApp si stava ancora collegando. Su Wear OS: aperta la chat, l'avviso sparisce, e la foto della chat nell'avviso ha un cerchio verde.",
+    "en": "Messages sent to a broadcast list (for example greetings to many people at once) now show in the sender's chat: before, they were lost. Chats opened from the notification are marked as read even if WhatsApp was still connecting. On Wear OS: once you open the chat the alert goes away, and the chat photo in the alert has a green ring.",
+    "es": "Los mensajes enviados a una lista de difusión (por ejemplo, felicitaciones a muchos a la vez) ahora se ven en el chat de quien los escribió: antes se perdían. Los chats abiertos desde la notificación quedan como leídos aunque WhatsApp aún se estuviera conectando. En Wear OS: al abrir el chat el aviso desaparece, y la foto del chat en el aviso tiene un círculo verde.",
+    "fr": "Les messages envoyés à une liste de diffusion (par exemple des vœux à plusieurs personnes) s'affichent maintenant dans la discussion de l'expéditeur : avant, ils étaient perdus. Les discussions ouvertes depuis la notification sont marquées comme lues même si WhatsApp était encore en cours de connexion. Sur Wear OS : une fois la discussion ouverte, l'alerte disparaît, et la photo de la discussion dans l'alerte a un cercle vert.",
+    "pt-PT": "As mensagens enviadas para uma lista de difusão (por exemplo, votos de boas festas para muitos) aparecem agora na conversa de quem as escreveu: antes perdiam-se. As conversas abertas a partir da notificação ficam como lidas mesmo que o WhatsApp ainda estivesse a ligar-se. No Wear OS: ao abrir a conversa o aviso desaparece, e a foto da conversa no aviso tem um círculo verde.",
+    "pt-BR": "As mensagens enviadas para uma lista de transmissão (por exemplo, votos de boas festas para muita gente) agora aparecem na conversa de quem as escreveu: antes se perdiam. As conversas abertas pela notificação ficam como lidas mesmo se o WhatsApp ainda estivesse conectando. No Wear OS: ao abrir a conversa o aviso some, e a foto da conversa no aviso tem um círculo verde.",
+    "bg": "Съобщенията, изпратени до списък за разпространение (например поздрави до много хора), вече се виждат в чата на подателя: преди се губеха. Чатовете, отворени от известието, се отбелязват като прочетени, дори ако WhatsApp още се свързва. На Wear OS: щом отворите чата, известието изчезва, а снимката на чата в него има зелен кръг.",
+    "tr": "Toplu mesaj listesine gönderilen mesajlar (örneğin birçok kişiye giden kutlamalar) artık gönderenin sohbetinde görünüyor: önceden kayboluyordu. Bildirimden açılan sohbetler, WhatsApp hâlâ bağlanıyor olsa bile okundu sayılıyor. Wear OS'ta: sohbeti açınca uyarı kaybolur ve uyarıdaki sohbet fotoğrafının yeşil bir halkası vardır.",
+    "de": "Nachrichten an eine Broadcast-Liste (zum Beispiel Grüße an viele auf einmal) erscheinen jetzt im Chat des Absenders: Vorher gingen sie verloren. Aus der Benachrichtigung geöffnete Chats gelten auch dann als gelesen, wenn WhatsApp sich noch verband. Unter Wear OS: Nach dem Öffnen des Chats verschwindet der Hinweis, und das Chatfoto im Hinweis hat einen grünen Ring.",
+    "ru": "Сообщения, отправленные по списку рассылки (например, поздравления сразу многим), теперь видны в чате отправителя: раньше они терялись. Чаты, открытые из уведомления, отмечаются прочитанными, даже если WhatsApp ещё подключался. На Wear OS: после открытия чата уведомление исчезает, а у фото чата в уведомлении есть зелёный круг."
    }
   },
   {
