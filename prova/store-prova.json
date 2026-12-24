@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.31",
+     "versione": "0.0.33",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Reazioni più grandi, su due righe. L'avviso non si chiude più da solo quando arriva un'altra notifica o mentre detti, scrivi o registri (servono Gateway 5.07 e Live 1.3.106).",
-      "en": "Bigger reactions, on two rows. The alert no longer closes by itself when another notification arrives or while you dictate, type or record (needs Gateway 5.07 and Live 1.3.106).",
-      "es": "Reacciones más grandes, en dos filas. El aviso ya no se cierra solo cuando llega otra notificación ni mientras dictas, escribes o grabas (requiere Gateway 5.07 y Live 1.3.106).",
-      "fr": "Réactions plus grandes, sur deux lignes. L'alerte ne se ferme plus toute seule quand une autre notification arrive ou pendant que vous dictez, écrivez ou enregistrez (nécessite Gateway 5.07 et Live 1.3.106).",
-      "pt-PT": "Reações maiores, em duas linhas. O aviso já não se fecha sozinho quando chega outra notificação nem enquanto dita, escreve ou grava (requer Gateway 5.07 e Live 1.3.106).",
-      "pt-BR": "Reações maiores, em duas linhas. O aviso não fecha mais sozinho quando chega outra notificação nem enquanto você dita, escreve ou grava (requer Gateway 5.07 e Live 1.3.106).",
-      "bg": "По-големи реакции, на два реда. Известието вече не се затваря само, когато пристигне друго или докато диктувате, пишете или записвате (нужни са Gateway 5.07 и Live 1.3.106).",
-      "tr": "Daha büyük tepkiler, iki satırda. Başka bir bildirim geldiğinde ya da dikte ederken, yazarken veya kaydederken uyarı artık kendiliğinden kapanmıyor (Gateway 5.07 ve Live 1.3.106 gerekir).",
-      "de": "Größere Reaktionen, in zwei Reihen. Der Hinweis schließt sich nicht mehr von selbst, wenn eine andere Benachrichtigung kommt oder während du diktierst, schreibst oder aufnimmst (benötigt Gateway 5.07 und Live 1.3.106).",
-      "ru": "Реакции крупнее, в два ряда. Уведомление больше не закрывается само, когда приходит другое или пока вы диктуете, пишете или записываете (нужны Gateway 5.07 и Live 1.3.106)."
+      "it": "Nuova scelta «Vibrazione degli avvisi»: Lunga (come prima) o Breve, una vibrazione sola insieme al suono, come le notifiche dell'orologio. Reazioni più grandi, su due righe. L'avviso non si chiude più da solo quando arriva un'altra notifica o mentre detti, scrivi o registri (servono Gateway 5.07 e Live 1.3.106).",
+      "en": "New “Alert vibration” choice: Long (as before) or Short, a single vibration together with the sound, like the watch notifications. Bigger reactions, on two rows. The alert no longer closes by itself when another notification arrives or while you dictate, type or record (needs Gateway 5.07 and Live 1.3.106).",
+      "es": "Nueva opción «Vibración de los avisos»: Larga (como antes) o Breve, una sola vibración junto con el sonido, como las notificaciones del reloj. Reacciones más grandes, en dos filas. El aviso ya no se cierra solo cuando llega otra notificación ni mientras dictas, escribes o grabas (requiere Gateway 5.07 y Live 1.3.106).",
+      "fr": "Nouveau choix « Vibration des alertes » : Longue (comme avant) ou Courte, une seule vibration avec le son, comme les notifications de la montre. Réactions plus grandes, sur deux lignes. L'alerte ne se ferme plus toute seule quand une autre notification arrive ou pendant que vous dictez, écrivez ou enregistrez (nécessite Gateway 5.07 et Live 1.3.106).",
+      "pt-PT": "Nova escolha «Vibração dos avisos»: Longa (como antes) ou Curta, uma só vibração junto com o som, como as notificações do relógio. Reações maiores, em duas linhas. O aviso já não se fecha sozinho quando chega outra notificação nem enquanto dita, escreve ou grava (requer Gateway 5.07 e Live 1.3.106).",
+      "pt-BR": "Nova opção “Vibração dos avisos”: Longa (como antes) ou Curta, uma única vibração junto com o som, como as notificações do relógio. Reações maiores, em duas linhas. O aviso não fecha mais sozinho quando chega outra notificação nem enquanto você dita, escreve ou grava (requer Gateway 5.07 e Live 1.3.106).",
+      "bg": "Нов избор «Вибрация на известията»: Дълга (както досега) или Кратка, една вибрация заедно със звука, като известията на часовника. По-големи реакции, на два реда. Известието вече не се затваря само, когато пристигне друго или докато диктувате, пишете или записвате (нужни са Gateway 5.07 и Live 1.3.106).",
+      "tr": "Yeni “Uyarı titreşimi” seçeneği: Uzun (eskisi gibi) veya Kısa, saatin bildirimleri gibi sesle birlikte tek titreşim. Daha büyük tepkiler, iki satırda. Başka bir bildirim geldiğinde ya da dikte ederken, yazarken veya kaydederken uyarı artık kendiliğinden kapanmıyor (Gateway 5.07 ve Live 1.3.106 gerekir).",
+      "de": "Neue Auswahl „Vibration der Hinweise“: Lang (wie bisher) oder Kurz, eine einzige Vibration zusammen mit dem Ton, wie die Benachrichtigungen der Uhr. Größere Reaktionen, in zwei Reihen. Der Hinweis schließt sich nicht mehr von selbst, wenn eine andere Benachrichtigung kommt oder während du diktierst, schreibst oder aufnimmst (benötigt Gateway 5.07 und Live 1.3.106).",
+      "ru": "Новый выбор «Вибрация уведомлений»: Долго (как раньше) или Коротко — одна вибрация вместе со звуком, как уведомления часов. Реакции крупнее, в два ряда. Уведомление больше не закрывается само, когда приходит другое или пока вы диктуете, пишете или записываете (нужны Gateway 5.07 и Live 1.3.106)."
      }
     }
    },
@@ -590,7 +590,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.36",
+     "versione": "0.0.38",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono. Prima versione di prova.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone. First test version.",
@@ -604,16 +604,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне. Первая тестовая версия."
      },
      "novita": {
-      "it": "Reazioni più grandi, su due righe. L'avviso non si chiude più da solo quando arriva un'altra notifica o mentre detti, scrivi o registri (servono Gateway 5.07 e Live 1.3.106).",
-      "en": "Bigger reactions, on two rows. The alert no longer closes by itself when another notification arrives or while you dictate, type or record (needs Gateway 5.07 and Live 1.3.106).",
-      "es": "Reacciones más grandes, en dos filas. El aviso ya no se cierra solo cuando llega otra notificación ni mientras dictas, escribes o grabas (requiere Gateway 5.07 y Live 1.3.106).",
-      "fr": "Réactions plus grandes, sur deux lignes. L'alerte ne se ferme plus toute seule quand une autre notification arrive ou pendant que vous dictez, écrivez ou enregistrez (nécessite Gateway 5.07 et Live 1.3.106).",
-      "pt-PT": "Reações maiores, em duas linhas. O aviso já não se fecha sozinho quando chega outra notificação nem enquanto dita, escreve ou grava (requer Gateway 5.07 e Live 1.3.106).",
-      "pt-BR": "Reações maiores, em duas linhas. O aviso não fecha mais sozinho quando chega outra notificação nem enquanto você dita, escreve ou grava (requer Gateway 5.07 e Live 1.3.106).",
-      "bg": "По-големи реакции, на два реда. Известието вече не се затваря само, когато пристигне друго или докато диктувате, пишете или записвате (нужни са Gateway 5.07 и Live 1.3.106).",
-      "tr": "Daha büyük tepkiler, iki satırda. Başka bir bildirim geldiğinde ya da dikte ederken, yazarken veya kaydederken uyarı artık kendiliğinden kapanmıyor (Gateway 5.07 ve Live 1.3.106 gerekir).",
-      "de": "Größere Reaktionen, in zwei Reihen. Der Hinweis schließt sich nicht mehr von selbst, wenn eine andere Benachrichtigung kommt oder während du diktierst, schreibst oder aufnimmst (benötigt Gateway 5.07 und Live 1.3.106).",
-      "ru": "Реакции крупнее, в два ряда. Уведомление больше не закрывается само, когда приходит другое или пока вы диктуете, пишете или записываете (нужны Gateway 5.07 и Live 1.3.106)."
+      "it": "Nuova scelta «Vibrazione degli avvisi»: Lunga (come prima) o Breve, una vibrazione sola insieme al suono, come le notifiche dell'orologio. Reazioni più grandi, su due righe. L'avviso non si chiude più da solo quando arriva un'altra notifica o mentre detti, scrivi o registri (servono Gateway 5.07 e Live 1.3.106).",
+      "en": "New “Alert vibration” choice: Long (as before) or Short, a single vibration together with the sound, like the watch notifications. Bigger reactions, on two rows. The alert no longer closes by itself when another notification arrives or while you dictate, type or record (needs Gateway 5.07 and Live 1.3.106).",
+      "es": "Nueva opción «Vibración de los avisos»: Larga (como antes) o Breve, una sola vibración junto con el sonido, como las notificaciones del reloj. Reacciones más grandes, en dos filas. El aviso ya no se cierra solo cuando llega otra notificación ni mientras dictas, escribes o grabas (requiere Gateway 5.07 y Live 1.3.106).",
+      "fr": "Nouveau choix « Vibration des alertes » : Longue (comme avant) ou Courte, une seule vibration avec le son, comme les notifications de la montre. Réactions plus grandes, sur deux lignes. L'alerte ne se ferme plus toute seule quand une autre notification arrive ou pendant que vous dictez, écrivez ou enregistrez (nécessite Gateway 5.07 et Live 1.3.106).",
+      "pt-PT": "Nova escolha «Vibração dos avisos»: Longa (como antes) ou Curta, uma só vibração junto com o som, como as notificações do relógio. Reações maiores, em duas linhas. O aviso já não se fecha sozinho quando chega outra notificação nem enquanto dita, escreve ou grava (requer Gateway 5.07 e Live 1.3.106).",
+      "pt-BR": "Nova opção “Vibração dos avisos”: Longa (como antes) ou Curta, uma única vibração junto com o som, como as notificações do relógio. Reações maiores, em duas linhas. O aviso não fecha mais sozinho quando chega outra notificação nem enquanto você dita, escreve ou grava (requer Gateway 5.07 e Live 1.3.106).",
+      "bg": "Нов избор «Вибрация на известията»: Дълга (както досега) или Кратка, една вибрация заедно със звука, като известията на часовника. По-големи реакции, на два реда. Известието вече не се затваря само, когато пристигне друго или докато диктувате, пишете или записвате (нужни са Gateway 5.07 и Live 1.3.106).",
+      "tr": "Yeni “Uyarı titreşimi” seçeneği: Uzun (eskisi gibi) veya Kısa, saatin bildirimleri gibi sesle birlikte tek titreşim. Daha büyük tepkiler, iki satırda. Başka bir bildirim geldiğinde ya da dikte ederken, yazarken veya kaydederken uyarı artık kendiliğinden kapanmıyor (Gateway 5.07 ve Live 1.3.106 gerekir).",
+      "de": "Neue Auswahl „Vibration der Hinweise“: Lang (wie bisher) oder Kurz, eine einzige Vibration zusammen mit dem Ton, wie die Benachrichtigungen der Uhr. Größere Reaktionen, in zwei Reihen. Der Hinweis schließt sich nicht mehr von selbst, wenn eine andere Benachrichtigung kommt oder während du diktierst, schreibst oder aufnimmst (benötigt Gateway 5.07 und Live 1.3.106).",
+      "ru": "Новый выбор «Вибрация уведомлений»: Долго (как раньше) или Коротко — одна вибрация вместе со звуком, как уведомления часов. Реакции крупнее, в два ряда. Уведомление больше не закрывается само, когда приходит другое или пока вы диктуете, пишете или записываете (нужны Gateway 5.07 и Live 1.3.106)."
      }
     }
    },
