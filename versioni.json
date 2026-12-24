@@ -18,16 +18,16 @@
   "orologio": {
     "versione": "1.3.105",
     "novita": {
-      "it": "Le impostazioni di Live non si azzerano più da sole dopo un messaggio con foto: l'anteprima per il quadrante ora sta in uno spazio a parte e i dati di Live restano piccoli.",
-      "en": "Live settings no longer reset by themselves after a message with a photo: the watch face preview is now kept in a separate space and Live's data stays small.",
-      "es": "Los ajustes de Live ya no se borran solos tras un mensaje con foto: la vista previa para la esfera ahora está en un espacio aparte y los datos de Live se quedan pequeños.",
-      "fr": "Les réglages de Live ne se réinitialisent plus tout seuls après un message avec photo : l'aperçu pour le cadran est maintenant rangé à part et les données de Live restent petites.",
-      "pt-PT": "As definições do Live já não se apagam sozinhas depois de uma mensagem com foto: a pré-visualização para o mostrador fica agora num espaço à parte e os dados do Live ficam pequenos.",
-      "pt-BR": "As configurações do Live não se apagam mais sozinhas depois de uma mensagem com foto: a prévia para o mostrador agora fica num espaço separado e os dados do Live ficam pequenos.",
-      "bg": "Настройките на Live вече не се нулират сами след съобщение със снимка: прегледът за циферблата вече е на отделно място и данните на Live остават малки.",
-      "tr": "Live ayarları artık fotoğraflı bir mesajdan sonra kendi kendine sıfırlanmıyor: kadran önizlemesi artık ayrı bir yerde duruyor ve Live verileri küçük kalıyor.",
-      "de": "Die Einstellungen von Live setzen sich nach einer Nachricht mit Foto nicht mehr von selbst zurück: Die Vorschau für das Zifferblatt liegt jetzt in einem eigenen Bereich und die Daten von Live bleiben klein.",
-      "ru": "Настройки Live больше не сбрасываются сами после сообщения с фото: превью для циферблата теперь хранится отдельно, и данные Live остаются небольшими."
+      "it": "Live in serbo. Aggiornando il quadrante, Live non chiude più gli avvisi e le chat aperte di NextUp e NextGram, nemmeno mentre detti (serve Gateway 5.07).",
+      "en": "Live in Serbian. When it updates the watch face, Live no longer closes open NextUp and NextGram alerts and chats, not even while you dictate (needs Gateway 5.07).",
+      "es": "Live en serbio. Al actualizar la esfera, Live ya no cierra los avisos y chats abiertos de NextUp y NextGram, ni siquiera mientras dictas (requiere Gateway 5.07).",
+      "fr": "Live en serbe. En mettant à jour le cadran, Live ne ferme plus les alertes et discussions ouvertes de NextUp et NextGram, même pendant que vous dictez (nécessite Gateway 5.07).",
+      "pt-PT": "Live em sérvio. Ao atualizar o mostrador, o Live já não fecha os avisos e as conversas abertas do NextUp e do NextGram, nem enquanto dita (requer o Gateway 5.07).",
+      "pt-BR": "Live em sérvio. Ao atualizar o mostrador, o Live não fecha mais os avisos e as conversas abertas do NextUp e do NextGram, nem enquanto você dita (requer o Gateway 5.07).",
+      "bg": "Live на сръбски. При обновяване на циферблата Live вече не затваря отворените известия и чатове на NextUp и NextGram, дори докато диктувате (нужен е Gateway 5.07).",
+      "tr": "Live Sırpça. Kadranı güncellerken Live artık açık NextUp ve NextGram uyarılarını ve sohbetlerini kapatmıyor, dikte ederken bile (Gateway 5.07 gerekir).",
+      "de": "Live auf Serbisch. Beim Aktualisieren des Zifferblatts schließt Live offene Hinweise und Chats von NextUp und NextGram nicht mehr, auch nicht beim Diktieren (benötigt Gateway 5.07).",
+      "ru": "Live на сербском. Обновляя циферблат, Live больше не закрывает открытые уведомления и чаты NextUp и NextGram, даже пока вы диктуете (нужен Gateway 5.07)."
     }
   },
   "orologioLive": {
