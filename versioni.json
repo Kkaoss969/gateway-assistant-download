@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "5.08",
-    "codice": 420,
+    "versione": "5.09",
+    "codice": 421,
     "novita": {
-      "it": "Casa dalla Band: dopo aver acceso o spento una presa lo stato è subito quello giusto, senza dover aggiornare più volte. «Aggiorna» rilegge davvero i dispositivi da Google Home.",
-      "en": "Home from the Band: after switching a plug on or off its status is right immediately, with no need to refresh several times. “Refresh” really reads the devices again from Google Home.",
-      "es": "Casa desde la Band: después de encender o apagar un enchufe, su estado es correcto al momento, sin tener que actualizar varias veces. «Actualizar» vuelve a leer de verdad los dispositivos de Google Home.",
-      "fr": "Maison depuis la Band : après avoir allumé ou éteint une prise, son état est tout de suite le bon, sans actualiser plusieurs fois. « Actualiser » relit vraiment les appareils dans Google Home.",
-      "pt-PT": "Casa a partir da Band: depois de ligar ou desligar uma tomada, o estado fica logo certo, sem ter de atualizar várias vezes. «Atualizar» volta mesmo a ler os dispositivos do Google Home.",
-      "pt-BR": "Casa pela Band: depois de ligar ou desligar uma tomada, o estado já aparece certo, sem precisar atualizar várias vezes. «Atualizar» lê de novo os dispositivos do Google Home de verdade.",
-      "bg": "Дом от Band: след включване или изключване на контакт състоянието веднага е вярно, без да обновявате няколко пъти. «Обнови» наистина прочита отново устройствата от Google Home.",
-      "tr": "Band'den Ev: bir prizi açıp kapattıktan sonra durumu hemen doğru görünür, birkaç kez yenilemek gerekmez. «Yenile» cihazları Google Home'dan gerçekten yeniden okur.",
-      "de": "Zuhause über die Band: Nach dem Ein- oder Ausschalten einer Steckdose stimmt der Status sofort, ohne mehrmals zu aktualisieren. „Aktualisieren“ liest die Geräte wirklich neu aus Google Home.",
-      "ru": "Дом с Band: после включения или выключения розетки её состояние сразу верное, не нужно обновлять несколько раз. «Обновить» действительно заново читает устройства из Google Home."
+      "it": "NextGram per Amazfit: ricerca anche nel testo dei messaggi di Telegram, messaggi precedenti e sticker come immagini. Un avviso di NextGram non segna più la chat come letta: lo diventa aprendola o toccando «Chiudi».",
+      "en": "NextGram for Amazfit: search inside Telegram message text too, older messages, and stickers shown as pictures. A NextGram alert no longer marks the chat as read: that happens when you open it or tap “Close”.",
+      "es": "NextGram para Amazfit: búsqueda también en el texto de los mensajes de Telegram, mensajes anteriores y stickers como imágenes. Un aviso de NextGram ya no marca el chat como leído: queda leído al abrirlo o al tocar «Cerrar».",
+      "fr": "NextGram pour Amazfit : recherche aussi dans le texte des messages Telegram, messages plus anciens et stickers affichés en images. Une alerte NextGram ne marque plus la discussion comme lue : elle le devient en l'ouvrant ou en touchant « Fermer ».",
+      "pt-PT": "NextGram para Amazfit: pesquisa também no texto das mensagens do Telegram, mensagens anteriores e stickers como imagens. Um aviso do NextGram já não marca a conversa como lida: fica lida ao abri-la ou ao tocar em «Fechar».",
+      "pt-BR": "NextGram para Amazfit: busca também no texto das mensagens do Telegram, mensagens anteriores e figurinhas como imagens. Um aviso do NextGram não marca mais a conversa como lida: ela fica lida ao abri-la ou ao tocar em “Fechar”.",
+      "bg": "NextGram за Amazfit: търсене и в текста на съобщенията в Telegram, по-стари съобщения и стикери като изображения. Известие на NextGram вече не отбелязва чата като прочетен: става прочетен при отваряне или с «Затвори».",
+      "tr": "Amazfit için NextGram: Telegram mesaj metinlerinde de arama, daha eski mesajlar ve resim olarak çıkartmalar. NextGram uyarısı sohbeti artık okundu saymaz: sohbet açınca ya da “Kapat”a dokununca okunur.",
+      "de": "NextGram für Amazfit: Suche auch im Text der Telegram-Nachrichten, ältere Nachrichten und Sticker als Bilder. Ein NextGram-Hinweis markiert den Chat nicht mehr als gelesen: Das geschieht beim Öffnen oder mit „Schließen“.",
+      "ru": "NextGram для Amazfit: поиск и по тексту сообщений Telegram, более ранние сообщения и стикеры как картинки. Уведомление NextGram больше не отмечает чат прочитанным: он становится прочитанным при открытии или по кнопке «Закрыть»."
     }
   },
   "orologio": {
