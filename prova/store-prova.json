@@ -479,11 +479,11 @@
    "id": "natale",
    "nome": "Quadrante Natale",
    "icona": "natale-anteprima.png",
-   "versione": "0.0.3",
+   "versione": "0.0.4",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/natale/",
-     "versione": "0.0.3",
+     "versione": "0.0.4",
      "desc": {
       "it": "Quadrante di Natale per Amazfit: notte stellata con la neve che cade, ghirlanda con palline rosse e oro e un albero con le lucine che si accendono. Conto alla rovescia a Natale e a Capodanno, ora grande, data, meteo (tocca e Live te lo dice), passi, battito, batterie di orologio e telefono. Le notifiche di NextUp, NextGram e Live arrivano su un biglietto rosso e oro. Versione di prova.",
       "en": "Christmas watch face for Amazfit: a starry night with falling snow, a garland with red and gold baubles and a tree whose lights twinkle. Countdown to Christmas and New Year, big time, date, weather (tap and Live tells you), steps, heart rate, watch and phone battery. Notifications from NextUp, NextGram and Live arrive on a red and gold tag. Test version.",
@@ -497,16 +497,16 @@
       "ru": "Рождественский циферблат для Amazfit: звёздная ночь с падающим снегом, венок с красными и золотыми шарами и ёлка с мерцающими огоньками. Обратный отсчёт до Рождества и Нового года, крупное время, дата, погода (нажмите, и Live её озвучит), шаги, пульс, батарея часов и телефона. Уведомления NextUp, NextGram и Live приходят на красно-золотой открытке. Тестовая версия."
      },
      "novita": {
-      "it": "Notifiche delle app (calendario, posta…): in alto solo il nome dell'app e il titolo intero nel messaggio, non più tagliato. Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
-      "en": "App notifications (calendar, mail…): only the app name at the top and the full title in the message, no longer cut off. WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
-      "es": "Notificaciones de las apps (calendario, correo…): arriba solo el nombre de la app y el título completo en el mensaje, ya sin cortarse. Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
-      "fr": "Notifications des apps (agenda, e-mail…) : en haut seulement le nom de l'app et le titre entier dans le message, qui n'est plus coupé. Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
-      "pt-PT": "Notificações das apps (calendário, correio…): em cima só o nome da app e o título completo na mensagem, já sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "pt-BR": "Notificações dos apps (calendário, e-mail…): em cima só o nome do app e o título completo na mensagem, sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "bg": "Известия от приложенията (календар, поща…): горе само името на приложението, а цялото заглавие е в съобщението и вече не се отрязва. Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
-      "tr": "Uygulama bildirimleri (takvim, e-posta…): üstte yalnızca uygulamanın adı, başlığın tamamı mesajda; artık kesilmiyor. WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
-      "de": "App-Benachrichtigungen (Kalender, Mail…): oben nur der App-Name, der ganze Titel steht in der Nachricht und wird nicht mehr abgeschnitten. WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
-      "ru": "Уведомления приложений (календарь, почта…): вверху только название приложения, а полный заголовок — в сообщении и больше не обрезается. Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
+      "it": "Il conto alla rovescia non è più tagliato e resta dentro la ghirlanda.",
+      "en": "The countdown is no longer cut off and stays inside the garland.",
+      "es": "La cuenta atrás ya no se corta y queda dentro de la guirnalda.",
+      "fr": "Le compte à rebours n'est plus coupé et reste à l'intérieur de la guirlande.",
+      "pt-PT": "A contagem decrescente já não aparece cortada e fica dentro da grinalda.",
+      "pt-BR": "A contagem regressiva não aparece mais cortada e fica dentro da guirlanda.",
+      "bg": "Обратното броене вече не е отрязано и остава вътре в гирляндата.",
+      "tr": "Geri sayım artık kesilmiyor ve çelengin içinde kalıyor.",
+      "de": "Der Countdown wird nicht mehr abgeschnitten und bleibt innerhalb der Girlande.",
+      "ru": "Обратный отсчёт больше не обрезается и остаётся внутри гирлянды."
      }
     },
     "wear": {
