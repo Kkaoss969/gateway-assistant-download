@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Notifiche delle chat più riconoscibili: cerchio intorno alla foto e sfondo verdi per WhatsApp, azzurri per Telegram. Aperta la chat, l'avviso sparisce. «Riassunto della giornata» legge l'agenda e non più il meteo. Il quadrante mostra anche i messaggi avvisati da NextUp e NextGram.",
-      "en": "Chat notifications are easier to recognise: ring around the photo and background in green for WhatsApp, light blue for Telegram. Once you open the chat the alert goes away. “Summary of my day” reads your calendar, no longer the weather. The watch face also shows messages announced by NextUp and NextGram.",
-      "es": "Notificaciones de los chats más reconocibles: círculo alrededor de la foto y fondo verdes para WhatsApp, celestes para Telegram. Al abrir el chat, el aviso desaparece. «Resumen del día» lee la agenda y ya no el tiempo. La esfera muestra también los mensajes avisados por NextUp y NextGram.",
-      "fr": "Notifications des discussions plus reconnaissables : cercle autour de la photo et fond verts pour WhatsApp, bleu clair pour Telegram. Une fois la discussion ouverte, l'alerte disparaît. « Résumé de la journée » lit l'agenda et non plus la météo. Le cadran affiche aussi les messages signalés par NextUp et NextGram.",
-      "pt-PT": "Notificações das conversas mais fáceis de reconhecer: círculo à volta da foto e fundo verdes para o WhatsApp, azul-claros para o Telegram. Ao abrir a conversa, o aviso desaparece. «Resumo do dia» lê a agenda e já não a meteorologia. O mostrador mostra também as mensagens avisadas pelo NextUp e pelo NextGram.",
-      "pt-BR": "Notificações das conversas mais fáceis de reconhecer: círculo em volta da foto e fundo verdes para o WhatsApp, azul-claros para o Telegram. Ao abrir a conversa, o aviso some. «Resumo do dia» lê a agenda e não mais a previsão do tempo. O mostrador também exibe as mensagens avisadas pelo NextUp e pelo NextGram.",
-      "bg": "Известията от чатовете се разпознават по-лесно: кръг около снимката и фон в зелено за WhatsApp и светлосиньо за Telegram. Щом отворите чата, известието изчезва. «Обобщение на деня» чете календара, а не времето. Циферблатът показва и съобщенията, известени от NextUp и NextGram.",
-      "tr": "Sohbet bildirimleri daha kolay tanınır: fotoğrafın çevresindeki halka ve arka plan WhatsApp için yeşil, Telegram için açık mavi. Sohbeti açınca bildirim kaybolur. «Günün özeti» artık hava durumunu değil ajandayı okur. Saat kadranı NextUp ve NextGram'ın bildirdiği mesajları da gösterir.",
-      "de": "Chat-Benachrichtigungen sind leichter zu erkennen: Kreis um das Foto und Hintergrund in Grün für WhatsApp, in Hellblau für Telegram. Ist der Chat geöffnet, verschwindet der Hinweis. „Zusammenfassung des Tages“ liest den Kalender und nicht mehr das Wetter. Das Zifferblatt zeigt auch die von NextUp und NextGram gemeldeten Nachrichten.",
-      "ru": "Уведомления чатов легче узнать: круг вокруг фото и фон зелёные для WhatsApp и голубые для Telegram. После открытия чата уведомление исчезает. «Итоги дня» читают календарь, а не погоду. Циферблат показывает и сообщения, о которых сообщили NextUp и NextGram."
+      "it": "Per i quadranti: icone di NextUp e NextGram con il numero dei messaggi, collegamenti a Live e alla Cronologia, messaggi con lo sfondo verde per WhatsApp e azzurro per Telegram, anche con il telefono scollegato. Con il nuovo quadrante Pannello, nello Store di prova, tocchi l'ora o il meteo e Live te li dice a voce.",
+      "en": "For watch faces: NextUp and NextGram icons with the number of messages, shortcuts to Live and History, messages with a green background for WhatsApp and light blue for Telegram, even when the phone is disconnected. With the new Panel watch face, in the test Store, tap the time or the weather and Live says them aloud.",
+      "es": "Para las esferas: iconos de NextUp y NextGram con el número de mensajes, accesos a Live y al Historial, mensajes con fondo verde para WhatsApp y celeste para Telegram, también con el teléfono desconectado. Con la nueva esfera Panel, en la Store de prueba, toca la hora o el tiempo y Live te los dice en voz alta.",
+      "fr": "Pour les cadrans : icônes de NextUp et NextGram avec le nombre de messages, raccourcis vers Live et l'Historique, messages sur fond vert pour WhatsApp et bleu clair pour Telegram, même avec le téléphone déconnecté. Avec le nouveau cadran Panneau, dans le Store de test, touchez l'heure ou la météo et Live vous les dit à voix haute.",
+      "pt-PT": "Para os mostradores: ícones do NextUp e do NextGram com o número de mensagens, atalhos para o Live e o Histórico, mensagens com fundo verde para o WhatsApp e azul-claro para o Telegram, mesmo com o telemóvel desligado do relógio. Com o novo mostrador Painel, na Store de teste, toque na hora ou na meteorologia e o Live di-las em voz alta.",
+      "pt-BR": "Para os mostradores: ícones do NextUp e do NextGram com o número de mensagens, atalhos para o Live e o Histórico, mensagens com fundo verde para o WhatsApp e azul-claro para o Telegram, mesmo com o celular desconectado. Com o novo mostrador Painel, na Store de teste, toque na hora ou no clima e o Live fala em voz alta.",
+      "bg": "За циферблатите: икони на NextUp и NextGram с броя на съобщенията, преки пътища към Live и Историята, съобщения със зелен фон за WhatsApp и светлосин за Telegram, дори когато телефонът не е свързан. С новия циферблат Панел в тестовия Store докоснете часа или времето и Live ви ги казва на глас.",
+      "tr": "Saat kadranları için: mesaj sayısını gösteren NextUp ve NextGram simgeleri, Live ve Geçmiş kısayolları, telefon bağlı değilken bile WhatsApp için yeşil, Telegram için açık mavi arka planlı mesajlar. Deneme Store'undaki yeni Panel kadranında saate veya hava durumuna dokunun, Live sesli olarak söylesin.",
+      "de": "Für Zifferblätter: NextUp- und NextGram-Symbole mit der Anzahl der Nachrichten, Verknüpfungen zu Live und zum Verlauf, Nachrichten mit grünem Hintergrund für WhatsApp und hellblauem für Telegram, auch bei getrenntem Telefon. Beim neuen Zifferblatt Panel im Test-Store tippst du auf die Uhrzeit oder das Wetter, und Live sagt sie dir an.",
+      "ru": "Для циферблатов: значки NextUp и NextGram с числом сообщений, ярлыки Live и Истории, сообщения на зелёном фоне для WhatsApp и на голубом для Telegram, даже если телефон не подключён. На новом циферблате «Панель» в тестовом Магазине коснитесь времени или погоды, и Live произнесёт их вслух."
      }
     },
     "amazfit": {
@@ -127,7 +127,7 @@
    "nome": "NextUp",
    "pkg": "it.gemini.nextup",
    "icona": "nextup.png",
-   "versione": "0.1.0-128",
+   "versione": "0.1.0-130",
    "sistemi": {
     "huawei": "NextUp.apk",
     "wear": "NextUp.apk",
@@ -202,18 +202,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 128,
+   "codice": 130,
    "novita": {
-    "it": "I messaggi mandati a una lista broadcast (per esempio gli auguri a tanti insieme) ora si vedono nella chat di chi li ha scritti: prima si perdevano. Le chat aperte dalla notifica risultano lette anche se WhatsApp si stava ancora collegando. Su Wear OS e Huawei: aperta la chat, l'avviso sparisce, e la foto della chat nell'avviso ha un cerchio verde. Lo sfondo della notifica è dello stesso verde.",
-    "en": "Messages sent to a broadcast list (for example greetings to many people at once) now show in the sender's chat: before, they were lost. Chats opened from the notification are marked as read even if WhatsApp was still connecting. On Wear OS and Huawei: once you open the chat the alert goes away, and the chat photo in the alert has a green ring. The notification background is the same green.",
-    "es": "Los mensajes enviados a una lista de difusión (por ejemplo, felicitaciones a muchos a la vez) ahora se ven en el chat de quien los escribió: antes se perdían. Los chats abiertos desde la notificación quedan como leídos aunque WhatsApp aún se estuviera conectando. En Wear OS y Huawei: al abrir el chat el aviso desaparece, y la foto del chat en el aviso tiene un círculo verde. El fondo de la notificación es del mismo verde.",
-    "fr": "Les messages envoyés à une liste de diffusion (par exemple des vœux à plusieurs personnes) s'affichent maintenant dans la discussion de l'expéditeur : avant, ils étaient perdus. Les discussions ouvertes depuis la notification sont marquées comme lues même si WhatsApp était encore en cours de connexion. Sur Wear OS et Huawei : une fois la discussion ouverte, l'alerte disparaît, et la photo de la discussion dans l'alerte a un cercle vert. Le fond de la notification est du même vert.",
-    "pt-PT": "As mensagens enviadas para uma lista de difusão (por exemplo, votos de boas festas para muitos) aparecem agora na conversa de quem as escreveu: antes perdiam-se. As conversas abertas a partir da notificação ficam como lidas mesmo que o WhatsApp ainda estivesse a ligar-se. No Wear OS e na Huawei: ao abrir a conversa o aviso desaparece, e a foto da conversa no aviso tem um círculo verde. O fundo da notificação é do mesmo verde.",
-    "pt-BR": "As mensagens enviadas para uma lista de transmissão (por exemplo, votos de boas festas para muita gente) agora aparecem na conversa de quem as escreveu: antes se perdiam. As conversas abertas pela notificação ficam como lidas mesmo se o WhatsApp ainda estivesse conectando. No Wear OS e na Huawei: ao abrir a conversa o aviso some, e a foto da conversa no aviso tem um círculo verde. O fundo da notificação é do mesmo verde.",
-    "bg": "Съобщенията, изпратени до списък за разпространение (например поздрави до много хора), вече се виждат в чата на подателя: преди се губеха. Чатовете, отворени от известието, се отбелязват като прочетени, дори ако WhatsApp още се свързва. На Wear OS и Huawei: щом отворите чата, известието изчезва, а снимката на чата в него има зелен кръг. Фонът на известието е в същото зелено.",
-    "tr": "Toplu mesaj listesine gönderilen mesajlar (örneğin birçok kişiye giden kutlamalar) artık gönderenin sohbetinde görünüyor: önceden kayboluyordu. Bildirimden açılan sohbetler, WhatsApp hâlâ bağlanıyor olsa bile okundu sayılıyor. Wear OS ve Huawei'de: sohbeti açınca uyarı kaybolur ve uyarıdaki sohbet fotoğrafının yeşil bir halkası vardır. Bildirimin arka planı da aynı yeşildir.",
-    "de": "Nachrichten an eine Broadcast-Liste (zum Beispiel Grüße an viele auf einmal) erscheinen jetzt im Chat des Absenders: Vorher gingen sie verloren. Aus der Benachrichtigung geöffnete Chats gelten auch dann als gelesen, wenn WhatsApp sich noch verband. Unter Wear OS und Huawei: Nach dem Öffnen des Chats verschwindet der Hinweis, und das Chatfoto im Hinweis hat einen grünen Ring. Der Hintergrund der Benachrichtigung hat dasselbe Grün.",
-    "ru": "Сообщения, отправленные по списку рассылки (например, поздравления сразу многим), теперь видны в чате отправителя: раньше они терялись. Чаты, открытые из уведомления, отмечаются прочитанными, даже если WhatsApp ещё подключался. На Wear OS и Huawei: после открытия чата уведомление исчезает, а у фото чата в уведомлении есть зелёный круг. Фон уведомления того же зелёного цвета."
+    "it": "Wear OS: il numero dei messaggi negli avvisi compare sull'icona dell'app nei quadranti, e il messaggio arriva sul quadrante anche con il telefono scollegato. Serve Live Assistant 1.1.134 o successivo.",
+    "en": "Wear OS: the number of messages in your alerts appears on the app icon on watch faces, and the message reaches the watch face even with the phone disconnected. Requires Live Assistant 1.1.134 or later.",
+    "es": "Wear OS: el número de mensajes de los avisos aparece en el icono de la app en las esferas, y el mensaje llega a la esfera también con el teléfono desconectado. Requiere Live Assistant 1.1.134 o posterior.",
+    "fr": "Wear OS : le nombre de messages des alertes s'affiche sur l'icône de l'app dans les cadrans, et le message arrive sur le cadran même avec le téléphone déconnecté. Nécessite Live Assistant 1.1.134 ou plus récent.",
+    "pt-PT": "Wear OS: o número de mensagens dos avisos aparece no ícone da app nos mostradores, e a mensagem chega ao mostrador mesmo com o telemóvel desligado do relógio. Requer o Live Assistant 1.1.134 ou posterior.",
+    "pt-BR": "Wear OS: o número de mensagens dos avisos aparece no ícone do app nos mostradores, e a mensagem chega ao mostrador mesmo com o celular desconectado. Requer o Live Assistant 1.1.134 ou mais recente.",
+    "bg": "Wear OS: броят на съобщенията в известията се показва върху иконата на приложението на циферблатите, а съобщението стига до циферблата и когато телефонът не е свързан. Нужен е Live Assistant 1.1.134 или по-нов.",
+    "tr": "Wear OS: bildirimlerdeki mesaj sayısı kadranlardaki uygulama simgesinde görünür ve mesaj, telefon bağlı değilken bile kadrana gelir. Live Assistant 1.1.134 veya üstü gerekir.",
+    "de": "Wear OS: Die Zahl der Nachrichten in den Hinweisen erscheint auf dem App-Symbol der Zifferblätter, und die Nachricht kommt auch bei getrenntem Telefon auf das Zifferblatt. Benötigt Live Assistant 1.1.134 oder neuer.",
+    "ru": "Wear OS: число сообщений в уведомлениях видно на значке приложения на циферблатах, а сообщение приходит на циферблат, даже если телефон не подключён. Нужен Live Assistant 1.1.134 или новее."
    }
   },
   {
@@ -584,7 +584,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-192",
+   "versione": "0.1.0-194",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk",
@@ -648,18 +648,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 192,
+   "codice": 194,
    "novita": {
-    "it": "Aperta la chat (o dopo una risposta, «Letto» o una reazione) l'avviso sparisce da solo. La foto della chat nell'avviso ha un cerchio azzurro. Se Telegram non prende subito il «letto», NextGram riprova da solo. Anche lo sfondo della notifica è azzurro. In Impostazioni «Avvisi da» e «Vocali trascritti» si vedono anche con gli avvisi spenti.",
-    "en": "Once you open the chat (or after a reply, “Read” or a reaction) the alert goes away by itself. The chat photo in the alert has a light blue ring. If Telegram doesn't accept the read status right away, NextGram tries again by itself. The notification background is light blue too. In Settings, “Alerts from” and “Voice messages transcribed” are visible even with alerts off.",
-    "es": "Al abrir el chat (o tras una respuesta, «Leído» o una reacción) el aviso desaparece solo. La foto del chat en el aviso tiene un círculo azul claro. Si Telegram no registra enseguida la lectura, NextGram lo reintenta solo. También el fondo de la notificación es celeste. En Ajustes, «Avisos de» y «Audios transcritos» se ven aunque los avisos estén desactivados.",
-    "fr": "Une fois la discussion ouverte (ou après une réponse, « Lu » ou une réaction), l'alerte disparaît toute seule. La photo de la discussion dans l'alerte a un cercle bleu clair. Si Telegram n'enregistre pas tout de suite la lecture, NextGram réessaie tout seul. Le fond de la notification est lui aussi bleu clair. Dans Réglages, « Alertes de » et « Messages vocaux transcrits » restent visibles même avec les alertes désactivées.",
-    "pt-PT": "Ao abrir a conversa (ou depois de uma resposta, «Lido» ou uma reação) o aviso desaparece sozinho. A foto da conversa no aviso tem um círculo azul-claro. Se o Telegram não registar logo a leitura, o NextGram tenta de novo sozinho. Também o fundo da notificação é azul-claro. Nas Definições, «Avisos de» e «Mensagens de voz transcritas» veem-se mesmo com os avisos desligados.",
-    "pt-BR": "Ao abrir a conversa (ou depois de uma resposta, “Lido” ou uma reação) o aviso some sozinho. A foto da conversa no aviso tem um círculo azul-claro. Se o Telegram não registrar a leitura na hora, o NextGram tenta de novo sozinho. O fundo da notificação também é azul-claro. Nas Configurações, «Avisos de» e «Áudios transcritos» aparecem mesmo com os avisos desligados.",
-    "bg": "Щом отворите чата (или след отговор, «Прочетено» или реакция), известието изчезва само. Снимката на чата в известието има светлосин кръг. Ако Telegram не приеме веднага прочитането, NextGram опитва отново сам. И фонът на известието е светлосин. В Настройки «Известия от» и «Гласови съобщения като текст» се виждат и при изключени известия.",
-    "tr": "Sohbeti açınca (ya da yanıt, “Okundu” veya tepkiden sonra) uyarı kendiliğinden kaybolur. Uyarıdaki sohbet fotoğrafının açık mavi bir halkası vardır. Telegram okundu bilgisini hemen almazsa NextGram kendisi yeniden dener. Bildirimin arka planı da açık mavidir. Ayarlar'da «Bildirimler» seçimi ve «Bildirimlerde sesli mesaj metni» bildirimler kapalıyken de görünür.",
-    "de": "Nach dem Öffnen des Chats (oder nach einer Antwort, „Gelesen“ oder einer Reaktion) verschwindet der Hinweis von selbst. Das Chatfoto im Hinweis hat einen hellblauen Ring. Nimmt Telegram den Lesestatus nicht sofort an, versucht NextGram es selbst erneut. Auch der Hintergrund der Benachrichtigung ist hellblau. In den Einstellungen sind „Hinweise von“ und „Sprachnachrichten als Text“ auch bei ausgeschalteten Hinweisen sichtbar.",
-    "ru": "После открытия чата (а также ответа, «Прочитано» или реакции) уведомление исчезает само. У фото чата в уведомлении есть голубой круг. Если Telegram не сразу принимает отметку о прочтении, NextGram повторяет попытку сам. Фон уведомления тоже голубой. В настройках «Оповещения от» и «Голосовые текстом» видны и при выключенных оповещениях."
+    "it": "Wear OS: il numero dei messaggi negli avvisi compare sull'icona dell'app nei quadranti, e il messaggio arriva sul quadrante anche con il telefono scollegato. Serve Live Assistant 1.1.134 o successivo.",
+    "en": "Wear OS: the number of messages in your alerts appears on the app icon on watch faces, and the message reaches the watch face even with the phone disconnected. Requires Live Assistant 1.1.134 or later.",
+    "es": "Wear OS: el número de mensajes de los avisos aparece en el icono de la app en las esferas, y el mensaje llega a la esfera también con el teléfono desconectado. Requiere Live Assistant 1.1.134 o posterior.",
+    "fr": "Wear OS : le nombre de messages des alertes s'affiche sur l'icône de l'app dans les cadrans, et le message arrive sur le cadran même avec le téléphone déconnecté. Nécessite Live Assistant 1.1.134 ou plus récent.",
+    "pt-PT": "Wear OS: o número de mensagens dos avisos aparece no ícone da app nos mostradores, e a mensagem chega ao mostrador mesmo com o telemóvel desligado do relógio. Requer o Live Assistant 1.1.134 ou posterior.",
+    "pt-BR": "Wear OS: o número de mensagens dos avisos aparece no ícone do app nos mostradores, e a mensagem chega ao mostrador mesmo com o celular desconectado. Requer o Live Assistant 1.1.134 ou mais recente.",
+    "bg": "Wear OS: броят на съобщенията в известията се показва върху иконата на приложението на циферблатите, а съобщението стига до циферблата и когато телефонът не е свързан. Нужен е Live Assistant 1.1.134 или по-нов.",
+    "tr": "Wear OS: bildirimlerdeki mesaj sayısı kadranlardaki uygulama simgesinde görünür ve mesaj, telefon bağlı değilken bile kadrana gelir. Live Assistant 1.1.134 veya üstü gerekir.",
+    "de": "Wear OS: Die Zahl der Nachrichten in den Hinweisen erscheint auf dem App-Symbol der Zifferblätter, und die Nachricht kommt auch bei getrenntem Telefon auf das Zifferblatt. Benötigt Live Assistant 1.1.134 oder neuer.",
+    "ru": "Wear OS: число сообщений в уведомлениях видно на значке приложения на циферблатах, а сообщение приходит на циферблат, даже если телефон не подключён. Нужен Live Assistant 1.1.134 или новее."
    }
   },
   {
