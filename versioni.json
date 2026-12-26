@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "5.09",
-    "codice": 421,
+    "versione": "5.10",
+    "codice": 422,
     "novita": {
-      "it": "NextGram per Amazfit: ricerca anche nel testo dei messaggi di Telegram, messaggi precedenti e sticker come immagini. Un avviso di NextGram non segna più la chat come letta: lo diventa aprendola o toccando «Chiudi».",
-      "en": "NextGram for Amazfit: search inside Telegram message text too, older messages, and stickers shown as pictures. A NextGram alert no longer marks the chat as read: that happens when you open it or tap “Close”.",
-      "es": "NextGram para Amazfit: búsqueda también en el texto de los mensajes de Telegram, mensajes anteriores y stickers como imágenes. Un aviso de NextGram ya no marca el chat como leído: queda leído al abrirlo o al tocar «Cerrar».",
-      "fr": "NextGram pour Amazfit : recherche aussi dans le texte des messages Telegram, messages plus anciens et stickers affichés en images. Une alerte NextGram ne marque plus la discussion comme lue : elle le devient en l'ouvrant ou en touchant « Fermer ».",
-      "pt-PT": "NextGram para Amazfit: pesquisa também no texto das mensagens do Telegram, mensagens anteriores e stickers como imagens. Um aviso do NextGram já não marca a conversa como lida: fica lida ao abri-la ou ao tocar em «Fechar».",
-      "pt-BR": "NextGram para Amazfit: busca também no texto das mensagens do Telegram, mensagens anteriores e figurinhas como imagens. Um aviso do NextGram não marca mais a conversa como lida: ela fica lida ao abri-la ou ao tocar em “Fechar”.",
-      "bg": "NextGram за Amazfit: търсене и в текста на съобщенията в Telegram, по-стари съобщения и стикери като изображения. Известие на NextGram вече не отбелязва чата като прочетен: става прочетен при отваряне или с «Затвори».",
-      "tr": "Amazfit için NextGram: Telegram mesaj metinlerinde de arama, daha eski mesajlar ve resim olarak çıkartmalar. NextGram uyarısı sohbeti artık okundu saymaz: sohbet açınca ya da “Kapat”a dokununca okunur.",
-      "de": "NextGram für Amazfit: Suche auch im Text der Telegram-Nachrichten, ältere Nachrichten und Sticker als Bilder. Ein NextGram-Hinweis markiert den Chat nicht mehr als gelesen: Das geschieht beim Öffnen oder mit „Schließen“.",
-      "ru": "NextGram для Amazfit: поиск и по тексту сообщений Telegram, более ранние сообщения и стикеры как картинки. Уведомление NextGram больше не отмечает чат прочитанным: он становится прочитанным при открытии или по кнопке «Закрыть»."
+      "it": "Store di prova: il nuovo quadrante Pannello per Wear OS si installa direttamente da Gateway.",
+      "en": "Test Store: the new Panel watch face for Wear OS can be installed straight from Gateway.",
+      "es": "Store de prueba: la nueva esfera Panel para Wear OS se instala directamente desde Gateway.",
+      "fr": "Store de test : le nouveau cadran Panneau pour Wear OS s'installe directement depuis Gateway.",
+      "pt-PT": "Store de teste: o novo mostrador Painel para Wear OS instala-se diretamente a partir do Gateway.",
+      "pt-BR": "Store de teste: o novo mostrador Painel para Wear OS é instalado direto pelo Gateway.",
+      "bg": "Тестов Store: новият циферблат Панел за Wear OS се инсталира направо от Gateway.",
+      "tr": "Deneme Store'u: Wear OS için yeni Panel kadranı doğrudan Gateway'den yüklenir.",
+      "de": "Test-Store: Das neue Zifferblatt Panel für Wear OS lässt sich direkt aus Gateway installieren.",
+      "ru": "Тестовый Магазин: новый циферблат «Панель» для Wear OS устанавливается прямо из Gateway."
     }
   },
   "orologio": {
