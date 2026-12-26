@@ -575,6 +575,36 @@
       "de": "Für alles nur noch ein Weg. VERKNÜPFUNGEN: Zifferblatt gedrückt halten, Stift antippen, dann das Symbol, das du ändern willst, und die App wählen. FARBE: unten auf die Akkus tippen und die Farbe wählen; der Kreis mit der Uhr wechselt sie von selbst nach Tageszeit. Das Datum gedrückt zu halten ist nicht mehr nötig. Der Hintergrund beginnt wieder mit Rot: Hattest du einen anderen, wähle ihn neu.",
       "ru": "Для всего один способ. ЯРЛЫКИ: удерживайте циферблат, коснитесь карандаша, затем значка, который хотите сменить, и выберите приложение. ЦВЕТ: коснитесь батарей внизу и выберите цвет; круг с часами меняет его сам по времени суток. Удерживать дату больше не нужно. Фон снова начинается с красного: если был выбран другой, выберите его ещё раз."
      }
+    },
+    "wear": {
+     "file": "QuadrantePannelloWear.apk",
+     "pkg": "it.gemini.quadrante.pannello",
+     "versione": "0.0.12",
+     "codice": 12,
+     "desc": {
+      "it": "Il quadrante Pannello per Wear OS (Wear OS 5 o successivo): ora, data, battito, passi, meteo, batterie e 6 collegamenti. NextUp e NextGram hanno il numero dei messaggi; il messaggio in arrivo copre il pannello con lo sfondo verde per WhatsApp e azzurro per Telegram. Tocca l'ora o il meteo: Live te li dice a voce. Colore, collegamenti e batteria del telefono si scelgono dalla modifica del quadrante. Serve Live Assistant 1.1.134 o successivo. Dopo l'installazione tieni premuto il quadrante e scegli «Pannello». Versione di prova.",
+      "en": "The Panel watch face for Wear OS (Wear OS 5 or later): time, date, heart rate, steps, weather, batteries and 6 shortcuts. NextUp and NextGram show the number of messages; an incoming message covers the panel, on green for WhatsApp and light blue for Telegram. Tap the time or the weather and Live says them aloud. Choose colour, shortcuts and phone battery by editing the watch face. Requires Live Assistant 1.1.134 or later. After installing, long-press the watch face and choose “Pannello”. Test version.",
+      "es": "La esfera Panel para Wear OS (Wear OS 5 o posterior): hora, fecha, pulso, pasos, tiempo, baterías y 6 accesos. NextUp y NextGram muestran el número de mensajes; el mensaje que llega cubre el panel, con fondo verde para WhatsApp y celeste para Telegram. Toca la hora o el tiempo y Live te los dice en voz alta. Color, accesos y batería del teléfono se eligen al editar la esfera. Requiere Live Assistant 1.1.134 o posterior. Tras instalarla, mantén pulsada la esfera y elige «Pannello». Versión de prueba.",
+      "fr": "Le cadran Panneau pour Wear OS (Wear OS 5 ou plus récent) : heure, date, pouls, pas, météo, batteries et 6 raccourcis. NextUp et NextGram affichent le nombre de messages ; le message reçu couvre le panneau, sur fond vert pour WhatsApp et bleu clair pour Telegram. Touchez l'heure ou la météo : Live vous les dit à voix haute. Couleur, raccourcis et batterie du téléphone se choisissent en modifiant le cadran. Nécessite Live Assistant 1.1.134 ou plus récent. Après l'installation, appuyez longuement sur le cadran et choisissez « Pannello ». Version de test.",
+      "pt-PT": "O mostrador Painel para Wear OS (Wear OS 5 ou posterior): hora, data, batimentos, passos, meteorologia, baterias e 6 atalhos. O NextUp e o NextGram mostram o número de mensagens; a mensagem recebida cobre o painel, com fundo verde para o WhatsApp e azul-claro para o Telegram. Toque na hora ou na meteorologia e o Live di-las em voz alta. A cor, os atalhos e a bateria do telemóvel escolhem-se ao editar o mostrador. Requer o Live Assistant 1.1.134 ou posterior. Depois de instalar, mantenha o mostrador premido e escolha «Pannello». Versão de teste.",
+      "pt-BR": "O mostrador Painel para Wear OS (Wear OS 5 ou mais recente): hora, data, batimentos, passos, clima, baterias e 6 atalhos. O NextUp e o NextGram mostram o número de mensagens; a mensagem recebida cobre o painel, com fundo verde para o WhatsApp e azul-claro para o Telegram. Toque na hora ou no clima e o Live fala em voz alta. A cor, os atalhos e a bateria do celular são escolhidos ao editar o mostrador. Requer o Live Assistant 1.1.134 ou mais recente. Depois de instalar, mantenha o mostrador pressionado e escolha «Pannello». Versão de teste.",
+      "bg": "Циферблатът Панел за Wear OS (Wear OS 5 или по-нова): час, дата, пулс, крачки, време, батерии и 6 преки пътя. NextUp и NextGram показват броя на съобщенията; новото съобщение покрива панела със зелен фон за WhatsApp и светлосин за Telegram. Докоснете часа или времето и Live ви ги казва на глас. Цветът, преките пътища и батерията на телефона се избират при редактиране на циферблата. Нужен е Live Assistant 1.1.134 или по-нов. След инсталирането задръжте циферблата и изберете «Pannello». Тестова версия.",
+      "tr": "Wear OS için Panel kadranı (Wear OS 5 veya üstü): saat, tarih, nabız, adımlar, hava durumu, piller ve 6 kısayol. NextUp ve NextGram mesaj sayısını gösterir; gelen mesaj paneli WhatsApp için yeşil, Telegram için açık mavi arka planla kaplar. Saate veya hava durumuna dokunun, Live sesli olarak söylesin. Renk, kısayollar ve telefon pili kadran düzenlenirken seçilir. Live Assistant 1.1.134 veya üstü gerekir. Yükledikten sonra kadrana uzun basın ve «Pannello»yu seçin. Deneme sürümü.",
+      "de": "Das Zifferblatt Panel für Wear OS (Wear OS 5 oder neuer): Uhrzeit, Datum, Puls, Schritte, Wetter, Akkustände und 6 Verknüpfungen. NextUp und NextGram zeigen die Anzahl der Nachrichten; eine neue Nachricht bedeckt das Panel, grün für WhatsApp und hellblau für Telegram. Tippe auf die Uhrzeit oder das Wetter, und Live sagt sie dir an. Farbe, Verknüpfungen und Telefonakku wählst du beim Bearbeiten des Zifferblatts. Benötigt Live Assistant 1.1.134 oder neuer. Nach der Installation das Zifferblatt gedrückt halten und «Pannello» wählen. Testversion.",
+      "ru": "Циферблат «Панель» для Wear OS (Wear OS 5 или новее): время, дата, пульс, шаги, погода, заряд батарей и 6 ярлыков. NextUp и NextGram показывают число сообщений; новое сообщение закрывает панель, на зелёном фоне для WhatsApp и на голубом для Telegram. Коснитесь времени или погоды, и Live произнесёт их вслух. Цвет, ярлыки и заряд телефона выбираются при настройке циферблата. Нужен Live Assistant 1.1.134 или новее. После установки удерживайте циферблат и выберите «Pannello». Тестовая версия."
+     },
+     "novita": {
+      "it": "Prima versione per Wear OS.",
+      "en": "First version for Wear OS.",
+      "es": "Primera versión para Wear OS.",
+      "fr": "Première version pour Wear OS.",
+      "pt-PT": "Primeira versão para Wear OS.",
+      "pt-BR": "Primeira versão para Wear OS.",
+      "bg": "Първа версия за Wear OS.",
+      "tr": "Wear OS için ilk sürüm.",
+      "de": "Erste Version für Wear OS.",
+      "ru": "Первая версия для Wear OS."
+     }
     }
    },
    "tipo": "quadrante"
