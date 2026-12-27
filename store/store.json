@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Messaggi sul quadrante: si vedono anche le foto e il testo dei vocali trascritti di NextUp e NextGram. Tocca i passi sul quadrante Pannello per aprire l'app della salute.",
-      "en": "Messages on the watch face: photos and the text of transcribed voice messages from NextUp and NextGram are now shown too. Tap the steps on the Panel watch face to open the health app.",
-      "es": "Mensajes en la esfera: ahora también se ven las fotos y el texto de los mensajes de voz transcritos de NextUp y NextGram. Toca los pasos en la esfera Panel para abrir la app de salud.",
-      "fr": "Messages sur le cadran : les photos et le texte des messages vocaux transcrits de NextUp et NextGram s'affichent aussi. Touchez les pas sur le cadran Panneau pour ouvrir l'app de santé.",
-      "pt-PT": "Mensagens no mostrador: agora também aparecem as fotos e o texto das mensagens de voz transcritas do NextUp e do NextGram. Toque nos passos no mostrador Painel para abrir a app de saúde.",
-      "pt-BR": "Mensagens no mostrador: agora também aparecem as fotos e o texto dos áudios transcritos do NextUp e do NextGram. Toque nos passos no mostrador Painel para abrir o app de saúde.",
-      "bg": "Съобщения на циферблата: вече се виждат и снимките, и текстът на транскрибираните гласови съобщения от NextUp и NextGram. Докоснете крачките на циферблата „Панел“, за да отворите здравното приложение.",
-      "tr": "Kadrandaki mesajlar: NextUp ve NextGram'daki fotoğraflar ve yazıya dökülen sesli mesajların metni artık görünüyor. Sağlık uygulamasını açmak için Panel kadranında adımlara dokunun.",
-      "de": "Nachrichten auf dem Zifferblatt: Fotos und der Text transkribierter Sprachnachrichten aus NextUp und NextGram werden jetzt auch angezeigt. Tippe auf dem Panel-Zifferblatt auf die Schritte, um die Gesundheits-App zu öffnen.",
-      "ru": "Сообщения на циферблате: теперь видны и фото, и текст расшифрованных голосовых из NextUp и NextGram. Нажмите шаги на циферблате «Панель», чтобы открыть приложение здоровья."
+      "it": "Messaggi sul quadrante: si vedono anche le foto e il testo dei vocali trascritti di NextUp e NextGram.",
+      "en": "Messages on the watch face: photos and the text of transcribed voice messages from NextUp and NextGram are now shown too.",
+      "es": "Mensajes en la esfera: ahora también se ven las fotos y el texto de los mensajes de voz transcritos de NextUp y NextGram.",
+      "fr": "Messages sur le cadran : les photos et le texte des messages vocaux transcrits de NextUp et NextGram s'affichent aussi.",
+      "pt-PT": "Mensagens no mostrador: agora também aparecem as fotos e o texto das mensagens de voz transcritas do NextUp e do NextGram.",
+      "pt-BR": "Mensagens no mostrador: agora também aparecem as fotos e o texto dos áudios transcritos do NextUp e do NextGram.",
+      "bg": "Съобщения на циферблата: вече се виждат и снимките, и текстът на транскрибираните гласови съобщения от NextUp и NextGram.",
+      "tr": "Kadrandaki mesajlar: NextUp ve NextGram'daki fotoğraflar ve yazıya dökülen sesli mesajların metni artık görünüyor.",
+      "de": "Nachrichten auf dem Zifferblatt: Fotos und der Text transkribierter Sprachnachrichten aus NextUp und NextGram werden jetzt auch angezeigt.",
+      "ru": "Сообщения на циферблате: теперь видны и фото, и текст расшифрованных голосовых из NextUp и NextGram."
      }
     },
     "amazfit": {
@@ -203,16 +203,16 @@
    ],
    "codice": 130,
    "novita": {
-    "it": "Wear OS: con il quadrante Pannello, foto e vocali trascritti arrivano anche nel messaggio sul quadrante. Serve Live Assistant 1.1.135 o successivo.",
-    "en": "Wear OS: with the Panel watch face, photos and transcribed voice messages now also appear in the message on the watch face. Requires Live Assistant 1.1.135 or later.",
-    "es": "Wear OS: con la esfera Panel, las fotos y los mensajes de voz transcritos también aparecen en el mensaje de la esfera. Requiere Live Assistant 1.1.135 o posterior.",
-    "fr": "Wear OS : avec le cadran Panneau, les photos et les messages vocaux transcrits apparaissent aussi dans le message sur le cadran. Nécessite Live Assistant 1.1.135 ou ultérieur.",
-    "pt-PT": "Wear OS: com o mostrador Painel, as fotos e as mensagens de voz transcritas também aparecem na mensagem do mostrador. Requer o Live Assistant 1.1.135 ou posterior.",
-    "pt-BR": "Wear OS: com o mostrador Painel, as fotos e os áudios transcritos também aparecem na mensagem do mostrador. Requer o Live Assistant 1.1.135 ou posterior.",
-    "bg": "Wear OS: с циферблата „Панел“ снимките и транскрибираните гласови съобщения се виждат и в съобщението на циферблата. Изисква Live Assistant 1.1.135 или по-нова версия.",
-    "tr": "Wear OS: Panel kadranında fotoğraflar ve yazıya dökülen sesli mesajlar artık kadrandaki mesajda da görünüyor. Live Assistant 1.1.135 veya üstü gerekir.",
-    "de": "Wear OS: Mit dem Panel-Zifferblatt erscheinen Fotos und transkribierte Sprachnachrichten auch in der Nachricht auf dem Zifferblatt. Erfordert Live Assistant 1.1.135 oder neuer.",
-    "ru": "Wear OS: с циферблатом «Панель» фото и расшифрованные голосовые видны и в сообщении на циферблате. Нужен Live Assistant 1.1.135 или новее."
+    "it": "Wear OS: foto e vocali trascritti arrivano anche nei messaggi di Live sul quadrante. Serve Live Assistant 1.1.135 o successivo.",
+    "en": "Wear OS: photos and transcribed voice messages now also appear in Live's messages on the watch face. Requires Live Assistant 1.1.135 or later.",
+    "es": "Wear OS: las fotos y los mensajes de voz transcritos también aparecen en los mensajes de Live en la esfera. Requiere Live Assistant 1.1.135 o posterior.",
+    "fr": "Wear OS : les photos et les messages vocaux transcrits apparaissent aussi dans les messages de Live sur le cadran. Nécessite Live Assistant 1.1.135 ou ultérieur.",
+    "pt-PT": "Wear OS: as fotos e as mensagens de voz transcritas também aparecem nas mensagens do Live no mostrador. Requer o Live Assistant 1.1.135 ou posterior.",
+    "pt-BR": "Wear OS: as fotos e os áudios transcritos também aparecem nas mensagens do Live no mostrador. Requer o Live Assistant 1.1.135 ou posterior.",
+    "bg": "Wear OS: снимките и транскрибираните гласови съобщения се виждат и в съобщенията на Live на циферблата. Изисква Live Assistant 1.1.135 или по-нова версия.",
+    "tr": "Wear OS: fotoğraflar ve yazıya dökülen sesli mesajlar artık Live'ın kadrandaki mesajlarında da görünüyor. Live Assistant 1.1.135 veya üstü gerekir.",
+    "de": "Wear OS: Fotos und transkribierte Sprachnachrichten erscheinen auch in den Nachrichten von Live auf dem Zifferblatt. Erfordert Live Assistant 1.1.135 oder neuer.",
+    "ru": "Wear OS: фото и расшифрованные голосовые видны и в сообщениях Live на циферблате. Нужен Live Assistant 1.1.135 или новее."
    }
   },
   {
@@ -285,16 +285,16 @@
    ],
    "codice": 194,
    "novita": {
-    "it": "Wear OS: con il quadrante Pannello, foto e vocali trascritti arrivano anche nel messaggio sul quadrante. Serve Live Assistant 1.1.135 o successivo.",
-    "en": "Wear OS: with the Panel watch face, photos and transcribed voice messages now also appear in the message on the watch face. Requires Live Assistant 1.1.135 or later.",
-    "es": "Wear OS: con la esfera Panel, las fotos y los mensajes de voz transcritos también aparecen en el mensaje de la esfera. Requiere Live Assistant 1.1.135 o posterior.",
-    "fr": "Wear OS : avec le cadran Panneau, les photos et les messages vocaux transcrits apparaissent aussi dans le message sur le cadran. Nécessite Live Assistant 1.1.135 ou ultérieur.",
-    "pt-PT": "Wear OS: com o mostrador Painel, as fotos e as mensagens de voz transcritas também aparecem na mensagem do mostrador. Requer o Live Assistant 1.1.135 ou posterior.",
-    "pt-BR": "Wear OS: com o mostrador Painel, as fotos e os áudios transcritos também aparecem na mensagem do mostrador. Requer o Live Assistant 1.1.135 ou posterior.",
-    "bg": "Wear OS: с циферблата „Панел“ снимките и транскрибираните гласови съобщения се виждат и в съобщението на циферблата. Изисква Live Assistant 1.1.135 или по-нова версия.",
-    "tr": "Wear OS: Panel kadranında fotoğraflar ve yazıya dökülen sesli mesajlar artık kadrandaki mesajda da görünüyor. Live Assistant 1.1.135 veya üstü gerekir.",
-    "de": "Wear OS: Mit dem Panel-Zifferblatt erscheinen Fotos und transkribierte Sprachnachrichten auch in der Nachricht auf dem Zifferblatt. Erfordert Live Assistant 1.1.135 oder neuer.",
-    "ru": "Wear OS: с циферблатом «Панель» фото и расшифрованные голосовые видны и в сообщении на циферблате. Нужен Live Assistant 1.1.135 или новее."
+    "it": "Wear OS: foto e vocali trascritti arrivano anche nei messaggi di Live sul quadrante. Serve Live Assistant 1.1.135 o successivo.",
+    "en": "Wear OS: photos and transcribed voice messages now also appear in Live's messages on the watch face. Requires Live Assistant 1.1.135 or later.",
+    "es": "Wear OS: las fotos y los mensajes de voz transcritos también aparecen en los mensajes de Live en la esfera. Requiere Live Assistant 1.1.135 o posterior.",
+    "fr": "Wear OS : les photos et les messages vocaux transcrits apparaissent aussi dans les messages de Live sur le cadran. Nécessite Live Assistant 1.1.135 ou ultérieur.",
+    "pt-PT": "Wear OS: as fotos e as mensagens de voz transcritas também aparecem nas mensagens do Live no mostrador. Requer o Live Assistant 1.1.135 ou posterior.",
+    "pt-BR": "Wear OS: as fotos e os áudios transcritos também aparecem nas mensagens do Live no mostrador. Requer o Live Assistant 1.1.135 ou posterior.",
+    "bg": "Wear OS: снимките и транскрибираните гласови съобщения се виждат и в съобщенията на Live на циферблата. Изисква Live Assistant 1.1.135 или по-нова версия.",
+    "tr": "Wear OS: fotoğraflar ve yazıya dökülen sesli mesajlar artık Live'ın kadrandaki mesajlarında da görünüyor. Live Assistant 1.1.135 veya üstü gerekir.",
+    "de": "Wear OS: Fotos und transkribierte Sprachnachrichten erscheinen auch in den Nachrichten von Live auf dem Zifferblatt. Erfordert Live Assistant 1.1.135 oder neuer.",
+    "ru": "Wear OS: фото и расшифрованные голосовые видны и в сообщениях Live на циферблате. Нужен Live Assistant 1.1.135 или новее."
    }
   },
   {

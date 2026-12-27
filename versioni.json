@@ -50,16 +50,16 @@
     "versione": "1.1.135",
     "codice": 139,
     "novita": {
-      "it": "Messaggi sul quadrante: si vedono anche le foto e il testo dei vocali trascritti di NextUp e NextGram. Tocca i passi sul quadrante Pannello per aprire l'app della salute.",
-      "en": "Messages on the watch face: photos and the text of transcribed voice messages from NextUp and NextGram are now shown too. Tap the steps on the Panel watch face to open the health app.",
-      "es": "Mensajes en la esfera: ahora también se ven las fotos y el texto de los mensajes de voz transcritos de NextUp y NextGram. Toca los pasos en la esfera Panel para abrir la app de salud.",
-      "fr": "Messages sur le cadran : les photos et le texte des messages vocaux transcrits de NextUp et NextGram s'affichent aussi. Touchez les pas sur le cadran Panneau pour ouvrir l'app de santé.",
-      "pt-PT": "Mensagens no mostrador: agora também aparecem as fotos e o texto das mensagens de voz transcritas do NextUp e do NextGram. Toque nos passos no mostrador Painel para abrir a app de saúde.",
-      "pt-BR": "Mensagens no mostrador: agora também aparecem as fotos e o texto dos áudios transcritos do NextUp e do NextGram. Toque nos passos no mostrador Painel para abrir o app de saúde.",
-      "bg": "Съобщения на циферблата: вече се виждат и снимките, и текстът на транскрибираните гласови съобщения от NextUp и NextGram. Докоснете крачките на циферблата „Панел“, за да отворите здравното приложение.",
-      "tr": "Kadrandaki mesajlar: NextUp ve NextGram'daki fotoğraflar ve yazıya dökülen sesli mesajların metni artık görünüyor. Sağlık uygulamasını açmak için Panel kadranında adımlara dokunun.",
-      "de": "Nachrichten auf dem Zifferblatt: Fotos und der Text transkribierter Sprachnachrichten aus NextUp und NextGram werden jetzt auch angezeigt. Tippe auf dem Panel-Zifferblatt auf die Schritte, um die Gesundheits-App zu öffnen.",
-      "ru": "Сообщения на циферблате: теперь видны и фото, и текст расшифрованных голосовых из NextUp и NextGram. Нажмите шаги на циферблате «Панель», чтобы открыть приложение здоровья."
+      "it": "Messaggi sul quadrante: si vedono anche le foto e il testo dei vocali trascritti di NextUp e NextGram.",
+      "en": "Messages on the watch face: photos and the text of transcribed voice messages from NextUp and NextGram are now shown too.",
+      "es": "Mensajes en la esfera: ahora también se ven las fotos y el texto de los mensajes de voz transcritos de NextUp y NextGram.",
+      "fr": "Messages sur le cadran : les photos et le texte des messages vocaux transcrits de NextUp et NextGram s'affichent aussi.",
+      "pt-PT": "Mensagens no mostrador: agora também aparecem as fotos e o texto das mensagens de voz transcritas do NextUp e do NextGram.",
+      "pt-BR": "Mensagens no mostrador: agora também aparecem as fotos e o texto dos áudios transcritos do NextUp e do NextGram.",
+      "bg": "Съобщения на циферблата: вече се виждат и снимките, и текстът на транскрибираните гласови съобщения от NextUp и NextGram.",
+      "tr": "Kadrandaki mesajlar: NextUp ve NextGram'daki fotoğraflar ve yazıya dökülen sesli mesajların metni artık görünüyor.",
+      "de": "Nachrichten auf dem Zifferblatt: Fotos und der Text transkribierter Sprachnachrichten aus NextUp und NextGram werden jetzt auch angezeigt.",
+      "ru": "Сообщения на циферблате: теперь видны и фото, и текст расшифрованных голосовых из NextUp и NextGram."
     }
   },
   "orologioHarmony": {
