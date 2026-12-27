@@ -546,11 +546,11 @@
    "id": "pannello",
    "nome": "Quadrante Pannello",
    "icona": "pannello-anteprima.png",
-   "versione": "0.0.25",
+   "versione": "0.0.26",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pannello/",
-     "versione": "0.0.25",
+     "versione": "0.0.26",
      "desc": {
       "it": "Quadrante a pannello per Amazfit: giorno, ora con i secondi, scheda della data, meteo (tocca e Live te lo dice), batterie di orologio e telefono e un pannello con 6 collegamenti. I collegamenti e il colore dello sfondo li scegli tu: per i collegamenti tieni premuto il quadrante e tocca la matita, per il colore tocca le batterie. Le notifiche di NextUp, NextGram e Live compaiono nel pannello. Versione di prova.",
       "en": "Panel watch face for Amazfit: day, time with seconds, date card, weather (tap and Live tells you), watch and phone battery and a panel with 6 shortcuts. You choose the shortcuts and the background colour: for the shortcuts hold the watch face and tap the pencil, for the colour tap the batteries. Notifications from NextUp, NextGram and Live appear in the panel. Test version.",
@@ -564,16 +564,16 @@
       "ru": "Циферблат с панелью для Amazfit: день, время с секундами, карточка даты, погода (нажмите, и Live её озвучит), батарея часов и телефона и панель с 6 ярлыками. Ярлыки и цвет фона выбираете вы: для ярлыков удерживайте циферблат и коснитесь карандаша, для цвета коснитесь батарей. Уведомления NextUp, NextGram и Live появляются в панели. Тестовая версия."
      },
      "novita": {
-      "it": "Per aprire l'app del battito ora puoi toccare tutto il cerchio sotto la data, non solo il cuoricino.",
-      "en": "To open the heart rate app you can now tap the whole circle below the date, not just the little heart.",
-      "es": "Para abrir la app del pulso ahora puedes tocar todo el círculo debajo de la fecha, no solo el corazoncito.",
-      "fr": "Pour ouvrir l'app du pouls, vous pouvez maintenant toucher tout le cercle sous la date, pas seulement le petit cœur.",
-      "pt-PT": "Para abrir a app dos batimentos, agora pode tocar em todo o círculo por baixo da data, não só no coraçãozinho.",
-      "pt-BR": "Para abrir o app de batimentos, agora você pode tocar em todo o círculo abaixo da data, não só no coraçãozinho.",
-      "bg": "За да отворите приложението за пулс, вече можете да докоснете целия кръг под датата, а не само малкото сърце.",
-      "tr": "Nabız uygulamasını açmak için artık yalnızca küçük kalbe değil, tarihin altındaki dairenin tamamına dokunabilirsiniz.",
-      "de": "Um die Puls-App zu öffnen, kannst du jetzt auf den ganzen Kreis unter dem Datum tippen, nicht nur auf das kleine Herz.",
-      "ru": "Чтобы открыть приложение пульса, теперь можно коснуться всего круга под датой, а не только сердечка."
+      "it": "Passi sotto il battito: tocca la scheda per aprire l'attività. Pannello più largo, icone più grandi.",
+      "en": "Steps below the heart rate: tap the card to open your activity. Wider panel, bigger icons.",
+      "es": "Pasos debajo del pulso: toca la tarjeta para abrir la actividad. Panel más ancho e iconos más grandes.",
+      "fr": "Les pas sous le pouls : touchez la carte pour ouvrir l'activité. Panneau plus large, icônes plus grandes.",
+      "pt-PT": "Passos por baixo dos batimentos: toque no cartão para abrir a atividade. Painel mais largo e ícones maiores.",
+      "pt-BR": "Passos abaixo dos batimentos: toque no cartão para abrir a atividade. Painel mais largo e ícones maiores.",
+      "bg": "Крачки под пулса: докоснете картата, за да отворите активността. По-широк панел и по-големи икони.",
+      "tr": "Adımlar nabzın altında: etkinliği açmak için karta dokunun. Daha geniş panel, daha büyük simgeler.",
+      "de": "Schritte unter dem Puls: Karte antippen, um die Aktivität zu öffnen. Breiteres Panel, größere Symbole.",
+      "ru": "Шаги под пульсом: нажмите карточку, чтобы открыть активность. Панель шире, значки крупнее."
      }
     },
     "wear": {
