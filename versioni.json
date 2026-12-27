@@ -47,19 +47,19 @@
     }
   },
   "orologioWear": {
-    "versione": "1.1.136",
-    "codice": 140,
+    "versione": "1.1.137",
+    "codice": 141,
     "novita": {
-      "it": "Messaggi sul quadrante: colori più tenui, con il contorno verde per WhatsApp e azzurro per Telegram.",
-      "en": "Messages on the watch face: softer colours, with a green outline for WhatsApp and a light blue one for Telegram.",
-      "es": "Mensajes en la esfera: colores más suaves, con el borde verde para WhatsApp y celeste para Telegram.",
-      "fr": "Messages sur le cadran : couleurs plus douces, avec un contour vert pour WhatsApp et bleu clair pour Telegram.",
-      "pt-PT": "Mensagens no mostrador: cores mais suaves, com contorno verde para o WhatsApp e azul-claro para o Telegram.",
-      "pt-BR": "Mensagens no mostrador: cores mais suaves, com contorno verde para o WhatsApp e azul-claro para o Telegram.",
-      "bg": "Съобщения на циферблата: по-меки цветове, със зелен контур за WhatsApp и светлосин за Telegram.",
-      "tr": "Kadrandaki mesajlar: daha yumuşak renkler; WhatsApp için yeşil, Telegram için açık mavi çerçeve.",
-      "de": "Nachrichten auf dem Zifferblatt: sanftere Farben, mit grünem Rand für WhatsApp und hellblauem für Telegram.",
-      "ru": "Сообщения на циферблате: более мягкие цвета, с зелёным контуром для WhatsApp и голубым для Telegram."
+      "it": "Se leggi una chat di WhatsApp o Telegram sul telefono, l'avviso di NextUp o NextGram e il messaggio sul quadrante spariscono da soli dall'orologio. Serve Gateway 5.12.",
+      "en": "When you read a WhatsApp or Telegram chat on the phone, the NextUp or NextGram alert and the message on the watch face disappear from the watch by themselves. Requires Gateway 5.12.",
+      "es": "Si lees un chat de WhatsApp o Telegram en el teléfono, el aviso de NextUp o NextGram y el mensaje de la esfera desaparecen solos del reloj. Requiere Gateway 5.12.",
+      "fr": "Si vous lisez une discussion WhatsApp ou Telegram sur le téléphone, l'alerte de NextUp ou NextGram et le message sur le cadran disparaissent d'eux-mêmes de la montre. Nécessite Gateway 5.12.",
+      "pt-PT": "Se ler uma conversa do WhatsApp ou do Telegram no telemóvel, o aviso do NextUp ou do NextGram e a mensagem no mostrador desaparecem sozinhos do relógio. Requer o Gateway 5.12.",
+      "pt-BR": "Se você ler uma conversa do WhatsApp ou do Telegram no celular, o aviso do NextUp ou do NextGram e a mensagem no mostrador somem sozinhos do relógio. Requer o Gateway 5.12.",
+      "bg": "Ако прочетете чат в WhatsApp или Telegram на телефона, известието на NextUp или NextGram и съобщението на циферблата изчезват сами от часовника. Изисква Gateway 5.12.",
+      "tr": "Telefonda bir WhatsApp veya Telegram sohbetini okuduğunuzda NextUp ya da NextGram bildirimi ve kadrandaki mesaj saatten kendiliğinden kaybolur. Gateway 5.12 gerekir.",
+      "de": "Wenn du einen WhatsApp- oder Telegram-Chat am Handy liest, verschwinden der Hinweis von NextUp oder NextGram und die Nachricht auf dem Zifferblatt von selbst von der Uhr. Erfordert Gateway 5.12.",
+      "ru": "Если прочитать чат WhatsApp или Telegram на телефоне, уведомление NextUp или NextGram и сообщение на циферблате сами исчезнут с часов. Нужен Gateway 5.12."
     }
   },
   "orologioHarmony": {
