@@ -7,7 +7,7 @@
    "nome": "Live Assistant",
    "pkg": "it.gemini.live",
    "icona": "live.png",
-   "versione": "1.1.208 · 640",
+   "versione": "1.1.208 · 672",
    "sistemi": {
     "huawei": "LiveAssistant.apk",
     "wear": {
@@ -110,16 +110,16 @@
    },
    "permessi": [],
    "novita": {
-    "it": "Nuova opzione nelle impostazioni: «Suono con gli avvisi a schermo», il suono di notifica dell'orologio insieme alla vibrazione (non con il silenzioso).",
-    "en": "New setting: «Sound with on-screen alerts», the watch's notification sound together with the vibration (not in silent mode).",
-    "es": "Nueva opción en los ajustes: «Sonido con los avisos en pantalla», el sonido de notificación del reloj junto con la vibración (no en modo silencio).",
-    "fr": "Nouvelle option dans les réglages : « Son avec les alertes à l'écran », le son de notification de la montre avec la vibration (pas en mode silencieux).",
-    "pt-PT": "Nova opção nas definições: «Som com os avisos no ecrã», o som de notificação do relógio junto com a vibração (não no modo silencioso).",
-    "pt-BR": "Nova opção nas configurações: «Som com os avisos na tela», o som de notificação do relógio junto com a vibração (não no modo silencioso).",
-    "bg": "Нова настройка: «Звук при известията на екрана», звукът за известия на часовника заедно с вибрацията (не в тих режим).",
-    "tr": "Yeni ayar: «Ekran uyarılarında ses», titreşimle birlikte saatin bildirim sesi (sessiz modda değil).",
-    "de": "Neue Einstellung: «Ton bei Hinweisen auf dem Bildschirm», der Benachrichtigungston der Uhr zusammen mit der Vibration (nicht im Lautlos-Modus).",
-    "ru": "Новая настройка: «Звук при оповещениях на экране» — звук уведомлений часов вместе с вибрацией (не в беззвучном режиме)."
+    "it": "Versione di prova. Se leggi una chat di WhatsApp o Telegram sul telefono, l'avviso di NextUp o NextGram si chiude da solo sull'orologio (servono Gateway 5.13, NextUp e NextGram aggiornati). Dispositivi di casa: «Aggiorna» dice com'è andata.",
+    "en": "Test version. When you read a WhatsApp or Telegram chat on the phone, the NextUp or NextGram alert closes by itself on the watch (requires Gateway 5.13 and updated NextUp and NextGram). Home devices: “Refresh” tells you the result.",
+    "es": "Versión de prueba. Si lees un chat de WhatsApp o Telegram en el teléfono, el aviso de NextUp o NextGram se cierra solo en el reloj (requiere Gateway 5.13 y NextUp y NextGram actualizados). Dispositivos de casa: «Actualizar» indica el resultado.",
+    "fr": "Version de test. Si vous lisez une discussion WhatsApp ou Telegram sur le téléphone, l'alerte de NextUp ou NextGram se ferme d'elle-même sur la montre (nécessite Gateway 5.13 et NextUp et NextGram à jour). Appareils de la maison : « Actualiser » indique le résultat.",
+    "pt-PT": "Versão de teste. Se ler uma conversa do WhatsApp ou do Telegram no telemóvel, o aviso do NextUp ou do NextGram fecha-se sozinho no relógio (requer o Gateway 5.13 e o NextUp e o NextGram atualizados). Dispositivos de casa: «Atualizar» indica o resultado.",
+    "pt-BR": "Versão de teste. Se você ler uma conversa do WhatsApp ou do Telegram no celular, o aviso do NextUp ou do NextGram se fecha sozinho no relógio (requer o Gateway 5.13 e o NextUp e o NextGram atualizados). Dispositivos da casa: “Atualizar” informa o resultado.",
+    "bg": "Тестова версия. Ако прочетете чат в WhatsApp или Telegram на телефона, известието на NextUp или NextGram се затваря само на часовника (изисква Gateway 5.13 и обновени NextUp и NextGram). Домашни устройства: „Обнови“ показва резултата.",
+    "tr": "Test sürümü. Telefonda bir WhatsApp veya Telegram sohbetini okuduğunuzda NextUp ya da NextGram bildirimi saatte kendiliğinden kapanır (Gateway 5.13 ile güncel NextUp ve NextGram gerekir). Ev cihazları: “Yenile” sonucu bildirir.",
+    "de": "Testversion. Wenn du einen WhatsApp- oder Telegram-Chat am Handy liest, schließt sich der Hinweis von NextUp oder NextGram auf der Uhr von selbst (erfordert Gateway 5.13 sowie aktuelles NextUp und NextGram). Geräte zu Hause: „Aktualisieren“ zeigt das Ergebnis.",
+    "ru": "Тестовая версия. Если прочитать чат WhatsApp или Telegram на телефоне, уведомление NextUp или NextGram само закроется на часах (нужны Gateway 5.13 и обновлённые NextUp и NextGram). Домашние устройства: «Обновить» сообщает результат."
    }
   },
   {
