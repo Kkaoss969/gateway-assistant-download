@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Messaggi sul quadrante: si vedono anche le foto e il testo dei vocali trascritti di NextUp e NextGram.",
-      "en": "Messages on the watch face: photos and the text of transcribed voice messages from NextUp and NextGram are now shown too.",
-      "es": "Mensajes en la esfera: ahora también se ven las fotos y el texto de los mensajes de voz transcritos de NextUp y NextGram.",
-      "fr": "Messages sur le cadran : les photos et le texte des messages vocaux transcrits de NextUp et NextGram s'affichent aussi.",
-      "pt-PT": "Mensagens no mostrador: agora também aparecem as fotos e o texto das mensagens de voz transcritas do NextUp e do NextGram.",
-      "pt-BR": "Mensagens no mostrador: agora também aparecem as fotos e o texto dos áudios transcritos do NextUp e do NextGram.",
-      "bg": "Съобщения на циферблата: вече се виждат и снимките, и текстът на транскрибираните гласови съобщения от NextUp и NextGram.",
-      "tr": "Kadrandaki mesajlar: NextUp ve NextGram'daki fotoğraflar ve yazıya dökülen sesli mesajların metni artık görünüyor.",
-      "de": "Nachrichten auf dem Zifferblatt: Fotos und der Text transkribierter Sprachnachrichten aus NextUp und NextGram werden jetzt auch angezeigt.",
-      "ru": "Сообщения на циферблате: теперь видны и фото, и текст расшифрованных голосовых из NextUp и NextGram."
+      "it": "Messaggi sul quadrante: colori più tenui, con il contorno verde per WhatsApp e azzurro per Telegram.",
+      "en": "Messages on the watch face: softer colours, with a green outline for WhatsApp and a light blue one for Telegram.",
+      "es": "Mensajes en la esfera: colores más suaves, con el borde verde para WhatsApp y celeste para Telegram.",
+      "fr": "Messages sur le cadran : couleurs plus douces, avec un contour vert pour WhatsApp et bleu clair pour Telegram.",
+      "pt-PT": "Mensagens no mostrador: cores mais suaves, com contorno verde para o WhatsApp e azul-claro para o Telegram.",
+      "pt-BR": "Mensagens no mostrador: cores mais suaves, com contorno verde para o WhatsApp e azul-claro para o Telegram.",
+      "bg": "Съобщения на циферблата: по-меки цветове, със зелен контур за WhatsApp и светлосин за Telegram.",
+      "tr": "Kadrandaki mesajlar: daha yumuşak renkler; WhatsApp için yeşil, Telegram için açık mavi çerçeve.",
+      "de": "Nachrichten auf dem Zifferblatt: sanftere Farben, mit grünem Rand für WhatsApp und hellblauem für Telegram.",
+      "ru": "Сообщения на циферблате: более мягкие цвета, с зелёным контуром для WhatsApp и голубым для Telegram."
      }
     },
     "amazfit": {

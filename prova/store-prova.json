@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Messaggi sul quadrante: si vedono anche le foto e il testo dei vocali trascritti di NextUp e NextGram. Tocca i passi sul quadrante Pannello per aprire l'app della salute.",
-      "en": "Messages on the watch face: photos and the text of transcribed voice messages from NextUp and NextGram are now shown too. Tap the steps on the Panel watch face to open the health app.",
-      "es": "Mensajes en la esfera: ahora también se ven las fotos y el texto de los mensajes de voz transcritos de NextUp y NextGram. Toca los pasos en la esfera Panel para abrir la app de salud.",
-      "fr": "Messages sur le cadran : les photos et le texte des messages vocaux transcrits de NextUp et NextGram s'affichent aussi. Touchez les pas sur le cadran Panneau pour ouvrir l'app de santé.",
-      "pt-PT": "Mensagens no mostrador: agora também aparecem as fotos e o texto das mensagens de voz transcritas do NextUp e do NextGram. Toque nos passos no mostrador Painel para abrir a app de saúde.",
-      "pt-BR": "Mensagens no mostrador: agora também aparecem as fotos e o texto dos áudios transcritos do NextUp e do NextGram. Toque nos passos no mostrador Painel para abrir o app de saúde.",
-      "bg": "Съобщения на циферблата: вече се виждат и снимките, и текстът на транскрибираните гласови съобщения от NextUp и NextGram. Докоснете крачките на циферблата „Панел“, за да отворите здравното приложение.",
-      "tr": "Kadrandaki mesajlar: NextUp ve NextGram'daki fotoğraflar ve yazıya dökülen sesli mesajların metni artık görünüyor. Sağlık uygulamasını açmak için Panel kadranında adımlara dokunun.",
-      "de": "Nachrichten auf dem Zifferblatt: Fotos und der Text transkribierter Sprachnachrichten aus NextUp und NextGram werden jetzt auch angezeigt. Tippe auf dem Panel-Zifferblatt auf die Schritte, um die Gesundheits-App zu öffnen.",
-      "ru": "Сообщения на циферблате: теперь видны и фото, и текст расшифрованных голосовых из NextUp и NextGram. Нажмите шаги на циферблате «Панель», чтобы открыть приложение здоровья."
+      "it": "Messaggi sul quadrante: colori più tenui, con il contorno verde per WhatsApp e azzurro per Telegram. Con il quadrante Pannello: tocco sul sole = app Meteo, sulla data = calendario di Live.",
+      "en": "Messages on the watch face: softer colours, with a green outline for WhatsApp and a light blue one for Telegram. With the Panel watch face: tap the weather icon for the Weather app, the date for Live's calendar.",
+      "es": "Mensajes en la esfera: colores más suaves, con el borde verde para WhatsApp y celeste para Telegram. Con la esfera Panel: toca el icono del tiempo para la app Tiempo y la fecha para el calendario de Live.",
+      "fr": "Messages sur le cadran : couleurs plus douces, avec un contour vert pour WhatsApp et bleu clair pour Telegram. Avec le cadran Panneau : touchez l'icône météo pour l'app Météo et la date pour le calendrier de Live.",
+      "pt-PT": "Mensagens no mostrador: cores mais suaves, com contorno verde para o WhatsApp e azul-claro para o Telegram. Com o mostrador Painel: toque no ícone do tempo para a app de meteorologia e na data para o calendário do Live.",
+      "pt-BR": "Mensagens no mostrador: cores mais suaves, com contorno verde para o WhatsApp e azul-claro para o Telegram. Com o mostrador Painel: toque no ícone do clima para o app de clima e na data para o calendário do Live.",
+      "bg": "Съобщения на циферблата: по-меки цветове, със зелен контур за WhatsApp и светлосин за Telegram. С циферблата „Панел“: докоснете иконата за времето за приложението за времето, а датата — за календара на Live.",
+      "tr": "Kadrandaki mesajlar: daha yumuşak renkler; WhatsApp için yeşil, Telegram için açık mavi çerçeve. Panel kadranıyla: hava durumu simgesine dokununca Hava Durumu uygulaması, tarihe dokununca Live takvimi açılır.",
+      "de": "Nachrichten auf dem Zifferblatt: sanftere Farben, mit grünem Rand für WhatsApp und hellblauem für Telegram. Mit dem Panel-Zifferblatt: Tippen auf das Wettersymbol öffnet die Wetter-App, auf das Datum den Kalender von Live.",
+      "ru": "Сообщения на циферблате: более мягкие цвета, с зелёным контуром для WhatsApp и голубым для Telegram. С циферблатом «Панель»: значок погоды открывает приложение погоды, дата — календарь Live."
      }
     },
     "amazfit": {
@@ -546,11 +546,11 @@
    "id": "pannello",
    "nome": "Quadrante Pannello",
    "icona": "pannello-anteprima.png",
-   "versione": "0.0.27",
+   "versione": "0.0.28",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pannello/",
-     "versione": "0.0.27",
+     "versione": "0.0.28",
      "desc": {
       "it": "Quadrante a pannello per Amazfit: giorno, ora con i secondi, scheda della data, meteo (tocca la temperatura e Live te lo dice), batterie di orologio e telefono e un pannello con 6 collegamenti. I collegamenti e il colore dello sfondo li scegli tu: per i collegamenti tieni premuto il quadrante e tocca la matita, per il colore tocca le batterie. Le notifiche di NextUp, NextGram e Live compaiono nel pannello. Versione di prova.",
       "en": "Panel watch face for Amazfit: day, time with seconds, date card, weather (tap the temperature and Live tells you), watch and phone battery and a panel with 6 shortcuts. You choose the shortcuts and the background colour: for the shortcuts hold the watch face and tap the pencil, for the colour tap the batteries. Notifications from NextUp, NextGram and Live appear in the panel. Test version.",
@@ -564,23 +564,23 @@
       "ru": "Циферблат с панелью для Amazfit: день, время с секундами, карточка даты, погода (нажмите, и Live её озвучит), батарея часов и телефона и панель с 6 ярлыками. Ярлыки и цвет фона выбираете вы: для ярлыков удерживайте циферблат и коснитесь карандаша, для цвета коснитесь батарей. Уведомления NextUp, NextGram и Live появляются в панели. Тестовая версия."
      },
      "novita": {
-      "it": "Tocca il sole (l'icona del meteo) e si apre l'app Meteo dell'orologio; tocca la temperatura o la città e Live ti legge il meteo.",
-      "en": "Tap the weather icon to open the watch's Weather app; tap the temperature or the city and Live reads you the weather.",
-      "es": "Toca el icono del tiempo para abrir la app Tiempo del reloj; toca la temperatura o la ciudad y Live te lee el tiempo.",
-      "fr": "Touchez l'icône météo pour ouvrir l'app Météo de la montre ; touchez la température ou la ville et Live vous lit la météo.",
-      "pt-PT": "Toque no ícone do tempo para abrir a app Meteorologia do relógio; toque na temperatura ou na cidade e o Live lê-lhe o tempo.",
-      "pt-BR": "Toque no ícone do clima para abrir o app Clima do relógio; toque na temperatura ou na cidade e o Live lê o clima para você.",
-      "bg": "Докоснете иконата за времето, за да отворите приложението за времето на часовника; докоснете температурата или града и Live ще ви прочете времето.",
-      "tr": "Saatin Hava Durumu uygulamasını açmak için hava durumu simgesine dokunun; sıcaklığa veya şehre dokunun, Live hava durumunu okusun.",
-      "de": "Tippe auf das Wettersymbol, um die Wetter-App der Uhr zu öffnen; tippe auf die Temperatur oder die Stadt und Live liest dir das Wetter vor.",
-      "ru": "Нажмите значок погоды, чтобы открыть приложение погоды часов; нажмите температуру или город, и Live прочитает погоду."
+      "it": "Messaggi con uno sfondo sfumato e scuro e il contorno verde per WhatsApp, azzurro per Telegram; nello schermo sempre acceso solo il contorno.",
+      "en": "Messages with a dark gradient background and a green outline for WhatsApp, light blue for Telegram; on the always-on display only the outline.",
+      "es": "Mensajes con fondo degradado oscuro y borde verde para WhatsApp, celeste para Telegram; en la pantalla siempre activa solo el borde.",
+      "fr": "Messages avec un fond sombre en dégradé et un contour vert pour WhatsApp, bleu clair pour Telegram ; sur l'écran toujours actif, seulement le contour.",
+      "pt-PT": "Mensagens com fundo escuro em degradé e contorno verde para o WhatsApp, azul-claro para o Telegram; no ecrã sempre ligado, só o contorno.",
+      "pt-BR": "Mensagens com fundo escuro em degradê e contorno verde para o WhatsApp, azul-claro para o Telegram; na tela sempre ativa, só o contorno.",
+      "bg": "Съобщения с тъмен преливащ фон и зелен контур за WhatsApp, светлосин за Telegram; на винаги включения екран само контурът.",
+      "tr": "Mesajlar koyu geçişli arka planla; WhatsApp için yeşil, Telegram için açık mavi çerçeve. Her zaman açık ekranda yalnızca çerçeve.",
+      "de": "Nachrichten mit dunklem Farbverlauf und grünem Rand für WhatsApp, hellblauem für Telegram; im Always-on-Display nur der Rand.",
+      "ru": "Сообщения с тёмным градиентным фоном и контуром: зелёным для WhatsApp, голубым для Telegram; на всегда включённом экране только контур."
      }
     },
     "wear": {
      "file": "QuadrantePannelloWear.apk",
      "pkg": "it.gemini.quadrante.pannello",
-     "versione": "0.0.14",
-     "codice": 14,
+     "versione": "0.0.16",
+     "codice": 16,
      "desc": {
       "it": "Il quadrante Pannello per Wear OS (Wear OS 5 o successivo): ora, data, battito, passi, meteo, batterie e 6 collegamenti. NextUp e NextGram hanno il numero dei messaggi; il messaggio in arrivo copre il pannello con lo sfondo verde per WhatsApp e azzurro per Telegram. Tocca l'ora o il meteo: Live te li dice a voce. Colore, collegamenti e batteria del telefono si scelgono dalla modifica del quadrante. Serve Live Assistant 1.1.134 o successivo. Dopo l'installazione tieni premuto il quadrante e scegli «Pannello». Versione di prova.",
       "en": "The Panel watch face for Wear OS (Wear OS 5 or later): time, date, heart rate, steps, weather, batteries and 6 shortcuts. NextUp and NextGram show the number of messages; an incoming message covers the panel, on green for WhatsApp and light blue for Telegram. Tap the time or the weather and Live says them aloud. Choose colour, shortcuts and phone battery by editing the watch face. Requires Live Assistant 1.1.134 or later. After installing, long-press the watch face and choose “Pannello”. Test version.",
@@ -594,16 +594,16 @@
       "ru": "Циферблат «Панель» для Wear OS (Wear OS 5 или новее): время, дата, пульс, шаги, погода, заряд батарей и 6 ярлыков. NextUp и NextGram показывают число сообщений; новое сообщение закрывает панель, на зелёном фоне для WhatsApp и на голубом для Telegram. Коснитесь времени или погоды, и Live произнесёт их вслух. Цвет, ярлыки и заряд телефона выбираются при настройке циферблата. Нужен Live Assistant 1.1.134 или новее. После установки удерживайте циферблат и выберите «Pannello». Тестовая версия."
      },
      "novita": {
-      "it": "Passi in una scheda sotto il battito: toccala per aprire l'app della salute (serve Live Assistant 1.1.135). Pannello più largo e icone molto più grandi.",
-      "en": "Steps in a card below the heart rate: tap it to open the health app (requires Live Assistant 1.1.135). Wider panel and much bigger icons.",
-      "es": "Pasos en una tarjeta debajo del pulso: tócala para abrir la app de salud (requiere Live Assistant 1.1.135). Panel más ancho e iconos mucho más grandes.",
-      "fr": "Les pas dans une carte sous le pouls : touchez-la pour ouvrir l'app de santé (nécessite Live Assistant 1.1.135). Panneau plus large et icônes bien plus grandes.",
-      "pt-PT": "Passos num cartão por baixo dos batimentos: toque nele para abrir a app de saúde (requer o Live Assistant 1.1.135). Painel mais largo e ícones muito maiores.",
-      "pt-BR": "Passos em um cartão abaixo dos batimentos: toque nele para abrir o app de saúde (requer o Live Assistant 1.1.135). Painel mais largo e ícones bem maiores.",
-      "bg": "Крачките са в карта под пулса: докоснете я, за да отворите здравното приложение (изисква Live Assistant 1.1.135). По-широк панел и много по-големи икони.",
-      "tr": "Adımlar nabzın altında bir kartta: sağlık uygulamasını açmak için dokunun (Live Assistant 1.1.135 gerekir). Daha geniş panel ve çok daha büyük simgeler.",
-      "de": "Schritte in einer Karte unter dem Puls: antippen, um die Gesundheits-App zu öffnen (erfordert Live Assistant 1.1.135). Breiteres Panel und viel größere Symbole.",
-      "ru": "Шаги в карточке под пульсом: нажмите её, чтобы открыть приложение здоровья (нужен Live Assistant 1.1.135). Панель шире, значки намного крупнее."
+      "it": "Tocca il sole (l'icona del meteo) per l'app Meteo, la temperatura per farti leggere il meteo da Live, la data per il calendario di Live (o quello dell'orologio: si sceglie dalla modifica del quadrante). Messaggi con colori più tenui. Serve Live Assistant 1.1.136.",
+      "en": "Tap the weather icon for the Weather app, the temperature to have Live read the weather, the date for Live's calendar (or the watch's own: choose it when editing the watch face). Softer message colours. Requires Live Assistant 1.1.136.",
+      "es": "Toca el icono del tiempo para la app Tiempo, la temperatura para que Live te lea el tiempo y la fecha para el calendario de Live (o el del reloj: se elige al editar la esfera). Mensajes con colores más suaves. Requiere Live Assistant 1.1.136.",
+      "fr": "Touchez l'icône météo pour l'app Météo, la température pour que Live lise la météo, la date pour le calendrier de Live (ou celui de la montre : à choisir en modifiant le cadran). Messages aux couleurs plus douces. Nécessite Live Assistant 1.1.136.",
+      "pt-PT": "Toque no ícone do tempo para a app de meteorologia, na temperatura para o Live ler o tempo e na data para o calendário do Live (ou o do relógio: escolhe-se ao editar o mostrador). Mensagens com cores mais suaves. Requer o Live Assistant 1.1.136.",
+      "pt-BR": "Toque no ícone do clima para o app de clima, na temperatura para o Live ler o clima e na data para o calendário do Live (ou o do relógio: escolha ao editar o mostrador). Mensagens com cores mais suaves. Requer o Live Assistant 1.1.136.",
+      "bg": "Докоснете иконата за времето за приложението за времето, температурата — Live да прочете времето, датата — за календара на Live (или на часовника: избира се при редактиране на циферблата). По-меки цветове на съобщенията. Изисква Live Assistant 1.1.136.",
+      "tr": "Hava Durumu uygulaması için simgeye, Live'ın hava durumunu okuması için sıcaklığa, Live takvimi için tarihe dokunun (saatin takvimi de kadranı düzenlerken seçilebilir). Daha yumuşak mesaj renkleri. Live Assistant 1.1.136 gerekir.",
+      "de": "Tippe auf das Wettersymbol für die Wetter-App, auf die Temperatur, damit Live das Wetter vorliest, auf das Datum für den Kalender von Live (oder den der Uhr: beim Bearbeiten des Zifferblatts wählbar). Sanftere Nachrichtenfarben. Erfordert Live Assistant 1.1.136.",
+      "ru": "Нажмите значок погоды, чтобы открыть приложение погоды, температуру — Live прочитает погоду, дату — календарь Live (или часов: выбирается при настройке циферблата). Более мягкие цвета сообщений. Нужен Live Assistant 1.1.136."
      }
     }
    },
