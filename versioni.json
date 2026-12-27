@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "5.12",
-    "codice": 424,
+    "versione": "5.13",
+    "codice": 425,
     "novita": {
-      "it": "Le chat lette sul telefono tolgono da sole l'avviso di NextUp e NextGram dall'orologio Wear OS (serve Live Assistant 1.1.137, con NextUp e NextGram aggiornati). Store: corretta l'installazione dei quadranti Wear OS dai telefoni con Android 13 o precedente.",
-      "en": "Chats read on the phone now clear the NextUp and NextGram alert from the Wear OS watch by themselves (requires Live Assistant 1.1.137 and updated NextUp and NextGram). Store: fixed installing Wear OS watch faces from phones with Android 13 or earlier.",
-      "es": "Los chats leídos en el teléfono quitan solos el aviso de NextUp y NextGram del reloj Wear OS (requiere Live Assistant 1.1.137 y NextUp y NextGram actualizados). Store: corregida la instalación de esferas Wear OS desde teléfonos con Android 13 o anterior.",
-      "fr": "Les discussions lues sur le téléphone retirent d'elles-mêmes l'alerte de NextUp et NextGram de la montre Wear OS (nécessite Live Assistant 1.1.137 et NextUp et NextGram à jour). Store : installation des cadrans Wear OS corrigée depuis les téléphones sous Android 13 ou antérieur.",
-      "pt-PT": "As conversas lidas no telemóvel retiram sozinhas o aviso do NextUp e do NextGram do relógio Wear OS (requer o Live Assistant 1.1.137 e o NextUp e o NextGram atualizados). Store: corrigida a instalação de mostradores Wear OS a partir de telemóveis com Android 13 ou anterior.",
-      "pt-BR": "As conversas lidas no celular removem sozinhas o aviso do NextUp e do NextGram do relógio Wear OS (requer o Live Assistant 1.1.137 e o NextUp e o NextGram atualizados). Store: corrigida a instalação de mostradores Wear OS em celulares com Android 13 ou anterior.",
-      "bg": "Чатовете, прочетени на телефона, сами премахват известието на NextUp и NextGram от часовника с Wear OS (изисква Live Assistant 1.1.137 и обновени NextUp и NextGram). Store: коригирано инсталирането на циферблати за Wear OS от телефони с Android 13 или по-стар.",
-      "tr": "Telefonda okunan sohbetler NextUp ve NextGram bildirimini Wear OS saatten kendiliğinden kaldırır (Live Assistant 1.1.137 ile güncel NextUp ve NextGram gerekir). Store: Android 13 veya daha eski telefonlardan Wear OS kadranlarının yüklenmesi düzeltildi.",
-      "de": "Am Handy gelesene Chats entfernen den Hinweis von NextUp und NextGram von selbst von der Wear-OS-Uhr (erfordert Live Assistant 1.1.137 sowie aktuelles NextUp und NextGram). Store: Installation von Wear-OS-Zifferblättern von Handys mit Android 13 oder älter korrigiert.",
-      "ru": "Чаты, прочитанные на телефоне, сами убирают уведомление NextUp и NextGram с часов Wear OS (нужен Live Assistant 1.1.137 и обновлённые NextUp и NextGram). Store: исправлена установка циферблатов Wear OS с телефонов с Android 13 или более ранней версией."
+      "it": "Wear OS: Gateway manda all'orologio il livello della batteria del telefono, per la nuova voce «Live · Batteria telefono» dei quadranti (serve Live Assistant 1.1.138).",
+      "en": "Wear OS: Gateway sends the phone's battery level to the watch, for the new “Live · Phone battery” watch face complication (requires Live Assistant 1.1.138).",
+      "es": "Wear OS: Gateway envía al reloj el nivel de la batería del teléfono, para la nueva complicación «Live · Batería del teléfono» (requiere Live Assistant 1.1.138).",
+      "fr": "Wear OS : Gateway envoie à la montre le niveau de batterie du téléphone, pour la nouvelle complication « Live · Batterie du téléphone » (nécessite Live Assistant 1.1.138).",
+      "pt-PT": "Wear OS: o Gateway envia ao relógio o nível da bateria do telemóvel, para a nova complicação «Live · Bateria do telemóvel» (requer o Live Assistant 1.1.138).",
+      "pt-BR": "Wear OS: o Gateway envia ao relógio o nível da bateria do celular, para a nova complicação “Live · Bateria do celular” (requer o Live Assistant 1.1.138).",
+      "bg": "Wear OS: Gateway изпраща на часовника нивото на батерията на телефона за новото усложнение „Live · Батерия на телефона“ (изисква Live Assistant 1.1.138).",
+      "tr": "Wear OS: Gateway, yeni “Live · Telefon pili” kadran öğesi için telefonun pil seviyesini saate gönderir (Live Assistant 1.1.138 gerekir).",
+      "de": "Wear OS: Gateway sendet den Akkustand des Handys an die Uhr, für die neue Komplikation „Live · Handyakku“ (erfordert Live Assistant 1.1.138).",
+      "ru": "Wear OS: Gateway отправляет на часы уровень заряда телефона для нового усложнения «Live · Батарея телефона» (нужен Live Assistant 1.1.138)."
     }
   },
   "orologio": {
