@@ -127,7 +127,7 @@
    "nome": "NextUp",
    "pkg": "it.gemini.nextup",
    "icona": "nextup.png",
-   "versione": "0.1.0-132",
+   "versione": "0.1.0-133",
    "sistemi": {
     "huawei": "NextUp.apk",
     "wear": "NextUp.apk",
@@ -204,16 +204,16 @@
    ],
    "codice": 130,
    "novita": {
-    "it": "La chat letta sul telefono toglie da sola il suo avviso dall'orologio. Su Wear OS servono Gateway 5.12 e Live Assistant 1.1.137.",
-    "en": "A chat read on the phone now clears its alert from the watch by itself. On Wear OS it requires Gateway 5.12 and Live Assistant 1.1.137.",
-    "es": "El chat leído en el teléfono quita solo su aviso del reloj. En Wear OS requiere Gateway 5.12 y Live Assistant 1.1.137.",
-    "fr": "Une discussion lue sur le téléphone retire d'elle-même son alerte de la montre. Sur Wear OS, nécessite Gateway 5.12 et Live Assistant 1.1.137.",
-    "pt-PT": "A conversa lida no telemóvel retira sozinha o seu aviso do relógio. No Wear OS requer o Gateway 5.12 e o Live Assistant 1.1.137.",
-    "pt-BR": "A conversa lida no celular remove sozinha o aviso do relógio. No Wear OS requer o Gateway 5.12 e o Live Assistant 1.1.137.",
-    "bg": "Чат, прочетен на телефона, сам премахва известието си от часовника. При Wear OS изисква Gateway 5.12 и Live Assistant 1.1.137.",
-    "tr": "Telefonda okunan sohbet, bildirimini saatten kendiliğinden kaldırır. Wear OS'te Gateway 5.12 ve Live Assistant 1.1.137 gerekir.",
-    "de": "Ein am Handy gelesener Chat entfernt seinen Hinweis von selbst von der Uhr. Auf Wear OS sind Gateway 5.12 und Live Assistant 1.1.137 nötig.",
-    "ru": "Чат, прочитанный на телефоне, сам убирает своё уведомление с часов. На Wear OS нужны Gateway 5.12 и Live Assistant 1.1.137."
+    "it": "Huawei Watch 3/4: quando la chat viene letta sul telefono si chiude anche l'avviso a tutto schermo sull'orologio. La chat letta sul telefono toglie da sola il suo avviso dall'orologio. Su Wear OS servono Gateway 5.12 e Live Assistant 1.1.137.",
+    "en": "Huawei Watch 3/4: when the chat is read on the phone, the full-screen alert on the watch closes too. A chat read on the phone now clears its alert from the watch by itself. On Wear OS it requires Gateway 5.12 and Live Assistant 1.1.137.",
+    "es": "Huawei Watch 3/4: cuando el chat se lee en el teléfono, también se cierra el aviso a pantalla completa del reloj. El chat leído en el teléfono quita solo su aviso del reloj. En Wear OS requiere Gateway 5.12 y Live Assistant 1.1.137.",
+    "fr": "Huawei Watch 3/4 : quand la discussion est lue sur le téléphone, l'alerte plein écran de la montre se ferme aussi. Une discussion lue sur le téléphone retire d'elle-même son alerte de la montre. Sur Wear OS, nécessite Gateway 5.12 et Live Assistant 1.1.137.",
+    "pt-PT": "Huawei Watch 3/4: quando a conversa é lida no telemóvel, o aviso em ecrã inteiro do relógio também se fecha. A conversa lida no telemóvel retira sozinha o seu aviso do relógio. No Wear OS requer o Gateway 5.12 e o Live Assistant 1.1.137.",
+    "pt-BR": "Huawei Watch 3/4: quando a conversa é lida no celular, o aviso em tela cheia do relógio também se fecha. A conversa lida no celular remove sozinha o aviso do relógio. No Wear OS requer o Gateway 5.12 e o Live Assistant 1.1.137.",
+    "bg": "Huawei Watch 3/4: когато чатът бъде прочетен на телефона, се затваря и известието на цял екран на часовника. Чат, прочетен на телефона, сам премахва известието си от часовника. При Wear OS изисква Gateway 5.12 и Live Assistant 1.1.137.",
+    "tr": "Huawei Watch 3/4: sohbet telefonda okunduğunda saatteki tam ekran bildirim de kapanır. Telefonda okunan sohbet, bildirimini saatten kendiliğinden kaldırır. Wear OS'te Gateway 5.12 ve Live Assistant 1.1.137 gerekir.",
+    "de": "Huawei Watch 3/4: Wird der Chat am Handy gelesen, schließt sich auch der Vollbild-Hinweis auf der Uhr. Ein am Handy gelesener Chat entfernt seinen Hinweis von selbst von der Uhr. Auf Wear OS sind Gateway 5.12 und Live Assistant 1.1.137 nötig.",
+    "ru": "Huawei Watch 3/4: когда чат прочитан на телефоне, закрывается и полноэкранное уведомление на часах. Чат, прочитанный на телефоне, сам убирает своё уведомление с часов. На Wear OS нужны Gateway 5.12 и Live Assistant 1.1.137."
    }
   },
   {
@@ -614,7 +614,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-196",
+   "versione": "0.1.0-197",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk",
@@ -680,16 +680,16 @@
    ],
    "codice": 194,
    "novita": {
-    "it": "La chat letta sul telefono toglie da sola il suo avviso dall'orologio. Su Wear OS servono Gateway 5.12 e Live Assistant 1.1.137.",
-    "en": "A chat read on the phone now clears its alert from the watch by itself. On Wear OS it requires Gateway 5.12 and Live Assistant 1.1.137.",
-    "es": "El chat leído en el teléfono quita solo su aviso del reloj. En Wear OS requiere Gateway 5.12 y Live Assistant 1.1.137.",
-    "fr": "Une discussion lue sur le téléphone retire d'elle-même son alerte de la montre. Sur Wear OS, nécessite Gateway 5.12 et Live Assistant 1.1.137.",
-    "pt-PT": "A conversa lida no telemóvel retira sozinha o seu aviso do relógio. No Wear OS requer o Gateway 5.12 e o Live Assistant 1.1.137.",
-    "pt-BR": "A conversa lida no celular remove sozinha o aviso do relógio. No Wear OS requer o Gateway 5.12 e o Live Assistant 1.1.137.",
-    "bg": "Чат, прочетен на телефона, сам премахва известието си от часовника. При Wear OS изисква Gateway 5.12 и Live Assistant 1.1.137.",
-    "tr": "Telefonda okunan sohbet, bildirimini saatten kendiliğinden kaldırır. Wear OS'te Gateway 5.12 ve Live Assistant 1.1.137 gerekir.",
-    "de": "Ein am Handy gelesener Chat entfernt seinen Hinweis von selbst von der Uhr. Auf Wear OS sind Gateway 5.12 und Live Assistant 1.1.137 nötig.",
-    "ru": "Чат, прочитанный на телефоне, сам убирает своё уведомление с часов. На Wear OS нужны Gateway 5.12 и Live Assistant 1.1.137."
+    "it": "Huawei Watch 3/4: quando la chat viene letta sul telefono si chiude anche l'avviso a tutto schermo sull'orologio. La chat letta sul telefono toglie da sola il suo avviso dall'orologio. Su Wear OS servono Gateway 5.12 e Live Assistant 1.1.137.",
+    "en": "Huawei Watch 3/4: when the chat is read on the phone, the full-screen alert on the watch closes too. A chat read on the phone now clears its alert from the watch by itself. On Wear OS it requires Gateway 5.12 and Live Assistant 1.1.137.",
+    "es": "Huawei Watch 3/4: cuando el chat se lee en el teléfono, también se cierra el aviso a pantalla completa del reloj. El chat leído en el teléfono quita solo su aviso del reloj. En Wear OS requiere Gateway 5.12 y Live Assistant 1.1.137.",
+    "fr": "Huawei Watch 3/4 : quand la discussion est lue sur le téléphone, l'alerte plein écran de la montre se ferme aussi. Une discussion lue sur le téléphone retire d'elle-même son alerte de la montre. Sur Wear OS, nécessite Gateway 5.12 et Live Assistant 1.1.137.",
+    "pt-PT": "Huawei Watch 3/4: quando a conversa é lida no telemóvel, o aviso em ecrã inteiro do relógio também se fecha. A conversa lida no telemóvel retira sozinha o seu aviso do relógio. No Wear OS requer o Gateway 5.12 e o Live Assistant 1.1.137.",
+    "pt-BR": "Huawei Watch 3/4: quando a conversa é lida no celular, o aviso em tela cheia do relógio também se fecha. A conversa lida no celular remove sozinha o aviso do relógio. No Wear OS requer o Gateway 5.12 e o Live Assistant 1.1.137.",
+    "bg": "Huawei Watch 3/4: когато чатът бъде прочетен на телефона, се затваря и известието на цял екран на часовника. Чат, прочетен на телефона, сам премахва известието си от часовника. При Wear OS изисква Gateway 5.12 и Live Assistant 1.1.137.",
+    "tr": "Huawei Watch 3/4: sohbet telefonda okunduğunda saatteki tam ekran bildirim de kapanır. Telefonda okunan sohbet, bildirimini saatten kendiliğinden kaldırır. Wear OS'te Gateway 5.12 ve Live Assistant 1.1.137 gerekir.",
+    "de": "Huawei Watch 3/4: Wird der Chat am Handy gelesen, schließt sich auch der Vollbild-Hinweis auf der Uhr. Ein am Handy gelesener Chat entfernt seinen Hinweis von selbst von der Uhr. Auf Wear OS sind Gateway 5.12 und Live Assistant 1.1.137 nötig.",
+    "ru": "Huawei Watch 3/4: когда чат прочитан на телефоне, закрывается и полноэкранное уведомление на часах. Чат, прочитанный на телефоне, сам убирает своё уведомление с часов. На Wear OS нужны Gateway 5.12 и Live Assistant 1.1.137."
    }
   },
   {
