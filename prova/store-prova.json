@@ -220,11 +220,11 @@
    "id": "quadrante",
    "nome": "Quadrante Live · NextUp",
    "icona": "quadrante-anteprima.png",
-   "versione": "0.0.34",
+   "versione": "0.0.35",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/quadrante/",
-     "versione": "0.0.34",
+     "versione": "0.0.35",
      "desc": {
       "it": "Quadrante per Amazfit: ora, data, meteo, battito, passi e batteria, con le notifiche di Live e NextUp (foto, GIF ed emoji) direttamente sul quadrante. Versione di prova.",
       "en": "Watch face for Amazfit: time, date, weather, heart rate, steps and battery, with Live and NextUp notifications (photos, GIFs and emoji) right on the watch face. Test version.",
@@ -238,16 +238,16 @@
       "ru": "Циферблат для Amazfit: время, дата, погода, пульс, шаги и батарея, с уведомлениями Live и NextUp (фото, GIF и эмодзи) прямо на циферблате. Тестовая версия."
      },
      "novita": {
-      "it": "Notifiche delle app (calendario, posta…): in alto solo il nome dell'app e il titolo intero nel messaggio, non più tagliato. Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
-      "en": "App notifications (calendar, mail…): only the app name at the top and the full title in the message, no longer cut off. WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
-      "es": "Notificaciones de las apps (calendario, correo…): arriba solo el nombre de la app y el título completo en el mensaje, ya sin cortarse. Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
-      "fr": "Notifications des apps (agenda, e-mail…) : en haut seulement le nom de l'app et le titre entier dans le message, qui n'est plus coupé. Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
-      "pt-PT": "Notificações das apps (calendário, correio…): em cima só o nome da app e o título completo na mensagem, já sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "pt-BR": "Notificações dos apps (calendário, e-mail…): em cima só o nome do app e o título completo na mensagem, sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "bg": "Известия от приложенията (календар, поща…): горе само името на приложението, а цялото заглавие е в съобщението и вече не се отрязва. Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
-      "tr": "Uygulama bildirimleri (takvim, e-posta…): üstte yalnızca uygulamanın adı, başlığın tamamı mesajda; artık kesilmiyor. WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
-      "de": "App-Benachrichtigungen (Kalender, Mail…): oben nur der App-Name, der ganze Titel steht in der Nachricht und wird nicht mehr abgeschnitten. WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
-      "ru": "Уведомления приложений (календарь, почта…): вверху только название приложения, а полный заголовок — в сообщении и больше не обрезается. Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
+      "it": "Tocca i passi e si apre l'attività di Zepp, tocca il battito e si apre l'app del battito. Con un messaggio sul quadrante il tocco apre il messaggio, come prima.",
+      "en": "Tap the steps to open Zepp's activity app, tap the heart rate to open the heart rate app. When a message is on the watch face, tapping it opens the message, as before.",
+      "es": "Toca los pasos y se abre la actividad de Zepp; toca el pulso y se abre la app del pulso. Con un mensaje en la esfera, al tocarlo se abre el mensaje, como antes.",
+      "fr": "Touchez les pas pour ouvrir l'activité de Zepp, touchez le pouls pour ouvrir l'app du pouls. Avec un message sur le cadran, le toucher ouvre le message, comme avant.",
+      "pt-PT": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir a app dos batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "pt-BR": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir o app de batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "bg": "Докоснете крачките, за да отворите активността на Zepp, а пулса – приложението за пулс. Когато на циферблата има съобщение, докосването му го отваря, както досега.",
+      "tr": "Adımlara dokununca Zepp etkinliği, nabza dokununca nabız uygulaması açılır. Kadranda bir mesaj varken ona dokunmak, önceden olduğu gibi mesajı açar.",
+      "de": "Tippe auf die Schritte, um die Aktivität von Zepp zu öffnen, und auf den Puls für die Puls-App. Steht eine Nachricht auf dem Zifferblatt, öffnet das Tippen wie bisher die Nachricht.",
+      "ru": "Коснитесь шагов, чтобы открыть активность Zepp, а пульса — приложение пульса. Если на циферблате есть сообщение, касание, как и раньше, открывает его."
      }
     }
    },
@@ -257,11 +257,11 @@
    "id": "anello",
    "nome": "Quadrante NextUp Arco",
    "icona": "arco-anteprima.png",
-   "versione": "0.0.14",
+   "versione": "0.0.15",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/anello/",
-     "versione": "0.0.14",
+     "versione": "0.0.15",
      "desc": {
       "it": "Come il quadrante Live · NextUp (ora, data, meteo, battito, passi, batteria, ora e meteo detti da Live), ma le notifiche corrono su due archi lungo il bordo in basso: fuori il messaggio, che scorre, dentro chi scrive, con la sua icona rotonda al centro. Anche con lo schermo sempre acceso. Versione di prova.",
       "en": "Like the Live · NextUp watch face (time, date, weather, heart rate, steps, battery, time and weather spoken by Live), but notifications run along two arcs at the bottom edge: the scrolling message outside, the sender inside, with their round icon in the middle. Also on the always-on display. Test version.",
@@ -275,16 +275,16 @@
       "ru": "Как циферблат Live · NextUp (время, дата, погода, пульс, шаги, батарея, время и погода голосом Live), но уведомления идут по двум дугам вдоль нижнего края: снаружи бегущее сообщение, внутри отправитель, с его круглым значком в центре. Также на постоянно включённом экране. Тестовая версия."
      },
      "novita": {
-      "it": "Notifiche delle app (calendario, posta…): in alto solo il nome dell'app e il titolo intero nel messaggio, non più tagliato. Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
-      "en": "App notifications (calendar, mail…): only the app name at the top and the full title in the message, no longer cut off. WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
-      "es": "Notificaciones de las apps (calendario, correo…): arriba solo el nombre de la app y el título completo en el mensaje, ya sin cortarse. Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
-      "fr": "Notifications des apps (agenda, e-mail…) : en haut seulement le nom de l'app et le titre entier dans le message, qui n'est plus coupé. Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
-      "pt-PT": "Notificações das apps (calendário, correio…): em cima só o nome da app e o título completo na mensagem, já sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "pt-BR": "Notificações dos apps (calendário, e-mail…): em cima só o nome do app e o título completo na mensagem, sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "bg": "Известия от приложенията (календар, поща…): горе само името на приложението, а цялото заглавие е в съобщението и вече не се отрязва. Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
-      "tr": "Uygulama bildirimleri (takvim, e-posta…): üstte yalnızca uygulamanın adı, başlığın tamamı mesajda; artık kesilmiyor. WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
-      "de": "App-Benachrichtigungen (Kalender, Mail…): oben nur der App-Name, der ganze Titel steht in der Nachricht und wird nicht mehr abgeschnitten. WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
-      "ru": "Уведомления приложений (календарь, почта…): вверху только название приложения, а полный заголовок — в сообщении и больше не обрезается. Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
+      "it": "Tocca i passi e si apre l'attività di Zepp, tocca il battito e si apre l'app del battito. Con un messaggio sul quadrante il tocco apre il messaggio, come prima.",
+      "en": "Tap the steps to open Zepp's activity app, tap the heart rate to open the heart rate app. When a message is on the watch face, tapping it opens the message, as before.",
+      "es": "Toca los pasos y se abre la actividad de Zepp; toca el pulso y se abre la app del pulso. Con un mensaje en la esfera, al tocarlo se abre el mensaje, como antes.",
+      "fr": "Touchez les pas pour ouvrir l'activité de Zepp, touchez le pouls pour ouvrir l'app du pouls. Avec un message sur le cadran, le toucher ouvre le message, comme avant.",
+      "pt-PT": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir a app dos batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "pt-BR": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir o app de batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "bg": "Докоснете крачките, за да отворите активността на Zepp, а пулса – приложението за пулс. Когато на циферблата има съобщение, докосването му го отваря, както досега.",
+      "tr": "Adımlara dokununca Zepp etkinliği, nabza dokununca nabız uygulaması açılır. Kadranda bir mesaj varken ona dokunmak, önceden olduğu gibi mesajı açar.",
+      "de": "Tippe auf die Schritte, um die Aktivität von Zepp zu öffnen, und auf den Puls für die Puls-App. Steht eine Nachricht auf dem Zifferblatt, öffnet das Tippen wie bisher die Nachricht.",
+      "ru": "Коснитесь шагов, чтобы открыть активность Zepp, а пульса — приложение пульса. Если на циферблате есть сообщение, касание, как и раньше, открывает его."
      }
     }
    },
@@ -294,11 +294,11 @@
    "id": "pujie",
    "nome": "Quadrante NextUp Pujie",
    "icona": "pujie.png",
-   "versione": "0.0.9",
+   "versione": "0.0.10",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujie/",
-     "versione": "0.0.9",
+     "versione": "0.0.10",
      "desc": {
       "it": "Il quadrante Pujie di Antonio (rosso, lunetta con tacche, giorni della settimana, ora grande Michroma) rifatto per Amazfit: batteria dell'orologio e del telefono, meteo, temperatura, passi, calorie, distanza, battito e le notifiche di NextUp, NextGram e Live al posto dei dati quando arrivano. Ora e meteo detti da Live; le scritte della lunetta aprono NextUp, Live, NextGram e gli avvisi. Versione di prova.",
       "en": "Antonio's Pujie watch face (red, ticked bezel, weekdays, big Michroma time) remade for Amazfit: watch and phone battery, weather, temperature, steps, calories, distance, heart rate, and NextUp, NextGram and Live notifications in place of the data when they arrive. Time and weather spoken by Live; the bezel labels open NextUp, Live, NextGram and the alerts. Test version.",
@@ -312,16 +312,16 @@
       "ru": "Циферблат Pujie Антонио (красный, безель с делениями, дни недели, крупное время шрифтом Michroma), переделанный для Amazfit: батарея часов и телефона, погода, температура, шаги, калории, расстояние, пульс и уведомления NextUp, NextGram и Live на месте данных, когда они приходят. Время и погода голосом Live; надписи на безеле открывают NextUp, Live, NextGram и оповещения. Тестовая версия."
      },
      "novita": {
-      "it": "Notifiche delle app (calendario, posta…): in alto solo il nome dell'app e il titolo intero nel messaggio, non più tagliato. Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
-      "en": "App notifications (calendar, mail…): only the app name at the top and the full title in the message, no longer cut off. WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
-      "es": "Notificaciones de las apps (calendario, correo…): arriba solo el nombre de la app y el título completo en el mensaje, ya sin cortarse. Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
-      "fr": "Notifications des apps (agenda, e-mail…) : en haut seulement le nom de l'app et le titre entier dans le message, qui n'est plus coupé. Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
-      "pt-PT": "Notificações das apps (calendário, correio…): em cima só o nome da app e o título completo na mensagem, já sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "pt-BR": "Notificações dos apps (calendário, e-mail…): em cima só o nome do app e o título completo na mensagem, sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "bg": "Известия от приложенията (календар, поща…): горе само името на приложението, а цялото заглавие е в съобщението и вече не се отрязва. Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
-      "tr": "Uygulama bildirimleri (takvim, e-posta…): üstte yalnızca uygulamanın adı, başlığın tamamı mesajda; artık kesilmiyor. WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
-      "de": "App-Benachrichtigungen (Kalender, Mail…): oben nur der App-Name, der ganze Titel steht in der Nachricht und wird nicht mehr abgeschnitten. WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
-      "ru": "Уведомления приложений (календарь, почта…): вверху только название приложения, а полный заголовок — в сообщении и больше не обрезается. Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
+      "it": "Tocca i passi e si apre l'attività di Zepp, tocca il battito e si apre l'app del battito. Con un messaggio sul quadrante il tocco apre il messaggio, come prima.",
+      "en": "Tap the steps to open Zepp's activity app, tap the heart rate to open the heart rate app. When a message is on the watch face, tapping it opens the message, as before.",
+      "es": "Toca los pasos y se abre la actividad de Zepp; toca el pulso y se abre la app del pulso. Con un mensaje en la esfera, al tocarlo se abre el mensaje, como antes.",
+      "fr": "Touchez les pas pour ouvrir l'activité de Zepp, touchez le pouls pour ouvrir l'app du pouls. Avec un message sur le cadran, le toucher ouvre le message, comme avant.",
+      "pt-PT": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir a app dos batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "pt-BR": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir o app de batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "bg": "Докоснете крачките, за да отворите активността на Zepp, а пулса – приложението за пулс. Когато на циферблата има съобщение, докосването му го отваря, както досега.",
+      "tr": "Adımlara dokununca Zepp etkinliği, nabza dokununca nabız uygulaması açılır. Kadranda bir mesaj varken ona dokunmak, önceden olduğu gibi mesajı açar.",
+      "de": "Tippe auf die Schritte, um die Aktivität von Zepp zu öffnen, und auf den Puls für die Puls-App. Steht eine Nachricht auf dem Zifferblatt, öffnet das Tippen wie bisher die Nachricht.",
+      "ru": "Коснитесь шагов, чтобы открыть активность Zepp, а пульса — приложение пульса. Если на циферблате есть сообщение, касание, как и раньше, открывает его."
      }
     }
    },
@@ -331,11 +331,11 @@
    "id": "pujiemulti",
    "nome": "Quadrante Pujie Multi",
    "icona": "pujie-multi.png",
-   "versione": "0.0.8",
+   "versione": "0.0.9",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujiemulti/",
-     "versione": "0.0.8",
+     "versione": "0.0.9",
      "desc": {
       "it": "Come il quadrante NextUp Pujie, ma multicolore: toccando la data cambi il colore di tacche, scritte, arco e ora (rosso, arancio, giallo, verde, azzurro, viola). Batteria del telefono più grande, simbolo rosso quando il Bluetooth è scollegato, città e regione del meteo sotto l'ora. Versione di prova.",
       "en": "Like the NextUp Pujie watch face, but multicolour: tap the date to change the colour of ticks, labels, arc and time (red, orange, yellow, green, light blue, purple). Bigger phone battery, red symbol when Bluetooth is disconnected, weather city and region below the time. Test version.",
@@ -349,16 +349,16 @@
       "ru": "Как циферблат NextUp Pujie, но разноцветный: касанием даты меняешь цвет делений, надписей, дуги и времени (красный, оранжевый, жёлтый, зелёный, голубой, фиолетовый). Крупнее батарея телефона, красный значок при отключённом Bluetooth, город и регион погоды под временем. Тестовая версия."
      },
      "novita": {
-      "it": "Corretto lo schermo sempre acceso (AOD) che restava rosso: ora usa il colore scelto toccando la data.",
-      "en": "Fixed the always-on display (AOD) staying red: it now uses the color chosen by tapping the date.",
-      "es": "Corregida la pantalla siempre activa (AOD) que se quedaba en rojo: ahora usa el color elegido tocando la fecha.",
-      "fr": "Corrigé l'écran toujours actif (AOD) qui restait rouge : il utilise maintenant la couleur choisie en touchant la date.",
-      "pt-PT": "Corrigido o ecrã sempre ligado (AOD) que ficava vermelho: agora usa a cor escolhida ao tocar na data.",
-      "pt-BR": "Corrigida a tela sempre ativa (AOD) que ficava vermelha: agora usa a cor escolhida ao tocar na data.",
-      "bg": "Поправен е постоянно включеният екран (AOD), който оставаше червен: вече използва цвета, избран с докосване на датата.",
-      "tr": "Kırmızı kalan her zaman açık ekran (AOD) düzeltildi: artık tarihe dokunarak seçilen rengi kullanıyor.",
-      "de": "Das Always-on-Display (AOD) blieb rot, das ist behoben: Es nutzt jetzt die durch Tippen auf das Datum gewählte Farbe.",
-      "ru": "Исправлен постоянно включённый экран (AOD), который оставался красным: теперь он использует цвет, выбранный касанием даты."
+      "it": "Tocca i passi e si apre l'attività di Zepp, tocca il battito e si apre l'app del battito. Con un messaggio sul quadrante il tocco apre il messaggio, come prima.",
+      "en": "Tap the steps to open Zepp's activity app, tap the heart rate to open the heart rate app. When a message is on the watch face, tapping it opens the message, as before.",
+      "es": "Toca los pasos y se abre la actividad de Zepp; toca el pulso y se abre la app del pulso. Con un mensaje en la esfera, al tocarlo se abre el mensaje, como antes.",
+      "fr": "Touchez les pas pour ouvrir l'activité de Zepp, touchez le pouls pour ouvrir l'app du pouls. Avec un message sur le cadran, le toucher ouvre le message, comme avant.",
+      "pt-PT": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir a app dos batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "pt-BR": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir o app de batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "bg": "Докоснете крачките, за да отворите активността на Zepp, а пулса – приложението за пулс. Когато на циферблата има съобщение, докосването му го отваря, както досега.",
+      "tr": "Adımlara dokununca Zepp etkinliği, nabza dokununca nabız uygulaması açılır. Kadranda bir mesaj varken ona dokunmak, önceden olduğu gibi mesajı açar.",
+      "de": "Tippe auf die Schritte, um die Aktivität von Zepp zu öffnen, und auf den Puls für die Puls-App. Steht eine Nachricht auf dem Zifferblatt, öffnet das Tippen wie bisher die Nachricht.",
+      "ru": "Коснитесь шагов, чтобы открыть активность Zepp, а пульса — приложение пульса. Если на циферблате есть сообщение, касание, как и раньше, открывает его."
      }
     }
    },
@@ -368,11 +368,11 @@
    "id": "pujie3",
    "nome": "Quadrante Pujie 3",
    "icona": "pujie3-anteprima.png",
-   "versione": "0.0.11",
+   "versione": "0.0.12",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujie3/",
-     "versione": "0.0.11",
+     "versione": "0.0.12",
      "desc": {
       "it": "Il quadrante Pujie 3 di Antonio rifatto per Amazfit: ora grande, secondi che girano sul bordo, batteria, battito e passi negli anelli colorati, data. In alto il meteo (icona animata, temperatura, città e regione; tocca e Live te lo dice). Con una notifica di NextUp, NextGram o Live: chi scrive e il messaggio su due archi, l'icona al centro. Versione di prova.",
       "en": "Antonio's Pujie 3 watch face remade for Amazfit: big time, seconds running around the edge, battery, heart rate and steps in coloured rings, date. At the top the weather (animated icon, temperature, city and region; tap and Live tells you). With a notification from NextUp, NextGram or Live: the sender and the message on two arcs, the icon in the middle. Test version.",
@@ -386,16 +386,16 @@
       "ru": "Циферблат Pujie 3 Антонио, переделанный для Amazfit: крупное время, секунды по краю, батарея, пульс и шаги в цветных кольцах, дата. Вверху погода (анимированный значок, температура, город и регион; нажмите, и Live её озвучит). При уведомлении NextUp, NextGram или Live: отправитель и сообщение на двух дугах, значок в центре. Тестовая версия."
      },
      "novita": {
-      "it": "Notifiche delle app (calendario, posta…): in alto solo il nome dell'app e il titolo intero nel messaggio, non più tagliato. Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
-      "en": "App notifications (calendar, mail…): only the app name at the top and the full title in the message, no longer cut off. WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
-      "es": "Notificaciones de las apps (calendario, correo…): arriba solo el nombre de la app y el título completo en el mensaje, ya sin cortarse. Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
-      "fr": "Notifications des apps (agenda, e-mail…) : en haut seulement le nom de l'app et le titre entier dans le message, qui n'est plus coupé. Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
-      "pt-PT": "Notificações das apps (calendário, correio…): em cima só o nome da app e o título completo na mensagem, já sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "pt-BR": "Notificações dos apps (calendário, e-mail…): em cima só o nome do app e o título completo na mensagem, sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "bg": "Известия от приложенията (календар, поща…): горе само името на приложението, а цялото заглавие е в съобщението и вече не се отрязва. Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
-      "tr": "Uygulama bildirimleri (takvim, e-posta…): üstte yalnızca uygulamanın adı, başlığın tamamı mesajda; artık kesilmiyor. WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
-      "de": "App-Benachrichtigungen (Kalender, Mail…): oben nur der App-Name, der ganze Titel steht in der Nachricht und wird nicht mehr abgeschnitten. WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
-      "ru": "Уведомления приложений (календарь, почта…): вверху только название приложения, а полный заголовок — в сообщении и больше не обрезается. Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
+      "it": "Tocca i passi e si apre l'attività di Zepp, tocca il battito e si apre l'app del battito. Con un messaggio sul quadrante il tocco apre il messaggio, come prima.",
+      "en": "Tap the steps to open Zepp's activity app, tap the heart rate to open the heart rate app. When a message is on the watch face, tapping it opens the message, as before.",
+      "es": "Toca los pasos y se abre la actividad de Zepp; toca el pulso y se abre la app del pulso. Con un mensaje en la esfera, al tocarlo se abre el mensaje, como antes.",
+      "fr": "Touchez les pas pour ouvrir l'activité de Zepp, touchez le pouls pour ouvrir l'app du pouls. Avec un message sur le cadran, le toucher ouvre le message, comme avant.",
+      "pt-PT": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir a app dos batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "pt-BR": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir o app de batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "bg": "Докоснете крачките, за да отворите активността на Zepp, а пулса – приложението за пулс. Когато на циферблата има съобщение, докосването му го отваря, както досега.",
+      "tr": "Adımlara dokununca Zepp etkinliği, nabza dokununca nabız uygulaması açılır. Kadranda bir mesaj varken ona dokunmak, önceden olduğu gibi mesajı açar.",
+      "de": "Tippe auf die Schritte, um die Aktivität von Zepp zu öffnen, und auf den Puls für die Puls-App. Steht eine Nachricht auf dem Zifferblatt, öffnet das Tippen wie bisher die Nachricht.",
+      "ru": "Коснитесь шагов, чтобы открыть активность Zepp, а пульса — приложение пульса. Если на циферблате есть сообщение, касание, как и раньше, открывает его."
      }
     }
    },
@@ -405,11 +405,11 @@
    "id": "retrolcd",
    "nome": "Quadrante Retro LCD",
    "icona": "retrolcd-anteprima.png",
-   "versione": "0.0.15",
+   "versione": "0.0.16",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/lcd/",
-     "versione": "0.0.15",
+     "versione": "0.0.16",
      "desc": {
       "it": "Il quadrante LCD retrò di Antonio (fatto con Pujie) per Amazfit: cifre a segmenti con le cifre spente dietro, secondi, giorno e data, batteria, temperatura e tempo, passi con la barra dell'obiettivo. Le notifiche di NextUp, NextGram e Live compaiono sull'LCD al posto dei passi, con il messaggio che scorre. Versione di prova.",
       "en": "Antonio's retro LCD watch face (made with Pujie) for Amazfit: segment digits with the unlit digits behind, seconds, day and date, battery, temperature and weather, steps with the goal bar. Notifications from NextUp, NextGram and Live appear on the LCD in place of the steps, with the message scrolling. Test version.",
@@ -423,16 +423,16 @@
       "ru": "Ретро-LCD циферблат Антонио (сделан в Pujie) для Amazfit: сегментные цифры с погашенными сегментами позади, секунды, день и дата, батарея, температура и погода, шаги с полосой цели. Уведомления NextUp, NextGram и Live появляются на LCD вместо шагов, с бегущим сообщением. Тестовая версия."
      },
      "novita": {
-      "it": "Notifiche delle app (calendario, posta…): in alto solo il nome dell'app e il titolo intero nel messaggio, non più tagliato. Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
-      "en": "App notifications (calendar, mail…): only the app name at the top and the full title in the message, no longer cut off. WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
-      "es": "Notificaciones de las apps (calendario, correo…): arriba solo el nombre de la app y el título completo en el mensaje, ya sin cortarse. Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
-      "fr": "Notifications des apps (agenda, e-mail…) : en haut seulement le nom de l'app et le titre entier dans le message, qui n'est plus coupé. Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
-      "pt-PT": "Notificações das apps (calendário, correio…): em cima só o nome da app e o título completo na mensagem, já sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "pt-BR": "Notificações dos apps (calendário, e-mail…): em cima só o nome do app e o título completo na mensagem, sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "bg": "Известия от приложенията (календар, поща…): горе само името на приложението, а цялото заглавие е в съобщението и вече не се отрязва. Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
-      "tr": "Uygulama bildirimleri (takvim, e-posta…): üstte yalnızca uygulamanın adı, başlığın tamamı mesajda; artık kesilmiyor. WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
-      "de": "App-Benachrichtigungen (Kalender, Mail…): oben nur der App-Name, der ganze Titel steht in der Nachricht und wird nicht mehr abgeschnitten. WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
-      "ru": "Уведомления приложений (календарь, почта…): вверху только название приложения, а полный заголовок — в сообщении и больше не обрезается. Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
+      "it": "Tocca i passi e si apre l'attività di Zepp (prima si apriva NextUp, che resta sul tasto in alto a destra). Con un messaggio sul quadrante il tocco apre il messaggio, come prima.",
+      "en": "Tap the steps to open Zepp's activity app (it used to open NextUp, still on the top right button). When a message is on the watch face, tapping it opens the message, as before.",
+      "es": "Toca los pasos y se abre la actividad de Zepp (antes se abría NextUp, que sigue en el botón de arriba a la derecha). Con un mensaje en la esfera, al tocarlo se abre el mensaje, como antes.",
+      "fr": "Touchez les pas pour ouvrir l'activité de Zepp (avant, NextUp s'ouvrait ; il reste sur le bouton en haut à droite). Avec un message sur le cadran, le toucher ouvre le message, comme avant.",
+      "pt-PT": "Toque nos passos para abrir a atividade do Zepp (antes abria o NextUp, que continua no botão em cima à direita). Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "pt-BR": "Toque nos passos para abrir a atividade do Zepp (antes abria o NextUp, que continua no botão no alto à direita). Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "bg": "Докоснете крачките, за да отворите активността на Zepp (преди се отваряше NextUp, който остава на бутона горе вдясно). Когато на циферблата има съобщение, докосването му го отваря, както досега.",
+      "tr": "Adımlara dokununca Zepp etkinliği açılır (önceden NextUp açılırdı, o sağ üstteki düğmede duruyor). Kadranda bir mesaj varken ona dokunmak, önceden olduğu gibi mesajı açar.",
+      "de": "Tippe auf die Schritte, um die Aktivität von Zepp zu öffnen (früher öffnete sich NextUp, das auf der Taste oben rechts bleibt). Steht eine Nachricht auf dem Zifferblatt, öffnet das Tippen wie bisher die Nachricht.",
+      "ru": "Коснитесь шагов, чтобы открыть активность Zepp (раньше открывался NextUp, он остаётся на кнопке справа вверху). Если на циферблате есть сообщение, касание, как и раньше, открывает его."
      }
     }
    },
@@ -442,11 +442,11 @@
    "id": "schede",
    "nome": "Quadrante Schede",
    "icona": "schede-anteprima.png",
-   "versione": "0.0.3",
+   "versione": "0.0.4",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/schede/",
-     "versione": "0.0.3",
+     "versione": "0.0.4",
      "desc": {
       "it": "Quadrante a schede per Amazfit: data, ora con i secondi, una scheda con i passi e la distanza, una con il meteo (temperatura, umidità, alba, vento; tocca e Live te lo dice), tre anelli con battito, batteria dell'orologio e del telefono. Con una notifica di NextUp, NextGram o Live le schede diventano una sola, nel colore dell'app, con l'icona di chi scrive e il messaggio. Versione di prova.",
       "en": "Card watch face for Amazfit: date, time with seconds, a card with steps and distance, one with the weather (temperature, humidity, sunrise, wind; tap and Live tells you), three rings with heart rate, watch and phone battery. With a notification from NextUp, NextGram or Live the cards become one, in the app's colour, with the sender's icon and the message. Test version.",
@@ -460,16 +460,16 @@
       "ru": "Циферблат с карточками для Amazfit: дата, время с секундами, карточка с шагами и расстоянием, карточка с погодой (температура, влажность, восход, ветер; нажмите, и Live её озвучит), три кольца: пульс, батарея часов и телефона. При уведомлении NextUp, NextGram или Live карточки становятся одной, цвета приложения, со значком отправителя и сообщением. Тестовая версия."
      },
      "novita": {
-      "it": "Notifiche delle app (calendario, posta…): in alto solo il nome dell'app e il titolo intero nel messaggio, non più tagliato. Gli avvisi di WhatsApp e Telegram arrivano sul quadrante anche quando NextUp o NextGram non sono aggiornati: prima a volte non compariva niente.",
-      "en": "App notifications (calendar, mail…): only the app name at the top and the full title in the message, no longer cut off. WhatsApp and Telegram alerts reach the watch face even when NextUp or NextGram are not up to date: before, sometimes nothing appeared.",
-      "es": "Notificaciones de las apps (calendario, correo…): arriba solo el nombre de la app y el título completo en el mensaje, ya sin cortarse. Los avisos de WhatsApp y Telegram llegan a la esfera aunque NextUp o NextGram no estén al día: antes a veces no aparecía nada.",
-      "fr": "Notifications des apps (agenda, e-mail…) : en haut seulement le nom de l'app et le titre entier dans le message, qui n'est plus coupé. Les alertes WhatsApp et Telegram arrivent sur le cadran même quand NextUp ou NextGram ne sont pas à jour : avant, parfois rien ne s'affichait.",
-      "pt-PT": "Notificações das apps (calendário, correio…): em cima só o nome da app e o título completo na mensagem, já sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "pt-BR": "Notificações dos apps (calendário, e-mail…): em cima só o nome do app e o título completo na mensagem, sem ser cortado. Os avisos de WhatsApp e Telegram chegam ao mostrador mesmo quando o NextUp ou o NextGram não estão atualizados: antes, às vezes não aparecia nada.",
-      "bg": "Известия от приложенията (календар, поща…): горе само името на приложението, а цялото заглавие е в съобщението и вече не се отрязва. Известията от WhatsApp и Telegram стигат до циферблата, дори когато NextUp или NextGram не са обновени: преди понякога не се показваше нищо.",
-      "tr": "Uygulama bildirimleri (takvim, e-posta…): üstte yalnızca uygulamanın adı, başlığın tamamı mesajda; artık kesilmiyor. WhatsApp ve Telegram uyarıları, NextUp veya NextGram güncel olmasa bile saat kadranına geliyor: önceden bazen hiçbir şey görünmüyordu.",
-      "de": "App-Benachrichtigungen (Kalender, Mail…): oben nur der App-Name, der ganze Titel steht in der Nachricht und wird nicht mehr abgeschnitten. WhatsApp- und Telegram-Meldungen erscheinen auf dem Zifferblatt auch, wenn NextUp oder NextGram nicht aktuell sind: vorher erschien manchmal nichts.",
-      "ru": "Уведомления приложений (календарь, почта…): вверху только название приложения, а полный заголовок — в сообщении и больше не обрезается. Уведомления WhatsApp и Telegram приходят на циферблат, даже если NextUp или NextGram не обновили данные: раньше иногда ничего не появлялось."
+      "it": "Tocca i passi e si apre l'attività di Zepp, tocca il battito e si apre l'app del battito. Con un messaggio sul quadrante il tocco apre il messaggio, come prima.",
+      "en": "Tap the steps to open Zepp's activity app, tap the heart rate to open the heart rate app. When a message is on the watch face, tapping it opens the message, as before.",
+      "es": "Toca los pasos y se abre la actividad de Zepp; toca el pulso y se abre la app del pulso. Con un mensaje en la esfera, al tocarlo se abre el mensaje, como antes.",
+      "fr": "Touchez les pas pour ouvrir l'activité de Zepp, touchez le pouls pour ouvrir l'app du pouls. Avec un message sur le cadran, le toucher ouvre le message, comme avant.",
+      "pt-PT": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir a app dos batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "pt-BR": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir o app de batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "bg": "Докоснете крачките, за да отворите активността на Zepp, а пулса – приложението за пулс. Когато на циферблата има съобщение, докосването му го отваря, както досега.",
+      "tr": "Adımlara dokununca Zepp etkinliği, nabza dokununca nabız uygulaması açılır. Kadranda bir mesaj varken ona dokunmak, önceden olduğu gibi mesajı açar.",
+      "de": "Tippe auf die Schritte, um die Aktivität von Zepp zu öffnen, und auf den Puls für die Puls-App. Steht eine Nachricht auf dem Zifferblatt, öffnet das Tippen wie bisher die Nachricht.",
+      "ru": "Коснитесь шагов, чтобы открыть активность Zepp, а пульса — приложение пульса. Если на циферблате есть сообщение, касание, как и раньше, открывает его."
      }
     }
    },
@@ -479,11 +479,11 @@
    "id": "natale",
    "nome": "Quadrante Natale",
    "icona": "natale-anteprima.png",
-   "versione": "0.0.4",
+   "versione": "0.0.5",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/natale/",
-     "versione": "0.0.4",
+     "versione": "0.0.5",
      "desc": {
       "it": "Quadrante di Natale per Amazfit: notte stellata con la neve che cade, ghirlanda con palline rosse e oro e un albero con le lucine che si accendono. Conto alla rovescia a Natale e a Capodanno, ora grande, data, meteo (tocca e Live te lo dice), passi, battito, batterie di orologio e telefono. Le notifiche di NextUp, NextGram e Live arrivano su un biglietto rosso e oro. Versione di prova.",
       "en": "Christmas watch face for Amazfit: a starry night with falling snow, a garland with red and gold baubles and a tree whose lights twinkle. Countdown to Christmas and New Year, big time, date, weather (tap and Live tells you), steps, heart rate, watch and phone battery. Notifications from NextUp, NextGram and Live arrive on a red and gold tag. Test version.",
@@ -497,16 +497,16 @@
       "ru": "Рождественский циферблат для Amazfit: звёздная ночь с падающим снегом, венок с красными и золотыми шарами и ёлка с мерцающими огоньками. Обратный отсчёт до Рождества и Нового года, крупное время, дата, погода (нажмите, и Live её озвучит), шаги, пульс, батарея часов и телефона. Уведомления NextUp, NextGram и Live приходят на красно-золотой открытке. Тестовая версия."
      },
      "novita": {
-      "it": "Il conto alla rovescia non è più tagliato e resta dentro la ghirlanda.",
-      "en": "The countdown is no longer cut off and stays inside the garland.",
-      "es": "La cuenta atrás ya no se corta y queda dentro de la guirnalda.",
-      "fr": "Le compte à rebours n'est plus coupé et reste à l'intérieur de la guirlande.",
-      "pt-PT": "A contagem decrescente já não aparece cortada e fica dentro da grinalda.",
-      "pt-BR": "A contagem regressiva não aparece mais cortada e fica dentro da guirlanda.",
-      "bg": "Обратното броене вече не е отрязано и остава вътре в гирляндата.",
-      "tr": "Geri sayım artık kesilmiyor ve çelengin içinde kalıyor.",
-      "de": "Der Countdown wird nicht mehr abgeschnitten und bleibt innerhalb der Girlande.",
-      "ru": "Обратный отсчёт больше не обрезается и остаётся внутри гирлянды."
+      "it": "Tocca i passi e si apre l'attività di Zepp, tocca il battito e si apre l'app del battito. Con un messaggio sul quadrante il tocco apre il messaggio, come prima.",
+      "en": "Tap the steps to open Zepp's activity app, tap the heart rate to open the heart rate app. When a message is on the watch face, tapping it opens the message, as before.",
+      "es": "Toca los pasos y se abre la actividad de Zepp; toca el pulso y se abre la app del pulso. Con un mensaje en la esfera, al tocarlo se abre el mensaje, como antes.",
+      "fr": "Touchez les pas pour ouvrir l'activité de Zepp, touchez le pouls pour ouvrir l'app du pouls. Avec un message sur le cadran, le toucher ouvre le message, comme avant.",
+      "pt-PT": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir a app dos batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "pt-BR": "Toque nos passos para abrir a atividade do Zepp e nos batimentos para abrir o app de batimentos. Com uma mensagem no mostrador, o toque abre a mensagem, como antes.",
+      "bg": "Докоснете крачките, за да отворите активността на Zepp, а пулса – приложението за пулс. Когато на циферблата има съобщение, докосването му го отваря, както досега.",
+      "tr": "Adımlara dokununca Zepp etkinliği, nabza dokununca nabız uygulaması açılır. Kadranda bir mesaj varken ona dokunmak, önceden olduğu gibi mesajı açar.",
+      "de": "Tippe auf die Schritte, um die Aktivität von Zepp zu öffnen, und auf den Puls für die Puls-App. Steht eine Nachricht auf dem Zifferblatt, öffnet das Tippen wie bisher die Nachricht.",
+      "ru": "Коснитесь шагов, чтобы открыть активность Zepp, а пульса — приложение пульса. Если на циферблате есть сообщение, касание, как и раньше, открывает его."
      }
     },
     "wear": {
