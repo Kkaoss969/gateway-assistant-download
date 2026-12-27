@@ -47,19 +47,19 @@
     }
   },
   "orologioWear": {
-    "versione": "1.1.134",
-    "codice": 138,
+    "versione": "1.1.135",
+    "codice": 139,
     "novita": {
-      "it": "Per i quadranti: icone di NextUp e NextGram con il numero dei messaggi, collegamenti a Live e alla Cronologia, messaggi con lo sfondo verde per WhatsApp e azzurro per Telegram, anche con il telefono scollegato. Con il nuovo quadrante Pannello, nello Store di prova, tocchi l'ora o il meteo e Live te li dice a voce.",
-      "en": "For watch faces: NextUp and NextGram icons with the number of messages, shortcuts to Live and History, messages with a green background for WhatsApp and light blue for Telegram, even when the phone is disconnected. With the new Panel watch face, in the test Store, tap the time or the weather and Live says them aloud.",
-      "es": "Para las esferas: iconos de NextUp y NextGram con el número de mensajes, accesos a Live y al Historial, mensajes con fondo verde para WhatsApp y celeste para Telegram, también con el teléfono desconectado. Con la nueva esfera Panel, en la Store de prueba, toca la hora o el tiempo y Live te los dice en voz alta.",
-      "fr": "Pour les cadrans : icônes de NextUp et NextGram avec le nombre de messages, raccourcis vers Live et l'Historique, messages sur fond vert pour WhatsApp et bleu clair pour Telegram, même avec le téléphone déconnecté. Avec le nouveau cadran Panneau, dans le Store de test, touchez l'heure ou la météo et Live vous les dit à voix haute.",
-      "pt-PT": "Para os mostradores: ícones do NextUp e do NextGram com o número de mensagens, atalhos para o Live e o Histórico, mensagens com fundo verde para o WhatsApp e azul-claro para o Telegram, mesmo com o telemóvel desligado do relógio. Com o novo mostrador Painel, na Store de teste, toque na hora ou na meteorologia e o Live di-las em voz alta.",
-      "pt-BR": "Para os mostradores: ícones do NextUp e do NextGram com o número de mensagens, atalhos para o Live e o Histórico, mensagens com fundo verde para o WhatsApp e azul-claro para o Telegram, mesmo com o celular desconectado. Com o novo mostrador Painel, na Store de teste, toque na hora ou no clima e o Live fala em voz alta.",
-      "bg": "За циферблатите: икони на NextUp и NextGram с броя на съобщенията, преки пътища към Live и Историята, съобщения със зелен фон за WhatsApp и светлосин за Telegram, дори когато телефонът не е свързан. С новия циферблат Панел в тестовия Store докоснете часа или времето и Live ви ги казва на глас.",
-      "tr": "Saat kadranları için: mesaj sayısını gösteren NextUp ve NextGram simgeleri, Live ve Geçmiş kısayolları, telefon bağlı değilken bile WhatsApp için yeşil, Telegram için açık mavi arka planlı mesajlar. Deneme Store'undaki yeni Panel kadranında saate veya hava durumuna dokunun, Live sesli olarak söylesin.",
-      "de": "Für Zifferblätter: NextUp- und NextGram-Symbole mit der Anzahl der Nachrichten, Verknüpfungen zu Live und zum Verlauf, Nachrichten mit grünem Hintergrund für WhatsApp und hellblauem für Telegram, auch bei getrenntem Telefon. Beim neuen Zifferblatt Panel im Test-Store tippst du auf die Uhrzeit oder das Wetter, und Live sagt sie dir an.",
-      "ru": "Для циферблатов: значки NextUp и NextGram с числом сообщений, ярлыки Live и Истории, сообщения на зелёном фоне для WhatsApp и на голубом для Telegram, даже если телефон не подключён. На новом циферблате «Панель» в тестовом Магазине коснитесь времени или погоды, и Live произнесёт их вслух."
+      "it": "Messaggi sul quadrante: si vedono anche le foto e il testo dei vocali trascritti di NextUp e NextGram. Tocca i passi sul quadrante Pannello per aprire l'app della salute.",
+      "en": "Messages on the watch face: photos and the text of transcribed voice messages from NextUp and NextGram are now shown too. Tap the steps on the Panel watch face to open the health app.",
+      "es": "Mensajes en la esfera: ahora también se ven las fotos y el texto de los mensajes de voz transcritos de NextUp y NextGram. Toca los pasos en la esfera Panel para abrir la app de salud.",
+      "fr": "Messages sur le cadran : les photos et le texte des messages vocaux transcrits de NextUp et NextGram s'affichent aussi. Touchez les pas sur le cadran Panneau pour ouvrir l'app de santé.",
+      "pt-PT": "Mensagens no mostrador: agora também aparecem as fotos e o texto das mensagens de voz transcritas do NextUp e do NextGram. Toque nos passos no mostrador Painel para abrir a app de saúde.",
+      "pt-BR": "Mensagens no mostrador: agora também aparecem as fotos e o texto dos áudios transcritos do NextUp e do NextGram. Toque nos passos no mostrador Painel para abrir o app de saúde.",
+      "bg": "Съобщения на циферблата: вече се виждат и снимките, и текстът на транскрибираните гласови съобщения от NextUp и NextGram. Докоснете крачките на циферблата „Панел“, за да отворите здравното приложение.",
+      "tr": "Kadrandaki mesajlar: NextUp ve NextGram'daki fotoğraflar ve yazıya dökülen sesli mesajların metni artık görünüyor. Sağlık uygulamasını açmak için Panel kadranında adımlara dokunun.",
+      "de": "Nachrichten auf dem Zifferblatt: Fotos und der Text transkribierter Sprachnachrichten aus NextUp und NextGram werden jetzt auch angezeigt. Tippe auf dem Panel-Zifferblatt auf die Schritte, um die Gesundheits-App zu öffnen.",
+      "ru": "Сообщения на циферблате: теперь видны и фото, и текст расшифрованных голосовых из NextUp и NextGram. Нажмите шаги на циферблате «Панель», чтобы открыть приложение здоровья."
     }
   },
   "orologioHarmony": {
