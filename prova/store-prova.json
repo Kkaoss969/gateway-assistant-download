@@ -546,14 +546,14 @@
    "id": "pannello",
    "nome": "Quadrante Pannello",
    "icona": "pannello-anteprima.png",
-   "versione": "0.0.26",
+   "versione": "0.0.27",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pannello/",
-     "versione": "0.0.26",
+     "versione": "0.0.27",
      "desc": {
-      "it": "Quadrante a pannello per Amazfit: giorno, ora con i secondi, scheda della data, meteo (tocca e Live te lo dice), batterie di orologio e telefono e un pannello con 6 collegamenti. I collegamenti e il colore dello sfondo li scegli tu: per i collegamenti tieni premuto il quadrante e tocca la matita, per il colore tocca le batterie. Le notifiche di NextUp, NextGram e Live compaiono nel pannello. Versione di prova.",
-      "en": "Panel watch face for Amazfit: day, time with seconds, date card, weather (tap and Live tells you), watch and phone battery and a panel with 6 shortcuts. You choose the shortcuts and the background colour: for the shortcuts hold the watch face and tap the pencil, for the colour tap the batteries. Notifications from NextUp, NextGram and Live appear in the panel. Test version.",
+      "it": "Quadrante a pannello per Amazfit: giorno, ora con i secondi, scheda della data, meteo (tocca la temperatura e Live te lo dice), batterie di orologio e telefono e un pannello con 6 collegamenti. I collegamenti e il colore dello sfondo li scegli tu: per i collegamenti tieni premuto il quadrante e tocca la matita, per il colore tocca le batterie. Le notifiche di NextUp, NextGram e Live compaiono nel pannello. Versione di prova.",
+      "en": "Panel watch face for Amazfit: day, time with seconds, date card, weather (tap the temperature and Live tells you), watch and phone battery and a panel with 6 shortcuts. You choose the shortcuts and the background colour: for the shortcuts hold the watch face and tap the pencil, for the colour tap the batteries. Notifications from NextUp, NextGram and Live appear in the panel. Test version.",
       "es": "Esfera con panel para Amazfit: día, hora con segundos, tarjeta de la fecha, tiempo (tócalo y Live te lo dice), batería del reloj y del teléfono y un panel con 6 accesos. Los accesos y el color del fondo los eliges tú: para los accesos mantén pulsada la esfera y toca el lápiz, para el color toca las baterías. Las notificaciones de NextUp, NextGram y Live aparecen en el panel. Versión de prueba.",
       "fr": "Cadran à panneau pour Amazfit : jour, heure avec secondes, carte de la date, météo (touchez et Live vous la dit), batterie de la montre et du téléphone et un panneau avec 6 raccourcis. Vous choisissez les raccourcis et la couleur du fond : pour les raccourcis, maintenez le cadran et touchez le crayon ; pour la couleur, touchez les batteries. Les notifications de NextUp, NextGram et Live s'affichent dans le panneau. Version de test.",
       "pt-PT": "Mostrador com painel para Amazfit: dia, horas com segundos, cartão da data, tempo (toque e o Live diz-lho), bateria do relógio e do telefone e um painel com 6 atalhos. Os atalhos e a cor do fundo escolhe-os você: para os atalhos mantenha o mostrador premido e toque no lápis, para a cor toque nas baterias. As notificações do NextUp, NextGram e Live aparecem no painel. Versão de teste.",
@@ -564,16 +564,16 @@
       "ru": "Циферблат с панелью для Amazfit: день, время с секундами, карточка даты, погода (нажмите, и Live её озвучит), батарея часов и телефона и панель с 6 ярлыками. Ярлыки и цвет фона выбираете вы: для ярлыков удерживайте циферблат и коснитесь карандаша, для цвета коснитесь батарей. Уведомления NextUp, NextGram и Live появляются в панели. Тестовая версия."
      },
      "novita": {
-      "it": "Passi sotto il battito: tocca la scheda per aprire l'attività. Pannello più largo, icone più grandi.",
-      "en": "Steps below the heart rate: tap the card to open your activity. Wider panel, bigger icons.",
-      "es": "Pasos debajo del pulso: toca la tarjeta para abrir la actividad. Panel más ancho e iconos más grandes.",
-      "fr": "Les pas sous le pouls : touchez la carte pour ouvrir l'activité. Panneau plus large, icônes plus grandes.",
-      "pt-PT": "Passos por baixo dos batimentos: toque no cartão para abrir a atividade. Painel mais largo e ícones maiores.",
-      "pt-BR": "Passos abaixo dos batimentos: toque no cartão para abrir a atividade. Painel mais largo e ícones maiores.",
-      "bg": "Крачки под пулса: докоснете картата, за да отворите активността. По-широк панел и по-големи икони.",
-      "tr": "Adımlar nabzın altında: etkinliği açmak için karta dokunun. Daha geniş panel, daha büyük simgeler.",
-      "de": "Schritte unter dem Puls: Karte antippen, um die Aktivität zu öffnen. Breiteres Panel, größere Symbole.",
-      "ru": "Шаги под пульсом: нажмите карточку, чтобы открыть активность. Панель шире, значки крупнее."
+      "it": "Tocca il sole (l'icona del meteo) e si apre l'app Meteo dell'orologio; tocca la temperatura o la città e Live ti legge il meteo.",
+      "en": "Tap the weather icon to open the watch's Weather app; tap the temperature or the city and Live reads you the weather.",
+      "es": "Toca el icono del tiempo para abrir la app Tiempo del reloj; toca la temperatura o la ciudad y Live te lee el tiempo.",
+      "fr": "Touchez l'icône météo pour ouvrir l'app Météo de la montre ; touchez la température ou la ville et Live vous lit la météo.",
+      "pt-PT": "Toque no ícone do tempo para abrir a app Meteorologia do relógio; toque na temperatura ou na cidade e o Live lê-lhe o tempo.",
+      "pt-BR": "Toque no ícone do clima para abrir o app Clima do relógio; toque na temperatura ou na cidade e o Live lê o clima para você.",
+      "bg": "Докоснете иконата за времето, за да отворите приложението за времето на часовника; докоснете температурата или града и Live ще ви прочете времето.",
+      "tr": "Saatin Hava Durumu uygulamasını açmak için hava durumu simgesine dokunun; sıcaklığa veya şehre dokunun, Live hava durumunu okusun.",
+      "de": "Tippe auf das Wettersymbol, um die Wetter-App der Uhr zu öffnen; tippe auf die Temperatur oder die Stadt und Live liest dir das Wetter vor.",
+      "ru": "Нажмите значок погоды, чтобы открыть приложение погоды часов; нажмите температуру или город, и Live прочитает погоду."
      }
     },
     "wear": {
