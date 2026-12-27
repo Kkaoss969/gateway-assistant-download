@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "5.10",
-    "codice": 422,
+    "versione": "5.11",
+    "codice": 423,
     "novita": {
-      "it": "Store di prova: il nuovo quadrante Pannello per Wear OS si installa direttamente da Gateway.",
-      "en": "Test Store: the new Panel watch face for Wear OS can be installed straight from Gateway.",
-      "es": "Store de prueba: la nueva esfera Panel para Wear OS se instala directamente desde Gateway.",
-      "fr": "Store de test : le nouveau cadran Panneau pour Wear OS s'installe directement depuis Gateway.",
-      "pt-PT": "Store de teste: o novo mostrador Painel para Wear OS instala-se diretamente a partir do Gateway.",
-      "pt-BR": "Store de teste: o novo mostrador Painel para Wear OS é instalado direto pelo Gateway.",
-      "bg": "Тестов Store: новият циферблат Панел за Wear OS се инсталира направо от Gateway.",
-      "tr": "Deneme Store'u: Wear OS için yeni Panel kadranı doğrudan Gateway'den yüklenir.",
-      "de": "Test-Store: Das neue Zifferblatt Panel für Wear OS lässt sich direkt aus Gateway installieren.",
-      "ru": "Тестовый Магазин: новый циферблат «Панель» для Wear OS устанавливается прямо из Gateway."
+      "it": "Store di prova: ora segnala quando esce una versione nuova di un quadrante Amazfit. Vale per i quadranti di cui apri il codice QR da questa versione di Gateway in poi.",
+      "en": "Test Store: it now tells you when a new version of an Amazfit watch face is out. This works for the watch faces whose QR code you open from this Gateway version on.",
+      "es": "Store de prueba: ahora avisa cuando sale una versión nueva de una esfera Amazfit. Vale para las esferas cuyo código QR abras a partir de esta versión de Gateway.",
+      "fr": "Store de test : il signale maintenant la sortie d'une nouvelle version d'un cadran Amazfit. Cela vaut pour les cadrans dont vous ouvrez le code QR à partir de cette version de Gateway.",
+      "pt-PT": "Store de teste: agora avisa quando sai uma versão nova de um mostrador Amazfit. É válido para os mostradores cujo código QR abrir a partir desta versão do Gateway.",
+      "pt-BR": "Store de teste: agora avisa quando sai uma versão nova de um mostrador Amazfit. Vale para os mostradores cujo código QR você abrir a partir desta versão do Gateway.",
+      "bg": "Тестов Store: вече съобщава, когато излезе нова версия на циферблат за Amazfit. Важи за циферблатите, чийто QR код отворите от тази версия на Gateway нататък.",
+      "tr": "Test Store: artık bir Amazfit kadranının yeni sürümü çıktığında haber veriyor. Bu Gateway sürümünden itibaren QR kodunu açtığınız kadranlar için geçerlidir.",
+      "de": "Test-Store: Er meldet jetzt, wenn eine neue Version eines Amazfit-Zifferblatts erscheint. Das gilt für Zifferblätter, deren QR-Code du ab dieser Gateway-Version öffnest.",
+      "ru": "Тестовый Store: теперь сообщает о выходе новой версии циферблата Amazfit. Действует для циферблатов, QR-код которых вы откроете начиная с этой версии Gateway."
     }
   },
   "orologio": {
