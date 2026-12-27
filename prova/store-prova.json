@@ -546,11 +546,11 @@
    "id": "pannello",
    "nome": "Quadrante Pannello",
    "icona": "pannello-anteprima.png",
-   "versione": "0.0.24",
+   "versione": "0.0.25",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pannello/",
-     "versione": "0.0.24",
+     "versione": "0.0.25",
      "desc": {
       "it": "Quadrante a pannello per Amazfit: giorno, ora con i secondi, scheda della data, meteo (tocca e Live te lo dice), batterie di orologio e telefono e un pannello con 6 collegamenti. I collegamenti e il colore dello sfondo li scegli tu: per i collegamenti tieni premuto il quadrante e tocca la matita, per il colore tocca le batterie. Le notifiche di NextUp, NextGram e Live compaiono nel pannello. Versione di prova.",
       "en": "Panel watch face for Amazfit: day, time with seconds, date card, weather (tap and Live tells you), watch and phone battery and a panel with 6 shortcuts. You choose the shortcuts and the background colour: for the shortcuts hold the watch face and tap the pencil, for the colour tap the batteries. Notifications from NextUp, NextGram and Live appear in the panel. Test version.",
@@ -564,16 +564,16 @@
       "ru": "Циферблат с панелью для Amazfit: день, время с секундами, карточка даты, погода (нажмите, и Live её озвучит), батарея часов и телефона и панель с 6 ярлыками. Ярлыки и цвет фона выбираете вы: для ярлыков удерживайте циферблат и коснитесь карандаша, для цвета коснитесь батарей. Уведомления NextUp, NextGram и Live появляются в панели. Тестовая версия."
      },
      "novita": {
-      "it": "Un solo modo per ogni cosa. COLLEGAMENTI: tieni premuto il quadrante, tocca la matita, poi l'icona da cambiare, e scegli l'app. COLORE: tocca le batterie in basso e scegli il colore; il cerchio con l'orologio lo cambia da solo secondo l'ora. Tenere premuta la data non serve più. Lo sfondo riparte dal rosso: se ne avevi scelto un altro, sceglilo di nuovo.",
-      "en": "One way to do each thing. SHORTCUTS: press and hold the watch face, tap the pencil, then the icon to change, and choose the app. COLOUR: tap the batteries at the bottom and choose the colour; the circle with the clock changes it by itself with the time of day. Holding the date is no longer needed. The background starts again from red: if you had chosen another, choose it again.",
-      "es": "Una sola manera para cada cosa. ACCESOS: mantén pulsada la esfera, toca el lápiz, luego el icono que quieras cambiar y elige la app. COLOR: toca las baterías de abajo y elige el color; el círculo con el reloj lo cambia solo según la hora. Ya no hace falta mantener pulsada la fecha. El fondo vuelve al rojo: si habías elegido otro, elígelo de nuevo.",
-      "fr": "Une seule façon de faire chaque chose. RACCOURCIS : maintenez le cadran, touchez le crayon, puis l'icône à changer, et choisissez l'app. COULEUR : touchez les batteries en bas et choisissez la couleur ; le cercle avec l'horloge la change tout seul selon l'heure. Maintenir la date n'est plus nécessaire. Le fond repart du rouge : si vous en aviez choisi un autre, choisissez-le à nouveau.",
-      "pt-PT": "Uma só forma para cada coisa. ATALHOS: mantenha premido o mostrador, toque no lápis, depois no ícone a mudar, e escolha a app. COR: toque nas baterias em baixo e escolha a cor; o círculo com o relógio muda-a sozinho conforme a hora. Já não é preciso manter a data premida. O fundo recomeça do vermelho: se tinha escolhido outro, escolha-o de novo.",
-      "pt-BR": "Um só jeito para cada coisa. ATALHOS: segure o mostrador, toque no lápis, depois no ícone que quer trocar, e escolha o app. COR: toque nas baterias embaixo e escolha a cor; o círculo com o relógio muda sozinho conforme a hora. Não é mais preciso segurar a data. O fundo recomeça do vermelho: se você tinha escolhido outro, escolha de novo.",
-      "bg": "По един начин за всяко нещо. ПРЕКИ ПЪТИЩА: задръжте циферблата, докоснете молива, после иконата за смяна и изберете приложението. ЦВЯТ: докоснете батериите долу и изберете цвета; кръгът с часовника го сменя сам според часа. Вече не е нужно да задържате датата. Фонът започва отново от червено: ако бяхте избрали друг, изберете го пак.",
-      "tr": "Her şey için tek yol. KISAYOLLAR: kadranı basılı tutun, kaleme, sonra değiştirilecek simgeye dokunun ve uygulamayı seçin. RENK: alttaki pillere dokunun ve rengi seçin; saatli daire rengi günün saatine göre kendiliğinden değiştirir. Artık tarihi basılı tutmak gerekmiyor. Arka plan yeniden kırmızıdan başlar: başka bir renk seçtiyseniz yeniden seçin.",
-      "de": "Für alles nur noch ein Weg. VERKNÜPFUNGEN: Zifferblatt gedrückt halten, Stift antippen, dann das Symbol, das du ändern willst, und die App wählen. FARBE: unten auf die Akkus tippen und die Farbe wählen; der Kreis mit der Uhr wechselt sie von selbst nach Tageszeit. Das Datum gedrückt zu halten ist nicht mehr nötig. Der Hintergrund beginnt wieder mit Rot: Hattest du einen anderen, wähle ihn neu.",
-      "ru": "Для всего один способ. ЯРЛЫКИ: удерживайте циферблат, коснитесь карандаша, затем значка, который хотите сменить, и выберите приложение. ЦВЕТ: коснитесь батарей внизу и выберите цвет; круг с часами меняет его сам по времени суток. Удерживать дату больше не нужно. Фон снова начинается с красного: если был выбран другой, выберите его ещё раз."
+      "it": "Per aprire l'app del battito ora puoi toccare tutto il cerchio sotto la data, non solo il cuoricino.",
+      "en": "To open the heart rate app you can now tap the whole circle below the date, not just the little heart.",
+      "es": "Para abrir la app del pulso ahora puedes tocar todo el círculo debajo de la fecha, no solo el corazoncito.",
+      "fr": "Pour ouvrir l'app du pouls, vous pouvez maintenant toucher tout le cercle sous la date, pas seulement le petit cœur.",
+      "pt-PT": "Para abrir a app dos batimentos, agora pode tocar em todo o círculo por baixo da data, não só no coraçãozinho.",
+      "pt-BR": "Para abrir o app de batimentos, agora você pode tocar em todo o círculo abaixo da data, não só no coraçãozinho.",
+      "bg": "За да отворите приложението за пулс, вече можете да докоснете целия кръг под датата, а не само малкото сърце.",
+      "tr": "Nabız uygulamasını açmak için artık yalnızca küçük kalbe değil, tarihin altındaki dairenin tamamına dokunabilirsiniz.",
+      "de": "Um die Puls-App zu öffnen, kannst du jetzt auf den ganzen Kreis unter dem Datum tippen, nicht nur auf das kleine Herz.",
+      "ru": "Чтобы открыть приложение пульса, теперь можно коснуться всего круга под датой, а не только сердечка."
      }
     },
     "wear": {
