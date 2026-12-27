@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Se leggi una chat di WhatsApp o Telegram sul telefono, l'avviso di NextUp o NextGram e il messaggio sul quadrante spariscono da soli dall'orologio. Serve Gateway 5.12.",
-      "en": "When you read a WhatsApp or Telegram chat on the phone, the NextUp or NextGram alert and the message on the watch face disappear from the watch by themselves. Requires Gateway 5.12.",
-      "es": "Si lees un chat de WhatsApp o Telegram en el teléfono, el aviso de NextUp o NextGram y el mensaje de la esfera desaparecen solos del reloj. Requiere Gateway 5.12.",
-      "fr": "Si vous lisez une discussion WhatsApp ou Telegram sur le téléphone, l'alerte de NextUp ou NextGram et le message sur le cadran disparaissent d'eux-mêmes de la montre. Nécessite Gateway 5.12.",
-      "pt-PT": "Se ler uma conversa do WhatsApp ou do Telegram no telemóvel, o aviso do NextUp ou do NextGram e a mensagem no mostrador desaparecem sozinhos do relógio. Requer o Gateway 5.12.",
-      "pt-BR": "Se você ler uma conversa do WhatsApp ou do Telegram no celular, o aviso do NextUp ou do NextGram e a mensagem no mostrador somem sozinhos do relógio. Requer o Gateway 5.12.",
-      "bg": "Ако прочетете чат в WhatsApp или Telegram на телефона, известието на NextUp или NextGram и съобщението на циферблата изчезват сами от часовника. Изисква Gateway 5.12.",
-      "tr": "Telefonda bir WhatsApp veya Telegram sohbetini okuduğunuzda NextUp ya da NextGram bildirimi ve kadrandaki mesaj saatten kendiliğinden kaybolur. Gateway 5.12 gerekir.",
-      "de": "Wenn du einen WhatsApp- oder Telegram-Chat am Handy liest, verschwinden der Hinweis von NextUp oder NextGram und die Nachricht auf dem Zifferblatt von selbst von der Uhr. Erfordert Gateway 5.12.",
-      "ru": "Если прочитать чат WhatsApp или Telegram на телефоне, уведомление NextUp или NextGram и сообщение на циферблате сами исчезнут с часов. Нужен Gateway 5.12."
+      "it": "Quadranti: nuova voce «Live · Batteria telefono», con il livello mandato da Gateway. Si sceglie dalla modifica del quadrante. Serve Gateway 5.13.",
+      "en": "Watch faces: new “Live · Phone battery” complication, with the level sent by Gateway. Choose it when editing the watch face. Requires Gateway 5.13.",
+      "es": "Esferas: nueva complicación «Live · Batería del teléfono», con el nivel enviado por Gateway. Se elige al editar la esfera. Requiere Gateway 5.13.",
+      "fr": "Cadrans : nouvelle complication « Live · Batterie du téléphone », avec le niveau envoyé par Gateway. À choisir en modifiant le cadran. Nécessite Gateway 5.13.",
+      "pt-PT": "Mostradores: nova complicação «Live · Bateria do telemóvel», com o nível enviado pelo Gateway. Escolhe-se ao editar o mostrador. Requer o Gateway 5.13.",
+      "pt-BR": "Mostradores: nova complicação “Live · Bateria do celular”, com o nível enviado pelo Gateway. Escolha ao editar o mostrador. Requer o Gateway 5.13.",
+      "bg": "Циферблати: ново усложнение „Live · Батерия на телефона“ с ниво, изпратено от Gateway. Избира се при редактиране на циферблата. Изисква Gateway 5.13.",
+      "tr": "Kadranlar: seviyesi Gateway tarafından gönderilen yeni “Live · Telefon pili” öğesi. Kadranı düzenlerken seçilir. Gateway 5.13 gerekir.",
+      "de": "Zifferblätter: neue Komplikation „Live · Handyakku“ mit dem von Gateway gesendeten Ladestand. Beim Bearbeiten des Zifferblatts wählbar. Erfordert Gateway 5.13.",
+      "ru": "Циферблаты: новое усложнение «Live · Батарея телефона», уровень присылает Gateway. Выбирается при настройке циферблата. Нужен Gateway 5.13."
      }
     },
     "amazfit": {
