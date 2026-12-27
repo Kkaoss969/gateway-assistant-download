@@ -613,11 +613,11 @@
    "id": "arancio",
    "nome": "Quadrante Arancio",
    "icona": "arancio-anteprima.png",
-   "versione": "0.0.12",
+   "versione": "0.0.13",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/arancio/",
-     "versione": "0.0.12",
+     "versione": "0.0.13",
      "desc": {
       "it": "Quadrante arancio per Amazfit, nello stile di un Garmin (grafica di strike76): data, alba, meteo con la temperatura e tramonto, distanza, PAI e batteria del telefono, ora grande con i minuti nel riquadro arancio, battito, passi, calorie, VO₂ Max, recupero e batteria. Le notifiche di NextUp, NextGram e Live arrivano nel semicerchio sotto l'ora, con l'avatar al centro delle cifre. Tocca l'ora o alba e tramonto e Live te li dice. Versione di prova.",
       "en": "Orange watch face for Amazfit in the style of a Garmin (artwork by strike76): date, sunrise, weather with temperature and sunset, distance, PAI and phone battery, big time with the minutes in the orange box, heart rate, steps, calories, VO₂ Max, recovery and battery. Notifications from NextUp, NextGram and Live appear in the half circle under the time, with the avatar in the middle of the digits. Tap the time or sunrise and sunset and Live tells you. Test version.",
