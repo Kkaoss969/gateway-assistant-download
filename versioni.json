@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "5.11",
-    "codice": 423,
+    "versione": "5.12",
+    "codice": 424,
     "novita": {
-      "it": "Store di prova: ora segnala quando esce una versione nuova di un quadrante Amazfit. Vale per i quadranti di cui apri il codice QR da questa versione di Gateway in poi.",
-      "en": "Test Store: it now tells you when a new version of an Amazfit watch face is out. This works for the watch faces whose QR code you open from this Gateway version on.",
-      "es": "Store de prueba: ahora avisa cuando sale una versión nueva de una esfera Amazfit. Vale para las esferas cuyo código QR abras a partir de esta versión de Gateway.",
-      "fr": "Store de test : il signale maintenant la sortie d'une nouvelle version d'un cadran Amazfit. Cela vaut pour les cadrans dont vous ouvrez le code QR à partir de cette version de Gateway.",
-      "pt-PT": "Store de teste: agora avisa quando sai uma versão nova de um mostrador Amazfit. É válido para os mostradores cujo código QR abrir a partir desta versão do Gateway.",
-      "pt-BR": "Store de teste: agora avisa quando sai uma versão nova de um mostrador Amazfit. Vale para os mostradores cujo código QR você abrir a partir desta versão do Gateway.",
-      "bg": "Тестов Store: вече съобщава, когато излезе нова версия на циферблат за Amazfit. Важи за циферблатите, чийто QR код отворите от тази версия на Gateway нататък.",
-      "tr": "Test Store: artık bir Amazfit kadranının yeni sürümü çıktığında haber veriyor. Bu Gateway sürümünden itibaren QR kodunu açtığınız kadranlar için geçerlidir.",
-      "de": "Test-Store: Er meldet jetzt, wenn eine neue Version eines Amazfit-Zifferblatts erscheint. Das gilt für Zifferblätter, deren QR-Code du ab dieser Gateway-Version öffnest.",
-      "ru": "Тестовый Store: теперь сообщает о выходе новой версии циферблата Amazfit. Действует для циферблатов, QR-код которых вы откроете начиная с этой версии Gateway."
+      "it": "Le chat lette sul telefono tolgono da sole l'avviso di NextUp e NextGram dall'orologio Wear OS (serve Live Assistant 1.1.137, con NextUp e NextGram aggiornati). Store: corretta l'installazione dei quadranti Wear OS dai telefoni con Android 13 o precedente.",
+      "en": "Chats read on the phone now clear the NextUp and NextGram alert from the Wear OS watch by themselves (requires Live Assistant 1.1.137 and updated NextUp and NextGram). Store: fixed installing Wear OS watch faces from phones with Android 13 or earlier.",
+      "es": "Los chats leídos en el teléfono quitan solos el aviso de NextUp y NextGram del reloj Wear OS (requiere Live Assistant 1.1.137 y NextUp y NextGram actualizados). Store: corregida la instalación de esferas Wear OS desde teléfonos con Android 13 o anterior.",
+      "fr": "Les discussions lues sur le téléphone retirent d'elles-mêmes l'alerte de NextUp et NextGram de la montre Wear OS (nécessite Live Assistant 1.1.137 et NextUp et NextGram à jour). Store : installation des cadrans Wear OS corrigée depuis les téléphones sous Android 13 ou antérieur.",
+      "pt-PT": "As conversas lidas no telemóvel retiram sozinhas o aviso do NextUp e do NextGram do relógio Wear OS (requer o Live Assistant 1.1.137 e o NextUp e o NextGram atualizados). Store: corrigida a instalação de mostradores Wear OS a partir de telemóveis com Android 13 ou anterior.",
+      "pt-BR": "As conversas lidas no celular removem sozinhas o aviso do NextUp e do NextGram do relógio Wear OS (requer o Live Assistant 1.1.137 e o NextUp e o NextGram atualizados). Store: corrigida a instalação de mostradores Wear OS em celulares com Android 13 ou anterior.",
+      "bg": "Чатовете, прочетени на телефона, сами премахват известието на NextUp и NextGram от часовника с Wear OS (изисква Live Assistant 1.1.137 и обновени NextUp и NextGram). Store: коригирано инсталирането на циферблати за Wear OS от телефони с Android 13 или по-стар.",
+      "tr": "Telefonda okunan sohbetler NextUp ve NextGram bildirimini Wear OS saatten kendiliğinden kaldırır (Live Assistant 1.1.137 ile güncel NextUp ve NextGram gerekir). Store: Android 13 veya daha eski telefonlardan Wear OS kadranlarının yüklenmesi düzeltildi.",
+      "de": "Am Handy gelesene Chats entfernen den Hinweis von NextUp und NextGram von selbst von der Wear-OS-Uhr (erfordert Live Assistant 1.1.137 sowie aktuelles NextUp und NextGram). Store: Installation von Wear-OS-Zifferblättern von Handys mit Android 13 oder älter korrigiert.",
+      "ru": "Чаты, прочитанные на телефоне, сами убирают уведомление NextUp и NextGram с часов Wear OS (нужен Live Assistant 1.1.137 и обновлённые NextUp и NextGram). Store: исправлена установка циферблатов Wear OS с телефонов с Android 13 или более ранней версией."
     }
   },
   "orologio": {
