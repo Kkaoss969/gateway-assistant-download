@@ -613,11 +613,11 @@
    "id": "arancio",
    "nome": "Quadrante Arancio",
    "icona": "arancio-anteprima.png",
-   "versione": "0.0.13",
+   "versione": "0.0.14",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/arancio/",
-     "versione": "0.0.13",
+     "versione": "0.0.14",
      "desc": {
       "it": "Quadrante arancio per Amazfit, nello stile di un Garmin (grafica di strike76): data, alba, meteo con la temperatura e tramonto, distanza, PAI e batteria del telefono, ora grande con i minuti nel riquadro arancio, battito, passi, calorie, VO₂ Max, recupero e batteria. Le notifiche di NextUp, NextGram e Live arrivano nel semicerchio sotto l'ora, con l'avatar al centro delle cifre. Tocca l'ora o alba e tramonto e Live te li dice. Versione di prova.",
       "en": "Orange watch face for Amazfit in the style of a Garmin (artwork by strike76): date, sunrise, weather with temperature and sunset, distance, PAI and phone battery, big time with the minutes in the orange box, heart rate, steps, calories, VO₂ Max, recovery and battery. Notifications from NextUp, NextGram and Live appear in the half circle under the time, with the avatar in the middle of the digits. Tap the time or sunrise and sunset and Live tells you. Test version.",
@@ -634,8 +634,8 @@
     "wear": {
      "file": "QuadranteArancioWear.apk",
      "pkg": "it.gemini.quadrante.arancio",
-     "versione": "0.0.9",
-     "codice": 9,
+     "versione": "0.0.10",
+     "codice": 10,
      "desc": {
       "it": "Il quadrante Arancio per Wear OS (Wear OS 5 o successivo), nello stile di un Garmin (grafica di Paolo): data, alba o tramonto, meteo, batteria del telefono, tre dati a scelta, ora grande con i minuti nel riquadro arancio, battito, passi, un dato a scelta e batteria. Le notifiche di Live arrivano nel semicerchio sotto l'ora, con la foto di chi scrive al centro delle cifre. Schermo sempre acceso con tutti i dati e l'ora a contorno. Tocca l'ora o la temperatura e Live te le dice. Serve Live Assistant 1.1.138 · 675 o successivo. Dopo l'installazione tieni premuto il quadrante e scegli «Arancio». Versione di prova.",
       "en": "The Orange watch face for Wear OS (Wear OS 5 or later), in the style of a Garmin (artwork by Paolo): date, sunrise or sunset, weather, phone battery, three data of your choice, big time with the minutes in the orange box, heart rate, steps, one data of your choice and battery. Live notifications appear in the half circle under the time, with the sender's photo in the middle of the digits. Always-on display with all the data and outlined time. Tap the time or the temperature and Live tells you. Requires Live Assistant 1.1.138 · 675 or later. After installing, hold the watch face and choose «Orange». Test version.",
