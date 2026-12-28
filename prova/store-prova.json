@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Chat letta sul telefono: l'avviso sparisce anche dall'orologio, dal quadrante e dalle notifiche.",
-      "en": "Chat read on the phone: the alert also disappears from the watch, the watch face and the notifications.",
-      "es": "Chat leído en el teléfono: el aviso desaparece también del reloj, de la esfera y de las notificaciones.",
-      "fr": "Discussion lue sur le téléphone : l'alerte disparaît aussi de la montre, du cadran et des notifications.",
-      "pt-PT": "Conversa lida no telemóvel: o aviso desaparece também do relógio, do mostrador e das notificações.",
-      "pt-BR": "Conversa lida no celular: o aviso também some do relógio, do mostrador e das notificações.",
-      "bg": "Чат, прочетен на телефона: известието изчезва и от часовника, циферблата и известията.",
-      "tr": "Telefonda okunan sohbet: uyarı saatten, saat yüzünden ve bildirimlerden de kaybolur.",
-      "de": "Chat am Handy gelesen: Der Hinweis verschwindet auch von der Uhr, vom Zifferblatt und aus den Benachrichtigungen.",
-      "ru": "Чат прочитан на телефоне: уведомление исчезает и с часов, и с циферблата, и из списка уведомлений."
+      "it": "Chat letta sul telefono: l'avviso sparisce anche dall'orologio, dal quadrante e dalle notifiche. Serve Gateway 5.14.",
+      "en": "Chat read on the phone: the alert also disappears from the watch, the watch face and the notifications. Gateway 5.14 needed.",
+      "es": "Chat leído en el teléfono: el aviso desaparece también del reloj, de la esfera y de las notificaciones. Se necesita Gateway 5.14.",
+      "fr": "Discussion lue sur le téléphone : l'alerte disparaît aussi de la montre, du cadran et des notifications. Gateway 5.14 nécessaire.",
+      "pt-PT": "Conversa lida no telemóvel: o aviso desaparece também do relógio, do mostrador e das notificações. É preciso o Gateway 5.14.",
+      "pt-BR": "Conversa lida no celular: o aviso também some do relógio, do mostrador e das notificações. É preciso o Gateway 5.14.",
+      "bg": "Чат, прочетен на телефона: известието изчезва и от часовника, циферблата и известията. Нужен е Gateway 5.14.",
+      "tr": "Telefonda okunan sohbet: uyarı saatten, saat yüzünden ve bildirimlerden de kaybolur. Gateway 5.14 gerekir.",
+      "de": "Chat am Handy gelesen: Der Hinweis verschwindet auch von der Uhr, vom Zifferblatt und aus den Benachrichtigungen. Gateway 5.14 nötig.",
+      "ru": "Чат прочитан на телефоне: уведомление исчезает и с часов, и с циферблата, и из списка уведомлений. Нужен Gateway 5.14."
      }
     }
    },
@@ -720,16 +720,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне. Первая тестовая версия."
      },
      "novita": {
-      "it": "Chat letta sul telefono: l'avviso sparisce anche dall'orologio, dal quadrante e dalle notifiche.",
-      "en": "Chat read on the phone: the alert also disappears from the watch, the watch face and the notifications.",
-      "es": "Chat leído en el teléfono: el aviso desaparece también del reloj, de la esfera y de las notificaciones.",
-      "fr": "Discussion lue sur le téléphone : l'alerte disparaît aussi de la montre, du cadran et des notifications.",
-      "pt-PT": "Conversa lida no telemóvel: o aviso desaparece também do relógio, do mostrador e das notificações.",
-      "pt-BR": "Conversa lida no celular: o aviso também some do relógio, do mostrador e das notificações.",
-      "bg": "Чат, прочетен на телефона: известието изчезва и от часовника, циферблата и известията.",
-      "tr": "Telefonda okunan sohbet: uyarı saatten, saat yüzünden ve bildirimlerden de kaybolur.",
-      "de": "Chat am Handy gelesen: Der Hinweis verschwindet auch von der Uhr, vom Zifferblatt und aus den Benachrichtigungen.",
-      "ru": "Чат прочитан на телефоне: уведомление исчезает и с часов, и с циферблата, и из списка уведомлений."
+      "it": "Chat letta sul telefono: l'avviso sparisce anche dall'orologio, dal quadrante e dalle notifiche. Serve Gateway 5.14.",
+      "en": "Chat read on the phone: the alert also disappears from the watch, the watch face and the notifications. Gateway 5.14 needed.",
+      "es": "Chat leído en el teléfono: el aviso desaparece también del reloj, de la esfera y de las notificaciones. Se necesita Gateway 5.14.",
+      "fr": "Discussion lue sur le téléphone : l'alerte disparaît aussi de la montre, du cadran et des notifications. Gateway 5.14 nécessaire.",
+      "pt-PT": "Conversa lida no telemóvel: o aviso desaparece também do relógio, do mostrador e das notificações. É preciso o Gateway 5.14.",
+      "pt-BR": "Conversa lida no celular: o aviso também some do relógio, do mostrador e das notificações. É preciso o Gateway 5.14.",
+      "bg": "Чат, прочетен на телефона: известието изчезва и от часовника, циферблата и известията. Нужен е Gateway 5.14.",
+      "tr": "Telefonda okunan sohbet: uyarı saatten, saat yüzünden ve bildirimlerden de kaybolur. Gateway 5.14 gerekir.",
+      "de": "Chat am Handy gelesen: Der Hinweis verschwindet auch von der Uhr, vom Zifferblatt und aus den Benachrichtigungen. Gateway 5.14 nötig.",
+      "ru": "Чат прочитан на телефоне: уведомление исчезает и с часов, и с циферблата, и из списка уведомлений. Нужен Gateway 5.14."
      }
     }
    },
