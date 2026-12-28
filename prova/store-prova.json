@@ -13,7 +13,7 @@
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.138 · 675",
+     "versione": "1.1.138 · 676",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Quadranti: due voci nuove per il quadrante Arancio, il messaggio nel semicerchio sotto l'ora e la foto di chi scrive al centro dell'ora, con i colori di WhatsApp e Telegram.",
-      "en": "Watch faces: two new items for the Orange watch face, the message in the half circle under the time and the sender's photo in the middle of the time, with WhatsApp and Telegram colours.",
-      "es": "Esferas: dos elementos nuevos para la esfera Naranja, el mensaje en el semicírculo bajo la hora y la foto de quien escribe en el centro de la hora, con los colores de WhatsApp y Telegram.",
-      "fr": "Cadrans : deux nouveaux éléments pour le cadran Orange, le message dans le demi-cercle sous l'heure et la photo de l'expéditeur au centre de l'heure, aux couleurs de WhatsApp et Telegram.",
-      "pt-PT": "Mostradores: dois elementos novos para o mostrador Laranja, a mensagem no semicírculo por baixo da hora e a foto de quem escreve no centro da hora, com as cores do WhatsApp e do Telegram.",
-      "pt-BR": "Mostradores: dois itens novos para o mostrador Laranja, a mensagem no semicírculo abaixo da hora e a foto de quem escreve no centro da hora, com as cores do WhatsApp e do Telegram.",
-      "bg": "Циферблати: два нови елемента за циферблата Оранжев – съобщението в полукръга под часа и снимката на подателя в средата на часа, с цветовете на WhatsApp и Telegram.",
-      "tr": "Kadranlar: Turuncu kadran için iki yeni öğe; saatin altındaki yarım dairede mesaj ve saatin ortasında gönderenin fotoğrafı, WhatsApp ve Telegram renkleriyle.",
-      "de": "Zifferblätter: zwei neue Elemente für das Zifferblatt Orange, die Nachricht im Halbkreis unter der Uhrzeit und das Foto des Absenders in der Mitte der Uhrzeit, in den Farben von WhatsApp und Telegram.",
-      "ru": "Циферблаты: два новых элемента для циферблата «Оранжевый» — сообщение в полукруге под временем и фото отправителя в центре времени, в цветах WhatsApp и Telegram."
+      "it": "Quadranti: due voci nuove per il quadrante Arancio, il messaggio nel semicerchio sotto l'ora e la foto di chi scrive al centro dell'ora, con i colori di WhatsApp e Telegram. Quadranti: il messaggio nel semicerchio più grande per il nuovo quadrante Arancio Messaggi XL.",
+      "en": "Watch faces: two new items for the Orange watch face, the message in the half circle under the time and the sender's photo in the middle of the time, with WhatsApp and Telegram colours. Watch faces: the message in the bigger half circle for the new Orange Messages XL watch face.",
+      "es": "Esferas: dos elementos nuevos para la esfera Naranja, el mensaje en el semicírculo bajo la hora y la foto de quien escribe en el centro de la hora, con los colores de WhatsApp y Telegram. Esferas: el mensaje en el semicírculo más grande para la nueva esfera Naranja Mensajes XL.",
+      "fr": "Cadrans : deux nouveaux éléments pour le cadran Orange, le message dans le demi-cercle sous l'heure et la photo de l'expéditeur au centre de l'heure, aux couleurs de WhatsApp et Telegram. Cadrans : le message dans le demi-cercle plus grand pour le nouveau cadran Orange Messages XL.",
+      "pt-PT": "Mostradores: dois elementos novos para o mostrador Laranja, a mensagem no semicírculo por baixo da hora e a foto de quem escreve no centro da hora, com as cores do WhatsApp e do Telegram. Mostradores: a mensagem no semicírculo maior para o novo mostrador Laranja Mensagens XL.",
+      "pt-BR": "Mostradores: dois itens novos para o mostrador Laranja, a mensagem no semicírculo abaixo da hora e a foto de quem escreve no centro da hora, com as cores do WhatsApp e do Telegram. Mostradores: a mensagem no semicírculo maior para o novo mostrador Laranja Mensagens XL.",
+      "bg": "Циферблати: два нови елемента за циферблата Оранжев – съобщението в полукръга под часа и снимката на подателя в средата на часа, с цветовете на WhatsApp и Telegram. Циферблати: съобщението в по-големия полукръг за новия циферблат Оранжев Съобщения XL.",
+      "tr": "Kadranlar: Turuncu kadran için iki yeni öğe; saatin altındaki yarım dairede mesaj ve saatin ortasında gönderenin fotoğrafı, WhatsApp ve Telegram renkleriyle. Kadranlar: yeni Turuncu Mesajlar XL kadranı için daha büyük yarım dairede mesaj.",
+      "de": "Zifferblätter: zwei neue Elemente für das Zifferblatt Orange, die Nachricht im Halbkreis unter der Uhrzeit und das Foto des Absenders in der Mitte der Uhrzeit, in den Farben von WhatsApp und Telegram. Zifferblätter: die Nachricht im größeren Halbkreis für das neue Zifferblatt Orange Nachrichten XL.",
+      "ru": "Циферблаты: два новых элемента для циферблата «Оранжевый» — сообщение в полукруге под временем и фото отправителя в центре времени, в цветах WhatsApp и Telegram. Циферблаты: сообщение в большом полукруге для нового циферблата Оранжевый Сообщения XL."
      }
     },
     "amazfit": {
@@ -651,6 +651,49 @@
     }
    },
    "tipo": "quadrante"
+  },
+  {
+   "id": "arancio-xl",
+   "nome": "Quadrante Arancio Messaggi XL",
+   "icona": "arancio-xl-anteprima.png",
+   "versione": "0.0.1",
+   "tipo": "quadrante",
+   "sistemi": {
+    "amazfit": {
+     "qr": "prova/nextup-amazfit/arancio-xl/",
+     "versione": "0.0.1",
+     "desc": {
+      "it": "La versione «Messaggi XL» del quadrante Arancio per Amazfit (grafica di strike76): l'ora è più in alto e il semicerchio delle notifiche di NextUp, NextGram e Live è più grande, con il nome e quattro righe di messaggio. Gli stessi dati dell'Arancio: data, alba, meteo e tramonto, distanza, PAI e batteria del telefono sotto l'ora, battito, passi, calorie, stress, SpO₂ e batteria. Si installa accanto all'Arancio. Versione di prova.",
+      "en": "The «Messages XL» version of the Orange watch face for Amazfit (artwork by strike76): the time sits higher and the half circle for NextUp, NextGram and Live notifications is bigger, with the name and four lines of message. Same data as the Orange face: date, sunrise, weather and sunset, distance, PAI and phone battery under the time, heart rate, steps, calories, stress, SpO₂ and battery. It installs next to the Orange face. Test version.",
+      "es": "La versión «Mensajes XL» de la esfera Naranja para Amazfit (gráficos de strike76): la hora está más arriba y el semicírculo de las notificaciones de NextUp, NextGram y Live es más grande, con el nombre y cuatro líneas de mensaje. Los mismos datos que la Naranja: fecha, amanecer, tiempo y atardecer, distancia, PAI y batería del teléfono bajo la hora, pulso, pasos, calorías, estrés, SpO₂ y batería. Se instala junto a la Naranja. Versión de prueba.",
+      "fr": "La version « Messages XL » du cadran Orange pour Amazfit (graphismes de strike76) : l'heure est plus haute et le demi-cercle des notifications de NextUp, NextGram et Live est plus grand, avec le nom et quatre lignes de message. Les mêmes données que l'Orange : date, lever du soleil, météo et coucher du soleil, distance, PAI et batterie du téléphone sous l'heure, fréquence cardiaque, pas, calories, stress, SpO₂ et batterie. Il s'installe à côté de l'Orange. Version de test.",
+      "pt-PT": "A versão «Mensagens XL» do mostrador Laranja para Amazfit (gráficos de strike76): a hora está mais acima e o semicírculo das notificações do NextUp, NextGram e Live é maior, com o nome e quatro linhas de mensagem. Os mesmos dados do Laranja: data, nascer do sol, tempo e pôr do sol, distância, PAI e bateria do telefone por baixo da hora, ritmo cardíaco, passos, calorias, stress, SpO₂ e bateria. Instala-se ao lado do Laranja. Versão de teste.",
+      "pt-BR": "A versão «Mensagens XL» do mostrador Laranja para Amazfit (arte de strike76): a hora fica mais acima e o semicírculo das notificações do NextUp, NextGram e Live é maior, com o nome e quatro linhas de mensagem. Os mesmos dados do Laranja: data, nascer do sol, clima e pôr do sol, distância, PAI e bateria do celular abaixo da hora, batimentos, passos, calorias, stress, SpO₂ e bateria. Instala ao lado do Laranja. Versão de teste.",
+      "bg": "Версията „Съобщения XL“ на циферблата Оранжев за Amazfit (графика от strike76): часът е по-нагоре, а полукръгът за известията от NextUp, NextGram и Live е по-голям, с името и четири реда от съобщението. Същите данни като Оранжев: дата, изгрев, време и залез, разстояние, PAI и батерия на телефона под часа, пулс, крачки, калории, стрес, SpO₂ и батерия. Инсталира се до Оранжев. Тестова версия.",
+      "tr": "Amazfit için Turuncu kadranın «Mesajlar XL» sürümü (grafikler: strike76): saat daha yukarıda ve NextUp, NextGram ve Live bildirimlerinin yarım dairesi daha büyük; ad ve dört satır mesaj. Turuncu ile aynı veriler: tarih, gün doğumu, hava durumu ve gün batımı, saatin altında mesafe, PAI ve telefon pili, nabız, adım, kalori, stres, SpO₂ ve pil. Turuncu'nun yanına kurulur. Test sürümü.",
+      "de": "Die Version „Nachrichten XL“ des Zifferblatts Orange für Amazfit (Grafik von strike76): Die Uhrzeit steht weiter oben und der Halbkreis für die Benachrichtigungen von NextUp, NextGram und Live ist größer, mit dem Namen und vier Zeilen Nachricht. Dieselben Daten wie Orange: Datum, Sonnenaufgang, Wetter und Sonnenuntergang, Distanz, PAI und Telefonakku unter der Uhrzeit, Puls, Schritte, Kalorien, Stress, SpO₂ und Akku. Wird neben Orange installiert. Testversion.",
+      "ru": "Версия «Сообщения XL» циферблата Оранжевый для Amazfit (графика strike76): время выше, а полукруг уведомлений NextUp, NextGram и Live больше — имя и четыре строки сообщения. Те же данные, что у Оранжевого: дата, восход, погода и закат, расстояние, PAI и батарея телефона под временем, пульс, шаги, калории, стресс, SpO₂ и батарея. Устанавливается рядом с Оранжевым. Тестовая версия."
+     }
+    },
+    "wear": {
+     "file": "QuadranteArancioXLWear.apk",
+     "pkg": "it.gemini.quadrante.arancio.xl",
+     "versione": "0.0.1",
+     "codice": 1,
+     "desc": {
+      "it": "La versione «Messaggi XL» del quadrante Arancio per Wear OS (Wear OS 5 o successivo, grafica di Paolo): l'ora è più in alto e il messaggio di Live sta in un semicerchio più grande, con il nome e quattro righe e la foto di chi scrive al centro delle cifre. Sotto l'ora tre dati a scelta, poi battito, passi, un dato a scelta e batteria. Serve Live Assistant 1.1.138 · 676 o successivo. Si installa accanto all'Arancio: tieni premuto il quadrante e scegli «Arancio Messaggi XL». Versione di prova.",
+      "en": "The «Messages XL» version of the Orange watch face for Wear OS (Wear OS 5 or later, artwork by Paolo): the time sits higher and the Live message is in a bigger half circle, with the name and four lines and the sender's photo in the middle of the digits. Under the time three data of your choice, then heart rate, steps, one data of your choice and battery. Needs Live Assistant 1.1.138 · 676 or later. It installs next to the Orange face: long-press the watch face and pick «Orange Messages XL». Test version.",
+      "es": "La versión «Mensajes XL» de la esfera Naranja para Wear OS (Wear OS 5 o posterior, gráficos de Paolo): la hora está más arriba y el mensaje de Live va en un semicírculo más grande, con el nombre y cuatro líneas y la foto de quien escribe en el centro de las cifras. Bajo la hora tres datos a elegir, luego pulso, pasos, un dato a elegir y batería. Necesita Live Assistant 1.1.138 · 676 o posterior. Se instala junto a la Naranja: mantén pulsada la esfera y elige «Naranja Mensajes XL». Versión de prueba.",
+      "fr": "La version « Messages XL » du cadran Orange pour Wear OS (Wear OS 5 ou ultérieur, graphismes de Paolo) : l'heure est plus haute et le message de Live est dans un demi-cercle plus grand, avec le nom et quatre lignes et la photo de l'expéditeur au centre des chiffres. Sous l'heure trois données au choix, puis fréquence cardiaque, pas, une donnée au choix et batterie. Nécessite Live Assistant 1.1.138 · 676 ou ultérieur. Il s'installe à côté de l'Orange : appuyez longuement sur le cadran et choisissez « Orange Messages XL ». Version de test.",
+      "pt-PT": "A versão «Mensagens XL» do mostrador Laranja para Wear OS (Wear OS 5 ou posterior, gráficos de Paolo): a hora está mais acima e a mensagem do Live fica num semicírculo maior, com o nome e quatro linhas e a foto de quem escreve no centro dos algarismos. Por baixo da hora três dados à escolha, depois ritmo cardíaco, passos, um dado à escolha e bateria. Precisa do Live Assistant 1.1.138 · 676 ou posterior. Instala-se ao lado do Laranja: mantenha premido o mostrador e escolha «Laranja Mensagens XL». Versão de teste.",
+      "pt-BR": "A versão «Mensagens XL» do mostrador Laranja para Wear OS (Wear OS 5 ou posterior, arte de Paolo): a hora fica mais acima e a mensagem do Live fica num semicírculo maior, com o nome e quatro linhas e a foto de quem escreve no centro dos números. Abaixo da hora três dados à escolha, depois batimentos, passos, um dado à escolha e bateria. Precisa do Live Assistant 1.1.138 · 676 ou posterior. Instala ao lado do Laranja: toque e segure o mostrador e escolha «Laranja Mensagens XL». Versão de teste.",
+      "bg": "Версията „Съобщения XL“ на циферблата Оранжев за Wear OS (Wear OS 5 или по-нова, графика от Paolo): часът е по-нагоре, а съобщението от Live е в по-голям полукръг, с името и четири реда и снимката на подателя в средата на цифрите. Под часа три данни по избор, после пулс, крачки, едни данни по избор и батерия. Нужен е Live Assistant 1.1.138 · 676 или по-нов. Инсталира се до Оранжев: задръжте циферблата и изберете „Оранжев Съобщения XL“. Тестова версия.",
+      "tr": "Wear OS için Turuncu kadranın «Mesajlar XL» sürümü (Wear OS 5 veya üstü, grafikler: Paolo): saat daha yukarıda ve Live mesajı daha büyük bir yarım dairede; ad, dört satır ve gönderenin fotoğrafı rakamların ortasında. Saatin altında seçilebilir üç veri, ardından nabız, adım, seçilebilir bir veri ve pil. Live Assistant 1.1.138 · 676 veya üstü gerekir. Turuncu'nun yanına kurulur: kadrana basılı tutun ve «Turuncu Mesajlar XL» seçin. Test sürümü.",
+      "de": "Die Version „Nachrichten XL“ des Zifferblatts Orange für Wear OS (Wear OS 5 oder neuer, Grafik von Paolo): Die Uhrzeit steht weiter oben und die Nachricht von Live steht in einem größeren Halbkreis, mit dem Namen, vier Zeilen und dem Foto des Absenders in der Mitte der Ziffern. Unter der Uhrzeit drei frei wählbare Werte, dann Puls, Schritte, ein frei wählbarer Wert und Akku. Benötigt Live Assistant 1.1.138 · 676 oder neuer. Wird neben Orange installiert: Zifferblatt gedrückt halten und „Orange Nachrichten XL“ wählen. Testversion.",
+      "ru": "Версия «Сообщения XL» циферблата Оранжевый для Wear OS (Wear OS 5 или новее, графика Paolo): время выше, а сообщение Live — в большом полукруге, с именем, четырьмя строками и фото отправителя в центре цифр. Под временем три данных на выбор, затем пульс, шаги, одно значение на выбор и батарея. Нужен Live Assistant 1.1.138 · 676 или новее. Устанавливается рядом с Оранжевым: нажмите и удерживайте циферблат и выберите «Оранжевый Сообщения XL». Тестовая версия."
+     }
+    }
+   }
   },
   {
    "id": "nextgram",
