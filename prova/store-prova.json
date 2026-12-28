@@ -905,12 +905,12 @@
    "nome": "NextBand · Gateway Band",
    "pkg": "it.gemini.band",
    "icona": "nextband.png",
-   "versione": "0.1.0",
+   "versione": "0.1.1",
    "sistemi": {
     "xiaomi": {
      "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayBand.apk",
-     "versione": "0.1.0",
-     "codice": 100
+     "versione": "0.1.1",
+     "codice": 101
     }
    },
    "desc": {
@@ -950,16 +950,16 @@
     "ru": "Последние чаты WhatsApp и Telegram вместе, разными цветами\nПолные чаты WhatsApp и Telegram, с папками Telegram\nСообщения с миниатюрами фото\nБыстрые ответы (долгое нажатие)\nКлавиатура T9 с крупными кнопками\nУмные ответы от Gemini\nВопросы: планы, будильник, сохранённые вопросы\nГолосовые в виде текста или на телефоне\nДом: быстрые команды и устройства Google Home\nУстановка и обновление NextBand с телефона"
    },
    "novita": {
-    "it": "Casa: «Aggiorna» mostra che sta lavorando e alla fine dice se l'elenco è aggiornato o se c'è stato un errore. Dopo un comando lo stato delle prese è subito quello giusto (serve Gateway 5.08).",
-    "en": "Home: “Refresh” shows that it is working and at the end says whether the list is up to date or there was an error. After a command the status of the plugs is right immediately (Gateway 5.08 needed).",
-    "es": "Casa: «Actualizar» muestra que está trabajando y al final dice si la lista está actualizada o si hubo un error. Después de una orden, el estado de los enchufes es correcto al momento (hace falta Gateway 5.08).",
-    "fr": "Maison : « Actualiser » montre qu'il travaille et indique à la fin si la liste est à jour ou s'il y a eu une erreur. Après une commande, l'état des prises est tout de suite le bon (Gateway 5.08 nécessaire).",
-    "pt-PT": "Casa: «Atualizar» mostra que está a trabalhar e no fim diz se a lista está atualizada ou se houve um erro. Depois de um comando, o estado das tomadas fica logo certo (é preciso o Gateway 5.08).",
-    "pt-BR": "Casa: «Atualizar» mostra que está trabalhando e no fim diz se a lista foi atualizada ou se houve um erro. Depois de um comando, o estado das tomadas já aparece certo (precisa do Gateway 5.08).",
-    "bg": "Дом: «Обнови» показва, че работи, и накрая казва дали списъкът е обновен или е имало грешка. След команда състоянието на контактите веднага е вярно (нужен е Gateway 5.08).",
-    "tr": "Ev: «Yenile» çalıştığını gösterir ve sonunda listenin güncellendiğini ya da bir hata olduğunu söyler. Bir komuttan sonra prizlerin durumu hemen doğru görünür (Gateway 5.08 gerekir).",
-    "de": "Zuhause: „Aktualisieren“ zeigt, dass es arbeitet, und sagt am Ende, ob die Liste aktuell ist oder ein Fehler auftrat. Nach einem Befehl stimmt der Status der Steckdosen sofort (Gateway 5.08 nötig).",
-    "ru": "Дом: «Обновить» показывает, что идёт работа, и в конце сообщает, обновлён ли список или произошла ошибка. После команды состояние розеток сразу верное (нужен Gateway 5.08)."
+    "it": "Nuova scheda «Copia delle impostazioni»: esporti le impostazioni di Gateway Band in un file protetto da password e le importi quando cambi telefono o reinstalli. NextBand sulla band non cambia.",
+    "en": "New \"Settings backup\" section: export Gateway Band's settings to a password-protected file and import them when you change phone or reinstall. NextBand on the band doesn't change.",
+    "es": "Nueva sección «Copia de los ajustes»: exporta los ajustes de Gateway Band a un archivo protegido con contraseña e impórtalos al cambiar de teléfono o reinstalar. NextBand en la pulsera no cambia.",
+    "fr": "Nouvelle section « Sauvegarde des réglages » : exporte les réglages de Gateway Band dans un fichier protégé par mot de passe et importe-les si tu changes de téléphone ou réinstalles. NextBand sur le bracelet ne change pas.",
+    "pt-PT": "Nova secção «Cópia das definições»: exporta as definições do Gateway Band para um ficheiro protegido por palavra-passe e importa-as ao mudar de telemóvel ou reinstalar. O NextBand na pulseira não muda.",
+    "pt-BR": "Nova seção \"Cópia das configurações\": exporte as configurações do Gateway Band para um arquivo protegido por senha e importe ao trocar de celular ou reinstalar. O NextBand na pulseira não muda.",
+    "bg": "Нов раздел „Копие на настройките“: експортирай настройките на Gateway Band във файл, защитен с парола, и ги импортирай при смяна на телефона или преинсталиране. NextBand на гривната не се променя.",
+    "tr": "Yeni \"Ayarların yedeği\" bölümü: Gateway Band ayarlarını parola korumalı bir dosyaya aktarın, telefon değiştirince veya yeniden yükleyince içe aktarın. Bileklikteki NextBand değişmez.",
+    "de": "Neuer Bereich „Sicherung der Einstellungen“: Einstellungen von Gateway Band in eine passwortgeschützte Datei exportieren und bei Handywechsel oder Neuinstallation importieren. NextBand auf dem Band bleibt gleich.",
+    "ru": "Новый раздел «Копия настроек»: экспортируйте настройки Gateway Band в файл, защищённый паролем, и импортируйте при смене телефона или переустановке. NextBand на браслете не меняется."
    }
   }
  ]
