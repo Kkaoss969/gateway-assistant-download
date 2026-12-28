@@ -16,7 +16,7 @@
     }
   },
   "orologio": {
-    "versione": "1.3.107",
+    "versione": "1.3.108",
     "novita": {
       "it": "Quando leggi o togli una notifica sul telefono, sparisce anche dal quadrante dell'orologio. Nella cronologia resta. Serve Gateway 5.15.",
       "en": "When you read or dismiss a notification on the phone, it also disappears from the watch face. It stays in the history. Gateway 5.15 needed.",
