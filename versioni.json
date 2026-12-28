@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "5.14",
-    "codice": 426,
+    "versione": "5.15",
+    "codice": 427,
     "novita": {
-      "it": "NextUp e NextGram per Amazfit: quando leggi una chat sul telefono, il suo avviso sparisce anche dall'orologio (servono NextUp 0.0.37 e NextGram 0.0.43).",
-      "en": "NextUp and NextGram for Amazfit: when you read a chat on the phone, its alert also disappears from the watch (NextUp 0.0.37 and NextGram 0.0.43 needed).",
-      "es": "NextUp y NextGram para Amazfit: cuando lees un chat en el teléfono, su aviso desaparece también del reloj (se necesitan NextUp 0.0.37 y NextGram 0.0.43).",
-      "fr": "NextUp et NextGram pour Amazfit : quand vous lisez une discussion sur le téléphone, son alerte disparaît aussi de la montre (NextUp 0.0.37 et NextGram 0.0.43 nécessaires).",
-      "pt-PT": "NextUp e NextGram para Amazfit: quando lês uma conversa no telemóvel, o aviso desaparece também do relógio (são precisos o NextUp 0.0.37 e o NextGram 0.0.43).",
-      "pt-BR": "NextUp e NextGram para Amazfit: quando você lê uma conversa no celular, o aviso também some do relógio (é preciso ter o NextUp 0.0.37 e o NextGram 0.0.43).",
-      "bg": "NextUp и NextGram за Amazfit: когато прочетете чат на телефона, известието му изчезва и от часовника (нужни са NextUp 0.0.37 и NextGram 0.0.43).",
-      "tr": "Amazfit için NextUp ve NextGram: telefonda bir sohbeti okuduğunuzda uyarısı saatten de kaybolur (NextUp 0.0.37 ve NextGram 0.0.43 gerekir).",
-      "de": "NextUp und NextGram für Amazfit: Wenn du einen Chat am Handy liest, verschwindet sein Hinweis auch von der Uhr (NextUp 0.0.37 und NextGram 0.0.43 nötig).",
-      "ru": "NextUp и NextGram для Amazfit: когда вы читаете чат на телефоне, его уведомление исчезает и с часов (нужны NextUp 0.0.37 и NextGram 0.0.43)."
+      "it": "Live per Amazfit: quando leggi o togli una notifica sul telefono, sparisce anche dal quadrante dell'orologio (serve Live 1.3.108).",
+      "en": "Live for Amazfit: when you read or dismiss a notification on the phone, it also disappears from the watch face (Live 1.3.108 needed).",
+      "es": "Live para Amazfit: cuando lees o quitas una notificación en el teléfono, desaparece también de la esfera del reloj (se necesita Live 1.3.108).",
+      "fr": "Live pour Amazfit : quand vous lisez ou supprimez une notification sur le téléphone, elle disparaît aussi du cadran de la montre (Live 1.3.108 nécessaire).",
+      "pt-PT": "Live para Amazfit: quando lês ou removes uma notificação no telemóvel, ela desaparece também do mostrador do relógio (é preciso o Live 1.3.108).",
+      "pt-BR": "Live para Amazfit: quando você lê ou remove uma notificação no celular, ela também some do mostrador do relógio (é preciso ter o Live 1.3.108).",
+      "bg": "Live за Amazfit: когато прочетете или премахнете известие на телефона, то изчезва и от циферблата на часовника (нужна е Live 1.3.108).",
+      "tr": "Amazfit için Live: telefonda bir bildirimi okuduğunuzda veya kaldırdığınızda saat kadranından da kaybolur (Live 1.3.108 gerekir).",
+      "de": "Live für Amazfit: Wenn du eine Benachrichtigung am Handy liest oder entfernst, verschwindet sie auch vom Zifferblatt der Uhr (Live 1.3.108 nötig).",
+      "ru": "Live для Amazfit: когда вы читаете или убираете уведомление на телефоне, оно исчезает и с циферблата часов (нужна Live 1.3.108)."
     }
   },
   "orologio": {
