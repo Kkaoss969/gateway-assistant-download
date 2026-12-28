@@ -13,7 +13,7 @@
     {
       "id": "trex3pro48mm",
       "nome": "Amazfit T-Rex 3 Pro (48mm)",
-      "scade": "2027-01-04 09:40:31",
+      "scade": "2027-01-04 17:30:38",
       "fonti": [
         10551552,
         10551553,
@@ -72,7 +72,7 @@
     {
       "id": "balance3ti",
       "nome": "Amazfit Balance 3 Titanium",
-      "scade": "2027-01-04 09:41:30"
+      "scade": "2027-01-04 17:30:52"
     },
     {
       "id": "balance2xt",
@@ -192,5 +192,6 @@
   ],
   "app": "Quadrante Arancio Messaggi XL per Amazfit",
   "versione": "0.0.1",
-  "aggiornato": "28/12/2026 10:43"
+  "aggiornato": "28/12/2026 18:30",
+  "commit": "64bbddf2fa7820c353d3fdd8cbe75f0901426cd1"
 }
