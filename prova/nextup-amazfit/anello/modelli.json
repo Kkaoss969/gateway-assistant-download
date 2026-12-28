@@ -13,7 +13,7 @@
     {
       "id": "trex3pro48mm",
       "nome": "Amazfit T-Rex 3 Pro (48mm)",
-      "scade": "2027-01-04 12:52:12",
+      "scade": "2027-01-04 17:30:12",
       "fonti": [
         10551552,
         10551553,
@@ -72,7 +72,7 @@
     {
       "id": "balance3ti",
       "nome": "Amazfit Balance 3 Titanium",
-      "scade": "2027-01-04 12:52:51"
+      "scade": "2027-01-04 17:30:21"
     },
     {
       "id": "balance2xt",
@@ -251,5 +251,6 @@
   ],
   "app": "Quadrante NextUp Arco per Amazfit",
   "versione": "0.0.15",
-  "aggiornato": "28/12/2026 13:55"
+  "aggiornato": "28/12/2026 18:30",
+  "commit": "64bbddf2fa7820c353d3fdd8cbe75f0901426cd1"
 }
