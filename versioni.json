@@ -18,16 +18,16 @@
   "orologio": {
     "versione": "1.3.107",
     "novita": {
-      "it": "Dispositivi di Google Home: nuovo pulsante «Aggiorna», che rilegge davvero lo stato e alla fine dice se l'elenco è aggiornato (serve Gateway 5.08). Se Google Home non risponde, l'ultimo elenco resta sullo schermo.",
-      "en": "Google Home devices: new “Refresh” button, which really reads the status again and at the end says whether the list is updated (Gateway 5.08 needed). If Google Home doesn't respond, the last list stays on screen.",
-      "es": "Dispositivos de Google Home: nuevo botón «Actualizar», que vuelve a leer de verdad el estado y al final dice si la lista está actualizada (hace falta Gateway 5.08). Si Google Home no responde, la última lista sigue en pantalla.",
-      "fr": "Appareils Google Home : nouveau bouton « Actualiser », qui relit vraiment l'état et indique à la fin si la liste est à jour (Gateway 5.08 nécessaire). Si Google Home ne répond pas, la dernière liste reste à l'écran.",
-      "pt-PT": "Dispositivos do Google Home: novo botão «Atualizar», que volta mesmo a ler o estado e no fim diz se a lista está atualizada (é preciso o Gateway 5.08). Se o Google Home não responder, a última lista fica no ecrã.",
-      "pt-BR": "Dispositivos do Google Home: novo botão «Atualizar», que lê de novo o estado de verdade e no fim diz se a lista foi atualizada (precisa do Gateway 5.08). Se o Google Home não responder, a última lista continua na tela.",
-      "bg": "Устройства от Google Home: нов бутон «Обнови», който наистина прочита отново състоянието и накрая казва дали списъкът е обновен (нужен е Gateway 5.08). Ако Google Home не отговори, последният списък остава на екрана.",
-      "tr": "Google Home cihazları: durumu gerçekten yeniden okuyan ve sonunda listenin güncellenip güncellenmediğini söyleyen yeni «Yenile» düğmesi (Gateway 5.08 gerekir). Google Home yanıt vermezse son liste ekranda kalır.",
-      "de": "Google-Home-Geräte: neue Schaltfläche „Aktualisieren“, die den Status wirklich neu liest und am Ende sagt, ob die Liste aktuell ist (Gateway 5.08 nötig). Antwortet Google Home nicht, bleibt die letzte Liste auf dem Bildschirm.",
-      "ru": "Устройства Google Home: новая кнопка «Обновить», которая действительно заново читает состояние и в конце сообщает, обновлён ли список (нужен Gateway 5.08). Если Google Home не отвечает, последний список остаётся на экране."
+      "it": "Quando leggi o togli una notifica sul telefono, sparisce anche dal quadrante dell'orologio. Nella cronologia resta. Serve Gateway 5.15.",
+      "en": "When you read or dismiss a notification on the phone, it also disappears from the watch face. It stays in the history. Gateway 5.15 needed.",
+      "es": "Cuando lees o quitas una notificación en el teléfono, desaparece también de la esfera del reloj. En el historial se queda. Se necesita Gateway 5.15.",
+      "fr": "Quand vous lisez ou supprimez une notification sur le téléphone, elle disparaît aussi du cadran de la montre. Elle reste dans l'historique. Gateway 5.15 nécessaire.",
+      "pt-PT": "Quando lês ou removes uma notificação no telemóvel, ela desaparece também do mostrador do relógio. Fica no histórico. É preciso o Gateway 5.15.",
+      "pt-BR": "Quando você lê ou remove uma notificação no celular, ela também some do mostrador do relógio. No histórico ela continua. É preciso ter o Gateway 5.15.",
+      "bg": "Когато прочетете или премахнете известие на телефона, то изчезва и от циферблата на часовника. В историята остава. Нужен е Gateway 5.15.",
+      "tr": "Telefonda bir bildirimi okuduğunuzda veya kaldırdığınızda saat kadranından da kaybolur. Geçmişte kalır. Gateway 5.15 gerekir.",
+      "de": "Wenn du eine Benachrichtigung am Handy liest oder entfernst, verschwindet sie auch vom Zifferblatt der Uhr. Im Verlauf bleibt sie. Gateway 5.15 nötig.",
+      "ru": "Когда вы читаете или убираете уведомление на телефоне, оно исчезает и с циферблата часов. В истории оно остаётся. Нужен Gateway 5.15."
     }
   },
   "orologioLive": {
