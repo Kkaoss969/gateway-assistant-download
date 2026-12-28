@@ -614,6 +614,18 @@
    "nome": "Quadrante Arancio",
    "icona": "arancio-anteprima.png",
    "versione": "0.0.15",
+   "avviso": {
+    "it": "Wear OS: prima installa o aggiorna Live Assistant (1.1.138 · 676 o successivo) da questo Store, poi installa il quadrante. Senza, i messaggi nel semicerchio non compaiono. Se il quadrante c'è già: aggiorna Live, toglilo dai quadranti dell'orologio e aggiungilo di nuovo.",
+    "en": "Wear OS: first install or update Live Assistant (1.1.138 · 676 or later) from this Store, then install the watch face. Without it, messages don't appear in the half circle. If you already have the face: update Live, remove the face from the watch's list and add it again.",
+    "es": "Wear OS: primero instala o actualiza Live Assistant (1.1.138 · 676 o posterior) desde esta Store y después instala la esfera. Sin él, los mensajes no aparecen en el semicírculo. Si ya tienes la esfera: actualiza Live, quítala de las esferas del reloj y añádela de nuevo.",
+    "fr": "Wear OS : installez ou mettez d'abord à jour Live Assistant (1.1.138 · 676 ou ultérieur) depuis ce Store, puis installez le cadran. Sans lui, les messages n'apparaissent pas dans le demi-cercle. Si vous avez déjà le cadran : mettez Live à jour, retirez le cadran de la liste de la montre et ajoutez-le à nouveau.",
+    "pt-PT": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.138 · 676 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem no semicírculo. Se já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione-o de novo.",
+    "pt-BR": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.138 · 676 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem no semicírculo. Se você já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione de novo.",
+    "bg": "Wear OS: първо инсталирайте или обновете Live Assistant (1.1.138 · 676 или по-нова) от този Store, след това инсталирайте циферблата. Без него съобщенията не се показват в полукръга. Ако вече имате циферблата: обновете Live, премахнете го от циферблатите на часовника и го добавете отново.",
+    "tr": "Wear OS: önce bu Store'dan Live Assistant'ı (1.1.138 · 676 veya üstü) yükleyin ya da güncelleyin, sonra kadranı yükleyin. Yoksa mesajlar yarım dairede görünmez. Kadran zaten yüklüyse: Live'ı güncelleyin, kadranı saatteki listeden kaldırıp yeniden ekleyin.",
+    "de": "Wear OS: Installiere oder aktualisiere zuerst Live Assistant (1.1.138 · 676 oder neuer) aus diesem Store und dann das Zifferblatt. Ohne Live erscheinen die Nachrichten nicht im Halbkreis. Wenn du das Zifferblatt schon hast: Live aktualisieren, das Zifferblatt aus der Liste der Uhr entfernen und neu hinzufügen.",
+    "ru": "Wear OS: сначала установите или обновите Live Assistant (1.1.138 · 676 или новее) из этого Store, затем установите циферблат. Без него сообщения не появляются в полукруге. Если циферблат уже установлен: обновите Live, удалите циферблат из списка на часах и добавьте снова."
+   },
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/arancio/",
@@ -658,6 +670,18 @@
    "icona": "arancio-xl-anteprima.png",
    "versione": "0.0.1",
    "tipo": "quadrante",
+   "avviso": {
+    "it": "Wear OS: prima installa o aggiorna Live Assistant (1.1.138 · 676 o successivo) da questo Store, poi installa il quadrante. Senza, i messaggi nel semicerchio non compaiono. Se il quadrante c'è già: aggiorna Live, toglilo dai quadranti dell'orologio e aggiungilo di nuovo.",
+    "en": "Wear OS: first install or update Live Assistant (1.1.138 · 676 or later) from this Store, then install the watch face. Without it, messages don't appear in the half circle. If you already have the face: update Live, remove the face from the watch's list and add it again.",
+    "es": "Wear OS: primero instala o actualiza Live Assistant (1.1.138 · 676 o posterior) desde esta Store y después instala la esfera. Sin él, los mensajes no aparecen en el semicírculo. Si ya tienes la esfera: actualiza Live, quítala de las esferas del reloj y añádela de nuevo.",
+    "fr": "Wear OS : installez ou mettez d'abord à jour Live Assistant (1.1.138 · 676 ou ultérieur) depuis ce Store, puis installez le cadran. Sans lui, les messages n'apparaissent pas dans le demi-cercle. Si vous avez déjà le cadran : mettez Live à jour, retirez le cadran de la liste de la montre et ajoutez-le à nouveau.",
+    "pt-PT": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.138 · 676 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem no semicírculo. Se já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione-o de novo.",
+    "pt-BR": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.138 · 676 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem no semicírculo. Se você já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione de novo.",
+    "bg": "Wear OS: първо инсталирайте или обновете Live Assistant (1.1.138 · 676 или по-нова) от този Store, след това инсталирайте циферблата. Без него съобщенията не се показват в полукръга. Ако вече имате циферблата: обновете Live, премахнете го от циферблатите на часовника и го добавете отново.",
+    "tr": "Wear OS: önce bu Store'dan Live Assistant'ı (1.1.138 · 676 veya üstü) yükleyin ya da güncelleyin, sonra kadranı yükleyin. Yoksa mesajlar yarım dairede görünmez. Kadran zaten yüklüyse: Live'ı güncelleyin, kadranı saatteki listeden kaldırıp yeniden ekleyin.",
+    "de": "Wear OS: Installiere oder aktualisiere zuerst Live Assistant (1.1.138 · 676 oder neuer) aus diesem Store und dann das Zifferblatt. Ohne Live erscheinen die Nachrichten nicht im Halbkreis. Wenn du das Zifferblatt schon hast: Live aktualisieren, das Zifferblatt aus der Liste der Uhr entfernen und neu hinzufügen.",
+    "ru": "Wear OS: сначала установите или обновите Live Assistant (1.1.138 · 676 или новее) из этого Store, затем установите циферблат. Без него сообщения не появляются в полукруге. Если циферблат уже установлен: обновите Live, удалите циферблат из списка на часах и добавьте снова."
+   },
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/arancio-xl/",
