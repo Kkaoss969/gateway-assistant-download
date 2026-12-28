@@ -1,18 +1,18 @@
 {
   "gateway": {
-    "versione": "5.13",
-    "codice": 425,
+    "versione": "5.14",
+    "codice": 426,
     "novita": {
-      "it": "Wear OS: Gateway manda all'orologio il livello della batteria del telefono, per la nuova voce «Live · Batteria telefono» dei quadranti (serve Live Assistant 1.1.138).",
-      "en": "Wear OS: Gateway sends the phone's battery level to the watch, for the new “Live · Phone battery” watch face complication (requires Live Assistant 1.1.138).",
-      "es": "Wear OS: Gateway envía al reloj el nivel de la batería del teléfono, para la nueva complicación «Live · Batería del teléfono» (requiere Live Assistant 1.1.138).",
-      "fr": "Wear OS : Gateway envoie à la montre le niveau de batterie du téléphone, pour la nouvelle complication « Live · Batterie du téléphone » (nécessite Live Assistant 1.1.138).",
-      "pt-PT": "Wear OS: o Gateway envia ao relógio o nível da bateria do telemóvel, para a nova complicação «Live · Bateria do telemóvel» (requer o Live Assistant 1.1.138).",
-      "pt-BR": "Wear OS: o Gateway envia ao relógio o nível da bateria do celular, para a nova complicação “Live · Bateria do celular” (requer o Live Assistant 1.1.138).",
-      "bg": "Wear OS: Gateway изпраща на часовника нивото на батерията на телефона за новото усложнение „Live · Батерия на телефона“ (изисква Live Assistant 1.1.138).",
-      "tr": "Wear OS: Gateway, yeni “Live · Telefon pili” kadran öğesi için telefonun pil seviyesini saate gönderir (Live Assistant 1.1.138 gerekir).",
-      "de": "Wear OS: Gateway sendet den Akkustand des Handys an die Uhr, für die neue Komplikation „Live · Handyakku“ (erfordert Live Assistant 1.1.138).",
-      "ru": "Wear OS: Gateway отправляет на часы уровень заряда телефона для нового усложнения «Live · Батарея телефона» (нужен Live Assistant 1.1.138)."
+      "it": "NextUp e NextGram per Amazfit: quando leggi una chat sul telefono, il suo avviso sparisce anche dall'orologio (servono NextUp 0.0.37 e NextGram 0.0.43).",
+      "en": "NextUp and NextGram for Amazfit: when you read a chat on the phone, its alert also disappears from the watch (NextUp 0.0.37 and NextGram 0.0.43 needed).",
+      "es": "NextUp y NextGram para Amazfit: cuando lees un chat en el teléfono, su aviso desaparece también del reloj (se necesitan NextUp 0.0.37 y NextGram 0.0.43).",
+      "fr": "NextUp et NextGram pour Amazfit : quand vous lisez une discussion sur le téléphone, son alerte disparaît aussi de la montre (NextUp 0.0.37 et NextGram 0.0.43 nécessaires).",
+      "pt-PT": "NextUp e NextGram para Amazfit: quando lês uma conversa no telemóvel, o aviso desaparece também do relógio (são precisos o NextUp 0.0.37 e o NextGram 0.0.43).",
+      "pt-BR": "NextUp e NextGram para Amazfit: quando você lê uma conversa no celular, o aviso também some do relógio (é preciso ter o NextUp 0.0.37 e o NextGram 0.0.43).",
+      "bg": "NextUp и NextGram за Amazfit: когато прочетете чат на телефона, известието му изчезва и от часовника (нужни са NextUp 0.0.37 и NextGram 0.0.43).",
+      "tr": "Amazfit için NextUp ve NextGram: telefonda bir sohbeti okuduğunuzda uyarısı saatten de kaybolur (NextUp 0.0.37 ve NextGram 0.0.43 gerekir).",
+      "de": "NextUp und NextGram für Amazfit: Wenn du einen Chat am Handy liest, verschwindet sein Hinweis auch von der Uhr (NextUp 0.0.37 und NextGram 0.0.43 nötig).",
+      "ru": "NextUp и NextGram для Amazfit: когда вы читаете чат на телефоне, его уведомление исчезает и с часов (нужны NextUp 0.0.37 и NextGram 0.0.43)."
     }
   },
   "orologio": {
