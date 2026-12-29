@@ -13,7 +13,7 @@
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.141 · 682",
+     "versione": "1.1.142 · 683",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Niente più schermo nero quando arriva un messaggio con NextUp o NextGram installati. Nuova scelta nelle impostazioni, sotto la cronologia: il tocco sul messaggio del quadrante apre la chat in Live invece che in NextUp e NextGram.",
-      "en": "No more black screen when a message arrives with NextUp or NextGram installed. New option in the settings, below the history: tapping the watch face message opens the chat in Live instead of NextUp and NextGram.",
-      "es": "Sin pantalla negra cuando llega un mensaje con NextUp o NextGram instalados. Nueva opción en los ajustes, bajo el historial: al tocar el mensaje de la esfera se abre el chat en Live en lugar de NextUp y NextGram.",
-      "fr": "Plus d'écran noir quand un message arrive avec NextUp ou NextGram installés. Nouveau choix dans les réglages, sous l'historique : toucher le message du cadran ouvre la discussion dans Live au lieu de NextUp et NextGram.",
-      "pt-PT": "Sem ecrã preto quando chega uma mensagem com o NextUp ou o NextGram instalados. Nova opção nas definições, abaixo do histórico: tocar na mensagem do mostrador abre a conversa no Live em vez do NextUp e do NextGram.",
-      "pt-BR": "Sem tela preta quando chega uma mensagem com o NextUp ou o NextGram instalados. Nova opção nas configurações, abaixo do histórico: tocar na mensagem do mostrador abre a conversa no Live em vez do NextUp e do NextGram.",
-      "bg": "Без черен екран при съобщение, когато са инсталирани NextUp или NextGram. Нов избор в настройките, под хронологията: докосването на съобщението на циферблата отваря чата в Live вместо в NextUp и NextGram.",
-      "tr": "NextUp veya NextGram yüklüyken mesaj geldiğinde artık siyah ekran yok. Ayarlarda, geçmişin altında yeni seçenek: kadrandaki mesaja dokununca sohbet NextUp ve NextGram yerine Live'da açılır.",
-      "de": "Kein schwarzer Bildschirm mehr bei Nachrichten, wenn NextUp oder NextGram installiert sind. Neue Option in den Einstellungen, unter dem Verlauf: Tippen auf die Nachricht im Zifferblatt öffnet den Chat in Live statt in NextUp und NextGram.",
-      "ru": "Больше нет чёрного экрана при сообщении, если установлены NextUp или NextGram. Новый выбор в настройках, под историей: касание сообщения на циферблате открывает чат в Live, а не в NextUp и NextGram."
+      "it": "Sul quadrante non tornano più i messaggi già letti quando un altro preferito ha qualcosa da leggere. Niente più schermo nero quando arriva un messaggio con NextUp o NextGram installati. Nuova scelta nelle impostazioni, sotto la cronologia: il tocco sul messaggio del quadrante apre la chat in Live invece che in NextUp e NextGram.",
+      "en": "Messages you've already read no longer come back on the watch face when another favorite has something unread. No more black screen when a message arrives with NextUp or NextGram installed. New option in the settings, below the history: tapping the watch face message opens the chat in Live instead of NextUp and NextGram.",
+      "es": "En la esfera ya no vuelven los mensajes leídos cuando otro favorito tiene algo sin leer. Sin pantalla negra cuando llega un mensaje con NextUp o NextGram instalados. Nueva opción en los ajustes, bajo el historial: al tocar el mensaje de la esfera se abre el chat en Live en lugar de NextUp y NextGram.",
+      "fr": "Les messages déjà lus ne reviennent plus sur le cadran quand un autre favori a quelque chose à lire. Plus d'écran noir quand un message arrive avec NextUp ou NextGram installés. Nouveau choix dans les réglages, sous l'historique : toucher le message du cadran ouvre la discussion dans Live au lieu de NextUp et NextGram.",
+      "pt-PT": "As mensagens já lidas não voltam ao mostrador quando outro favorito tem algo por ler. Sem ecrã preto quando chega uma mensagem com o NextUp ou o NextGram instalados. Nova opção nas definições, abaixo do histórico: tocar na mensagem do mostrador abre a conversa no Live em vez do NextUp e do NextGram.",
+      "pt-BR": "As mensagens já lidas não voltam mais ao mostrador quando outro favorito tem algo não lido. Sem tela preta quando chega uma mensagem com o NextUp ou o NextGram instalados. Nova opção nas configurações, abaixo do histórico: tocar na mensagem do mostrador abre a conversa no Live em vez do NextUp e do NextGram.",
+      "bg": "Вече прочетените съобщения не се връщат на циферблата, когато друг любим контакт има нещо непрочетено. Без черен екран при съобщение, когато са инсталирани NextUp или NextGram. Нов избор в настройките, под хронологията: докосването на съобщението на циферблата отваря чата в Live вместо в NextUp и NextGram.",
+      "tr": "Başka bir favoride okunmamış mesaj varken okunmuş mesajlar artık kadrana geri gelmiyor. NextUp veya NextGram yüklüyken mesaj geldiğinde artık siyah ekran yok. Ayarlarda, geçmişin altında yeni seçenek: kadrandaki mesaja dokununca sohbet NextUp ve NextGram yerine Live'da açılır.",
+      "de": "Bereits gelesene Nachrichten kommen nicht mehr aufs Zifferblatt zurück, wenn ein anderer Favorit etwas Ungelesenes hat. Kein schwarzer Bildschirm mehr bei Nachrichten, wenn NextUp oder NextGram installiert sind. Neue Option in den Einstellungen, unter dem Verlauf: Tippen auf die Nachricht im Zifferblatt öffnet den Chat in Live statt in NextUp und NextGram.",
+      "ru": "Прочитанные сообщения больше не возвращаются на циферблат, когда у другого избранного есть непрочитанное. Больше нет чёрного экрана при сообщении, если установлены NextUp или NextGram. Новый выбор в настройках, под историей: касание сообщения на циферблате открывает чат в Live, а не в NextUp и NextGram."
      }
     },
     "amazfit": {
@@ -127,7 +127,7 @@
    "nome": "NextUp",
    "pkg": "it.gemini.nextup",
    "icona": "nextup.png",
-   "versione": "0.1.0-134",
+   "versione": "0.1.0-135",
    "sistemi": {
     "huawei": "NextUp.apk",
     "wear": "NextUp.apk",
@@ -202,18 +202,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 134,
+   "codice": 135,
    "novita": {
-    "it": "Foto e vocali trascritti più veloci negli avvisi e sul quadrante: col telefono vicino li prepara Gateway. Lontano dal telefono come prima.",
-    "en": "Faster photos and voice transcriptions in alerts and on the watch face: with the phone nearby, Gateway prepares them. Away from the phone, as before.",
-    "es": "Fotos y audios transcritos más rápidos en los avisos y en la esfera: con el teléfono cerca los prepara Gateway. Lejos del teléfono, como antes.",
-    "fr": "Photos et vocaux transcrits plus rapides dans les alertes et sur le cadran : avec le téléphone à proximité, Gateway les prépare. Loin du téléphone, comme avant.",
-    "pt-PT": "Fotos e mensagens de voz transcritas mais rápidas nos avisos e no mostrador: com o telemóvel por perto, o Gateway prepara-as. Longe do telemóvel, como antes.",
-    "pt-BR": "Fotos e áudios transcritos mais rápidos nos avisos e no mostrador: com o celular por perto, o Gateway os prepara. Longe do celular, como antes.",
-    "bg": "По-бързи снимки и преписани гласови съобщения в известията и на циферблата: когато телефонът е наблизо, ги подготвя Gateway. Далеч от телефона е както преди.",
-    "tr": "Bildirimlerde ve kadranda fotoğraflar ve ses dökümleri daha hızlı: telefon yakındayken Gateway hazırlar. Telefondan uzakta eskisi gibi.",
-    "de": "Fotos und transkribierte Sprachnachrichten schneller in Hinweisen und auf dem Zifferblatt: ist das Handy in der Nähe, bereitet Gateway sie vor. Ohne Handy wie bisher.",
-    "ru": "Фото и расшифровка голосовых быстрее в уведомлениях и на циферблате: когда телефон рядом, их готовит Gateway. Вдали от телефона — как раньше."
+    "it": "Se scarti l'avviso di una chat senza aprirla, sparisce anche dal telefono e la chat resta da leggere (niente spunte blu). Servono il telefono collegato, Gateway 5.18 e Live Assistant 1.1.142 (su Huawei con la prossima versione di Live). Foto e vocali trascritti più veloci negli avvisi e sul quadrante: col telefono vicino li prepara Gateway. Lontano dal telefono come prima.",
+    "en": "If you dismiss a chat alert without opening it, it also disappears from the phone and the chat stays unread (no blue ticks). It needs the phone connected, Gateway 5.18 and Live Assistant 1.1.142 (on Huawei with the next Live version). Faster photos and voice transcriptions in alerts and on the watch face: with the phone nearby, Gateway prepares them. Away from the phone, as before.",
+    "es": "Si descartas el aviso de un chat sin abrirlo, desaparece también del teléfono y el chat queda sin leer (sin tics azules). Requiere el teléfono conectado, Gateway 5.18 y Live Assistant 1.1.142 (en Huawei con la próxima versión de Live). Fotos y audios transcritos más rápidos en los avisos y en la esfera: con el teléfono cerca los prepara Gateway. Lejos del teléfono, como antes.",
+    "fr": "Si vous écartez l'alerte d'une discussion sans l'ouvrir, elle disparaît aussi du téléphone et la discussion reste non lue (pas de coches bleues). Il faut le téléphone connecté, Gateway 5.18 et Live Assistant 1.1.142 (sur Huawei avec la prochaine version de Live). Photos et vocaux transcrits plus rapides dans les alertes et sur le cadran : avec le téléphone à proximité, Gateway les prépare. Loin du téléphone, comme avant.",
+    "pt-PT": "Se dispensar o aviso de uma conversa sem a abrir, desaparece também do telemóvel e a conversa fica por ler (sem vistos azuis). Requer o telemóvel ligado, o Gateway 5.18 e o Live Assistant 1.1.142 (no Huawei com a próxima versão do Live). Fotos e mensagens de voz transcritas mais rápidas nos avisos e no mostrador: com o telemóvel por perto, o Gateway prepara-as. Longe do telemóvel, como antes.",
+    "pt-BR": "Se você dispensar o aviso de uma conversa sem abri-la, ele também some do celular e a conversa continua não lida (sem tiques azuis). Requer o celular conectado, o Gateway 5.18 e o Live Assistant 1.1.142 (no Huawei com a próxima versão do Live). Fotos e áudios transcritos mais rápidos nos avisos e no mostrador: com o celular por perto, o Gateway os prepara. Longe do celular, como antes.",
+    "bg": "Ако отхвърлите известие за чат, без да го отваряте, то изчезва и от телефона, а чатът остава непрочетен (без сини отметки). Нужни са свързан телефон, Gateway 5.18 и Live Assistant 1.1.142 (на Huawei със следващата версия на Live). По-бързи снимки и преписани гласови съобщения в известията и на циферблата: когато телефонът е наблизо, ги подготвя Gateway. Далеч от телефона е както преди.",
+    "tr": "Bir sohbet bildirimini açmadan kapatırsanız telefondan da kaybolur ve sohbet okunmamış kalır (mavi tik yok). Bağlı telefon, Gateway 5.18 ve Live Assistant 1.1.142 gerekir (Huawei'de Live'ın sonraki sürümüyle). Bildirimlerde ve kadranda fotoğraflar ve ses dökümleri daha hızlı: telefon yakındayken Gateway hazırlar. Telefondan uzakta eskisi gibi.",
+    "de": "Verwirfst du den Hinweis eines Chats, ohne ihn zu öffnen, verschwindet er auch vom Handy und der Chat bleibt ungelesen (keine blauen Haken). Nötig sind das verbundene Handy, Gateway 5.18 und Live Assistant 1.1.142 (auf Huawei mit der nächsten Live-Version). Fotos und transkribierte Sprachnachrichten schneller in Hinweisen und auf dem Zifferblatt: ist das Handy in der Nähe, bereitet Gateway sie vor. Ohne Handy wie bisher.",
+    "ru": "Если смахнуть уведомление чата, не открывая его, оно исчезает и с телефона, а чат остаётся непрочитанным (без синих галочек). Нужны подключённый телефон, Gateway 5.18 и Live Assistant 1.1.142 (на Huawei — со следующей версией Live). Фото и расшифровка голосовых быстрее в уведомлениях и на циферблате: когда телефон рядом, их готовит Gateway. Вдали от телефона — как раньше."
    }
   },
   {
@@ -775,7 +775,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-197",
+   "versione": "0.1.0-198",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk",
@@ -839,18 +839,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 194,
+   "codice": 198,
    "novita": {
-    "it": "Huawei Watch 3/4: quando la chat viene letta sul telefono si chiude anche l'avviso a tutto schermo sull'orologio. La chat letta sul telefono toglie da sola il suo avviso dall'orologio. Su Wear OS servono Gateway 5.12 e Live Assistant 1.1.137.",
-    "en": "Huawei Watch 3/4: when the chat is read on the phone, the full-screen alert on the watch closes too. A chat read on the phone now clears its alert from the watch by itself. On Wear OS it requires Gateway 5.12 and Live Assistant 1.1.137.",
-    "es": "Huawei Watch 3/4: cuando el chat se lee en el teléfono, también se cierra el aviso a pantalla completa del reloj. El chat leído en el teléfono quita solo su aviso del reloj. En Wear OS requiere Gateway 5.12 y Live Assistant 1.1.137.",
-    "fr": "Huawei Watch 3/4 : quand la discussion est lue sur le téléphone, l'alerte plein écran de la montre se ferme aussi. Une discussion lue sur le téléphone retire d'elle-même son alerte de la montre. Sur Wear OS, nécessite Gateway 5.12 et Live Assistant 1.1.137.",
-    "pt-PT": "Huawei Watch 3/4: quando a conversa é lida no telemóvel, o aviso em ecrã inteiro do relógio também se fecha. A conversa lida no telemóvel retira sozinha o seu aviso do relógio. No Wear OS requer o Gateway 5.12 e o Live Assistant 1.1.137.",
-    "pt-BR": "Huawei Watch 3/4: quando a conversa é lida no celular, o aviso em tela cheia do relógio também se fecha. A conversa lida no celular remove sozinha o aviso do relógio. No Wear OS requer o Gateway 5.12 e o Live Assistant 1.1.137.",
-    "bg": "Huawei Watch 3/4: когато чатът бъде прочетен на телефона, се затваря и известието на цял екран на часовника. Чат, прочетен на телефона, сам премахва известието си от часовника. При Wear OS изисква Gateway 5.12 и Live Assistant 1.1.137.",
-    "tr": "Huawei Watch 3/4: sohbet telefonda okunduğunda saatteki tam ekran bildirim de kapanır. Telefonda okunan sohbet, bildirimini saatten kendiliğinden kaldırır. Wear OS'te Gateway 5.12 ve Live Assistant 1.1.137 gerekir.",
-    "de": "Huawei Watch 3/4: Wird der Chat am Handy gelesen, schließt sich auch der Vollbild-Hinweis auf der Uhr. Ein am Handy gelesener Chat entfernt seinen Hinweis von selbst von der Uhr. Auf Wear OS sind Gateway 5.12 und Live Assistant 1.1.137 nötig.",
-    "ru": "Huawei Watch 3/4: когда чат прочитан на телефоне, закрывается и полноэкранное уведомление на часах. Чат, прочитанный на телефоне, сам убирает своё уведомление с часов. На Wear OS нужны Gateway 5.12 и Live Assistant 1.1.137."
+    "it": "Se scarti l'avviso di una chat senza aprirla, sparisce anche dal telefono e la chat resta da leggere (niente spunte blu). Servono il telefono collegato, Gateway 5.18 e Live Assistant 1.1.142 (su Huawei con la prossima versione di Live).",
+    "en": "If you dismiss a chat alert without opening it, it also disappears from the phone and the chat stays unread (no blue ticks). It needs the phone connected, Gateway 5.18 and Live Assistant 1.1.142 (on Huawei with the next Live version).",
+    "es": "Si descartas el aviso de un chat sin abrirlo, desaparece también del teléfono y el chat queda sin leer (sin tics azules). Requiere el teléfono conectado, Gateway 5.18 y Live Assistant 1.1.142 (en Huawei con la próxima versión de Live).",
+    "fr": "Si vous écartez l'alerte d'une discussion sans l'ouvrir, elle disparaît aussi du téléphone et la discussion reste non lue (pas de coches bleues). Il faut le téléphone connecté, Gateway 5.18 et Live Assistant 1.1.142 (sur Huawei avec la prochaine version de Live).",
+    "pt-PT": "Se dispensar o aviso de uma conversa sem a abrir, desaparece também do telemóvel e a conversa fica por ler (sem vistos azuis). Requer o telemóvel ligado, o Gateway 5.18 e o Live Assistant 1.1.142 (no Huawei com a próxima versão do Live).",
+    "pt-BR": "Se você dispensar o aviso de uma conversa sem abri-la, ele também some do celular e a conversa continua não lida (sem tiques azuis). Requer o celular conectado, o Gateway 5.18 e o Live Assistant 1.1.142 (no Huawei com a próxima versão do Live).",
+    "bg": "Ако отхвърлите известие за чат, без да го отваряте, то изчезва и от телефона, а чатът остава непрочетен (без сини отметки). Нужни са свързан телефон, Gateway 5.18 и Live Assistant 1.1.142 (на Huawei със следващата версия на Live).",
+    "tr": "Bir sohbet bildirimini açmadan kapatırsanız telefondan da kaybolur ve sohbet okunmamış kalır (mavi tik yok). Bağlı telefon, Gateway 5.18 ve Live Assistant 1.1.142 gerekir (Huawei'de Live'ın sonraki sürümüyle).",
+    "de": "Verwirfst du den Hinweis eines Chats, ohne ihn zu öffnen, verschwindet er auch vom Handy und der Chat bleibt ungelesen (keine blauen Haken). Nötig sind das verbundene Handy, Gateway 5.18 und Live Assistant 1.1.142 (auf Huawei mit der nächsten Live-Version).",
+    "ru": "Если смахнуть уведомление чата, не открывая его, оно исчезает и с телефона, а чат остаётся непрочитанным (без синих галочек). Нужны подключённый телефон, Gateway 5.18 и Live Assistant 1.1.142 (на Huawei — со следующей версией Live)."
    }
   },
   {
@@ -942,12 +942,12 @@
    "nome": "Gateway Assistant (prova)",
    "pkg": "it.gemini.ponte",
    "icona": "gateway.png",
-   "versione": "5.17",
+   "versione": "5.18",
    "sistemi": {
     "telefono": {
      "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayAssistant.apk",
-     "versione": "5.17",
-     "codice": 429
+     "versione": "5.18",
+     "codice": 430
     }
    },
    "desc": {
@@ -963,16 +963,16 @@
     "ru": "Тестовая версия Gateway: устанавливается поверх текущей, настройки и подключения сохраняются."
    },
    "novita": {
-    "it": "I vocali di WhatsApp si trascrivono sul telefono, senza chiavi Gemini o Groq. Il modello della tua lingua (circa 31 MB) si scarica da solo in Wi-Fi; se il telefono non ci riesce si usano le chiavi come prima. «Bluetooth Huawei» ora si chiama «Bluetooth orologio».",
-    "en": "WhatsApp voice messages are transcribed on the phone, without Gemini or Groq keys. The model for your language (about 31 MB) downloads by itself over Wi-Fi; if the phone can't do it, the keys are used as before. \"Huawei Bluetooth\" is now called \"Watch Bluetooth\".",
-    "es": "Los audios de WhatsApp se transcriben en el teléfono, sin claves de Gemini o Groq. El modelo de tu idioma (unos 31 MB) se descarga solo por Wi-Fi; si el teléfono no puede, se usan las claves como antes. El Bluetooth Huawei ahora se llama Bluetooth del reloj.",
-    "fr": "Les vocaux WhatsApp sont transcrits sur le téléphone, sans clés Gemini ou Groq. Le modèle de votre langue (environ 31 Mo) se télécharge tout seul en Wi-Fi ; si le téléphone n'y arrive pas, les clés servent comme avant. Le Bluetooth Huawei s'appelle maintenant Bluetooth de la montre.",
-    "pt-PT": "As mensagens de voz do WhatsApp são transcritas no telemóvel, sem chaves Gemini ou Groq. O modelo do seu idioma (cerca de 31 MB) é transferido sozinho por Wi-Fi; se o telemóvel não conseguir, usam-se as chaves como antes. O Bluetooth Huawei chama-se agora Bluetooth do relógio.",
-    "pt-BR": "Os áudios do WhatsApp são transcritos no celular, sem chaves Gemini ou Groq. O modelo do seu idioma (cerca de 31 MB) é baixado sozinho pelo Wi-Fi; se o celular não conseguir, as chaves são usadas como antes. O Bluetooth Huawei agora se chama Bluetooth do relógio.",
-    "bg": "Гласовите съобщения от WhatsApp се преписват на телефона, без ключове за Gemini или Groq. Моделът за вашия език (около 31 MB) се изтегля сам през Wi-Fi; ако телефонът не успее, се използват ключовете както преди. Bluetooth Huawei вече се казва Bluetooth на часовника.",
-    "tr": "WhatsApp sesli mesajları Gemini veya Groq anahtarı olmadan telefonda yazıya dökülür. Dilinizin modeli (yaklaşık 31 MB) Wi-Fi ile kendiliğinden iner; telefon yapamazsa eskisi gibi anahtarlar kullanılır. Huawei Bluetooth artık saat Bluetooth'u olarak adlandırılıyor.",
-    "de": "WhatsApp-Sprachnachrichten werden auf dem Handy transkribiert, ohne Gemini- oder Groq-Schlüssel. Das Modell für deine Sprache (etwa 31 MB) lädt sich im WLAN von selbst; klappt es auf dem Handy nicht, werden wie bisher die Schlüssel verwendet. Das Huawei-Bluetooth heißt jetzt Uhr-Bluetooth.",
-    "ru": "Голосовые сообщения WhatsApp расшифровываются на телефоне, без ключей Gemini или Groq. Модель для вашего языка (около 31 МБ) сама скачивается по Wi-Fi; если телефон не справится, используются ключи, как раньше. Bluetooth Huawei теперь называется Bluetooth часов."
+    "it": "Un avviso di NextUp o NextGram scartato sull'orologio sparisce anche dal telefono, e la chat resta da leggere. I vocali di WhatsApp si trascrivono sul telefono, senza chiavi Gemini o Groq. Il modello della tua lingua (circa 31 MB) si scarica da solo in Wi-Fi; se il telefono non ci riesce si usano le chiavi come prima. «Bluetooth Huawei» ora si chiama «Bluetooth orologio».",
+    "en": "A NextUp or NextGram alert dismissed on the watch also disappears from the phone, and the chat stays unread. WhatsApp voice messages are transcribed on the phone, without Gemini or Groq keys. The model for your language (about 31 MB) downloads by itself over Wi-Fi; if the phone can't do it, the keys are used as before. \"Huawei Bluetooth\" is now called \"Watch Bluetooth\".",
+    "es": "Un aviso de NextUp o NextGram descartado en el reloj desaparece también del teléfono, y el chat queda sin leer. Los audios de WhatsApp se transcriben en el teléfono, sin claves de Gemini o Groq. El modelo de tu idioma (unos 31 MB) se descarga solo por Wi-Fi; si el teléfono no puede, se usan las claves como antes. El Bluetooth Huawei ahora se llama Bluetooth del reloj.",
+    "fr": "Une alerte NextUp ou NextGram écartée sur la montre disparaît aussi du téléphone, et la discussion reste non lue. Les vocaux WhatsApp sont transcrits sur le téléphone, sans clés Gemini ou Groq. Le modèle de votre langue (environ 31 Mo) se télécharge tout seul en Wi-Fi ; si le téléphone n'y arrive pas, les clés servent comme avant. Le Bluetooth Huawei s'appelle maintenant Bluetooth de la montre.",
+    "pt-PT": "Um aviso do NextUp ou do NextGram dispensado no relógio desaparece também do telemóvel, e a conversa fica por ler. As mensagens de voz do WhatsApp são transcritas no telemóvel, sem chaves Gemini ou Groq. O modelo do seu idioma (cerca de 31 MB) é transferido sozinho por Wi-Fi; se o telemóvel não conseguir, usam-se as chaves como antes. O Bluetooth Huawei chama-se agora Bluetooth do relógio.",
+    "pt-BR": "Um aviso do NextUp ou do NextGram dispensado no relógio também some do celular, e a conversa continua não lida. Os áudios do WhatsApp são transcritos no celular, sem chaves Gemini ou Groq. O modelo do seu idioma (cerca de 31 MB) é baixado sozinho pelo Wi-Fi; se o celular não conseguir, as chaves são usadas como antes. O Bluetooth Huawei agora se chama Bluetooth do relógio.",
+    "bg": "Известие от NextUp или NextGram, отхвърлено на часовника, изчезва и от телефона, а чатът остава непрочетен. Гласовите съобщения от WhatsApp се преписват на телефона, без ключове за Gemini или Groq. Моделът за вашия език (около 31 MB) се изтегля сам през Wi-Fi; ако телефонът не успее, се използват ключовете както преди. Bluetooth Huawei вече се казва Bluetooth на часовника.",
+    "tr": "Saatte kapatılan NextUp veya NextGram bildirimi telefondan da kaybolur, sohbet okunmamış kalır. WhatsApp sesli mesajları Gemini veya Groq anahtarı olmadan telefonda yazıya dökülür. Dilinizin modeli (yaklaşık 31 MB) Wi-Fi ile kendiliğinden iner; telefon yapamazsa eskisi gibi anahtarlar kullanılır. Huawei Bluetooth artık saat Bluetooth'u olarak adlandırılıyor.",
+    "de": "Ein auf der Uhr verworfener Hinweis von NextUp oder NextGram verschwindet auch vom Handy, der Chat bleibt ungelesen. WhatsApp-Sprachnachrichten werden auf dem Handy transkribiert, ohne Gemini- oder Groq-Schlüssel. Das Modell für deine Sprache (etwa 31 MB) lädt sich im WLAN von selbst; klappt es auf dem Handy nicht, werden wie bisher die Schlüssel verwendet. Das Huawei-Bluetooth heißt jetzt Uhr-Bluetooth.",
+    "ru": "Уведомление NextUp или NextGram, смахнутое на часах, исчезает и с телефона, а чат остаётся непрочитанным. Голосовые сообщения WhatsApp расшифровываются на телефоне, без ключей Gemini или Groq. Модель для вашего языка (около 31 МБ) сама скачивается по Wi-Fi; если телефон не справится, используются ключи, как раньше. Bluetooth Huawei теперь называется Bluetooth часов."
    }
   },
   {
