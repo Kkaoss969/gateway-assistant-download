@@ -723,7 +723,7 @@
    "id": "jar",
    "nome": "Quadrante Jar Messaggi",
    "icona": "jar-anteprima.png",
-   "versione": "0.0.2",
+   "versione": "0.0.3",
    "tipo": "quadrante",
    "avviso": {
     "it": "Wear OS: prima installa o aggiorna Live Assistant (1.1.140 · 681 o successivo) da questo Store, poi installa il quadrante. Senza, i messaggi non compaiono. Se il quadrante c'è già: aggiorna Live, toglilo dai quadranti dell'orologio e aggiungilo di nuovo.",
@@ -741,8 +741,8 @@
     "wear": {
      "file": "QuadranteJarWear.apk",
      "pkg": "it.gemini.quadrante.jar",
-     "versione": "0.0.2",
-     "codice": 2,
+     "versione": "0.0.3",
+     "codice": 3,
      "desc": {
       "it": "Il coperchio di una lattina (Wear OS 5 o successivo): ore sul foro, minuti sulla linguetta, in sei colori. Con un messaggio la lattina diventa verde per WhatsApp, azzurra per Telegram, grigio scuro per le altre app; il testo sta ad arco e scorre se è lungo, chi scrive è al centro. La foto del messaggio copre la linguetta, con l'ora piccola sopra. Un tocco apre la chat. Si installa accanto al Jar originale: tieni premuto il quadrante e scegli «Jar Messaggi». Versione di prova.",
       "en": "The lid of a can (Wear OS 5 or later): hours on the opening, minutes on the tab, in six colours. With a message the can turns green for WhatsApp, light blue for Telegram, dark grey for other apps; the text is curved and scrolls if long, the sender is in the middle. The message photo covers the tab, with a small time on top. Tap to open the chat. Long-press the watch face and pick «Jar Messages». Test version.",
@@ -756,16 +756,16 @@
       "ru": "Крышка банки (Wear OS 5 или новее): часы на отверстии, минуты на язычке, шесть цветов. При сообщении банка становится зелёной для WhatsApp, голубой для Telegram и тёмно-серой для других приложений; текст идёт по дуге и прокручивается, если длинный, отправитель в центре. Фото из сообщения закрывает язычок, сверху маленькое время. Касание открывает чат. Удерживайте циферблат и выберите «Jar Сообщения». Тестовая версия."
      },
      "novita": {
-      "it": "Chi scrive scorre se il nome è lungo; il contorno della linguetta non passa più sulle lettere; con la foto spariscono i puntini attorno al bordo.",
-      "en": "Long sender names scroll; the tab outline no longer crosses the letters; no more stray dots around the photo.",
-      "es": "Los nombres largos se desplazan; el contorno de la anilla ya no cruza las letras; sin puntos sueltos alrededor de la foto.",
-      "fr": "Les noms longs défilent ; le contour de la languette ne traverse plus les lettres ; plus de points autour de la photo.",
-      "pt-PT": "Os nomes longos deslizam; o contorno da argola já não passa sobre as letras; sem pontos soltos à volta da foto.",
-      "pt-BR": "Os nomes longos rolam; o contorno do anel não passa mais sobre as letras; sem pontos soltos em volta da foto.",
-      "bg": "Дългите имена се движат; контурът на езичето вече не минава през буквите; без точки около снимката.",
-      "tr": "Uzun adlar kayıyor; halkanın çizgisi artık harflerin üzerinden geçmiyor; fotoğrafın çevresinde nokta kalmıyor.",
-      "de": "Lange Namen laufen durch; der Umriss der Lasche verläuft nicht mehr über die Buchstaben; keine Punkte mehr um das Foto.",
-      "ru": "Длинные имена прокручиваются; контур язычка больше не проходит по буквам; нет лишних точек вокруг фото."
+      "it": "Con un messaggio la batteria sparisce quando passa sotto il nome di chi scrive, così non si sovrappongono. Chi scrive scorre se il nome è lungo; il contorno della linguetta non passa più sulle lettere; con la foto spariscono i puntini attorno al bordo.",
+      "en": "With a message, the battery disappears when it passes under the sender's name, so they no longer overlap. Long sender names scroll; the tab outline no longer crosses the letters; no more stray dots around the photo.",
+      "es": "Con un mensaje, la batería desaparece cuando pasa bajo el nombre de quien escribe, así no se superponen. Los nombres largos se desplazan; el contorno de la anilla ya no cruza las letras; sin puntos sueltos alrededor de la foto.",
+      "fr": "Avec un message, la batterie disparaît quand elle passe sous le nom de l'expéditeur : ils ne se superposent plus. Les noms longs défilent ; le contour de la languette ne traverse plus les lettres ; plus de points autour de la photo.",
+      "pt-PT": "Com uma mensagem, a bateria desaparece quando passa por baixo do nome de quem escreve, e já não se sobrepõem. Os nomes longos deslizam; o contorno da argola já não passa sobre as letras; sem pontos soltos à volta da foto.",
+      "pt-BR": "Com uma mensagem, a bateria some quando passa embaixo do nome de quem escreve, e não se sobrepõem mais. Os nomes longos rolam; o contorno do anel não passa mais sobre as letras; sem pontos soltos em volta da foto.",
+      "bg": "При съобщение батерията изчезва, когато минава под името на подателя, и вече не се застъпват. Дългите имена се движат; контурът на езичето вече не минава през буквите; без точки около снимката.",
+      "tr": "Mesaj varken pil göstergesi, yazan kişinin adının altından geçerken kaybolur; artık üst üste binmezler. Uzun adlar kayıyor; halkanın çizgisi artık harflerin üzerinden geçmiyor; fotoğrafın çevresinde nokta kalmıyor.",
+      "de": "Bei einer Nachricht verschwindet der Akkustand, wenn er unter dem Namen des Absenders steht; nichts überlappt mehr. Lange Namen laufen durch; der Umriss der Lasche verläuft nicht mehr über die Buchstaben; keine Punkte mehr um das Foto.",
+      "ru": "При сообщении заряд исчезает, когда проходит под именем отправителя, и они больше не накладываются. Длинные имена прокручиваются; контур язычка больше не проходит по буквам; нет лишних точек вокруг фото."
      }
     }
    }
