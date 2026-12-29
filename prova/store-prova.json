@@ -13,7 +13,7 @@
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.138 · 676",
+     "versione": "1.1.139 · 680",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Quadranti: due voci nuove per il quadrante Arancio, il messaggio nel semicerchio sotto l'ora e la foto di chi scrive al centro dell'ora, con i colori di WhatsApp e Telegram. Quadranti: il messaggio nel semicerchio più grande per il nuovo quadrante Arancio Messaggi XL.",
-      "en": "Watch faces: two new items for the Orange watch face, the message in the half circle under the time and the sender's photo in the middle of the time, with WhatsApp and Telegram colours. Watch faces: the message in the bigger half circle for the new Orange Messages XL watch face.",
-      "es": "Esferas: dos elementos nuevos para la esfera Naranja, el mensaje en el semicírculo bajo la hora y la foto de quien escribe en el centro de la hora, con los colores de WhatsApp y Telegram. Esferas: el mensaje en el semicírculo más grande para la nueva esfera Naranja Mensajes XL.",
-      "fr": "Cadrans : deux nouveaux éléments pour le cadran Orange, le message dans le demi-cercle sous l'heure et la photo de l'expéditeur au centre de l'heure, aux couleurs de WhatsApp et Telegram. Cadrans : le message dans le demi-cercle plus grand pour le nouveau cadran Orange Messages XL.",
-      "pt-PT": "Mostradores: dois elementos novos para o mostrador Laranja, a mensagem no semicírculo por baixo da hora e a foto de quem escreve no centro da hora, com as cores do WhatsApp e do Telegram. Mostradores: a mensagem no semicírculo maior para o novo mostrador Laranja Mensagens XL.",
-      "pt-BR": "Mostradores: dois itens novos para o mostrador Laranja, a mensagem no semicírculo abaixo da hora e a foto de quem escreve no centro da hora, com as cores do WhatsApp e do Telegram. Mostradores: a mensagem no semicírculo maior para o novo mostrador Laranja Mensagens XL.",
-      "bg": "Циферблати: два нови елемента за циферблата Оранжев – съобщението в полукръга под часа и снимката на подателя в средата на часа, с цветовете на WhatsApp и Telegram. Циферблати: съобщението в по-големия полукръг за новия циферблат Оранжев Съобщения XL.",
-      "tr": "Kadranlar: Turuncu kadran için iki yeni öğe; saatin altındaki yarım dairede mesaj ve saatin ortasında gönderenin fotoğrafı, WhatsApp ve Telegram renkleriyle. Kadranlar: yeni Turuncu Mesajlar XL kadranı için daha büyük yarım dairede mesaj.",
-      "de": "Zifferblätter: zwei neue Elemente für das Zifferblatt Orange, die Nachricht im Halbkreis unter der Uhrzeit und das Foto des Absenders in der Mitte der Uhrzeit, in den Farben von WhatsApp und Telegram. Zifferblätter: die Nachricht im größeren Halbkreis für das neue Zifferblatt Orange Nachrichten XL.",
-      "ru": "Циферблаты: два новых элемента для циферблата «Оранжевый» — сообщение в полукруге под временем и фото отправителя в центре времени, в цветах WhatsApp и Telegram. Циферблаты: сообщение в большом полукруге для нового циферблата Оранжевый Сообщения XL."
+      "it": "Quadranti: i pezzi per il nuovo quadrante Jar Messaggi (lattina colorata, messaggio ad arco che scorre e foto). Nel diario si vede se un messaggio sul quadrante non riesce.",
+      "en": "Watch faces: the parts for the new Jar Messages face (coloured can, scrolling curved message and photo). The log now shows when a message on the watch face fails.",
+      "es": "Esferas: las piezas para la nueva esfera Jar Mensajes (lata de color, mensaje en arco que se desplaza y foto). El diario indica si falla un mensaje en la esfera.",
+      "fr": "Cadrans : les éléments du nouveau cadran Jar Messages (canette colorée, message en arc défilant et photo). Le journal indique si un message échoue sur le cadran.",
+      "pt-PT": "Mostradores: as peças do novo mostrador Jar Mensagens (lata colorida, mensagem em arco a deslizar e foto). O diário mostra se uma mensagem falha no mostrador.",
+      "pt-BR": "Mostradores: as peças do novo mostrador Jar Mensagens (lata colorida, mensagem em arco rolando e foto). O diário mostra se uma mensagem falha no mostrador.",
+      "bg": "Циферблати: частите за новия циферблат Jar Съобщения (оцветена кутийка, движещо се съобщение в дъга и снимка). Дневникът показва, ако съобщение на циферблата е неуспешно.",
+      "tr": "Kadranlar: yeni Jar Mesajlar kadranının parçaları (renkli kutu, kavisli kayan mesaj ve fotoğraf). Günlük, kadrandaki bir mesaj başarısız olursa bunu gösterir.",
+      "de": "Zifferblätter: die Teile für das neue Zifferblatt Jar Nachrichten (farbige Dose, gebogene Laufschrift und Foto). Das Protokoll zeigt, wenn eine Nachricht auf dem Zifferblatt fehlschlägt.",
+      "ru": "Циферблаты: элементы для нового циферблата Jar Сообщения (цветная банка, бегущее по дуге сообщение и фото). В журнале видно, если сообщение на циферблате не удалось показать."
      }
     },
     "amazfit": {
@@ -715,6 +715,45 @@
       "tr": "Wear OS için Turuncu kadranın «Mesajlar XL» sürümü (Wear OS 5 veya üstü, grafikler: Paolo): saat daha yukarıda ve Live mesajı daha büyük bir yarım dairede; ad, dört satır ve gönderenin fotoğrafı rakamların ortasında. Saatin altında seçilebilir üç veri, ardından nabız, adım, seçilebilir bir veri ve pil. Live Assistant 1.1.138 · 676 veya üstü gerekir. Turuncu'nun yanına kurulur: kadrana basılı tutun ve «Turuncu Mesajlar XL» seçin. Test sürümü.",
       "de": "Die Version „Nachrichten XL“ des Zifferblatts Orange für Wear OS (Wear OS 5 oder neuer, Grafik von Paolo): Die Uhrzeit steht weiter oben und die Nachricht von Live steht in einem größeren Halbkreis, mit dem Namen, vier Zeilen und dem Foto des Absenders in der Mitte der Ziffern. Unter der Uhrzeit drei frei wählbare Werte, dann Puls, Schritte, ein frei wählbarer Wert und Akku. Benötigt Live Assistant 1.1.138 · 676 oder neuer. Wird neben Orange installiert: Zifferblatt gedrückt halten und „Orange Nachrichten XL“ wählen. Testversion.",
       "ru": "Версия «Сообщения XL» циферблата Оранжевый для Wear OS (Wear OS 5 или новее, графика Paolo): время выше, а сообщение Live — в большом полукруге, с именем, четырьмя строками и фото отправителя в центре цифр. Под временем три данных на выбор, затем пульс, шаги, одно значение на выбор и батарея. Нужен Live Assistant 1.1.138 · 676 или новее. Устанавливается рядом с Оранжевым: нажмите и удерживайте циферблат и выберите «Оранжевый Сообщения XL». Тестовая версия."
+     }
+    }
+   }
+  },
+  {
+   "id": "jar",
+   "nome": "Quadrante Jar Messaggi",
+   "icona": "jar-anteprima.png",
+   "versione": "0.0.1",
+   "tipo": "quadrante",
+   "avviso": {
+    "it": "Wear OS: prima installa o aggiorna Live Assistant (1.1.139 · 680 o successivo) da questo Store, poi installa il quadrante. Senza, i messaggi non compaiono. Se il quadrante c'è già: aggiorna Live, toglilo dai quadranti dell'orologio e aggiungilo di nuovo.",
+    "en": "Wear OS: first install or update Live Assistant (1.1.139 · 680 or later) from this Store, then install the watch face. Without it, messages don't appear. If you already have the face: update Live, remove the face from the watch's list and add it again.",
+    "es": "Wear OS: primero instala o actualiza Live Assistant (1.1.139 · 680 o posterior) desde esta Store y después instala la esfera. Sin él, los mensajes no aparecen. Si ya tienes la esfera: actualiza Live, quítala de las esferas del reloj y añádela de nuevo.",
+    "fr": "Wear OS : installez ou mettez d'abord à jour Live Assistant (1.1.139 · 680 ou ultérieur) depuis ce Store, puis installez le cadran. Sans lui, les messages n'apparaissent pas. Si vous avez déjà le cadran : mettez Live à jour, retirez le cadran de la liste de la montre et ajoutez-le à nouveau.",
+    "pt-PT": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.139 · 680 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione-o de novo.",
+    "pt-BR": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.139 · 680 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se você já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione de novo.",
+    "bg": "Wear OS: първо инсталирайте или обновете Live Assistant (1.1.139 · 680 или по-нова) от този Store, след това инсталирайте циферблата. Без него съобщенията не се показват. Ако вече имате циферблата: обновете Live, премахнете го от циферблатите на часовника и го добавете отново.",
+    "tr": "Wear OS: önce bu Store'dan Live Assistant'ı (1.1.139 · 680 veya üstü) yükleyin ya da güncelleyin, sonra kadranı yükleyin. Yoksa mesajlar görünmez. Kadran zaten yüklüyse: Live'ı güncelleyin, kadranı saatteki listeden kaldırıp yeniden ekleyin.",
+    "de": "Wear OS: Installiere oder aktualisiere zuerst Live Assistant (1.1.139 · 680 oder neuer) aus diesem Store und dann das Zifferblatt. Ohne Live erscheinen die Nachrichten nicht. Wenn du das Zifferblatt schon hast: Live aktualisieren, das Zifferblatt aus der Liste der Uhr entfernen und neu hinzufügen.",
+    "ru": "Wear OS: сначала установите или обновите Live Assistant (1.1.139 · 680 или новее) из этого Store, затем установите циферблат. Без него сообщения не появляются. Если циферблат уже установлен: обновите Live, удалите циферблат из списка на часах и добавьте снова."
+   },
+   "sistemi": {
+    "wear": {
+     "file": "QuadranteJarWear.apk",
+     "pkg": "it.gemini.quadrante.jar",
+     "versione": "0.0.1",
+     "codice": 1,
+     "desc": {
+      "it": "Il coperchio di una lattina (Wear OS 5 o successivo): ore sul foro, minuti sulla linguetta, in sei colori. Con un messaggio la lattina diventa verde per WhatsApp, azzurra per Telegram, grigio scuro per le altre app; il testo sta ad arco e scorre se è lungo, chi scrive è al centro. La foto del messaggio copre la linguetta, con l'ora piccola sopra. Un tocco apre la chat. Si installa accanto al Jar originale: tieni premuto il quadrante e scegli «Jar Messaggi». Versione di prova.",
+      "en": "The lid of a can (Wear OS 5 or later): hours on the opening, minutes on the tab, in six colours. With a message the can turns green for WhatsApp, light blue for Telegram, dark grey for other apps; the text is curved and scrolls if long, the sender is in the middle. The message photo covers the tab, with a small time on top. Tap to open the chat. Long-press the watch face and pick «Jar Messages». Test version.",
+      "es": "La tapa de una lata (Wear OS 5 o posterior): horas en la abertura, minutos en la anilla, en seis colores. Con un mensaje la lata se vuelve verde para WhatsApp, celeste para Telegram y gris oscuro para otras apps; el texto va en arco y se desplaza si es largo, con quien escribe en el centro. La foto del mensaje cubre la anilla, con la hora pequeña encima. Un toque abre el chat. Mantén pulsada la esfera y elige «Jar Mensajes». Versión de prueba.",
+      "fr": "Le couvercle d'une canette (Wear OS 5 ou ultérieur) : heures sur l'ouverture, minutes sur la languette, en six couleurs. Avec un message, la canette devient verte pour WhatsApp, bleu clair pour Telegram, gris foncé pour les autres applis ; le texte est en arc et défile s'il est long, l'expéditeur est au centre. La photo du message couvre la languette, avec l'heure en petit. Un appui ouvre la discussion. Appuyez longuement sur le cadran et choisissez « Jar Messages ». Version de test.",
+      "pt-PT": "A tampa de uma lata (Wear OS 5 ou posterior): horas na abertura, minutos na argola, em seis cores. Com uma mensagem a lata fica verde para o WhatsApp, azul-clara para o Telegram e cinzento-escura para as outras apps; o texto fica em arco e desliza se for longo, com quem escreve no centro. A foto da mensagem cobre a argola, com a hora pequena por cima. Um toque abre a conversa. Prima longamente o mostrador e escolha «Jar Mensagens». Versão de teste.",
+      "pt-BR": "A tampa de uma lata (Wear OS 5 ou posterior): horas na abertura, minutos no anel, em seis cores. Com uma mensagem a lata fica verde para o WhatsApp, azul-clara para o Telegram e cinza-escura para os outros apps; o texto fica em arco e rola se for longo, com quem escreve no centro. A foto da mensagem cobre o anel, com a hora pequena por cima. Um toque abre a conversa. Segure o mostrador e escolha «Jar Mensagens». Versão de teste.",
+      "bg": "Капакът на кутийка (Wear OS 5 или по-нова): часовете са на отвора, минутите на езичето, в шест цвята. При съобщение кутийката става зелена за WhatsApp, светлосиня за Telegram и тъмносива за другите приложения; текстът е в дъга и се движи, ако е дълъг, а подателят е в средата. Снимката покрива езичето, с малък час отгоре. Докосване отваря чата. Задръжте циферблата и изберете „Jar Съобщения“. Тестова версия.",
+      "tr": "Bir kutunun kapağı (Wear OS 5 veya üstü): saat açıklıkta, dakika halkada, altı renk. Mesaj gelince kutu WhatsApp için yeşil, Telegram için açık mavi, diğer uygulamalar için koyu gri olur; metin kavislidir ve uzunsa kayar, gönderen ortadadır. Mesajın fotoğrafı halkayı kaplar, üstünde küçük saat vardır. Dokununca sohbet açılır. Kadrana uzun basıp «Jar Mesajlar»ı seçin. Deneme sürümü.",
+      "de": "Der Deckel einer Dose (Wear OS 5 oder neuer): Stunden an der Öffnung, Minuten an der Lasche, in sechs Farben. Bei einer Nachricht wird die Dose grün für WhatsApp, hellblau für Telegram, dunkelgrau für andere Apps; der Text ist gebogen und läuft, wenn er lang ist, der Absender steht in der Mitte. Das Foto der Nachricht verdeckt die Lasche, mit kleiner Uhrzeit darauf. Tippen öffnet den Chat. Zifferblatt lange drücken und „Jar Nachrichten“ wählen. Testversion.",
+      "ru": "Крышка банки (Wear OS 5 или новее): часы на отверстии, минуты на язычке, шесть цветов. При сообщении банка становится зелёной для WhatsApp, голубой для Telegram и тёмно-серой для других приложений; текст идёт по дуге и прокручивается, если длинный, отправитель в центре. Фото из сообщения закрывает язычок, сверху маленькое время. Касание открывает чат. Удерживайте циферблат и выберите «Jar Сообщения». Тестовая версия."
      }
     }
    }
