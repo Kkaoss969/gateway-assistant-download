@@ -13,7 +13,7 @@
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.140 · 681",
+     "versione": "1.1.141 · 682",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Quadranti: la notifica generica del telefono non copre più il vocale trascritto o la foto già arrivati da NextUp e NextGram. Jar Messaggi: chi scrive scorre se il nome è lungo.",
-      "en": "Watch faces: the phone's generic notification no longer hides the voice transcription or photo already received from NextUp and NextGram. Jar Messages: long sender names scroll.",
-      "es": "Esferas: la notificación genérica del teléfono ya no tapa el audio transcrito ni la foto recibidos de NextUp y NextGram. Jar Mensajes: los nombres largos se desplazan.",
-      "fr": "Cadrans : la notification générique du téléphone ne masque plus le vocal transcrit ni la photo déjà reçus de NextUp et NextGram. Jar Messages : les noms longs défilent.",
-      "pt-PT": "Mostradores: a notificação genérica do telemóvel já não tapa a mensagem de voz transcrita nem a foto recebidas do NextUp e NextGram. Jar Mensagens: os nomes longos deslizam.",
-      "pt-BR": "Mostradores: a notificação genérica do celular não cobre mais o áudio transcrito nem a foto recebidos do NextUp e NextGram. Jar Mensagens: os nomes longos rolam.",
-      "bg": "Циферблати: общото известие от телефона вече не закрива преписаното гласово съобщение или снимката от NextUp и NextGram. Jar Съобщения: дългите имена се движат.",
-      "tr": "Kadranlar: telefonun genel bildirimi artık NextUp ve NextGram'dan gelen ses dökümünü veya fotoğrafı kapatmıyor. Jar Mesajlar: uzun adlar kayıyor.",
-      "de": "Zifferblätter: die allgemeine Benachrichtigung des Telefons verdeckt nicht mehr die Transkription oder das Foto von NextUp und NextGram. Jar Nachrichten: lange Namen laufen durch.",
-      "ru": "Циферблаты: общее уведомление телефона больше не закрывает расшифровку голосового или фото из NextUp и NextGram. Jar Сообщения: длинные имена прокручиваются."
+      "it": "Niente più schermo nero quando arriva un messaggio con NextUp o NextGram installati. Nuova scelta nelle impostazioni, sotto la cronologia: il tocco sul messaggio del quadrante apre la chat in Live invece che in NextUp e NextGram.",
+      "en": "No more black screen when a message arrives with NextUp or NextGram installed. New option in the settings, below the history: tapping the watch face message opens the chat in Live instead of NextUp and NextGram.",
+      "es": "Sin pantalla negra cuando llega un mensaje con NextUp o NextGram instalados. Nueva opción en los ajustes, bajo el historial: al tocar el mensaje de la esfera se abre el chat en Live en lugar de NextUp y NextGram.",
+      "fr": "Plus d'écran noir quand un message arrive avec NextUp ou NextGram installés. Nouveau choix dans les réglages, sous l'historique : toucher le message du cadran ouvre la discussion dans Live au lieu de NextUp et NextGram.",
+      "pt-PT": "Sem ecrã preto quando chega uma mensagem com o NextUp ou o NextGram instalados. Nova opção nas definições, abaixo do histórico: tocar na mensagem do mostrador abre a conversa no Live em vez do NextUp e do NextGram.",
+      "pt-BR": "Sem tela preta quando chega uma mensagem com o NextUp ou o NextGram instalados. Nova opção nas configurações, abaixo do histórico: tocar na mensagem do mostrador abre a conversa no Live em vez do NextUp e do NextGram.",
+      "bg": "Без черен екран при съобщение, когато са инсталирани NextUp или NextGram. Нов избор в настройките, под хронологията: докосването на съобщението на циферблата отваря чата в Live вместо в NextUp и NextGram.",
+      "tr": "NextUp veya NextGram yüklüyken mesaj geldiğinde artık siyah ekran yok. Ayarlarda, geçmişin altında yeni seçenek: kadrandaki mesaja dokununca sohbet NextUp ve NextGram yerine Live'da açılır.",
+      "de": "Kein schwarzer Bildschirm mehr bei Nachrichten, wenn NextUp oder NextGram installiert sind. Neue Option in den Einstellungen, unter dem Verlauf: Tippen auf die Nachricht im Zifferblatt öffnet den Chat in Live statt in NextUp und NextGram.",
+      "ru": "Больше нет чёрного экрана при сообщении, если установлены NextUp или NextGram. Новый выбор в настройках, под историей: касание сообщения на циферблате открывает чат в Live, а не в NextUp и NextGram."
      }
     },
     "amazfit": {
