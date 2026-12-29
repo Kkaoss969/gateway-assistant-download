@@ -13,7 +13,7 @@
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.139 · 680",
+     "versione": "1.1.140 · 681",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Quadranti: i pezzi per il nuovo quadrante Jar Messaggi (lattina colorata, messaggio ad arco che scorre e foto). Nel diario si vede se un messaggio sul quadrante non riesce.",
-      "en": "Watch faces: the parts for the new Jar Messages face (coloured can, scrolling curved message and photo). The log now shows when a message on the watch face fails.",
-      "es": "Esferas: las piezas para la nueva esfera Jar Mensajes (lata de color, mensaje en arco que se desplaza y foto). El diario indica si falla un mensaje en la esfera.",
-      "fr": "Cadrans : les éléments du nouveau cadran Jar Messages (canette colorée, message en arc défilant et photo). Le journal indique si un message échoue sur le cadran.",
-      "pt-PT": "Mostradores: as peças do novo mostrador Jar Mensagens (lata colorida, mensagem em arco a deslizar e foto). O diário mostra se uma mensagem falha no mostrador.",
-      "pt-BR": "Mostradores: as peças do novo mostrador Jar Mensagens (lata colorida, mensagem em arco rolando e foto). O diário mostra se uma mensagem falha no mostrador.",
-      "bg": "Циферблати: частите за новия циферблат Jar Съобщения (оцветена кутийка, движещо се съобщение в дъга и снимка). Дневникът показва, ако съобщение на циферблата е неуспешно.",
-      "tr": "Kadranlar: yeni Jar Mesajlar kadranının parçaları (renkli kutu, kavisli kayan mesaj ve fotoğraf). Günlük, kadrandaki bir mesaj başarısız olursa bunu gösterir.",
-      "de": "Zifferblätter: die Teile für das neue Zifferblatt Jar Nachrichten (farbige Dose, gebogene Laufschrift und Foto). Das Protokoll zeigt, wenn eine Nachricht auf dem Zifferblatt fehlschlägt.",
-      "ru": "Циферблаты: элементы для нового циферблата Jar Сообщения (цветная банка, бегущее по дуге сообщение и фото). В журнале видно, если сообщение на циферблате не удалось показать."
+      "it": "Quadranti: la notifica generica del telefono non copre più il vocale trascritto o la foto già arrivati da NextUp e NextGram. Jar Messaggi: chi scrive scorre se il nome è lungo.",
+      "en": "Watch faces: the phone's generic notification no longer hides the voice transcription or photo already received from NextUp and NextGram. Jar Messages: long sender names scroll.",
+      "es": "Esferas: la notificación genérica del teléfono ya no tapa el audio transcrito ni la foto recibidos de NextUp y NextGram. Jar Mensajes: los nombres largos se desplazan.",
+      "fr": "Cadrans : la notification générique du téléphone ne masque plus le vocal transcrit ni la photo déjà reçus de NextUp et NextGram. Jar Messages : les noms longs défilent.",
+      "pt-PT": "Mostradores: a notificação genérica do telemóvel já não tapa a mensagem de voz transcrita nem a foto recebidas do NextUp e NextGram. Jar Mensagens: os nomes longos deslizam.",
+      "pt-BR": "Mostradores: a notificação genérica do celular não cobre mais o áudio transcrito nem a foto recebidos do NextUp e NextGram. Jar Mensagens: os nomes longos rolam.",
+      "bg": "Циферблати: общото известие от телефона вече не закрива преписаното гласово съобщение или снимката от NextUp и NextGram. Jar Съобщения: дългите имена се движат.",
+      "tr": "Kadranlar: telefonun genel bildirimi artık NextUp ve NextGram'dan gelen ses dökümünü veya fotoğrafı kapatmıyor. Jar Mesajlar: uzun adlar kayıyor.",
+      "de": "Zifferblätter: die allgemeine Benachrichtigung des Telefons verdeckt nicht mehr die Transkription oder das Foto von NextUp und NextGram. Jar Nachrichten: lange Namen laufen durch.",
+      "ru": "Циферблаты: общее уведомление телефона больше не закрывает расшифровку голосового или фото из NextUp и NextGram. Jar Сообщения: длинные имена прокручиваются."
      }
     },
     "amazfit": {
@@ -723,26 +723,26 @@
    "id": "jar",
    "nome": "Quadrante Jar Messaggi",
    "icona": "jar-anteprima.png",
-   "versione": "0.0.1",
+   "versione": "0.0.2",
    "tipo": "quadrante",
    "avviso": {
-    "it": "Wear OS: prima installa o aggiorna Live Assistant (1.1.139 · 680 o successivo) da questo Store, poi installa il quadrante. Senza, i messaggi non compaiono. Se il quadrante c'è già: aggiorna Live, toglilo dai quadranti dell'orologio e aggiungilo di nuovo.",
-    "en": "Wear OS: first install or update Live Assistant (1.1.139 · 680 or later) from this Store, then install the watch face. Without it, messages don't appear. If you already have the face: update Live, remove the face from the watch's list and add it again.",
-    "es": "Wear OS: primero instala o actualiza Live Assistant (1.1.139 · 680 o posterior) desde esta Store y después instala la esfera. Sin él, los mensajes no aparecen. Si ya tienes la esfera: actualiza Live, quítala de las esferas del reloj y añádela de nuevo.",
-    "fr": "Wear OS : installez ou mettez d'abord à jour Live Assistant (1.1.139 · 680 ou ultérieur) depuis ce Store, puis installez le cadran. Sans lui, les messages n'apparaissent pas. Si vous avez déjà le cadran : mettez Live à jour, retirez le cadran de la liste de la montre et ajoutez-le à nouveau.",
-    "pt-PT": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.139 · 680 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione-o de novo.",
-    "pt-BR": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.139 · 680 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se você já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione de novo.",
-    "bg": "Wear OS: първо инсталирайте или обновете Live Assistant (1.1.139 · 680 или по-нова) от този Store, след това инсталирайте циферблата. Без него съобщенията не се показват. Ако вече имате циферблата: обновете Live, премахнете го от циферблатите на часовника и го добавете отново.",
-    "tr": "Wear OS: önce bu Store'dan Live Assistant'ı (1.1.139 · 680 veya üstü) yükleyin ya da güncelleyin, sonra kadranı yükleyin. Yoksa mesajlar görünmez. Kadran zaten yüklüyse: Live'ı güncelleyin, kadranı saatteki listeden kaldırıp yeniden ekleyin.",
-    "de": "Wear OS: Installiere oder aktualisiere zuerst Live Assistant (1.1.139 · 680 oder neuer) aus diesem Store und dann das Zifferblatt. Ohne Live erscheinen die Nachrichten nicht. Wenn du das Zifferblatt schon hast: Live aktualisieren, das Zifferblatt aus der Liste der Uhr entfernen und neu hinzufügen.",
-    "ru": "Wear OS: сначала установите или обновите Live Assistant (1.1.139 · 680 или новее) из этого Store, затем установите циферблат. Без него сообщения не появляются. Если циферблат уже установлен: обновите Live, удалите циферблат из списка на часах и добавьте снова."
+    "it": "Wear OS: prima installa o aggiorna Live Assistant (1.1.140 · 681 o successivo) da questo Store, poi installa il quadrante. Senza, i messaggi non compaiono. Se il quadrante c'è già: aggiorna Live, toglilo dai quadranti dell'orologio e aggiungilo di nuovo.",
+    "en": "Wear OS: first install or update Live Assistant (1.1.140 · 681 or later) from this Store, then install the watch face. Without it, messages don't appear. If you already have the face: update Live, remove the face from the watch's list and add it again.",
+    "es": "Wear OS: primero instala o actualiza Live Assistant (1.1.140 · 681 o posterior) desde esta Store y después instala la esfera. Sin él, los mensajes no aparecen. Si ya tienes la esfera: actualiza Live, quítala de las esferas del reloj y añádela de nuevo.",
+    "fr": "Wear OS : installez ou mettez d'abord à jour Live Assistant (1.1.140 · 681 ou ultérieur) depuis ce Store, puis installez le cadran. Sans lui, les messages n'apparaissent pas. Si vous avez déjà le cadran : mettez Live à jour, retirez le cadran de la liste de la montre et ajoutez-le à nouveau.",
+    "pt-PT": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.140 · 681 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione-o de novo.",
+    "pt-BR": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.140 · 681 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se você já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione de novo.",
+    "bg": "Wear OS: първо инсталирайте или обновете Live Assistant (1.1.140 · 681 или по-нова) от този Store, след това инсталирайте циферблата. Без него съобщенията не се показват. Ако вече имате циферблата: обновете Live, премахнете го от циферблатите на часовника и го добавете отново.",
+    "tr": "Wear OS: önce bu Store'dan Live Assistant'ı (1.1.140 · 681 veya üstü) yükleyin ya da güncelleyin, sonra kadranı yükleyin. Yoksa mesajlar görünmez. Kadran zaten yüklüyse: Live'ı güncelleyin, kadranı saatteki listeden kaldırıp yeniden ekleyin.",
+    "de": "Wear OS: Installiere oder aktualisiere zuerst Live Assistant (1.1.140 · 681 oder neuer) aus diesem Store und dann das Zifferblatt. Ohne Live erscheinen die Nachrichten nicht. Wenn du das Zifferblatt schon hast: Live aktualisieren, das Zifferblatt aus der Liste der Uhr entfernen und neu hinzufügen.",
+    "ru": "Wear OS: сначала установите или обновите Live Assistant (1.1.140 · 681 или новее) из этого Store, затем установите циферблат. Без него сообщения не появляются. Если циферблат уже установлен: обновите Live, удалите циферблат из списка на часах и добавьте снова."
    },
    "sistemi": {
     "wear": {
      "file": "QuadranteJarWear.apk",
      "pkg": "it.gemini.quadrante.jar",
-     "versione": "0.0.1",
-     "codice": 1,
+     "versione": "0.0.2",
+     "codice": 2,
      "desc": {
       "it": "Il coperchio di una lattina (Wear OS 5 o successivo): ore sul foro, minuti sulla linguetta, in sei colori. Con un messaggio la lattina diventa verde per WhatsApp, azzurra per Telegram, grigio scuro per le altre app; il testo sta ad arco e scorre se è lungo, chi scrive è al centro. La foto del messaggio copre la linguetta, con l'ora piccola sopra. Un tocco apre la chat. Si installa accanto al Jar originale: tieni premuto il quadrante e scegli «Jar Messaggi». Versione di prova.",
       "en": "The lid of a can (Wear OS 5 or later): hours on the opening, minutes on the tab, in six colours. With a message the can turns green for WhatsApp, light blue for Telegram, dark grey for other apps; the text is curved and scrolls if long, the sender is in the middle. The message photo covers the tab, with a small time on top. Tap to open the chat. Long-press the watch face and pick «Jar Messages». Test version.",
@@ -754,6 +754,18 @@
       "tr": "Bir kutunun kapağı (Wear OS 5 veya üstü): saat açıklıkta, dakika halkada, altı renk. Mesaj gelince kutu WhatsApp için yeşil, Telegram için açık mavi, diğer uygulamalar için koyu gri olur; metin kavislidir ve uzunsa kayar, gönderen ortadadır. Mesajın fotoğrafı halkayı kaplar, üstünde küçük saat vardır. Dokununca sohbet açılır. Kadrana uzun basıp «Jar Mesajlar»ı seçin. Deneme sürümü.",
       "de": "Der Deckel einer Dose (Wear OS 5 oder neuer): Stunden an der Öffnung, Minuten an der Lasche, in sechs Farben. Bei einer Nachricht wird die Dose grün für WhatsApp, hellblau für Telegram, dunkelgrau für andere Apps; der Text ist gebogen und läuft, wenn er lang ist, der Absender steht in der Mitte. Das Foto der Nachricht verdeckt die Lasche, mit kleiner Uhrzeit darauf. Tippen öffnet den Chat. Zifferblatt lange drücken und „Jar Nachrichten“ wählen. Testversion.",
       "ru": "Крышка банки (Wear OS 5 или новее): часы на отверстии, минуты на язычке, шесть цветов. При сообщении банка становится зелёной для WhatsApp, голубой для Telegram и тёмно-серой для других приложений; текст идёт по дуге и прокручивается, если длинный, отправитель в центре. Фото из сообщения закрывает язычок, сверху маленькое время. Касание открывает чат. Удерживайте циферблат и выберите «Jar Сообщения». Тестовая версия."
+     },
+     "novita": {
+      "it": "Chi scrive scorre se il nome è lungo; il contorno della linguetta non passa più sulle lettere; con la foto spariscono i puntini attorno al bordo.",
+      "en": "Long sender names scroll; the tab outline no longer crosses the letters; no more stray dots around the photo.",
+      "es": "Los nombres largos se desplazan; el contorno de la anilla ya no cruza las letras; sin puntos sueltos alrededor de la foto.",
+      "fr": "Les noms longs défilent ; le contour de la languette ne traverse plus les lettres ; plus de points autour de la photo.",
+      "pt-PT": "Os nomes longos deslizam; o contorno da argola já não passa sobre as letras; sem pontos soltos à volta da foto.",
+      "pt-BR": "Os nomes longos rolam; o contorno do anel não passa mais sobre as letras; sem pontos soltos em volta da foto.",
+      "bg": "Дългите имена се движат; контурът на езичето вече не минава през буквите; без точки около снимката.",
+      "tr": "Uzun adlar kayıyor; halkanın çizgisi artık harflerin üzerinden geçmiyor; fotoğrafın çevresinde nokta kalmıyor.",
+      "de": "Lange Namen laufen durch; der Umriss der Lasche verläuft nicht mehr über die Buchstaben; keine Punkte mehr um das Foto.",
+      "ru": "Длинные имена прокручиваются; контур язычка больше не проходит по буквам; нет лишних точек вокруг фото."
      }
     }
    }
