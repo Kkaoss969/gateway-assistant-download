@@ -938,6 +938,44 @@
    "codice": 1200045
   },
   {
+   "id": "gateway",
+   "nome": "Gateway Assistant (prova)",
+   "pkg": "it.gemini.ponte",
+   "icona": "gateway.png",
+   "versione": "5.17",
+   "sistemi": {
+    "telefono": {
+     "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayAssistant.apk",
+     "versione": "5.17",
+     "codice": 429
+    }
+   },
+   "desc": {
+    "it": "Versione di prova di Gateway: si installa sopra quella che hai, senza perdere impostazioni e collegamenti.",
+    "en": "Test version of Gateway: it installs over the one you have, keeping your settings and links.",
+    "es": "Versión de prueba de Gateway: se instala sobre la que tienes, sin perder ajustes ni conexiones.",
+    "fr": "Version de test de Gateway : elle s'installe par-dessus la vôtre, sans perdre réglages ni liaisons.",
+    "pt-PT": "Versão de teste do Gateway: instala-se por cima da que tem, sem perder definições nem ligações.",
+    "pt-BR": "Versão de teste do Gateway: é instalada sobre a que você tem, sem perder configurações nem conexões.",
+    "bg": "Тестова версия на Gateway: инсталира се върху текущата, без да губите настройки и връзки.",
+    "tr": "Gateway'in test sürümü: mevcut sürümün üzerine kurulur, ayarlar ve bağlantılar kaybolmaz.",
+    "de": "Testversion von Gateway: Sie wird über die vorhandene installiert, Einstellungen und Verbindungen bleiben erhalten.",
+    "ru": "Тестовая версия Gateway: устанавливается поверх текущей, настройки и подключения сохраняются."
+   },
+   "novita": {
+    "it": "I vocali di WhatsApp si trascrivono sul telefono, senza chiavi Gemini o Groq. Il modello della tua lingua (circa 31 MB) si scarica da solo in Wi-Fi; se il telefono non ci riesce si usano le chiavi come prima. «Bluetooth Huawei» ora si chiama «Bluetooth orologio».",
+    "en": "WhatsApp voice messages are transcribed on the phone, without Gemini or Groq keys. The model for your language (about 31 MB) downloads by itself over Wi-Fi; if the phone can't do it, the keys are used as before. \"Huawei Bluetooth\" is now called \"Watch Bluetooth\".",
+    "es": "Los audios de WhatsApp se transcriben en el teléfono, sin claves de Gemini o Groq. El modelo de tu idioma (unos 31 MB) se descarga solo por Wi-Fi; si el teléfono no puede, se usan las claves como antes. El Bluetooth Huawei ahora se llama Bluetooth del reloj.",
+    "fr": "Les vocaux WhatsApp sont transcrits sur le téléphone, sans clés Gemini ou Groq. Le modèle de votre langue (environ 31 Mo) se télécharge tout seul en Wi-Fi ; si le téléphone n'y arrive pas, les clés servent comme avant. Le Bluetooth Huawei s'appelle maintenant Bluetooth de la montre.",
+    "pt-PT": "As mensagens de voz do WhatsApp são transcritas no telemóvel, sem chaves Gemini ou Groq. O modelo do seu idioma (cerca de 31 MB) é transferido sozinho por Wi-Fi; se o telemóvel não conseguir, usam-se as chaves como antes. O Bluetooth Huawei chama-se agora Bluetooth do relógio.",
+    "pt-BR": "Os áudios do WhatsApp são transcritos no celular, sem chaves Gemini ou Groq. O modelo do seu idioma (cerca de 31 MB) é baixado sozinho pelo Wi-Fi; se o celular não conseguir, as chaves são usadas como antes. O Bluetooth Huawei agora se chama Bluetooth do relógio.",
+    "bg": "Гласовите съобщения от WhatsApp се преписват на телефона, без ключове за Gemini или Groq. Моделът за вашия език (около 31 MB) се изтегля сам през Wi-Fi; ако телефонът не успее, се използват ключовете както преди. Bluetooth Huawei вече се казва Bluetooth на часовника.",
+    "tr": "WhatsApp sesli mesajları Gemini veya Groq anahtarı olmadan telefonda yazıya dökülür. Dilinizin modeli (yaklaşık 31 MB) Wi-Fi ile kendiliğinden iner; telefon yapamazsa eskisi gibi anahtarlar kullanılır. Huawei Bluetooth artık saat Bluetooth'u olarak adlandırılıyor.",
+    "de": "WhatsApp-Sprachnachrichten werden auf dem Handy transkribiert, ohne Gemini- oder Groq-Schlüssel. Das Modell für deine Sprache (etwa 31 MB) lädt sich im WLAN von selbst; klappt es auf dem Handy nicht, werden wie bisher die Schlüssel verwendet. Das Huawei-Bluetooth heißt jetzt Uhr-Bluetooth.",
+    "ru": "Голосовые сообщения WhatsApp расшифровываются на телефоне, без ключей Gemini или Groq. Модель для вашего языка (около 31 МБ) сама скачивается по Wi-Fi; если телефон не справится, используются ключи, как раньше. Bluetooth Huawei теперь называется Bluetooth часов."
+   }
+  },
+  {
    "id": "wristmirror",
    "nome": "WristMirror · Escosis",
    "pkg": "it.gemini.wristmirror",
