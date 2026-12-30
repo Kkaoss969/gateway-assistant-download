@@ -41,7 +41,7 @@
     },
     "amazfit": {
      "qr": true,
-     "versione": "1.3.108",
+     "versione": "1.3.109",
      "desc": {
       "it": "L'assistente vocale sull'orologio Amazfit (Zepp OS): domande con Gemini, casa, messaggi, sveglie del telefono e avvisi.",
       "en": "The voice assistant on the Amazfit watch (Zepp OS): questions with Gemini, home, messages, phone alarms and alerts.",
@@ -55,16 +55,16 @@
       "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."
      },
      "novita": {
-      "it": "Quando leggi o togli una notifica sul telefono, sparisce anche dal quadrante dell'orologio. Nella cronologia resta. Serve Gateway 5.15.",
-      "en": "When you read or dismiss a notification on the phone, it also disappears from the watch face. It stays in the history. Gateway 5.15 needed.",
-      "es": "Cuando lees o quitas una notificación en el teléfono, desaparece también de la esfera del reloj. En el historial se queda. Se necesita Gateway 5.15.",
-      "fr": "Quand vous lisez ou supprimez une notification sur le téléphone, elle disparaît aussi du cadran de la montre. Elle reste dans l'historique. Gateway 5.15 nécessaire.",
-      "pt-PT": "Quando lês ou removes uma notificação no telemóvel, ela desaparece também do mostrador do relógio. Fica no histórico. É preciso o Gateway 5.15.",
-      "pt-BR": "Quando você lê ou remove uma notificação no celular, ela também some do mostrador do relógio. No histórico ela continua. É preciso ter o Gateway 5.15.",
-      "bg": "Когато прочетете или премахнете известие на телефона, то изчезва и от циферблата на часовника. В историята остава. Нужен е Gateway 5.15.",
-      "tr": "Telefonda bir bildirimi okuduğunuzda veya kaldırdığınızda saat kadranından da kaybolur. Geçmişte kalır. Gateway 5.15 gerekir.",
-      "de": "Wenn du eine Benachrichtigung am Handy liest oder entfernst, verschwindet sie auch vom Zifferblatt der Uhr. Im Verlauf bleibt sie. Gateway 5.15 nötig.",
-      "ru": "Когда вы читаете или убираете уведомление на телефоне, оно исчезает и с циферблата часов. В истории оно остаётся. Нужен Gateway 5.15."
+      "it": "Sul quadrante l'avatar di chi scrive compare anche quando i messaggi più recenti li hai già letti sul telefono; se la rete è lenta, Live riprova a chiederlo.",
+      "en": "The sender's avatar now appears on the watch face even when you've already read the latest messages on the phone; if the network is slow, Live asks for it again.",
+      "es": "El avatar de quien escribe aparece en la esfera también cuando ya has leído los mensajes más recientes en el teléfono; si la red va lenta, Live vuelve a pedirlo.",
+      "fr": "L'avatar de l'expéditeur s'affiche sur le cadran même quand vous avez déjà lu les messages les plus récents sur le téléphone ; si le réseau est lent, Live le redemande.",
+      "pt-PT": "O avatar de quem escreve aparece no mostrador mesmo quando já leu as mensagens mais recentes no telemóvel; se a rede estiver lenta, o Live volta a pedi-lo.",
+      "pt-BR": "O avatar de quem escreve aparece no mostrador mesmo quando você já leu as mensagens mais recentes no celular; se a rede estiver lenta, o Live pede de novo.",
+      "bg": "Аватарът на подателя се показва на циферблата и когато вече сте прочели най-новите съобщения на телефона; ако мрежата е бавна, Live го иска отново.",
+      "tr": "En yeni mesajları telefonda okumuş olsanız bile gönderenin avatarı kadranda görünür; ağ yavaşsa Live yeniden ister.",
+      "de": "Der Avatar des Absenders erscheint auf dem Zifferblatt auch dann, wenn du die neuesten Nachrichten schon am Handy gelesen hast; bei langsamem Netz fragt Live erneut an.",
+      "ru": "Аватар отправителя появляется на циферблате, даже если самые новые сообщения вы уже прочитали на телефоне; при медленной сети Live запрашивает его повторно."
      }
     },
     "harmony": {
@@ -257,11 +257,11 @@
    "id": "anello",
    "nome": "Quadrante NextUp Arco",
    "icona": "arco-anteprima.png",
-   "versione": "0.0.15",
+   "versione": "0.0.16",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/anello/",
-     "versione": "0.0.15",
+     "versione": "0.0.16",
      "desc": {
       "it": "Come il quadrante Live · NextUp (ora, data, meteo, battito, passi, batteria, ora e meteo detti da Live), ma le notifiche corrono su due archi lungo il bordo in basso: fuori il messaggio, che scorre, dentro chi scrive, con la sua icona rotonda al centro. Anche con lo schermo sempre acceso. Versione di prova.",
       "en": "Like the Live · NextUp watch face (time, date, weather, heart rate, steps, battery, time and weather spoken by Live), but notifications run along two arcs at the bottom edge: the scrolling message outside, the sender inside, with their round icon in the middle. Also on the always-on display. Test version.",
@@ -405,11 +405,11 @@
    "id": "retrolcd",
    "nome": "Quadrante Retro LCD",
    "icona": "retrolcd-anteprima.png",
-   "versione": "0.0.16",
+   "versione": "0.0.17",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/lcd/",
-     "versione": "0.0.16",
+     "versione": "0.0.17",
      "desc": {
       "it": "Il quadrante LCD retrò di Antonio (fatto con Pujie) per Amazfit: cifre a segmenti con le cifre spente dietro, secondi, giorno e data, batteria, temperatura e tempo, passi con la barra dell'obiettivo. Le notifiche di NextUp, NextGram e Live compaiono sull'LCD al posto dei passi, con il messaggio che scorre. Versione di prova.",
       "en": "Antonio's retro LCD watch face (made with Pujie) for Amazfit: segment digits with the unlit digits behind, seconds, day and date, battery, temperature and weather, steps with the goal bar. Notifications from NextUp, NextGram and Live appear on the LCD in place of the steps, with the message scrolling. Test version.",
@@ -479,11 +479,11 @@
    "id": "natale",
    "nome": "Quadrante Natale",
    "icona": "natale-anteprima.png",
-   "versione": "0.0.5",
+   "versione": "0.0.6",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/natale/",
-     "versione": "0.0.5",
+     "versione": "0.0.6",
      "desc": {
       "it": "Quadrante di Natale per Amazfit: notte stellata con la neve che cade, ghirlanda con palline rosse e oro e un albero con le lucine che si accendono. Conto alla rovescia a Natale e a Capodanno, ora grande, data, meteo (tocca e Live te lo dice), passi, battito, batterie di orologio e telefono. Le notifiche di NextUp, NextGram e Live arrivano su un biglietto rosso e oro. Versione di prova.",
       "en": "Christmas watch face for Amazfit: a starry night with falling snow, a garland with red and gold baubles and a tree whose lights twinkle. Countdown to Christmas and New Year, big time, date, weather (tap and Live tells you), steps, heart rate, watch and phone battery. Notifications from NextUp, NextGram and Live arrive on a red and gold tag. Test version.",
@@ -613,7 +613,7 @@
    "id": "arancio",
    "nome": "Quadrante Arancio",
    "icona": "arancio-anteprima.png",
-   "versione": "0.0.15",
+   "versione": "0.0.16",
    "avviso": {
     "it": "Wear OS: prima installa o aggiorna Live Assistant (1.1.138 · 676 o successivo) da questo Store, poi installa il quadrante. Senza, i messaggi nel semicerchio non compaiono. Se il quadrante c'è già: aggiorna Live, toglilo dai quadranti dell'orologio e aggiungilo di nuovo.",
     "en": "Wear OS: first install or update Live Assistant (1.1.138 · 676 or later) from this Store, then install the watch face. Without it, messages don't appear in the half circle. If you already have the face: update Live, remove the face from the watch's list and add it again.",
@@ -629,7 +629,7 @@
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/arancio/",
-     "versione": "0.0.15",
+     "versione": "0.0.16",
      "desc": {
       "it": "Quadrante arancio per Amazfit, nello stile di un Garmin (grafica di strike76): data, alba, meteo con la temperatura e tramonto, distanza, PAI e batteria del telefono, ora grande con i minuti nel riquadro arancio, battito, passi, calorie, stress, SpO₂ e batteria. Le notifiche di NextUp, NextGram e Live arrivano nel semicerchio sotto l'ora, con l'avatar al centro delle cifre. Tocca l'ora o alba e tramonto e Live te li dice. Versione di prova.",
       "en": "Orange watch face for Amazfit in the style of a Garmin (artwork by strike76): date, sunrise, weather with temperature and sunset, distance, PAI and phone battery, big time with the minutes in the orange box, heart rate, steps, calories, stress, SpO₂ and battery. Notifications from NextUp, NextGram and Live appear in the half circle under the time, with the avatar in the middle of the digits. Tap the time or sunrise and sunset and Live tells you. Test version.",
@@ -668,7 +668,7 @@
    "id": "arancio-xl",
    "nome": "Quadrante Arancio Messaggi XL",
    "icona": "arancio-xl-anteprima.png",
-   "versione": "0.0.1",
+   "versione": "0.0.2",
    "tipo": "quadrante",
    "avviso": {
     "it": "Wear OS: prima installa o aggiorna Live Assistant (1.1.138 · 676 o successivo) da questo Store, poi installa il quadrante. Senza, i messaggi nel semicerchio non compaiono. Se il quadrante c'è già: aggiorna Live, toglilo dai quadranti dell'orologio e aggiungilo di nuovo.",
@@ -685,7 +685,7 @@
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/arancio-xl/",
-     "versione": "0.0.1",
+     "versione": "0.0.2",
      "desc": {
       "it": "La versione «Messaggi XL» del quadrante Arancio per Amazfit (grafica di strike76): l'ora è più in alto e il semicerchio delle notifiche di NextUp, NextGram e Live è più grande, con il nome e quattro righe di messaggio. Gli stessi dati dell'Arancio: data, alba, meteo e tramonto, distanza, PAI e batteria del telefono sotto l'ora, battito, passi, calorie, stress, SpO₂ e batteria. Si installa accanto all'Arancio. Versione di prova.",
       "en": "The «Messages XL» version of the Orange watch face for Amazfit (artwork by strike76): the time sits higher and the half circle for NextUp, NextGram and Live notifications is bigger, with the name and four lines of message. Same data as the Orange face: date, sunrise, weather and sunset, distance, PAI and phone battery under the time, heart rate, steps, calories, stress, SpO₂ and battery. It installs next to the Orange face. Test version.",
@@ -740,18 +740,18 @@
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/jar/",
-     "versione": "0.0.1",
+     "versione": "0.0.2",
      "desc": {
-      "it": "Il coperchio di una lattina: ore sul foro, minuti sulla linguetta. Con un messaggio di NextUp, NextGram o Live la lattina diventa verde per WhatsApp, azzurra per Telegram, grigio scuro per le altre app; il testo sta ad arco in alto e scorre se è lungo, chi scrive è in basso, avatar o foto al centro. Un tocco apre la chat; senza messaggi, tocca il centro e Live dice l'ora. Prima prova: per ora solo T-Rex 3 Pro 48 mm e Balance 3 Titanium.",
-      "en": "The lid of a can: hours on the opening, minutes on the tab. With a message from NextUp, NextGram or Live the can turns green for WhatsApp, light blue for Telegram, dark grey for other apps; the text is curved at the top and scrolls if long, the sender is at the bottom, avatar or photo in the middle. Tap to open the chat; with no messages, tap the centre and Live tells the time. First test: only T-Rex 3 Pro 48 mm and Balance 3 Titanium for now.",
-      "es": "La tapa de una lata: horas en la abertura, minutos en la anilla. Con un mensaje de NextUp, NextGram o Live la lata se vuelve verde para WhatsApp, celeste para Telegram y gris oscuro para otras apps; el texto va en arco arriba y se desplaza si es largo, quien escribe está abajo y el avatar o la foto en el centro. Un toque abre el chat; sin mensajes, toca el centro y Live dice la hora. Primera prueba: por ahora solo T-Rex 3 Pro 48 mm y Balance 3 Titanium.",
-      "fr": "Le couvercle d'une canette : heures sur l'ouverture, minutes sur la languette. Avec un message de NextUp, NextGram ou Live, la canette devient verte pour WhatsApp, bleu clair pour Telegram, gris foncé pour les autres apps ; le texte est en arc en haut et défile s'il est long, l'expéditeur est en bas, l'avatar ou la photo au centre. Un appui ouvre la discussion ; sans message, touchez le centre et Live dit l'heure. Premier essai : pour l'instant seulement T-Rex 3 Pro 48 mm et Balance 3 Titanium.",
-      "pt-PT": "A tampa de uma lata: horas na abertura, minutos na argola. Com uma mensagem do NextUp, NextGram ou Live a lata fica verde para o WhatsApp, azul-clara para o Telegram e cinzento-escura para as outras apps; o texto fica em arco em cima e desliza se for longo, quem escreve está em baixo e o avatar ou a foto ao centro. Um toque abre a conversa; sem mensagens, toque no centro e o Live diz as horas. Primeiro teste: por agora só T-Rex 3 Pro 48 mm e Balance 3 Titanium.",
-      "pt-BR": "A tampa de uma lata: horas na abertura, minutos no anel. Com uma mensagem do NextUp, NextGram ou Live a lata fica verde para o WhatsApp, azul-clara para o Telegram e cinza-escura para os outros apps; o texto fica em arco em cima e rola se for longo, quem escreve fica embaixo e o avatar ou a foto no centro. Um toque abre a conversa; sem mensagens, toque no centro e o Live diz a hora. Primeiro teste: por enquanto só T-Rex 3 Pro 48 mm e Balance 3 Titanium.",
-      "bg": "Капакът на кутийка: часовете са на отвора, минутите на езичето. При съобщение от NextUp, NextGram или Live кутийката става зелена за WhatsApp, светлосиня за Telegram и тъмносива за другите приложения; текстът е в дъга горе и се движи, ако е дълъг, подателят е долу, а аватарът или снимката в средата. Докосване отваря чата; без съобщения докоснете центъра и Live казва часа. Първи тест: засега само T-Rex 3 Pro 48 mm и Balance 3 Titanium.",
-      "tr": "Bir kutunun kapağı: saat delikte, dakika halkada. NextUp, NextGram veya Live'dan mesaj gelince kutu WhatsApp için yeşil, Telegram için açık mavi, diğer uygulamalar için koyu gri olur; metin üstte yay şeklindedir ve uzunsa kayar, gönderen altta, avatar veya fotoğraf ortadadır. Dokununca sohbet açılır; mesaj yokken ortaya dokunun, Live saati söyler. İlk deneme: şimdilik yalnızca T-Rex 3 Pro 48 mm ve Balance 3 Titanium.",
-      "de": "Der Deckel einer Dose: Stunden auf der Öffnung, Minuten auf der Lasche. Bei einer Nachricht von NextUp, NextGram oder Live wird die Dose grün für WhatsApp, hellblau für Telegram und dunkelgrau für andere Apps; der Text steht oben im Bogen und läuft, wenn er lang ist, der Absender steht unten, Avatar oder Foto in der Mitte. Tippen öffnet den Chat; ohne Nachrichten auf die Mitte tippen, dann sagt Live die Uhrzeit. Erster Test: vorerst nur T-Rex 3 Pro 48 mm und Balance 3 Titanium.",
-      "ru": "Крышка банки: часы на отверстии, минуты на язычке. При сообщении из NextUp, NextGram или Live банка становится зелёной для WhatsApp, голубой для Telegram и тёмно-серой для других приложений; текст идёт дугой сверху и прокручивается, если он длинный, отправитель внизу, аватар или фото в центре. Касание открывает чат; без сообщений коснитесь центра, и Live скажет время. Первый тест: пока только T-Rex 3 Pro 48 mm и Balance 3 Titanium."
+      "it": "Il coperchio di una lattina: ore sul foro, minuti sulla linguetta. Con un messaggio di NextUp, NextGram o Live la lattina diventa verde per WhatsApp, azzurra per Telegram, grigio scuro per le altre app; il testo sta ad arco in alto e scorre se è lungo, chi scrive è in basso, avatar o foto al centro. Un tocco apre la chat; senza messaggi, tocca il centro e Live dice l'ora. Orologi tondi. Versione di prova.",
+      "en": "The lid of a can: hours on the opening, minutes on the tab. With a message from NextUp, NextGram or Live the can turns green for WhatsApp, light blue for Telegram, dark grey for other apps; the text is curved at the top and scrolls if long, the sender is at the bottom, avatar or photo in the middle. Tap to open the chat; with no messages, tap the centre and Live tells the time. Round watches. Test version.",
+      "es": "La tapa de una lata: horas en la abertura, minutos en la anilla. Con un mensaje de NextUp, NextGram o Live la lata se vuelve verde para WhatsApp, celeste para Telegram y gris oscuro para otras apps; el texto va en arco arriba y se desplaza si es largo, quien escribe está abajo y el avatar o la foto en el centro. Un toque abre el chat; sin mensajes, toca el centro y Live dice la hora. Relojes redondos. Versión de prueba.",
+      "fr": "Le couvercle d'une canette : heures sur l'ouverture, minutes sur la languette. Avec un message de NextUp, NextGram ou Live, la canette devient verte pour WhatsApp, bleu clair pour Telegram, gris foncé pour les autres apps ; le texte est en arc en haut et défile s'il est long, l'expéditeur est en bas, l'avatar ou la photo au centre. Un appui ouvre la discussion ; sans message, touchez le centre et Live dit l'heure. Montres rondes. Version de test.",
+      "pt-PT": "A tampa de uma lata: horas na abertura, minutos na argola. Com uma mensagem do NextUp, NextGram ou Live a lata fica verde para o WhatsApp, azul-clara para o Telegram e cinzento-escura para as outras apps; o texto fica em arco em cima e desliza se for longo, quem escreve está em baixo e o avatar ou a foto ao centro. Um toque abre a conversa; sem mensagens, toque no centro e o Live diz as horas. Relógios redondos. Versão de teste.",
+      "pt-BR": "A tampa de uma lata: horas na abertura, minutos no anel. Com uma mensagem do NextUp, NextGram ou Live a lata fica verde para o WhatsApp, azul-clara para o Telegram e cinza-escura para os outros apps; o texto fica em arco em cima e rola se for longo, quem escreve fica embaixo e o avatar ou a foto no centro. Um toque abre a conversa; sem mensagens, toque no centro e o Live diz a hora. Relógios redondos. Versão de teste.",
+      "bg": "Капакът на кутийка: часовете са на отвора, минутите на езичето. При съобщение от NextUp, NextGram или Live кутийката става зелена за WhatsApp, светлосиня за Telegram и тъмносива за другите приложения; текстът е в дъга горе и се движи, ако е дълъг, подателят е долу, а аватарът или снимката в средата. Докосване отваря чата; без съобщения докоснете центъра и Live казва часа. Кръгли часовници. Тестова версия.",
+      "tr": "Bir kutunun kapağı: saat delikte, dakika halkada. NextUp, NextGram veya Live'dan mesaj gelince kutu WhatsApp için yeşil, Telegram için açık mavi, diğer uygulamalar için koyu gri olur; metin üstte yay şeklindedir ve uzunsa kayar, gönderen altta, avatar veya fotoğraf ortadadır. Dokununca sohbet açılır; mesaj yokken ortaya dokunun, Live saati söyler. Yuvarlak saatler. Deneme sürümü.",
+      "de": "Der Deckel einer Dose: Stunden auf der Öffnung, Minuten auf der Lasche. Bei einer Nachricht von NextUp, NextGram oder Live wird die Dose grün für WhatsApp, hellblau für Telegram und dunkelgrau für andere Apps; der Text steht oben im Bogen und läuft, wenn er lang ist, der Absender steht unten, Avatar oder Foto in der Mitte. Tippen öffnet den Chat; ohne Nachrichten auf die Mitte tippen, dann sagt Live die Uhrzeit. Runde Uhren. Testversion.",
+      "ru": "Крышка банки: часы на отверстии, минуты на язычке. При сообщении из NextUp, NextGram или Live банка становится зелёной для WhatsApp, голубой для Telegram и тёмно-серой для других приложений; текст идёт дугой сверху и прокручивается, если он длинный, отправитель внизу, аватар или фото в центре. Касание открывает чат; без сообщений коснитесь центра, и Live скажет время. Круглые часы. Тестовая версия."
      }
     },
     "wear": {
