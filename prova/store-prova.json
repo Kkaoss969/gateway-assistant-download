@@ -41,7 +41,7 @@
     },
     "amazfit": {
      "qr": true,
-     "versione": "1.3.109",
+     "versione": "1.3.110",
      "desc": {
       "it": "L'assistente vocale sull'orologio Amazfit (Zepp OS): domande con Gemini, casa, messaggi, sveglie del telefono e avvisi.",
       "en": "The voice assistant on the Amazfit watch (Zepp OS): questions with Gemini, home, messages, phone alarms and alerts.",
@@ -55,16 +55,16 @@
       "ru": "Голосовой ассистент на часах Amazfit (Zepp OS): вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения."
      },
      "novita": {
-      "it": "Sul quadrante l'avatar di chi scrive compare anche quando i messaggi più recenti li hai già letti sul telefono; se la rete è lenta, Live riprova a chiederlo.",
-      "en": "The sender's avatar now appears on the watch face even when you've already read the latest messages on the phone; if the network is slow, Live asks for it again.",
-      "es": "El avatar de quien escribe aparece en la esfera también cuando ya has leído los mensajes más recientes en el teléfono; si la red va lenta, Live vuelve a pedirlo.",
-      "fr": "L'avatar de l'expéditeur s'affiche sur le cadran même quand vous avez déjà lu les messages les plus récents sur le téléphone ; si le réseau est lent, Live le redemande.",
-      "pt-PT": "O avatar de quem escreve aparece no mostrador mesmo quando já leu as mensagens mais recentes no telemóvel; se a rede estiver lenta, o Live volta a pedi-lo.",
-      "pt-BR": "O avatar de quem escreve aparece no mostrador mesmo quando você já leu as mensagens mais recentes no celular; se a rede estiver lenta, o Live pede de novo.",
-      "bg": "Аватарът на подателя се показва на циферблата и когато вече сте прочели най-новите съобщения на телефона; ако мрежата е бавна, Live го иска отново.",
-      "tr": "En yeni mesajları telefonda okumuş olsanız bile gönderenin avatarı kadranda görünür; ağ yavaşsa Live yeniden ister.",
-      "de": "Der Avatar des Absenders erscheint auf dem Zifferblatt auch dann, wenn du die neuesten Nachrichten schon am Handy gelesen hast; bei langsamem Netz fragt Live erneut an.",
-      "ru": "Аватар отправителя появляется на циферблате, даже если самые новые сообщения вы уже прочитали на телефоне; при медленной сети Live запрашивает его повторно."
+      "it": "I quadranti Quaderno e Lavagna mostrano la prossima sveglia del telefono. Le notifiche sul quadrante ripartono da sole se il controllo in sottofondo si ferma.",
+      "en": "The Notebook and Blackboard watch faces show the phone's next alarm. Watch face notifications restart by themselves if the background check stops.",
+      "es": "Las esferas Cuaderno y Pizarra muestran la próxima alarma del teléfono. Las notificaciones de la esfera se reanudan solas si el control en segundo plano se detiene.",
+      "fr": "Les cadrans Cahier et Tableau noir affichent la prochaine alarme du téléphone. Les notifications du cadran reprennent d'elles-mêmes si le contrôle en arrière-plan s'arrête.",
+      "pt-PT": "Os mostradores Caderno e Quadro de giz mostram o próximo alarme do telemóvel. As notificações no mostrador recomeçam sozinhas se o controlo em segundo plano parar.",
+      "pt-BR": "Os mostradores Caderno e Lousa mostram o próximo alarme do celular. As notificações no mostrador voltam sozinhas se a verificação em segundo plano parar.",
+      "bg": "Циферблатите Тетрадка и Черна дъска показват следващата аларма на телефона. Известията на циферблата се възобновяват сами, ако проверката във фонов режим спре.",
+      "tr": "Defter ve Kara tahta kadranları telefonun sıradaki alarmını gösterir. Arka plandaki denetim durursa kadrandaki bildirimler kendiliğinden yeniden başlar.",
+      "de": "Die Zifferblätter Notizheft und Tafel zeigen den nächsten Wecker des Handys. Die Benachrichtigungen auf dem Zifferblatt starten von selbst neu, wenn die Prüfung im Hintergrund stoppt.",
+      "ru": "Циферблаты «Тетрадь» и «Школьная доска» показывают ближайший будильник телефона. Уведомления на циферблате возобновляются сами, если фоновая проверка остановилась."
      }
     },
     "harmony": {
@@ -133,7 +133,7 @@
     "wear": "NextUp.apk",
     "amazfit": {
      "qr": "prova/nextup-amazfit/",
-     "versione": "0.0.37",
+     "versione": "0.0.38",
      "desc": {
       "it": "WhatsApp sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal WhatsApp diretto di Gateway sul telefono, senza un altro dispositivo collegato.",
       "en": "WhatsApp on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct WhatsApp on the phone, with no extra linked device.",
@@ -147,16 +147,16 @@
       "ru": "WhatsApp на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой WhatsApp Gateway на телефоне, без дополнительного связанного устройства."
      },
      "novita": {
-      "it": "Chat letta sul telefono: l'avviso sparisce anche dall'orologio, dal quadrante e dalle notifiche. Serve Gateway 5.14.",
-      "en": "Chat read on the phone: the alert also disappears from the watch, the watch face and the notifications. Gateway 5.14 needed.",
-      "es": "Chat leído en el teléfono: el aviso desaparece también del reloj, de la esfera y de las notificaciones. Se necesita Gateway 5.14.",
-      "fr": "Discussion lue sur le téléphone : l'alerte disparaît aussi de la montre, du cadran et des notifications. Gateway 5.14 nécessaire.",
-      "pt-PT": "Conversa lida no telemóvel: o aviso desaparece também do relógio, do mostrador e das notificações. É preciso o Gateway 5.14.",
-      "pt-BR": "Conversa lida no celular: o aviso também some do relógio, do mostrador e das notificações. É preciso o Gateway 5.14.",
-      "bg": "Чат, прочетен на телефона: известието изчезва и от часовника, циферблата и известията. Нужен е Gateway 5.14.",
-      "tr": "Telefonda okunan sohbet: uyarı saatten, saat yüzünden ve bildirimlerden de kaybolur. Gateway 5.14 gerekir.",
-      "de": "Chat am Handy gelesen: Der Hinweis verschwindet auch von der Uhr, vom Zifferblatt und aus den Benachrichtigungen. Gateway 5.14 nötig.",
-      "ru": "Чат прочитан на телефоне: уведомление исчезает и с часов, и с циферблата, и из списка уведомлений. Нужен Gateway 5.14."
+      "it": "Gli avvisi ripartono da soli se il controllo in sottofondo si ferma. Sul quadrante non spariscono più i messaggi non ancora letti quando l'app si chiude da sola.",
+      "en": "Alerts restart by themselves if the background check stops. Unread messages no longer disappear from the watch face when the app closes on its own.",
+      "es": "Los avisos se reanudan solos si el control en segundo plano se detiene. Los mensajes sin leer ya no desaparecen de la esfera cuando la app se cierra sola.",
+      "fr": "Les alertes reprennent d'elles-mêmes si le contrôle en arrière-plan s'arrête. Les messages non lus ne disparaissent plus du cadran quand l'app se ferme toute seule.",
+      "pt-PT": "Os avisos recomeçam sozinhos se o controlo em segundo plano parar. As mensagens por ler já não desaparecem do mostrador quando a app se fecha sozinha.",
+      "pt-BR": "Os avisos voltam sozinhos se a verificação em segundo plano parar. As mensagens não lidas não somem mais do mostrador quando o app se fecha sozinho.",
+      "bg": "Известията се възобновяват сами, ако проверката във фонов режим спре. Непрочетените съобщения вече не изчезват от циферблата, когато приложението се затвори само.",
+      "tr": "Arka plandaki denetim durursa uyarılar kendiliğinden yeniden başlar. Uygulama kendi kendine kapandığında okunmamış mesajlar artık kadrandan kaybolmaz.",
+      "de": "Hinweise starten von selbst neu, wenn die Prüfung im Hintergrund stoppt. Ungelesene Nachrichten verschwinden nicht mehr vom Zifferblatt, wenn sich die App von selbst schließt.",
+      "ru": "Оповещения возобновляются сами, если фоновая проверка остановилась. Непрочитанные сообщения больше не исчезают с циферблата, когда приложение закрывается само."
      }
     }
    },
@@ -964,7 +964,7 @@
     "wear": "NextGram.apk",
     "amazfit": {
      "qr": "prova/nextgram-amazfit/",
-     "versione": "0.0.43",
+     "versione": "0.0.44",
      "desc": {
       "it": "Telegram sull'orologio Amazfit (Zepp OS): chat e messaggi passano dal Telegram diretto di Gateway sul telefono. Prima versione di prova.",
       "en": "Telegram on the Amazfit watch (Zepp OS): chats and messages go through Gateway's direct Telegram on the phone. First test version.",
@@ -978,16 +978,16 @@
       "ru": "Telegram на часах Amazfit (Zepp OS): чаты и сообщения идут через прямой Telegram Gateway на телефоне. Первая тестовая версия."
      },
      "novita": {
-      "it": "Chat letta sul telefono: l'avviso sparisce anche dall'orologio, dal quadrante e dalle notifiche. Serve Gateway 5.14.",
-      "en": "Chat read on the phone: the alert also disappears from the watch, the watch face and the notifications. Gateway 5.14 needed.",
-      "es": "Chat leído en el teléfono: el aviso desaparece también del reloj, de la esfera y de las notificaciones. Se necesita Gateway 5.14.",
-      "fr": "Discussion lue sur le téléphone : l'alerte disparaît aussi de la montre, du cadran et des notifications. Gateway 5.14 nécessaire.",
-      "pt-PT": "Conversa lida no telemóvel: o aviso desaparece também do relógio, do mostrador e das notificações. É preciso o Gateway 5.14.",
-      "pt-BR": "Conversa lida no celular: o aviso também some do relógio, do mostrador e das notificações. É preciso o Gateway 5.14.",
-      "bg": "Чат, прочетен на телефона: известието изчезва и от часовника, циферблата и известията. Нужен е Gateway 5.14.",
-      "tr": "Telefonda okunan sohbet: uyarı saatten, saat yüzünden ve bildirimlerden de kaybolur. Gateway 5.14 gerekir.",
-      "de": "Chat am Handy gelesen: Der Hinweis verschwindet auch von der Uhr, vom Zifferblatt und aus den Benachrichtigungen. Gateway 5.14 nötig.",
-      "ru": "Чат прочитан на телефоне: уведомление исчезает и с часов, и с циферблата, и из списка уведомлений. Нужен Gateway 5.14."
+      "it": "Gli avvisi ripartono da soli se il controllo in sottofondo si ferma. Sul quadrante non spariscono più i messaggi non ancora letti quando l'app si chiude da sola.",
+      "en": "Alerts restart by themselves if the background check stops. Unread messages no longer disappear from the watch face when the app closes on its own.",
+      "es": "Los avisos se reanudan solos si el control en segundo plano se detiene. Los mensajes sin leer ya no desaparecen de la esfera cuando la app se cierra sola.",
+      "fr": "Les alertes reprennent d'elles-mêmes si le contrôle en arrière-plan s'arrête. Les messages non lus ne disparaissent plus du cadran quand l'app se ferme toute seule.",
+      "pt-PT": "Os avisos recomeçam sozinhos se o controlo em segundo plano parar. As mensagens por ler já não desaparecem do mostrador quando a app se fecha sozinha.",
+      "pt-BR": "Os avisos voltam sozinhos se a verificação em segundo plano parar. As mensagens não lidas não somem mais do mostrador quando o app se fecha sozinho.",
+      "bg": "Известията се възобновяват сами, ако проверката във фонов режим спре. Непрочетените съобщения вече не изчезват от циферблата, когато приложението се затвори само.",
+      "tr": "Arka plandaki denetim durursa uyarılar kendiliğinden yeniden başlar. Uygulama kendi kendine kapandığında okunmamış mesajlar artık kadrandan kaybolmaz.",
+      "de": "Hinweise starten von selbst neu, wenn die Prüfung im Hintergrund stoppt. Ungelesene Nachrichten verschwinden nicht mehr vom Zifferblatt, wenn sich die App von selbst schließt.",
+      "ru": "Оповещения возобновляются сами, если фоновая проверка остановилась. Непрочитанные сообщения больше не исчезают с циферблата, когда приложение закрывается само."
      }
     }
    },
