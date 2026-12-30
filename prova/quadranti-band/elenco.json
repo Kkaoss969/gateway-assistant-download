@@ -73,6 +73,60 @@
    }
   },
   {
+   "nome": "Lavagna a colori",
+   "file": "Lavagna-colori.bin",
+   "anteprima": "Lavagna-colori.png",
+   "sha256": "70685eb40845fffc97fc8f8a1146ee0f3eeefb70765232234d929c3373a2b987",
+   "desc": {
+    "it": "Lavagna nera e gessetti colorati. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
+    "en": "Blackboard and coloured chalk. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
+    "es": "Pizarra negra y tizas de colores. Alarma, pasos, distancia, calorías, tiempo, pulso, batería, y linterna, música y ajustes al toque.",
+    "fr": "Tableau noir et craies de couleur. Alarme, pas, distance, calories, météo, fréquence cardiaque, batterie, et lampe, musique et réglages à toucher.",
+    "pt-PT": "Quadro preto e giz colorido. Alarme, passos, distância, calorias, tempo, ritmo cardíaco, bateria, e lanterna, música e definições ao toque.",
+    "pt-BR": "Lousa preta e giz colorido. Alarme, passos, distância, calorias, clima, batimentos, bateria, e lanterna, música e configurações ao toque.",
+    "bg": "Черна дъска и цветни тебешири. Аларма, крачки, разстояние, калории, време, пулс, батерия, и фенерче, музика и настройки с докосване.",
+    "tr": "Kara tahta ve renkli tebeşirler. Alarm, adım, mesafe, kalori, hava durumu, nabız, pil; dokununca fener, müzik ve ayarlar.",
+    "de": "Schwarze Tafel und bunte Kreide. Wecker, Schritte, Distanz, Kalorien, Wetter, Puls, Akku sowie Taschenlampe, Musik und Einstellungen zum Antippen.",
+    "ru": "Чёрная доска и цветные мелки. Будильник, шаги, расстояние, калории, погода, пульс, заряд, а также фонарик, музыка и настройки по касанию."
+   }
+  },
+  {
+   "nome": "Lavagna verde",
+   "file": "Lavagna-verde.bin",
+   "anteprima": "Lavagna-verde.png",
+   "sha256": "4b199d6c844a3b8f1e11b4332fd608b16a26fce06e2c707932f4b880b1f5c8d7",
+   "desc": {
+    "it": "Lavagna verde di scuola e gesso bianco. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
+    "en": "Green school chalkboard and white chalk. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
+    "es": "Pizarra verde de escuela y tiza blanca. Alarma, pasos, distancia, calorías, tiempo, pulso, batería, y linterna, música y ajustes al toque.",
+    "fr": "Tableau vert d'école et craie blanche. Alarme, pas, distance, calories, météo, fréquence cardiaque, batterie, et lampe, musique et réglages à toucher.",
+    "pt-PT": "Quadro verde de escola e giz branco. Alarme, passos, distância, calorias, tempo, ritmo cardíaco, bateria, e lanterna, música e definições ao toque.",
+    "pt-BR": "Lousa verde de escola e giz branco. Alarme, passos, distância, calorias, clima, batimentos, bateria, e lanterna, música e configurações ao toque.",
+    "bg": "Зелена училищна дъска и бял тебешир. Аларма, крачки, разстояние, калории, време, пулс, батерия, и фенерче, музика и настройки с докосване.",
+    "tr": "Yeşil okul tahtası ve beyaz tebeşir. Alarm, adım, mesafe, kalori, hava durumu, nabız, pil; dokununca fener, müzik ve ayarlar.",
+    "de": "Grüne Schultafel und weiße Kreide. Wecker, Schritte, Distanz, Kalorien, Wetter, Puls, Akku sowie Taschenlampe, Musik und Einstellungen zum Antippen.",
+    "ru": "Зелёная школьная доска и белый мел. Будильник, шаги, расстояние, калории, погода, пульс, заряд, а также фонарик, музыка и настройки по касанию."
+   }
+  },
+  {
+   "nome": "Lavagna verde a colori",
+   "file": "Lavagna-verde-colori.bin",
+   "anteprima": "Lavagna-verde-colori.png",
+   "sha256": "3ee037c0f38d048e8e833117c210d3f4b16b00643e758921e135768bff75d76e",
+   "desc": {
+    "it": "Lavagna verde di scuola e gessetti colorati. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
+    "en": "Green school chalkboard and coloured chalk. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
+    "es": "Pizarra verde de escuela y tizas de colores. Alarma, pasos, distancia, calorías, tiempo, pulso, batería, y linterna, música y ajustes al toque.",
+    "fr": "Tableau vert d'école et craies de couleur. Alarme, pas, distance, calories, météo, fréquence cardiaque, batterie, et lampe, musique et réglages à toucher.",
+    "pt-PT": "Quadro verde de escola e giz colorido. Alarme, passos, distância, calorias, tempo, ritmo cardíaco, bateria, e lanterna, música e definições ao toque.",
+    "pt-BR": "Lousa verde de escola e giz colorido. Alarme, passos, distância, calorias, clima, batimentos, bateria, e lanterna, música e configurações ao toque.",
+    "bg": "Зелена училищна дъска и цветни тебешири. Аларма, крачки, разстояние, калории, време, пулс, батерия, и фенерче, музика и настройки с докосване.",
+    "tr": "Yeşil okul tahtası ve renkli tebeşirler. Alarm, adım, mesafe, kalori, hava durumu, nabız, pil; dokununca fener, müzik ve ayarlar.",
+    "de": "Grüne Schultafel und bunte Kreide. Wecker, Schritte, Distanz, Kalorien, Wetter, Puls, Akku sowie Taschenlampe, Musik und Einstellungen zum Antippen.",
+    "ru": "Зелёная школьная доска и цветные мелки. Будильник, шаги, расстояние, калории, погода, пульс, заряд, а также фонарик, музыка и настройки по касанию."
+   }
+  },
+  {
    "nome": "Vetta",
    "file": "Vetta.bin",
    "anteprima": "Vetta.png",
