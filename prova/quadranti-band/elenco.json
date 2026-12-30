@@ -4,7 +4,7 @@
    "nome": "Quaderno",
    "file": "Quaderno.bin",
    "anteprima": "Quaderno.png",
-   "sha256": "ce16ec17ccdfc85fd4b5f4cd75e6a80629632a7bcdde891045c4c503d73f2218",
+   "sha256": "8052d0db54bd5c9e2f61f4d8a8dede35a9d405532eace360cc55351a2c7919b2",
    "desc": {
     "it": "Foglio a righe e penna blu. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
     "en": "Ruled paper and blue pen. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
@@ -22,7 +22,7 @@
    "nome": "Quaderno multicolor",
    "file": "Quaderno-multicolor.bin",
    "anteprima": "Quaderno-multicolor.png",
-   "sha256": "ef76cf40701ecdb6f75c6ab2e781eb0ee6ebc56fc301d6485fb04c075e03ff14",
+   "sha256": "45a780e8e30a0cd58a5b57df49ce5b8c5276162f8a26a62b2386013cadd7204e",
    "desc": {
     "it": "Foglio bianco, penne ed evidenziatori colorati. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
     "en": "White paper, coloured pens and highlighters. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
@@ -40,7 +40,7 @@
    "nome": "Quaderno nero multicolor",
    "file": "Quaderno-nero.bin",
    "anteprima": "Quaderno-nero.png",
-   "sha256": "090e9eb9bf213a1b660e06336a5003f6874dfcd6571b469c5c9f06998a4969a7",
+   "sha256": "e0d4b56b910c7cd156519cf76172c9110832bcce30ee31d7d74b1ad8eb174c33",
    "desc": {
     "it": "Foglio nero, penne ed evidenziatori colorati. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
     "en": "Black paper, coloured pens and highlighters. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
