@@ -53,6 +53,132 @@
     "de": "Schwarzes Papier, bunte Stifte und Textmarker. Wecker, Schritte, Distanz, Kalorien, Wetter, Puls, Akku sowie Taschenlampe, Musik und Einstellungen zum Antippen.",
     "ru": "Чёрный лист, цветные ручки и маркеры. Будильник, шаги, расстояние, калории, погода, пульс, заряд, а также фонарик, музыка и настройки по касанию."
    }
+  },
+  {
+   "nome": "Vetta",
+   "file": "Vetta.bin",
+   "anteprima": "Vetta.png",
+   "sha256": "8f5cff2282e8ab6b3777793fb4f71fa75d98fc5f799bdab32a95d4a88c57c58b",
+   "desc": {
+    "it": "L'ora tramonta dietro le montagne: più cammini, più l'escursionista sale verso la bandiera. La luna è la batteria. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
+    "en": "The time sets behind the mountains: the more you walk, the higher the hiker climbs towards the flag. The moon is the battery. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
+    "es": "La hora se pone tras las montañas: cuanto más andas, más sube el excursionista hacia la bandera. La luna es la batería. Fecha, alarma, pasos, pulso, batería, tiempo y linterna al toque.",
+    "fr": "L'heure se couche derrière les montagnes : plus vous marchez, plus le randonneur monte vers le drapeau. La lune, c'est la batterie. Date, alarme, pas, fréquence cardiaque, batterie, météo et lampe à toucher.",
+    "pt-PT": "A hora põe-se atrás das montanhas: quanto mais anda, mais o caminhante sobe até à bandeira. A lua é a bateria. Data, alarme, passos, ritmo cardíaco, bateria, tempo e lanterna ao toque.",
+    "pt-BR": "A hora se põe atrás das montanhas: quanto mais você anda, mais o caminhante sobe até a bandeira. A lua é a bateria. Data, alarme, passos, batimentos, bateria, clima e lanterna ao toque.",
+    "bg": "Часът залязва зад планините: колкото повече вървиш, толкова по-високо се изкачва туристът към знамето. Луната е батерията. Дата, аларма, крачки, пулс, батерия, време и фенерче с докосване.",
+    "tr": "Saat dağların ardında batıyor: yürüdükçe dağcı bayrağa doğru tırmanır. Ay, pili gösterir. Tarih, alarm, adım, nabız, pil, hava durumu ve dokununca fener.",
+    "de": "Die Uhrzeit geht hinter den Bergen unter: Je mehr du gehst, desto höher steigt der Wanderer zur Fahne. Der Mond ist der Akku. Datum, Wecker, Schritte, Puls, Akku, Wetter und Taschenlampe zum Antippen.",
+    "ru": "Время садится за горы: чем больше ходишь, тем выше турист поднимается к флагу. Луна показывает заряд. Дата, будильник, шаги, пульс, заряд, погода и фонарик по касанию."
+   }
+  },
+  {
+   "nome": "Abisso",
+   "file": "Abisso.bin",
+   "anteprima": "Abisso.png",
+   "sha256": "b107aed3757edfc5b407e70a5100a6698bfd6210fb132fb1cddb955e1f74f370",
+   "desc": {
+    "it": "Più cammini, più il batiscafo scende verso il fondo. I dati stanno nelle bolle, la batteria nella luce della rana pescatrice. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
+    "en": "The more you walk, the deeper the submarine dives. Data float in the bubbles, the battery is the anglerfish's light. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
+    "es": "Cuanto más andas, más baja el batiscafo. Los datos están en las burbujas y la batería en la luz del rape. Fecha, alarma, pasos, pulso, batería, tiempo y linterna al toque.",
+    "fr": "Plus vous marchez, plus le sous-marin descend. Les données sont dans les bulles, la batterie dans la lumière de la baudroie. Date, alarme, pas, fréquence cardiaque, batterie, météo et lampe à toucher.",
+    "pt-PT": "Quanto mais anda, mais o batiscafo desce. Os dados estão nas bolhas e a bateria na luz do tamboril. Data, alarme, passos, ritmo cardíaco, bateria, tempo e lanterna ao toque.",
+    "pt-BR": "Quanto mais você anda, mais o submarino desce. Os dados ficam nas bolhas e a bateria na luz do peixe-pescador. Data, alarme, passos, batimentos, bateria, clima e lanterna ao toque.",
+    "bg": "Колкото повече вървиш, толкова по-дълбоко се спуска батискафът. Данните са в мехурчетата, а батерията – в светлината на морския дявол. Дата, аларма, крачки, пулс, батерия, време и фенерче с докосване.",
+    "tr": "Yürüdükçe denizaltı derine iner. Veriler baloncuklarda, pil fener balığının ışığında. Tarih, alarm, adım, nabız, pil, hava durumu ve dokununca fener.",
+    "de": "Je mehr du gehst, desto tiefer taucht das U-Boot. Die Daten stecken in den Blasen, der Akku im Licht des Anglerfischs. Datum, Wecker, Schritte, Puls, Akku, Wetter und Taschenlampe zum Antippen.",
+    "ru": "Чем больше ходишь, тем глубже погружается батискаф. Данные в пузырях, заряд — в огоньке удильщика. Дата, будильник, шаги, пульс, заряд, погода и фонарик по касанию."
+   }
+  },
+  {
+   "nome": "Orbita",
+   "file": "Orbita.bin",
+   "anteprima": "Orbita.png",
+   "sha256": "c6b1e3b2758d9334b99849647931561c5a637aef58b6241aab4a37610ad2fe13",
+   "desc": {
+    "it": "Un pianeta con gli anelli, le lune con i dati e un astronauta che si allontana lungo il cavo mentre cammini. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
+    "en": "A ringed planet, moons carrying your data and an astronaut drifting along the tether as you walk. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
+    "es": "Un planeta con anillos, lunas con los datos y un astronauta que se aleja por el cable mientras andas. Fecha, alarma, pasos, pulso, batería, tiempo y linterna al toque.",
+    "fr": "Une planète à anneaux, des lunes avec les données et un astronaute qui s'éloigne le long du câble quand vous marchez. Date, alarme, pas, fréquence cardiaque, batterie, météo et lampe à toucher.",
+    "pt-PT": "Um planeta com anéis, luas com os dados e um astronauta que se afasta pelo cabo enquanto anda. Data, alarme, passos, ritmo cardíaco, bateria, tempo e lanterna ao toque.",
+    "pt-BR": "Um planeta com anéis, luas com os dados e um astronauta que se afasta pelo cabo enquanto você anda. Data, alarme, passos, batimentos, bateria, clima e lanterna ao toque.",
+    "bg": "Планета с пръстени, луни с данните и астронавт, който се отдалечава по въжето, докато вървиш. Дата, аларма, крачки, пулс, батерия, време и фенерче с докосване.",
+    "tr": "Halkalı bir gezegen, verileri taşıyan aylar ve yürüdükçe kablo boyunca uzaklaşan bir astronot. Tarih, alarm, adım, nabız, pil, hava durumu ve dokununca fener.",
+    "de": "Ein Ringplanet, Monde mit deinen Daten und ein Astronaut, der sich beim Gehen am Seil entfernt. Datum, Wecker, Schritte, Puls, Akku, Wetter und Taschenlampe zum Antippen.",
+    "ru": "Планета с кольцами, луны с данными и астронавт, который удаляется по тросу, пока ты идёшь. Дата, будильник, шаги, пульс, заряд, погода и фонарик по касанию."
+   }
+  },
+  {
+   "nome": "Stagno",
+   "file": "Stagno.bin",
+   "anteprima": "Stagno.png",
+   "sha256": "22056b31016eed42ff1f21ae300ad5909390c2e6b3cb051471646d37b90887e5",
+   "desc": {
+    "it": "Carpe koi intorno all'ora, dati sulle ninfee e un fior di loto che si apre con i passi. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
+    "en": "Koi carp around the time, data on the lily pads and a lotus flower that opens as you walk. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
+    "es": "Carpas koi alrededor de la hora, datos en los nenúfares y una flor de loto que se abre con los pasos. Fecha, alarma, pasos, pulso, batería, tiempo y linterna al toque.",
+    "fr": "Des carpes koï autour de l'heure, les données sur les nénuphars et un lotus qui s'ouvre avec vos pas. Date, alarme, pas, fréquence cardiaque, batterie, météo et lampe à toucher.",
+    "pt-PT": "Carpas koi à volta da hora, dados nos nenúfares e uma flor de lótus que se abre com os passos. Data, alarme, passos, ritmo cardíaco, bateria, tempo e lanterna ao toque.",
+    "pt-BR": "Carpas koi em volta da hora, dados nas vitórias-régias e uma flor de lótus que se abre com os passos. Data, alarme, passos, batimentos, bateria, clima e lanterna ao toque.",
+    "bg": "Кои около часа, данни върху водните лилии и лотос, който се отваря с крачките. Дата, аларма, крачки, пулс, батерия, време и фенерче с докосване.",
+    "tr": "Saatin çevresinde koi balıkları, nilüferlerde veriler ve adımlarla açılan bir lotus çiçeği. Tarih, alarm, adım, nabız, pil, hava durumu ve dokununca fener.",
+    "de": "Koi-Karpfen rund um die Uhrzeit, Daten auf den Seerosenblättern und eine Lotusblüte, die sich mit den Schritten öffnet. Datum, Wecker, Schritte, Puls, Akku, Wetter und Taschenlampe zum Antippen.",
+    "ru": "Карпы кои вокруг времени, данные на кувшинках и лотос, который раскрывается с шагами. Дата, будильник, шаги, пульс, заряд, погода и фонарик по касанию."
+   }
+  },
+  {
+   "nome": "Plancia ghiaccio",
+   "file": "Plancia-ghiaccio.bin",
+   "anteprima": "Plancia-ghiaccio.png",
+   "sha256": "ea5b24f930fe024d6a160cc3954189dbf32e66bebe5fa7052c4a04c52e0e3349",
+   "desc": {
+    "it": "Digitale con cifre grandi su fondo nero: tacche per passi e batteria ai lati, distanza, calorie e musica da toccare. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
+    "en": "Digital with big digits on black: side ticks for steps and battery, distance, calories and music to tap. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
+    "es": "Digital con cifras grandes sobre negro: marcas laterales para pasos y batería, distancia, calorías y música al toque. Fecha, alarma, pasos, pulso, batería, tiempo y linterna al toque.",
+    "fr": "Numérique à grands chiffres sur fond noir : repères latéraux pour les pas et la batterie, distance, calories et musique à toucher. Date, alarme, pas, fréquence cardiaque, batterie, météo et lampe à toucher.",
+    "pt-PT": "Digital com algarismos grandes em fundo preto: marcas laterais para passos e bateria, distância, calorias e música ao toque. Data, alarme, passos, ritmo cardíaco, bateria, tempo e lanterna ao toque.",
+    "pt-BR": "Digital com números grandes em fundo preto: marcas laterais para passos e bateria, distância, calorias e música ao toque. Data, alarme, passos, batimentos, bateria, clima e lanterna ao toque.",
+    "bg": "Дигитален с големи цифри на черен фон: деления отстрани за крачки и батерия, разстояние, калории и музика с докосване. Дата, аларма, крачки, пулс, батерия, време и фенерче с докосване.",
+    "tr": "Siyah zeminde büyük dijital rakamlar: yanlarda adım ve pil çizgileri, mesafe, kalori ve dokununca müzik. Tarih, alarm, adım, nabız, pil, hava durumu ve dokununca fener.",
+    "de": "Digital mit großen Ziffern auf Schwarz: seitliche Striche für Schritte und Akku, Distanz, Kalorien und Musik zum Antippen. Datum, Wecker, Schritte, Puls, Akku, Wetter und Taschenlampe zum Antippen.",
+    "ru": "Цифровой с крупными цифрами на чёрном: деления по бокам для шагов и заряда, расстояние, калории и музыка по касанию. Дата, будильник, шаги, пульс, заряд, погода и фонарик по касанию."
+   }
+  },
+  {
+   "nome": "Plancia lava",
+   "file": "Plancia-lava.bin",
+   "anteprima": "Plancia-lava.png",
+   "sha256": "aa2c1d2b737ab8c5d2fd901048b5b8c05077f22ec54b651338a47058fbb8f73d",
+   "desc": {
+    "it": "Digitale con cifre grandi su fondo nero: tacche per passi e batteria ai lati, distanza, calorie e musica da toccare. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
+    "en": "Digital with big digits on black: side ticks for steps and battery, distance, calories and music to tap. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
+    "es": "Digital con cifras grandes sobre negro: marcas laterales para pasos y batería, distancia, calorías y música al toque. Fecha, alarma, pasos, pulso, batería, tiempo y linterna al toque.",
+    "fr": "Numérique à grands chiffres sur fond noir : repères latéraux pour les pas et la batterie, distance, calories et musique à toucher. Date, alarme, pas, fréquence cardiaque, batterie, météo et lampe à toucher.",
+    "pt-PT": "Digital com algarismos grandes em fundo preto: marcas laterais para passos e bateria, distância, calorias e música ao toque. Data, alarme, passos, ritmo cardíaco, bateria, tempo e lanterna ao toque.",
+    "pt-BR": "Digital com números grandes em fundo preto: marcas laterais para passos e bateria, distância, calorias e música ao toque. Data, alarme, passos, batimentos, bateria, clima e lanterna ao toque.",
+    "bg": "Дигитален с големи цифри на черен фон: деления отстрани за крачки и батерия, разстояние, калории и музика с докосване. Дата, аларма, крачки, пулс, батерия, време и фенерче с докосване.",
+    "tr": "Siyah zeminde büyük dijital rakamlar: yanlarda adım ve pil çizgileri, mesafe, kalori ve dokununca müzik. Tarih, alarm, adım, nabız, pil, hava durumu ve dokununca fener.",
+    "de": "Digital mit großen Ziffern auf Schwarz: seitliche Striche für Schritte und Akku, Distanz, Kalorien und Musik zum Antippen. Datum, Wecker, Schritte, Puls, Akku, Wetter und Taschenlampe zum Antippen.",
+    "ru": "Цифровой с крупными цифрами на чёрном: деления по бокам для шагов и заряда, расстояние, калории и музыка по касанию. Дата, будильник, шаги, пульс, заряд, погода и фонарик по касанию."
+   }
+  },
+  {
+   "nome": "Plancia bosco",
+   "file": "Plancia-bosco.bin",
+   "anteprima": "Plancia-bosco.png",
+   "sha256": "26bc626f426410793d100903ae07d74819da7f071f3a8c13e2290d7d3f8dbcae",
+   "desc": {
+    "it": "Digitale con cifre grandi su fondo nero: tacche per passi e batteria ai lati, distanza, calorie e musica da toccare. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
+    "en": "Digital with big digits on black: side ticks for steps and battery, distance, calories and music to tap. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
+    "es": "Digital con cifras grandes sobre negro: marcas laterales para pasos y batería, distancia, calorías y música al toque. Fecha, alarma, pasos, pulso, batería, tiempo y linterna al toque.",
+    "fr": "Numérique à grands chiffres sur fond noir : repères latéraux pour les pas et la batterie, distance, calories et musique à toucher. Date, alarme, pas, fréquence cardiaque, batterie, météo et lampe à toucher.",
+    "pt-PT": "Digital com algarismos grandes em fundo preto: marcas laterais para passos e bateria, distância, calorias e música ao toque. Data, alarme, passos, ritmo cardíaco, bateria, tempo e lanterna ao toque.",
+    "pt-BR": "Digital com números grandes em fundo preto: marcas laterais para passos e bateria, distância, calorias e música ao toque. Data, alarme, passos, batimentos, bateria, clima e lanterna ao toque.",
+    "bg": "Дигитален с големи цифри на черен фон: деления отстрани за крачки и батерия, разстояние, калории и музика с докосване. Дата, аларма, крачки, пулс, батерия, време и фенерче с докосване.",
+    "tr": "Siyah zeminde büyük dijital rakamlar: yanlarda adım ve pil çizgileri, mesafe, kalori ve dokununca müzik. Tarih, alarm, adım, nabız, pil, hava durumu ve dokununca fener.",
+    "de": "Digital mit großen Ziffern auf Schwarz: seitliche Striche für Schritte und Akku, Distanz, Kalorien und Musik zum Antippen. Datum, Wecker, Schritte, Puls, Akku, Wetter und Taschenlampe zum Antippen.",
+    "ru": "Цифровой с крупными цифрами на чёрном: деления по бокам для шагов и заряда, расстояние, калории и музыка по касанию. Дата, будильник, шаги, пульс, заряд, погода и фонарик по касанию."
+   }
   }
  ]
 }
