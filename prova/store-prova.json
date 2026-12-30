@@ -220,11 +220,11 @@
    "id": "quadrante",
    "nome": "Quadrante Live · NextUp",
    "icona": "quadrante-anteprima.png",
-   "versione": "0.0.35",
+   "versione": "0.0.36",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/quadrante/",
-     "versione": "0.0.35",
+     "versione": "0.0.36",
      "desc": {
       "it": "Quadrante per Amazfit: ora, data, meteo, battito, passi e batteria, con le notifiche di Live e NextUp (foto, GIF ed emoji) direttamente sul quadrante. Versione di prova.",
       "en": "Watch face for Amazfit: time, date, weather, heart rate, steps and battery, with Live and NextUp notifications (photos, GIFs and emoji) right on the watch face. Test version.",
@@ -294,11 +294,11 @@
    "id": "pujie",
    "nome": "Quadrante NextUp Pujie",
    "icona": "pujie.png",
-   "versione": "0.0.10",
+   "versione": "0.0.11",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujie/",
-     "versione": "0.0.10",
+     "versione": "0.0.11",
      "desc": {
       "it": "Il quadrante Pujie di Antonio (rosso, lunetta con tacche, giorni della settimana, ora grande Michroma) rifatto per Amazfit: batteria dell'orologio e del telefono, meteo, temperatura, passi, calorie, distanza, battito e le notifiche di NextUp, NextGram e Live al posto dei dati quando arrivano. Ora e meteo detti da Live; le scritte della lunetta aprono NextUp, Live, NextGram e gli avvisi. Versione di prova.",
       "en": "Antonio's Pujie watch face (red, ticked bezel, weekdays, big Michroma time) remade for Amazfit: watch and phone battery, weather, temperature, steps, calories, distance, heart rate, and NextUp, NextGram and Live notifications in place of the data when they arrive. Time and weather spoken by Live; the bezel labels open NextUp, Live, NextGram and the alerts. Test version.",
@@ -368,11 +368,11 @@
    "id": "pujie3",
    "nome": "Quadrante Pujie 3",
    "icona": "pujie3-anteprima.png",
-   "versione": "0.0.12",
+   "versione": "0.0.13",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pujie3/",
-     "versione": "0.0.12",
+     "versione": "0.0.13",
      "desc": {
       "it": "Il quadrante Pujie 3 di Antonio rifatto per Amazfit: ora grande, secondi che girano sul bordo, batteria, battito e passi negli anelli colorati, data. In alto il meteo (icona animata, temperatura, città e regione; tocca e Live te lo dice). Con una notifica di NextUp, NextGram o Live: chi scrive e il messaggio su due archi, l'icona al centro. Versione di prova.",
       "en": "Antonio's Pujie 3 watch face remade for Amazfit: big time, seconds running around the edge, battery, heart rate and steps in coloured rings, date. At the top the weather (animated icon, temperature, city and region; tap and Live tells you). With a notification from NextUp, NextGram or Live: the sender and the message on two arcs, the icon in the middle. Test version.",
@@ -546,11 +546,11 @@
    "id": "pannello",
    "nome": "Quadrante Pannello",
    "icona": "pannello-anteprima.png",
-   "versione": "0.0.28",
+   "versione": "0.0.29",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/pannello/",
-     "versione": "0.0.28",
+     "versione": "0.0.29",
      "desc": {
       "it": "Quadrante a pannello per Amazfit: giorno, ora con i secondi, scheda della data, meteo (tocca la temperatura e Live te lo dice), batterie di orologio e telefono e un pannello con 6 collegamenti. I collegamenti e il colore dello sfondo li scegli tu: per i collegamenti tieni premuto il quadrante e tocca la matita, per il colore tocca le batterie. Le notifiche di NextUp, NextGram e Live compaiono nel pannello. Versione di prova.",
       "en": "Panel watch face for Amazfit: day, time with seconds, date card, weather (tap the temperature and Live tells you), watch and phone battery and a panel with 6 shortcuts. You choose the shortcuts and the background colour: for the shortcuts hold the watch face and tap the pencil, for the colour tap the batteries. Notifications from NextUp, NextGram and Live appear in the panel. Test version.",
