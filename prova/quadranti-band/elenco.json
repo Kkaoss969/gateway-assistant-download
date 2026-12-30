@@ -4,7 +4,7 @@
    "nome": "Quaderno",
    "file": "Quaderno.bin",
    "anteprima": "Quaderno.png",
-   "sha256": "8052d0db54bd5c9e2f61f4d8a8dede35a9d405532eace360cc55351a2c7919b2",
+   "sha256": "eeeb61f6ac22d05f230066e5ed3ba093f41e9b33edea644fab91695b8aed7cdf",
    "desc": {
     "it": "Foglio a righe e penna blu. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
     "en": "Ruled paper and blue pen. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
@@ -22,7 +22,7 @@
    "nome": "Quaderno multicolor",
    "file": "Quaderno-multicolor.bin",
    "anteprima": "Quaderno-multicolor.png",
-   "sha256": "45a780e8e30a0cd58a5b57df49ce5b8c5276162f8a26a62b2386013cadd7204e",
+   "sha256": "3b1e34865b03a93e051fab6976440ed92af7dd1d37f046cd37cd179fd93c435a",
    "desc": {
     "it": "Foglio bianco, penne ed evidenziatori colorati. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
     "en": "White paper, coloured pens and highlighters. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
@@ -40,7 +40,7 @@
    "nome": "Quaderno nero multicolor",
    "file": "Quaderno-nero.bin",
    "anteprima": "Quaderno-nero.png",
-   "sha256": "e0d4b56b910c7cd156519cf76172c9110832bcce30ee31d7d74b1ad8eb174c33",
+   "sha256": "6fd4a5dd4b21492a0088a6e32cbbb7454dbf51089f439ffb863d5fc1cc5a21d3",
    "desc": {
     "it": "Foglio nero, penne ed evidenziatori colorati. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
     "en": "Black paper, coloured pens and highlighters. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
@@ -58,7 +58,7 @@
    "nome": "Lavagna",
    "file": "Lavagna.bin",
    "anteprima": "Lavagna.png",
-   "sha256": "942644e400812f28741008d456f86e4a99f89aae97191dc43a333de9eef297bf",
+   "sha256": "e30bd78dc6c9dd0308041c8a60301a8020163ee8279693b94f3271f6aaccc799",
    "desc": {
     "it": "Lavagna nera e gesso bianco. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
     "en": "Blackboard and white chalk. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
@@ -76,7 +76,7 @@
    "nome": "Lavagna a colori",
    "file": "Lavagna-colori.bin",
    "anteprima": "Lavagna-colori.png",
-   "sha256": "70685eb40845fffc97fc8f8a1146ee0f3eeefb70765232234d929c3373a2b987",
+   "sha256": "287d68d1db032e472e18f6b510917d470c4cf83cbe5dcea78a625ef98827bda2",
    "desc": {
     "it": "Lavagna nera e gessetti colorati. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
     "en": "Blackboard and coloured chalk. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
@@ -94,7 +94,7 @@
    "nome": "Lavagna verde",
    "file": "Lavagna-verde.bin",
    "anteprima": "Lavagna-verde.png",
-   "sha256": "4b199d6c844a3b8f1e11b4332fd608b16a26fce06e2c707932f4b880b1f5c8d7",
+   "sha256": "7c94adc5ee1fe07a7fe827f3eb5a42a083432d1c2a6ece4234128befacbb1f70",
    "desc": {
     "it": "Lavagna verde di scuola e gesso bianco. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
     "en": "Green school chalkboard and white chalk. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
@@ -112,7 +112,7 @@
    "nome": "Lavagna verde a colori",
    "file": "Lavagna-verde-colori.bin",
    "anteprima": "Lavagna-verde-colori.png",
-   "sha256": "3ee037c0f38d048e8e833117c210d3f4b16b00643e758921e135768bff75d76e",
+   "sha256": "ec5eaf070bf5dce62b6930d550e5adc382059a14dc055c701565c11e2219c509",
    "desc": {
     "it": "Lavagna verde di scuola e gessetti colorati. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
     "en": "Green school chalkboard and coloured chalk. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
@@ -130,7 +130,7 @@
    "nome": "Vetta",
    "file": "Vetta.bin",
    "anteprima": "Vetta.png",
-   "sha256": "8f5cff2282e8ab6b3777793fb4f71fa75d98fc5f799bdab32a95d4a88c57c58b",
+   "sha256": "4655474134e303d55120317403ea8ba7856985c3b471eaef4d5da8f0f1f4dd4e",
    "desc": {
     "it": "L'ora tramonta dietro le montagne: più cammini, più l'escursionista sale verso la bandiera. La luna è la batteria. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
     "en": "The time sets behind the mountains: the more you walk, the higher the hiker climbs towards the flag. The moon is the battery. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
@@ -148,7 +148,7 @@
    "nome": "Abisso",
    "file": "Abisso.bin",
    "anteprima": "Abisso.png",
-   "sha256": "b107aed3757edfc5b407e70a5100a6698bfd6210fb132fb1cddb955e1f74f370",
+   "sha256": "df5ddc298fdb6891c3f4d0de6e61f8f0483564ccdd2876dd52d897a995a4bc9a",
    "desc": {
     "it": "Più cammini, più il batiscafo scende verso il fondo. I dati stanno nelle bolle, la batteria nella luce della rana pescatrice. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
     "en": "The more you walk, the deeper the submarine dives. Data float in the bubbles, the battery is the anglerfish's light. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
@@ -166,7 +166,7 @@
    "nome": "Orbita",
    "file": "Orbita.bin",
    "anteprima": "Orbita.png",
-   "sha256": "c6b1e3b2758d9334b99849647931561c5a637aef58b6241aab4a37610ad2fe13",
+   "sha256": "6ba21278f4890452972c39316943cc8d5a0333f69a5ce1ac91f8aa8428a9c14d",
    "desc": {
     "it": "Un pianeta con gli anelli, le lune con i dati e un astronauta che si allontana lungo il cavo mentre cammini. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
     "en": "A ringed planet, moons carrying your data and an astronaut drifting along the tether as you walk. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
@@ -184,7 +184,7 @@
    "nome": "Stagno",
    "file": "Stagno.bin",
    "anteprima": "Stagno.png",
-   "sha256": "22056b31016eed42ff1f21ae300ad5909390c2e6b3cb051471646d37b90887e5",
+   "sha256": "48de727fb4422f43d5208d53dddf2cecca1d8d7d7eeff8fc24541860343aad23",
    "desc": {
     "it": "Carpe koi intorno all'ora, dati sulle ninfee e un fior di loto che si apre con i passi. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
     "en": "Koi carp around the time, data on the lily pads and a lotus flower that opens as you walk. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
@@ -202,7 +202,7 @@
    "nome": "Plancia ghiaccio",
    "file": "Plancia-ghiaccio.bin",
    "anteprima": "Plancia-ghiaccio.png",
-   "sha256": "ea5b24f930fe024d6a160cc3954189dbf32e66bebe5fa7052c4a04c52e0e3349",
+   "sha256": "5e978a516d39062f20bfc9da33c8ed169dcf57e535f6a05ebdff08022b3aa0b4",
    "desc": {
     "it": "Digitale con cifre grandi su fondo nero: tacche per passi e batteria ai lati, distanza, calorie e musica da toccare. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
     "en": "Digital with big digits on black: side ticks for steps and battery, distance, calories and music to tap. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
@@ -220,7 +220,7 @@
    "nome": "Plancia lava",
    "file": "Plancia-lava.bin",
    "anteprima": "Plancia-lava.png",
-   "sha256": "aa2c1d2b737ab8c5d2fd901048b5b8c05077f22ec54b651338a47058fbb8f73d",
+   "sha256": "43dc3bdeccb7e3b18e87a89e78ac03b26f5b63c3348f55b933debc491324385c",
    "desc": {
     "it": "Digitale con cifre grandi su fondo nero: tacche per passi e batteria ai lati, distanza, calorie e musica da toccare. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
     "en": "Digital with big digits on black: side ticks for steps and battery, distance, calories and music to tap. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
@@ -238,7 +238,7 @@
    "nome": "Plancia bosco",
    "file": "Plancia-bosco.bin",
    "anteprima": "Plancia-bosco.png",
-   "sha256": "26bc626f426410793d100903ae07d74819da7f071f3a8c13e2290d7d3f8dbcae",
+   "sha256": "fa27682648dc5c7b80dda8db8a2bc386090c25ded1f5c9db63c3b98b2d956306",
    "desc": {
     "it": "Digitale con cifre grandi su fondo nero: tacche per passi e batteria ai lati, distanza, calorie e musica da toccare. Data, sveglia, passi, battito, batteria, meteo e torcia da toccare.",
     "en": "Digital with big digits on black: side ticks for steps and battery, distance, calories and music to tap. Date, alarm, steps, heart rate, battery, weather and a flashlight to tap.",
