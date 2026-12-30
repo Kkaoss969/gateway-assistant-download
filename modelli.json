@@ -1,5 +1,5 @@
 {
-  "aggiornato": "30/12/2026 15:40",
+  "aggiornato": "30/12/2026 17:21",
   "modelli": [
     {
       "id": "balance2",
@@ -14,7 +14,7 @@
     {
       "id": "trex3pro48mm",
       "nome": "Amazfit T-Rex 3 Pro (48mm)",
-      "scade": "2027-01-06 13:31:16",
+      "scade": "2027-01-06 15:21:06",
       "fonti": [
         10551552,
         10551553,
@@ -73,7 +73,7 @@
     {
       "id": "balance3ti",
       "nome": "Amazfit Balance 3 Titanium",
-      "scade": "2027-01-06 13:33:17"
+      "scade": "2027-01-06 15:21:26"
     },
     {
       "id": "balance2xt",
