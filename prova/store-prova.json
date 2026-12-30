@@ -1187,12 +1187,12 @@
    "nome": "NextBand · Gateway Band",
    "pkg": "it.gemini.band",
    "icona": "nextband.png",
-   "versione": "0.1.1",
+   "versione": "0.1.2",
    "sistemi": {
     "xiaomi": {
      "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayBand.apk",
-     "versione": "0.1.1",
-     "codice": 101
+     "versione": "0.1.2",
+     "codice": 102
     }
    },
    "desc": {
@@ -1232,16 +1232,16 @@
     "ru": "Последние чаты WhatsApp и Telegram вместе, разными цветами\nПолные чаты WhatsApp и Telegram, с папками Telegram\nСообщения с миниатюрами фото\nБыстрые ответы (долгое нажатие)\nКлавиатура T9 с крупными кнопками\nУмные ответы от Gemini\nВопросы: планы, будильник, сохранённые вопросы\nГолосовые в виде текста или на телефоне\nДом: быстрые команды и устройства Google Home\nУстановка и обновление NextBand с телефона"
    },
    "novita": {
-    "it": "Nuova scheda «Copia delle impostazioni»: esporti le impostazioni di Gateway Band in un file protetto da password e le importi quando cambi telefono o reinstalli. NextBand sulla band non cambia.",
-    "en": "New \"Settings backup\" section: export Gateway Band's settings to a password-protected file and import them when you change phone or reinstall. NextBand on the band doesn't change.",
-    "es": "Nueva sección «Copia de los ajustes»: exporta los ajustes de Gateway Band a un archivo protegido con contraseña e impórtalos al cambiar de teléfono o reinstalar. NextBand en la pulsera no cambia.",
-    "fr": "Nouvelle section « Sauvegarde des réglages » : exporte les réglages de Gateway Band dans un fichier protégé par mot de passe et importe-les si tu changes de téléphone ou réinstalles. NextBand sur le bracelet ne change pas.",
-    "pt-PT": "Nova secção «Cópia das definições»: exporta as definições do Gateway Band para um ficheiro protegido por palavra-passe e importa-as ao mudar de telemóvel ou reinstalar. O NextBand na pulseira não muda.",
-    "pt-BR": "Nova seção \"Cópia das configurações\": exporte as configurações do Gateway Band para um arquivo protegido por senha e importe ao trocar de celular ou reinstalar. O NextBand na pulseira não muda.",
-    "bg": "Нов раздел „Копие на настройките“: експортирай настройките на Gateway Band във файл, защитен с парола, и ги импортирай при смяна на телефона или преинсталиране. NextBand на гривната не се променя.",
-    "tr": "Yeni \"Ayarların yedeği\" bölümü: Gateway Band ayarlarını parola korumalı bir dosyaya aktarın, telefon değiştirince veya yeniden yükleyince içe aktarın. Bileklikteki NextBand değişmez.",
-    "de": "Neuer Bereich „Sicherung der Einstellungen“: Einstellungen von Gateway Band in eine passwortgeschützte Datei exportieren und bei Handywechsel oder Neuinstallation importieren. NextBand auf dem Band bleibt gleich.",
-    "ru": "Новый раздел «Копия настроек»: экспортируйте настройки Gateway Band в файл, защищённый паролем, и импортируйте при смене телефона или переустановке. NextBand на браслете не меняется."
+    "it": "«Quadranti pronti»: scegli un quadrante dall'elenco con le anteprime e lo installi sulla band con un tocco. L'installazione dei quadranti riprova da sola se si interrompe e, se la band è piena, ti chiede quale togliere. NextBand sulla band non cambia.",
+    "en": "\"Ready-made watch faces\": pick a watch face from the list with previews and install it on the band with a tap. Watch face installation retries by itself if interrupted and, if the band is full, asks which one to remove. NextBand on the band doesn't change.",
+    "es": "«Esferas listas»: elige una esfera de la lista con vistas previas e instálala en la pulsera con un toque. La instalación de esferas se reintenta sola si se interrumpe y, si la pulsera está llena, pregunta cuál quitar. NextBand en la pulsera no cambia.",
+    "fr": "« Cadrans prêts » : choisis un cadran dans la liste avec aperçus et installe-le sur le bracelet d'un toucher. L'installation des cadrans reprend toute seule si elle s'interrompt et, si le bracelet est plein, demande lequel retirer. NextBand sur le bracelet ne change pas.",
+    "pt-PT": "«Mostradores prontos»: escolhe um mostrador na lista com pré-visualizações e instala-o na pulseira com um toque. A instalação dos mostradores tenta de novo sozinha se for interrompida e, se a pulseira estiver cheia, pergunta qual remover. O NextBand na pulseira não muda.",
+    "pt-BR": "\"Mostradores prontos\": escolha um mostrador na lista com prévias e instale na pulseira com um toque. A instalação dos mostradores tenta de novo sozinha se for interrompida e, se a pulseira estiver cheia, pergunta qual remover. O NextBand na pulseira não muda.",
+    "bg": "„Готови циферблати“: избери циферблат от списъка с визуализации и го инсталирай на гривната с едно докосване. Инсталирането на циферблати опитва отново само, ако прекъсне, а ако гривната е пълна, пита кой да се премахне. NextBand на гривната не се променя.",
+    "tr": "\"Hazır kadranlar\": önizlemeli listeden bir kadran seçin ve tek dokunuşla bilekliğe yükleyin. Kadran yükleme kesilirse kendiliğinden yeniden dener, bileklik doluysa hangisinin kaldırılacağını sorar. Bileklikteki NextBand değişmez.",
+    "de": "„Fertige Zifferblätter“: Wähle ein Zifferblatt aus der Liste mit Vorschau und installiere es mit einem Tippen auf dem Band. Die Installation versucht es bei einer Unterbrechung von selbst erneut und fragt bei vollem Band, welches entfernt werden soll. NextBand auf dem Band bleibt gleich.",
+    "ru": "«Готовые циферблаты»: выберите циферблат из списка с предпросмотром и установите его на браслет одним касанием. Установка циферблатов сама повторяется при обрыве, а если браслет заполнен, спрашивает, какой удалить. NextBand на браслете не меняется."
    }
   }
  ]
