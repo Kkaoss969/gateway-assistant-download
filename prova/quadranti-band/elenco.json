@@ -55,6 +55,24 @@
    }
   },
   {
+   "nome": "Lavagna",
+   "file": "Lavagna.bin",
+   "anteprima": "Lavagna.png",
+   "sha256": "942644e400812f28741008d456f86e4a99f89aae97191dc43a333de9eef297bf",
+   "desc": {
+    "it": "Lavagna nera e gesso bianco. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
+    "en": "Blackboard and white chalk. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
+    "es": "Pizarra negra y tiza blanca. Alarma, pasos, distancia, calorías, tiempo, pulso, batería, y linterna, música y ajustes al toque.",
+    "fr": "Tableau noir et craie blanche. Alarme, pas, distance, calories, météo, fréquence cardiaque, batterie, et lampe, musique et réglages à toucher.",
+    "pt-PT": "Quadro preto e giz branco. Alarme, passos, distância, calorias, tempo, ritmo cardíaco, bateria, e lanterna, música e definições ao toque.",
+    "pt-BR": "Lousa preta e giz branco. Alarme, passos, distância, calorias, clima, batimentos, bateria, e lanterna, música e configurações ao toque.",
+    "bg": "Черна дъска и бял тебешир. Аларма, крачки, разстояние, калории, време, пулс, батерия, и фенерче, музика и настройки с докосване.",
+    "tr": "Kara tahta ve beyaz tebeşir. Alarm, adım, mesafe, kalori, hava durumu, nabız, pil; dokununca fener, müzik ve ayarlar.",
+    "de": "Schwarze Tafel und weiße Kreide. Wecker, Schritte, Distanz, Kalorien, Wetter, Puls, Akku sowie Taschenlampe, Musik und Einstellungen zum Antippen.",
+    "ru": "Чёрная доска и белый мел. Будильник, шаги, расстояние, калории, погода, пульс, заряд, а также фонарик, музыка и настройки по касанию."
+   }
+  },
+  {
    "nome": "Vetta",
    "file": "Vetta.bin",
    "anteprima": "Vetta.png",
