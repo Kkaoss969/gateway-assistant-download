@@ -55,6 +55,24 @@
    }
   },
   {
+   "nome": "Quaderno 2 stili",
+   "file": "Quaderno-2-stili.bin",
+   "anteprima": "Quaderno-2-stili.png",
+   "sha256": "3d52945ce63ee262bb26d900666bae673704aafbd02d43d390db34ed10f53c45",
+   "desc": {
+    "it": "Due stili in un quadrante: penna blu e multicolor. Per cambiare tieni premuto il quadrante e tocca la rotella. File più grande, l'installazione dura di più.",
+    "en": "Two styles in one watch face: blue pen and multicolour. To switch, press and hold the watch face and tap the gear. Bigger file, so installing takes longer.",
+    "es": "Dos estilos en una esfera: bolígrafo azul y multicolor. Para cambiar, mantén pulsada la esfera y toca el engranaje. Archivo más grande, la instalación tarda más.",
+    "fr": "Deux styles dans un cadran : stylo bleu et multicolore. Pour changer, appuie longuement sur le cadran et touche l'engrenage. Fichier plus gros, installation plus longue.",
+    "pt-PT": "Dois estilos num mostrador: caneta azul e multicolor. Para mudar, mantém o mostrador premido e toca na roda dentada. Ficheiro maior, a instalação demora mais.",
+    "pt-BR": "Dois estilos em um mostrador: caneta azul e multicolorido. Para trocar, mantenha o mostrador pressionado e toque na engrenagem. Arquivo maior, a instalação demora mais.",
+    "bg": "Два стила в един циферблат: синя химикалка и многоцветен. За смяна задръж циферблата и докосни зъбното колело. Файлът е по-голям и инсталирането трае по-дълго.",
+    "tr": "Tek kadranda iki stil: mavi kalem ve çok renkli. Değiştirmek için kadrana basılı tut ve dişliye dokun. Dosya daha büyük, yükleme daha uzun sürer.",
+    "de": "Zwei Stile in einem Zifferblatt: blauer Stift und mehrfarbig. Zum Wechseln Zifferblatt gedrückt halten und auf das Zahnrad tippen. Größere Datei, Installation dauert länger.",
+    "ru": "Два стиля в одном циферблате: синяя ручка и разноцветный. Чтобы сменить, удерживайте циферблат и нажмите на шестерёнку. Файл больше, установка дольше."
+   }
+  },
+  {
    "nome": "Lavagna",
    "file": "Lavagna.bin",
    "anteprima": "Lavagna.png",
