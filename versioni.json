@@ -16,7 +16,7 @@
     }
   },
   "orologio": {
-    "versione": "1.3.109",
+    "versione": "1.3.110",
     "novita": {
       "it": "I quadranti Quaderno e Lavagna mostrano la prossima sveglia del telefono. Le notifiche sul quadrante ripartono da sole se il controllo in sottofondo si ferma.",
       "en": "The Notebook and Blackboard watch faces show the phone's next alarm. Watch face notifications restart by themselves if the background check stops.",
