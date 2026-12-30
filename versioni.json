@@ -16,7 +16,7 @@
     }
   },
   "orologio": {
-    "versione": "1.3.108",
+    "versione": "1.3.109",
     "novita": {
       "it": "Sul quadrante l'avatar di chi scrive compare anche quando i messaggi più recenti li hai già letti sul telefono; se la rete è lenta, Live riprova a chiederlo.",
       "en": "The sender's avatar now appears on the watch face even when you've already read the latest messages on the phone; if the network is slow, Live asks for it again.",
