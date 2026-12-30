@@ -18,16 +18,16 @@
   "orologio": {
     "versione": "1.3.109",
     "novita": {
-      "it": "Sul quadrante l'avatar di chi scrive compare anche quando i messaggi più recenti li hai già letti sul telefono; se la rete è lenta, Live riprova a chiederlo.",
-      "en": "The sender's avatar now appears on the watch face even when you've already read the latest messages on the phone; if the network is slow, Live asks for it again.",
-      "es": "El avatar de quien escribe aparece en la esfera también cuando ya has leído los mensajes más recientes en el teléfono; si la red va lenta, Live vuelve a pedirlo.",
-      "fr": "L'avatar de l'expéditeur s'affiche sur le cadran même quand vous avez déjà lu les messages les plus récents sur le téléphone ; si le réseau est lent, Live le redemande.",
-      "pt-PT": "O avatar de quem escreve aparece no mostrador mesmo quando já leu as mensagens mais recentes no telemóvel; se a rede estiver lenta, o Live volta a pedi-lo.",
-      "pt-BR": "O avatar de quem escreve aparece no mostrador mesmo quando você já leu as mensagens mais recentes no celular; se a rede estiver lenta, o Live pede de novo.",
-      "bg": "Аватарът на подателя се показва на циферблата и когато вече сте прочели най-новите съобщения на телефона; ако мрежата е бавна, Live го иска отново.",
-      "tr": "En yeni mesajları telefonda okumuş olsanız bile gönderenin avatarı kadranda görünür; ağ yavaşsa Live yeniden ister.",
-      "de": "Der Avatar des Absenders erscheint auf dem Zifferblatt auch dann, wenn du die neuesten Nachrichten schon am Handy gelesen hast; bei langsamem Netz fragt Live erneut an.",
-      "ru": "Аватар отправителя появляется на циферблате, даже если самые новые сообщения вы уже прочитали на телефоне; при медленной сети Live запрашивает его повторно."
+      "it": "I quadranti Quaderno e Lavagna mostrano la prossima sveglia del telefono. Le notifiche sul quadrante ripartono da sole se il controllo in sottofondo si ferma.",
+      "en": "The Notebook and Blackboard watch faces show the phone's next alarm. Watch face notifications restart by themselves if the background check stops.",
+      "es": "Las esferas Cuaderno y Pizarra muestran la próxima alarma del teléfono. Las notificaciones de la esfera se reanudan solas si el control en segundo plano se detiene.",
+      "fr": "Les cadrans Cahier et Tableau noir affichent la prochaine alarme du téléphone. Les notifications du cadran reprennent d'elles-mêmes si le contrôle en arrière-plan s'arrête.",
+      "pt-PT": "Os mostradores Caderno e Quadro de giz mostram o próximo alarme do telemóvel. As notificações no mostrador recomeçam sozinhas se o controlo em segundo plano parar.",
+      "pt-BR": "Os mostradores Caderno e Lousa mostram o próximo alarme do celular. As notificações no mostrador voltam sozinhas se a verificação em segundo plano parar.",
+      "bg": "Циферблатите Тетрадка и Черна дъска показват следващата аларма на телефона. Известията на циферблата се възобновяват сами, ако проверката във фонов режим спре.",
+      "tr": "Defter ve Kara tahta kadranları telefonun sıradaki alarmını gösterir. Arka plandaki denetim durursa kadrandaki bildirimler kendiliğinden yeniden başlar.",
+      "de": "Die Zifferblätter Notizheft und Tafel zeigen den nächsten Wecker des Handys. Die Benachrichtigungen auf dem Zifferblatt starten von selbst neu, wenn die Prüfung im Hintergrund stoppt.",
+      "ru": "Циферблаты «Тетрадь» и «Школьная доска» показывают ближайший будильник телефона. Уведомления на циферблате возобновляются сами, если фоновая проверка остановилась."
     }
   },
   "orologioLive": {
