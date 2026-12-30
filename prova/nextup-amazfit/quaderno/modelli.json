@@ -3,7 +3,7 @@
     {
       "id": "trex3pro48mm",
       "nome": "Amazfit T-Rex 3 Pro (48mm)",
-      "scade": "2027-01-06 14:21:47",
+      "scade": "2027-01-06 15:02:50",
       "fonti": [
         10551552,
         10551553,
@@ -13,11 +13,11 @@
     {
       "id": "balance3ti",
       "nome": "Amazfit Balance 3 Titanium",
-      "scade": "2027-01-06 14:22:04"
+      "scade": "2027-01-06 15:03:05"
     }
   ],
   "app": "Quadrante Quaderno per Amazfit",
-  "versione": "0.0.3",
-  "commit": "eacd9769fb83d078621b1a13a4345d62b61a66f5",
-  "aggiornato": "30/12/2026 15:22"
+  "versione": "0.0.4",
+  "commit": "d11ab0083655084957cdc1de2482c0ae1a59996b",
+  "aggiornato": "30/12/2026 16:03"
 }
