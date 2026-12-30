@@ -13,7 +13,7 @@
     {
       "id": "trex3pro48mm",
       "nome": "Amazfit T-Rex 3 Pro (48mm)",
-      "scade": "2027-01-04 17:34:04",
+      "scade": "2027-01-06 10:40:28",
       "fonti": [
         10551552,
         10551553,
@@ -72,7 +72,7 @@
     {
       "id": "balance3ti",
       "nome": "Amazfit Balance 3 Titanium",
-      "scade": "2027-01-04 17:34:14"
+      "scade": "2027-01-06 10:40:40"
     },
     {
       "id": "balance2xt",
@@ -192,6 +192,6 @@
   ],
   "app": "Quadrante NextUp Pujie per Amazfit",
   "versione": "0.0.10",
-  "aggiornato": "28/12/2026 18:34",
-  "commit": "64bbddf2fa7820c353d3fdd8cbe75f0901426cd1"
+  "aggiornato": "30/12/2026 11:40",
+  "commit": "a0d504bb934f3ca6ee91d75cab92721c1c0778f4"
 }
