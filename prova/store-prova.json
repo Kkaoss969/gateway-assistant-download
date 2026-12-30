@@ -787,6 +787,31 @@
    }
   },
   {
+   "id": "quaderno",
+   "nome": "Quadrante Quaderno",
+   "icona": "quaderno-anteprima.png",
+   "versione": "0.0.1",
+   "tipo": "quadrante",
+   "sistemi": {
+    "amazfit": {
+     "qr": "prova/nextup-amazfit/quaderno/",
+     "versione": "0.0.1",
+     "desc": {
+      "it": "Foglio a righe, cifre a penna ed evidenziatore: ora con i secondi, data, sveglia, passi, distanza, calorie, meteo, battito, batteria e collegamento col telefono. Con un messaggio di NextUp, NextGram o Live compare la foto di chi scrive attaccata con lo scotch, il nome evidenziato in verde per WhatsApp, azzurro per Telegram, grigio per le altre app, e il testo. Per ora solo T-Rex 3 Pro 48 mm e Balance 3 Titanium. Versione di prova.",
+      "en": "Ruled paper, pen digits and highlighter: time with seconds, date, alarm, steps, distance, calories, weather, heart rate, battery and phone connection. With a message from NextUp, NextGram or Live you see the sender's photo stuck on with tape, the name highlighted in green for WhatsApp, light blue for Telegram, grey for other apps, and the text. For now only T-Rex 3 Pro 48 mm and Balance 3 Titanium. Test version.",
+      "es": "Hoja rayada, cifras a bolígrafo y subrayador: hora con segundos, fecha, alarma, pasos, distancia, calorías, tiempo, pulso, batería y conexión con el teléfono. Con un mensaje de NextUp, NextGram o Live aparece la foto de quien escribe pegada con celo, el nombre subrayado en verde para WhatsApp, celeste para Telegram, gris para las demás apps, y el texto. Por ahora solo T-Rex 3 Pro 48 mm y Balance 3 Titanium. Versión de prueba.",
+      "fr": "Feuille lignée, chiffres au stylo et surligneur : heure avec secondes, date, alarme, pas, distance, calories, météo, fréquence cardiaque, batterie et connexion au téléphone. Avec un message de NextUp, NextGram ou Live, la photo de l'expéditeur apparaît collée avec du ruban adhésif, le nom surligné en vert pour WhatsApp, bleu clair pour Telegram, gris pour les autres applis, et le texte. Pour l'instant seulement T-Rex 3 Pro 48 mm et Balance 3 Titanium. Version de test.",
+      "pt-PT": "Folha pautada, algarismos a caneta e marcador: hora com segundos, data, alarme, passos, distância, calorias, tempo, ritmo cardíaco, bateria e ligação ao telemóvel. Com uma mensagem do NextUp, NextGram ou Live aparece a foto de quem escreve colada com fita-cola, o nome realçado a verde para o WhatsApp, azul-claro para o Telegram, cinzento para as outras apps, e o texto. Por agora só T-Rex 3 Pro 48 mm e Balance 3 Titanium. Versão de teste.",
+      "pt-BR": "Folha pautada, números a caneta e marca-texto: hora com segundos, data, alarme, passos, distância, calorias, clima, batimentos, bateria e conexão com o celular. Com uma mensagem do NextUp, NextGram ou Live aparece a foto de quem escreve colada com fita adesiva, o nome destacado em verde para o WhatsApp, azul-claro para o Telegram, cinza para os outros apps, e o texto. Por enquanto só T-Rex 3 Pro 48 mm e Balance 3 Titanium. Versão de teste.",
+      "bg": "Лист на редове, цифри с химикалка и маркер: час със секунди, дата, аларма, крачки, разстояние, калории, време, пулс, батерия и връзка с телефона. При съобщение от NextUp, NextGram или Live се появява снимката на подателя, залепена с тиксо, името, маркирано в зелено за WhatsApp, светлосиньо за Telegram, сиво за другите приложения, и текстът. Засега само T-Rex 3 Pro 48 mm и Balance 3 Titanium. Тестова версия.",
+      "tr": "Çizgili kâğıt, kalemle yazılmış rakamlar ve fosforlu kalem: saniyeli saat, tarih, alarm, adım, mesafe, kalori, hava durumu, nabız, pil ve telefon bağlantısı. NextUp, NextGram veya Live'dan mesaj gelince yazan kişinin bantla yapıştırılmış fotoğrafı, WhatsApp için yeşil, Telegram için açık mavi, diğer uygulamalar için gri vurgulu adı ve metin görünür. Şimdilik yalnızca T-Rex 3 Pro 48 mm ve Balance 3 Titanium. Test sürümü.",
+      "de": "Liniertes Papier, Ziffern mit Kugelschreiber und Textmarker: Uhrzeit mit Sekunden, Datum, Wecker, Schritte, Distanz, Kalorien, Wetter, Puls, Akku und Telefonverbindung. Bei einer Nachricht von NextUp, NextGram oder Live erscheint das mit Klebeband befestigte Foto des Absenders, der Name grün markiert für WhatsApp, hellblau für Telegram, grau für andere Apps, und der Text. Vorerst nur T-Rex 3 Pro 48 mm und Balance 3 Titanium. Testversion.",
+      "ru": "Лист в линейку, цифры ручкой и маркер: время с секундами, дата, будильник, шаги, расстояние, калории, погода, пульс, заряд и связь с телефоном. При сообщении из NextUp, NextGram или Live появляется фото отправителя, приклеенное скотчем, имя выделено зелёным для WhatsApp, голубым для Telegram, серым для других приложений, и текст. Пока только T-Rex 3 Pro 48 mm и Balance 3 Titanium. Тестовая версия."
+     }
+    }
+   }
+  },
+  {
    "id": "wfbolla",
    "nome": "WF Bolla · Enzo",
    "pkg": "it.wfbolla",
