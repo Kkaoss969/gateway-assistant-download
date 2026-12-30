@@ -179,6 +179,24 @@
     "de": "Digital mit großen Ziffern auf Schwarz: seitliche Striche für Schritte und Akku, Distanz, Kalorien und Musik zum Antippen. Datum, Wecker, Schritte, Puls, Akku, Wetter und Taschenlampe zum Antippen.",
     "ru": "Цифровой с крупными цифрами на чёрном: деления по бокам для шагов и заряда, расстояние, калории и музыка по касанию. Дата, будильник, шаги, пульс, заряд, погода и фонарик по касанию."
    }
+  },
+  {
+   "nome": "Galactica",
+   "file": "Galactica.bin",
+   "anteprima": "Galactica.png",
+   "sha256": "c3bd40891e808c87b41cd26f06aef084604cf06bd1d25fdfd06505abf439866e",
+   "desc": {
+    "it": "Digitale scuro, fatto in origine per la Band 9 da un altro autore e adattato alla Band 11. Passi, distanza, calorie, meteo, battito e batteria; sveglia, meteo e torcia (in basso) da toccare.",
+    "en": "Dark digital face, originally made for Band 9 by another author and adapted to Band 11. Steps, distance, calories, weather, heart rate and battery; tap for alarm, weather and flashlight (at the bottom).",
+    "es": "Digital oscura, hecha en origen para la Band 9 por otro autor y adaptada a la Band 11. Pasos, distancia, calorías, tiempo, pulso y batería; alarma, tiempo y linterna (abajo) al toque.",
+    "fr": "Cadran numérique sombre, créé à l'origine pour la Band 9 par un autre auteur et adapté à la Band 11. Pas, distance, calories, météo, fréquence cardiaque et batterie ; alarme, météo et lampe (en bas) à toucher.",
+    "pt-PT": "Digital escuro, feito originalmente para a Band 9 por outro autor e adaptado à Band 11. Passos, distância, calorias, tempo, ritmo cardíaco e bateria; alarme, tempo e lanterna (em baixo) ao toque.",
+    "pt-BR": "Digital escuro, feito originalmente para a Band 9 por outro autor e adaptado para a Band 11. Passos, distância, calorias, clima, batimentos e bateria; alarme, clima e lanterna (embaixo) ao toque.",
+    "bg": "Тъмен дигитален циферблат, направен първоначално за Band 9 от друг автор и адаптиран за Band 11. Крачки, разстояние, калории, време, пулс и батерия; аларма, време и фенерче (долу) с докосване.",
+    "tr": "Koyu dijital kadran; aslen başka biri tarafından Band 9 için yapıldı, Band 11'e uyarlandı. Adım, mesafe, kalori, hava durumu, nabız ve pil; dokununca alarm, hava durumu ve fener (altta).",
+    "de": "Dunkles Digital-Zifferblatt, ursprünglich von einem anderen Autor für das Band 9 gemacht und an das Band 11 angepasst. Schritte, Distanz, Kalorien, Wetter, Puls und Akku; Wecker, Wetter und Taschenlampe (unten) zum Antippen.",
+    "ru": "Тёмный цифровой циферблат, изначально созданный другим автором для Band 9 и адаптированный для Band 11. Шаги, расстояние, калории, погода, пульс и заряд; будильник, погода и фонарик (внизу) по касанию."
+   }
   }
  ]
 }

@@ -790,12 +790,12 @@
    "id": "quaderno",
    "nome": "Quadrante Quaderno",
    "icona": "quaderno-anteprima.png",
-   "versione": "0.0.1",
+   "versione": "0.0.3",
    "tipo": "quadrante",
    "sistemi": {
     "amazfit": {
      "qr": "prova/nextup-amazfit/quaderno/",
-     "versione": "0.0.1",
+     "versione": "0.0.3",
      "desc": {
       "it": "Foglio a righe, cifre a penna ed evidenziatore: ora con i secondi, data, sveglia, passi, distanza, calorie, meteo, battito, batteria e collegamento col telefono. Con un messaggio di NextUp, NextGram o Live compare la foto di chi scrive attaccata con lo scotch, il nome evidenziato in verde per WhatsApp, azzurro per Telegram, grigio per le altre app, e il testo. Per ora solo T-Rex 3 Pro 48 mm e Balance 3 Titanium. Versione di prova.",
       "en": "Ruled paper, pen digits and highlighter: time with seconds, date, alarm, steps, distance, calories, weather, heart rate, battery and phone connection. With a message from NextUp, NextGram or Live you see the sender's photo stuck on with tape, the name highlighted in green for WhatsApp, light blue for Telegram, grey for other apps, and the text. For now only T-Rex 3 Pro 48 mm and Balance 3 Titanium. Test version.",
@@ -807,6 +807,18 @@
       "tr": "Çizgili kâğıt, kalemle yazılmış rakamlar ve fosforlu kalem: saniyeli saat, tarih, alarm, adım, mesafe, kalori, hava durumu, nabız, pil ve telefon bağlantısı. NextUp, NextGram veya Live'dan mesaj gelince yazan kişinin bantla yapıştırılmış fotoğrafı, WhatsApp için yeşil, Telegram için açık mavi, diğer uygulamalar için gri vurgulu adı ve metin görünür. Şimdilik yalnızca T-Rex 3 Pro 48 mm ve Balance 3 Titanium. Test sürümü.",
       "de": "Liniertes Papier, Ziffern mit Kugelschreiber und Textmarker: Uhrzeit mit Sekunden, Datum, Wecker, Schritte, Distanz, Kalorien, Wetter, Puls, Akku und Telefonverbindung. Bei einer Nachricht von NextUp, NextGram oder Live erscheint das mit Klebeband befestigte Foto des Absenders, der Name grün markiert für WhatsApp, hellblau für Telegram, grau für andere Apps, und der Text. Vorerst nur T-Rex 3 Pro 48 mm und Balance 3 Titanium. Testversion.",
       "ru": "Лист в линейку, цифры ручкой и маркер: время с секундами, дата, будильник, шаги, расстояние, калории, погода, пульс, заряд и связь с телефоном. При сообщении из NextUp, NextGram или Live появляется фото отправителя, приклеенное скотчем, имя выделено зелёным для WhatsApp, голубым для Telegram, серым для других приложений, и текст. Пока только T-Rex 3 Pro 48 mm и Balance 3 Titanium. Тестовая версия."
+     },
+     "novita": {
+      "it": "Tre stili: classico, multicolor bianco e multicolor nero. Si cambia toccando l'anello della batteria. Ora più piccola e icone in basso più grandi, più facili da toccare.",
+      "en": "Three styles: classic, white multicolour and black multicolour. Tap the battery ring to switch. Smaller time and bigger bottom icons, easier to tap.",
+      "es": "Tres estilos: clásico, multicolor blanco y multicolor negro. Se cambia tocando el anillo de la batería. Hora más pequeña e iconos de abajo más grandes, más fáciles de tocar.",
+      "fr": "Trois styles : classique, multicolore blanc et multicolore noir. Touchez l'anneau de la batterie pour changer. Heure plus petite et icônes du bas plus grandes, plus faciles à toucher.",
+      "pt-PT": "Três estilos: clássico, multicolor branco e multicolor preto. Muda-se tocando no anel da bateria. Hora mais pequena e ícones de baixo maiores, mais fáceis de tocar.",
+      "pt-BR": "Três estilos: clássico, multicolorido branco e multicolorido preto. Toque no anel da bateria para trocar. Hora menor e ícones de baixo maiores, mais fáceis de tocar.",
+      "bg": "Три стила: класически, многоцветен бял и многоцветен черен. Сменя се с докосване на пръстена на батерията. По-малък час и по-големи икони долу, по-лесни за докосване.",
+      "tr": "Üç stil: klasik, beyaz çok renkli ve siyah çok renkli. Değiştirmek için pil halkasına dokunun. Saat daha küçük, alttaki simgeler daha büyük ve dokunması daha kolay.",
+      "de": "Drei Stile: klassisch, bunt auf Weiß und bunt auf Schwarz. Zum Wechseln den Akkuring antippen. Kleinere Uhrzeit und größere Symbole unten, leichter zu treffen.",
+      "ru": "Три стиля: классический, разноцветный белый и разноцветный чёрный. Меняется касанием кольца заряда. Время меньше, значки внизу крупнее, по ним легче попасть."
      }
     }
    }
