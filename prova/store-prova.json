@@ -13,7 +13,7 @@
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.146 · 688",
+     "versione": "1.1.147 · 689",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Per i nuovi quadranti Quaderno e Lavagna: il foglio con la foto, il nome e il testo del messaggio e la prossima sveglia dell'orologio. A schermo sempre acceso, con un messaggio, il simbolo dell'app e il nome prendono il posto di passi e meteo.",
-      "en": "For the new Notebook and Blackboard watch faces: the sheet with the message's photo, name and text, and the watch's next alarm. On the always-on display, with a message, the app symbol and the name take the place of steps and weather.",
-      "es": "Para las nuevas esferas Cuaderno y Pizarra: la hoja con la foto, el nombre y el texto del mensaje, y la próxima alarma del reloj. Con la pantalla siempre encendida y un mensaje, el símbolo de la app y el nombre ocupan el lugar de los pasos y el tiempo.",
-      "fr": "Pour les nouveaux cadrans Cahier et Tableau noir : la feuille avec la photo, le nom et le texte du message, et la prochaine alarme de la montre. Sur l'écran toujours allumé, avec un message, le symbole de l'app et le nom remplacent les pas et la météo.",
-      "pt-PT": "Para os novos mostradores Caderno e Quadro de giz: a folha com a foto, o nome e o texto da mensagem, e o próximo alarme do relógio. No ecrã sempre ligado, com uma mensagem, o símbolo da app e o nome ocupam o lugar dos passos e do tempo.",
-      "pt-BR": "Para os novos mostradores Caderno e Lousa: a folha com a foto, o nome e o texto da mensagem, e o próximo alarme do relógio. Na tela sempre ativa, com uma mensagem, o símbolo do app e o nome ocupam o lugar dos passos e do clima.",
-      "bg": "За новите циферблати Тетрадка и Черна дъска: листът със снимката, името и текста на съобщението и следващата аларма на часовника. При постоянно включен екран и съобщение символът на приложението и името заемат мястото на крачките и времето.",
-      "tr": "Yeni Defter ve Kara tahta kadranları için: mesajın fotoğrafı, adı ve metniyle kâğıt ve saatin sıradaki alarmı. Her zaman açık ekranda mesaj varken uygulama simgesi ve ad, adım ile hava durumunun yerini alır.",
-      "de": "Für die neuen Zifferblätter Notizheft und Tafel: das Blatt mit Foto, Name und Text der Nachricht und der nächste Wecker der Uhr. Auf dem Always-on-Display ersetzen bei einer Nachricht App-Symbol und Name die Schritte und das Wetter.",
-      "ru": "Для новых циферблатов «Тетрадь» и «Школьная доска»: лист с фото, именем и текстом сообщения и ближайший будильник часов. На постоянно включённом экране при сообщении значок приложения и имя занимают место шагов и погоды."
+      "it": "Per i quadranti Quaderno e Lavagna (dalla 0.0.2): biglietto del messaggio più grande, sfumato del colore dell'app e leggibile anche a schermo sempre acceso; e la prossima sveglia dell'orologio. Aggiorna anche i quadranti, altrimenti il biglietto appare schiacciato.",
+      "en": "For the Notebook and Blackboard watch faces (from 0.0.2): a bigger message note, shaded in the app's colour and readable on the always-on display too; plus the watch's next alarm. Update the watch faces as well, otherwise the note looks squashed.",
+      "es": "Para las esferas Cuaderno y Pizarra (desde la 0.0.2): nota del mensaje más grande, sombreada con el color de la app y legible también con la pantalla siempre encendida; y la próxima alarma del reloj. Actualiza también las esferas; si no, la nota se ve aplastada.",
+      "fr": "Pour les cadrans Cahier et Tableau noir (dès la 0.0.2) : mot du message plus grand, dégradé à la couleur de l'app et lisible aussi sur l'écran toujours allumé ; et la prochaine alarme de la montre. Mettez aussi les cadrans à jour, sinon le mot apparaît écrasé.",
+      "pt-PT": "Para os mostradores Caderno e Quadro de giz (a partir da 0.0.2): bilhete da mensagem maior, no tom da app e legível também no ecrã sempre ligado; e o próximo alarme do relógio. Atualize também os mostradores, senão o bilhete aparece achatado.",
+      "pt-BR": "Para os mostradores Caderno e Lousa (a partir da 0.0.2): bilhete da mensagem maior, no tom do app e legível também na tela sempre ativa; e o próximo alarme do relógio. Atualize também os mostradores, senão o bilhete aparece achatado.",
+      "bg": "За циферблатите Тетрадка и Черна дъска (от 0.0.2): по-голяма бележка със съобщението, в цвета на приложението и четлива и при постоянно включен екран; и следващата аларма на часовника. Обновете и циферблатите, иначе бележката изглежда сплескана.",
+      "tr": "Defter ve Kara tahta kadranları için (0.0.2'den itibaren): daha büyük, uygulamanın renginde ve her zaman açık ekranda da okunabilen mesaj notu; ayrıca saatin sıradaki alarmı. Kadranları da güncelleyin, yoksa not basık görünür.",
+      "de": "Für die Zifferblätter Notizheft und Tafel (ab 0.0.2): größerer Nachrichtenzettel in der Farbe der App, auch auf dem Always-on-Display lesbar; dazu der nächste Wecker der Uhr. Auch die Zifferblätter aktualisieren, sonst wirkt der Zettel gestaucht.",
+      "ru": "Для циферблатов «Тетрадь» и «Школьная доска» (с 0.0.2): листок с сообщением больше, в цвете приложения и читается на постоянно включённом экране; а также ближайший будильник часов. Обновите и циферблаты, иначе листок выглядит сплющенным."
      }
     },
     "amazfit": {
@@ -793,16 +793,16 @@
    "versione": "0.0.5",
    "tipo": "quadrante",
    "avviso": {
-    "it": "Wear OS: prima installa o aggiorna Live Assistant (1.1.146 · 688 o successivo) da questo Store, poi installa il quadrante. Senza, i messaggi non compaiono. Se il quadrante c'è già: aggiorna Live, toglilo dai quadranti dell'orologio e aggiungilo di nuovo.",
-    "en": "Wear OS: first install or update Live Assistant (1.1.146 · 688 or later) from this Store, then install the watch face. Without it, messages don't appear. If you already have the face: update Live, remove the face from the watch's list and add it again.",
-    "es": "Wear OS: primero instala o actualiza Live Assistant (1.1.146 · 688 o posterior) desde esta Store y después instala la esfera. Sin él, los mensajes no aparecen. Si ya tienes la esfera: actualiza Live, quítala de las esferas del reloj y añádela de nuevo.",
-    "fr": "Wear OS : installez ou mettez d'abord à jour Live Assistant (1.1.146 · 688 ou ultérieur) depuis ce Store, puis installez le cadran. Sans lui, les messages n'apparaissent pas. Si vous avez déjà le cadran : mettez Live à jour, retirez le cadran de la liste de la montre et ajoutez-le à nouveau.",
-    "pt-PT": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.146 · 688 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione-o de novo.",
-    "pt-BR": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.146 · 688 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se você já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione de novo.",
-    "bg": "Wear OS: първо инсталирайте или обновете Live Assistant (1.1.146 · 688 или по-нова) от този Store, след това инсталирайте циферблата. Без него съобщенията не се показват. Ако вече имате циферблата: обновете Live, премахнете го от циферблатите на часовника и го добавете отново.",
-    "tr": "Wear OS: önce bu Store'dan Live Assistant'ı (1.1.146 · 688 veya üstü) yükleyin ya da güncelleyin, sonra kadranı yükleyin. Yoksa mesajlar görünmez. Kadran zaten yüklüyse: Live'ı güncelleyin, kadranı saatteki listeden kaldırıp yeniden ekleyin.",
-    "de": "Wear OS: Installiere oder aktualisiere zuerst Live Assistant (1.1.146 · 688 oder neuer) aus diesem Store und dann das Zifferblatt. Ohne Live erscheinen die Nachrichten nicht. Wenn du das Zifferblatt schon hast: Live aktualisieren, das Zifferblatt aus der Liste der Uhr entfernen und neu hinzufügen.",
-    "ru": "Wear OS: сначала установите или обновите Live Assistant (1.1.146 · 688 или новее) из этого Store, затем установите циферблат. Без него сообщения не появляются. Если циферблат уже установлен: обновите Live, удалите циферблат из списка на часах и добавьте снова."
+    "it": "Wear OS: prima installa o aggiorna Live Assistant (1.1.147 · 689 o successivo) da questo Store, poi installa il quadrante. Senza, i messaggi non compaiono. Se il quadrante c'è già: aggiorna Live, toglilo dai quadranti dell'orologio e aggiungilo di nuovo.",
+    "en": "Wear OS: first install or update Live Assistant (1.1.147 · 689 or later) from this Store, then install the watch face. Without it, messages don't appear. If you already have the face: update Live, remove the face from the watch's list and add it again.",
+    "es": "Wear OS: primero instala o actualiza Live Assistant (1.1.147 · 689 o posterior) desde esta Store y después instala la esfera. Sin él, los mensajes no aparecen. Si ya tienes la esfera: actualiza Live, quítala de las esferas del reloj y añádela de nuevo.",
+    "fr": "Wear OS : installez ou mettez d'abord à jour Live Assistant (1.1.147 · 689 ou ultérieur) depuis ce Store, puis installez le cadran. Sans lui, les messages n'apparaissent pas. Si vous avez déjà le cadran : mettez Live à jour, retirez le cadran de la liste de la montre et ajoutez-le à nouveau.",
+    "pt-PT": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.147 · 689 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione-o de novo.",
+    "pt-BR": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.147 · 689 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se você já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione de novo.",
+    "bg": "Wear OS: първо инсталирайте или обновете Live Assistant (1.1.147 · 689 или по-нова) от този Store, след това инсталирайте циферблата. Без него съобщенията не се показват. Ако вече имате циферблата: обновете Live, премахнете го от циферблатите на часовника и го добавете отново.",
+    "tr": "Wear OS: önce bu Store'dan Live Assistant'ı (1.1.147 · 689 veya üstü) yükleyin ya da güncelleyin, sonra kadranı yükleyin. Yoksa mesajlar görünmez. Kadran zaten yüklüyse: Live'ı güncelleyin, kadranı saatteki listeden kaldırıp yeniden ekleyin.",
+    "de": "Wear OS: Installiere oder aktualisiere zuerst Live Assistant (1.1.147 · 689 oder neuer) aus diesem Store und dann das Zifferblatt. Ohne Live erscheinen die Nachrichten nicht. Wenn du das Zifferblatt schon hast: Live aktualisieren, das Zifferblatt aus der Liste der Uhr entfernen und neu hinzufügen.",
+    "ru": "Wear OS: сначала установите или обновите Live Assistant (1.1.147 · 689 или новее) из этого Store, затем установите циферблат. Без него сообщения не появляются. Если циферблат уже установлен: обновите Live, удалите циферблат из списка на часах и добавьте снова."
    },
    "sistemi": {
     "amazfit": {
@@ -836,8 +836,8 @@
     "wear": {
      "file": "QuadranteQuadernoWear.apk",
      "pkg": "it.gemini.quadrante.quaderno",
-     "versione": "0.0.1",
-     "codice": 1,
+     "versione": "0.0.2",
+     "codice": 2,
      "desc": {
       "it": "Foglio a righe, cifre a penna ed evidenziatore (Wear OS 5 o successivo): ora con i secondi, data, sveglia dell'orologio, passi, due dati a scelta, meteo, battito, batteria e collegamento col telefono. Con un messaggio compare la foto di chi scrive attaccata con lo scotch, il nome evidenziato e il testo; un tocco apre la chat. Tre stili: classico, multicolor bianco e multicolor nero. Lo schermo sempre acceso segue i colori dello stile. Dopo l'installazione tieni premuto il quadrante e scegli «Quaderno». Versione di prova.",
       "en": "Ruled paper, pen digits and highlighter (Wear OS 5 or later): time with seconds, date, watch alarm, steps, two data of your choice, weather, heart rate, battery and phone connection. With a message you see the sender's photo stuck on with tape, the highlighted name and the text; tap to open the chat. Three styles: classic, white multicolour and black multicolour. The always-on display follows the style's colours. After installing, long-press the watch face and choose the notebook one. Test version.",
@@ -849,6 +849,18 @@
       "tr": "Çizgili kâğıt, kalemle yazılmış rakamlar ve fosforlu kalem (Wear OS 5 veya üstü): saniyeli saat, tarih, saatin alarmı, adım, seçebileceğiniz iki veri, hava durumu, nabız, pil ve telefon bağlantısı. Mesaj gelince yazan kişinin bantla yapıştırılmış fotoğrafı, vurgulu adı ve metin görünür; dokununca sohbet açılır. Üç stil: klasik, beyaz çok renkli ve siyah çok renkli. Her zaman açık ekran stilin renklerini izler. Yükledikten sonra kadrana basılı tutup defterli olanı seçin. Test sürümü.",
       "de": "Liniertes Papier, Ziffern mit Kugelschreiber und Textmarker (Wear OS 5 oder neuer): Uhrzeit mit Sekunden, Datum, Wecker der Uhr, Schritte, zwei wählbare Werte, Wetter, Puls, Akku und Telefonverbindung. Bei einer Nachricht erscheinen das mit Klebeband befestigte Foto des Absenders, der markierte Name und der Text; Antippen öffnet den Chat. Drei Stile: klassisch, bunt auf Weiß und bunt auf Schwarz. Das Always-on-Display folgt den Farben des Stils. Nach der Installation das Zifferblatt gedrückt halten und das mit dem Heft wählen. Testversion.",
       "ru": "Лист в линейку, цифры ручкой и маркер (Wear OS 5 или новее): время с секундами, дата, будильник часов, шаги, два показателя на выбор, погода, пульс, заряд и связь с телефоном. При сообщении появляется фото отправителя, приклеенное скотчем, выделенное имя и текст; касание открывает чат. Три стиля: классический, цветной на белом и цветной на чёрном. Постоянно включённый экран повторяет цвета стиля. После установки удерживайте циферблат и выберите вариант с тетрадью. Тестовая версия."
+     },
+     "novita": {
+      "it": "Il biglietto del messaggio è più grande (sei righe, copre le icone in basso) e sfumato di verde per WhatsApp, azzurro per Telegram, grigio per le altre app. Ora il messaggio si legge anche a schermo sempre acceso, con l'ora nella stessa posizione. Aggiorna prima Live Assistant.",
+      "en": "The message note is bigger (six lines, covering the icons at the bottom) and shaded green for WhatsApp, light blue for Telegram, grey for other apps. The message can now be read on the always-on display too, with the time in the same place. Update Live Assistant first.",
+      "es": "La nota del mensaje es más grande (seis líneas, cubre los iconos de abajo) y va sombreada en verde para WhatsApp, celeste para Telegram y gris para las demás apps. Ahora el mensaje también se lee con la pantalla siempre encendida, con la hora en el mismo sitio. Actualiza antes Live Assistant.",
+      "fr": "Le mot du message est plus grand (six lignes, il couvre les icônes du bas) et dégradé en vert pour WhatsApp, bleu clair pour Telegram, gris pour les autres apps. Le message se lit désormais aussi sur l'écran toujours allumé, l'heure restant à la même place. Mettez d'abord Live Assistant à jour.",
+      "pt-PT": "O bilhete da mensagem é maior (seis linhas, cobre os ícones em baixo) e tem um tom verde para o WhatsApp, azul-claro para o Telegram e cinzento para as outras apps. A mensagem lê-se agora também no ecrã sempre ligado, com as horas no mesmo sítio. Atualize primeiro o Live Assistant.",
+      "pt-BR": "O bilhete da mensagem ficou maior (seis linhas, cobre os ícones de baixo) e tem um tom verde para o WhatsApp, azul-claro para o Telegram e cinza para os outros apps. Agora a mensagem também pode ser lida na tela sempre ativa, com a hora no mesmo lugar. Atualize primeiro o Live Assistant.",
+      "bg": "Бележката със съобщението е по-голяма (шест реда, покрива иконите долу) и е с преливане в зелено за WhatsApp, светлосиньо за Telegram и сиво за другите приложения. Съобщението вече се чете и при постоянно включен екран, а часът остава на същото място. Първо обновете Live Assistant.",
+      "tr": "Mesaj notu büyüdü (altı satır, alttaki simgeleri kapatır) ve WhatsApp için yeşil, Telegram için açık mavi, diğer uygulamalar için gri tonludur. Mesaj artık her zaman açık ekranda da okunur, saat aynı yerde kalır. Önce Live Assistant'ı güncelleyin.",
+      "de": "Der Nachrichtenzettel ist größer (sechs Zeilen, er verdeckt die Symbole unten) und grün für WhatsApp, hellblau für Telegram, grau für andere Apps getönt. Die Nachricht ist jetzt auch auf dem Always-on-Display lesbar, die Uhrzeit bleibt an derselben Stelle. Zuerst Live Assistant aktualisieren.",
+      "ru": "Листок с сообщением стал больше (шесть строк, закрывает значки внизу) и окрашен в зелёный для WhatsApp, голубой для Telegram, серый для других приложений. Теперь сообщение читается и на постоянно включённом экране, а время остаётся на том же месте. Сначала обновите Live Assistant."
      }
     }
    }
@@ -857,19 +869,19 @@
    "id": "lavagna",
    "nome": "Quadrante Lavagna",
    "icona": "lavagna-anteprima.png",
-   "versione": "0.0.1",
+   "versione": "0.0.2",
    "tipo": "quadrante",
    "avviso": {
-    "it": "Wear OS: prima installa o aggiorna Live Assistant (1.1.146 · 688 o successivo) da questo Store, poi installa il quadrante. Senza, i messaggi non compaiono. Se il quadrante c'è già: aggiorna Live, toglilo dai quadranti dell'orologio e aggiungilo di nuovo.",
-    "en": "Wear OS: first install or update Live Assistant (1.1.146 · 688 or later) from this Store, then install the watch face. Without it, messages don't appear. If you already have the face: update Live, remove the face from the watch's list and add it again.",
-    "es": "Wear OS: primero instala o actualiza Live Assistant (1.1.146 · 688 o posterior) desde esta Store y después instala la esfera. Sin él, los mensajes no aparecen. Si ya tienes la esfera: actualiza Live, quítala de las esferas del reloj y añádela de nuevo.",
-    "fr": "Wear OS : installez ou mettez d'abord à jour Live Assistant (1.1.146 · 688 ou ultérieur) depuis ce Store, puis installez le cadran. Sans lui, les messages n'apparaissent pas. Si vous avez déjà le cadran : mettez Live à jour, retirez le cadran de la liste de la montre et ajoutez-le à nouveau.",
-    "pt-PT": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.146 · 688 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione-o de novo.",
-    "pt-BR": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.146 · 688 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se você já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione de novo.",
-    "bg": "Wear OS: първо инсталирайте или обновете Live Assistant (1.1.146 · 688 или по-нова) от този Store, след това инсталирайте циферблата. Без него съобщенията не се показват. Ако вече имате циферблата: обновете Live, премахнете го от циферблатите на часовника и го добавете отново.",
-    "tr": "Wear OS: önce bu Store'dan Live Assistant'ı (1.1.146 · 688 veya üstü) yükleyin ya da güncelleyin, sonra kadranı yükleyin. Yoksa mesajlar görünmez. Kadran zaten yüklüyse: Live'ı güncelleyin, kadranı saatteki listeden kaldırıp yeniden ekleyin.",
-    "de": "Wear OS: Installiere oder aktualisiere zuerst Live Assistant (1.1.146 · 688 oder neuer) aus diesem Store und dann das Zifferblatt. Ohne Live erscheinen die Nachrichten nicht. Wenn du das Zifferblatt schon hast: Live aktualisieren, das Zifferblatt aus der Liste der Uhr entfernen und neu hinzufügen.",
-    "ru": "Wear OS: сначала установите или обновите Live Assistant (1.1.146 · 688 или новее) из этого Store, затем установите циферблат. Без него сообщения не появляются. Если циферблат уже установлен: обновите Live, удалите циферблат из списка на часах и добавьте снова."
+    "it": "Wear OS: prima installa o aggiorna Live Assistant (1.1.147 · 689 o successivo) da questo Store, poi installa il quadrante. Senza, i messaggi non compaiono. Se il quadrante c'è già: aggiorna Live, toglilo dai quadranti dell'orologio e aggiungilo di nuovo.",
+    "en": "Wear OS: first install or update Live Assistant (1.1.147 · 689 or later) from this Store, then install the watch face. Without it, messages don't appear. If you already have the face: update Live, remove the face from the watch's list and add it again.",
+    "es": "Wear OS: primero instala o actualiza Live Assistant (1.1.147 · 689 o posterior) desde esta Store y después instala la esfera. Sin él, los mensajes no aparecen. Si ya tienes la esfera: actualiza Live, quítala de las esferas del reloj y añádela de nuevo.",
+    "fr": "Wear OS : installez ou mettez d'abord à jour Live Assistant (1.1.147 · 689 ou ultérieur) depuis ce Store, puis installez le cadran. Sans lui, les messages n'apparaissent pas. Si vous avez déjà le cadran : mettez Live à jour, retirez le cadran de la liste de la montre et ajoutez-le à nouveau.",
+    "pt-PT": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.147 · 689 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione-o de novo.",
+    "pt-BR": "Wear OS: primeiro instale ou atualize o Live Assistant (1.1.147 · 689 ou posterior) nesta Store e só depois instale o mostrador. Sem ele, as mensagens não aparecem. Se você já tem o mostrador: atualize o Live, remova o mostrador da lista do relógio e adicione de novo.",
+    "bg": "Wear OS: първо инсталирайте или обновете Live Assistant (1.1.147 · 689 или по-нова) от този Store, след това инсталирайте циферблата. Без него съобщенията не се показват. Ако вече имате циферблата: обновете Live, премахнете го от циферблатите на часовника и го добавете отново.",
+    "tr": "Wear OS: önce bu Store'dan Live Assistant'ı (1.1.147 · 689 veya üstü) yükleyin ya da güncelleyin, sonra kadranı yükleyin. Yoksa mesajlar görünmez. Kadran zaten yüklüyse: Live'ı güncelleyin, kadranı saatteki listeden kaldırıp yeniden ekleyin.",
+    "de": "Wear OS: Installiere oder aktualisiere zuerst Live Assistant (1.1.147 · 689 oder neuer) aus diesem Store und dann das Zifferblatt. Ohne Live erscheinen die Nachrichten nicht. Wenn du das Zifferblatt schon hast: Live aktualisieren, das Zifferblatt aus der Liste der Uhr entfernen und neu hinzufügen.",
+    "ru": "Wear OS: сначала установите или обновите Live Assistant (1.1.147 · 689 или новее) из этого Store, затем установите циферблат. Без него сообщения не появляются. Если циферблат уже установлен: обновите Live, удалите циферблат из списка на часах и добавьте снова."
    },
    "sistemi": {
     "amazfit": {
@@ -891,8 +903,8 @@
     "wear": {
      "file": "QuadranteLavagnaWear.apk",
      "pkg": "it.gemini.quadrante.lavagna",
-     "versione": "0.0.1",
-     "codice": 1,
+     "versione": "0.0.2",
+     "codice": 2,
      "desc": {
       "it": "Una lavagna scritta col gesso (Wear OS 5 o successivo): ora con i secondi, data, sveglia dell'orologio, passi, due dati a scelta, meteo, battito, batteria e collegamento col telefono. Con un messaggio compare un foglio attaccato con lo scotch, con la foto di chi scrive, il nome e il testo; un tocco apre la chat. Quattro stili: nera, nera a colori, verde e verde a colori. Lo schermo sempre acceso segue i colori dello stile. Dopo l'installazione tieni premuto il quadrante e scegli «Lavagna». Versione di prova.",
       "en": "A blackboard written in chalk (Wear OS 5 or later): time with seconds, date, watch alarm, steps, two data of your choice, weather, heart rate, battery and phone connection. With a message a sheet appears, stuck on with tape, with the sender's photo, name and text; tap to open the chat. Four styles: black, black with coloured chalk, green and green with coloured chalk. The always-on display follows the style's colours. After installing, long-press the watch face and choose «Blackboard». Test version.",
@@ -904,6 +916,18 @@
       "tr": "Tebeşirle yazılmış bir kara tahta (Wear OS 5 veya üstü): saniyeli saat, tarih, saatin alarmı, adım, seçebileceğiniz iki veri, hava durumu, nabız, pil ve telefon bağlantısı. Mesaj gelince bantla yapıştırılmış bir kâğıtta yazan kişinin fotoğrafı, adı ve metin görünür; dokununca sohbet açılır. Dört stil: siyah, renkli tebeşirli siyah, yeşil ve renkli tebeşirli yeşil. Her zaman açık ekran stilin renklerini izler. Yükledikten sonra kadrana basılı tutup «Kara tahta»yı seçin. Test sürümü.",
       "de": "Eine mit Kreide beschriebene Tafel (Wear OS 5 oder neuer): Uhrzeit mit Sekunden, Datum, Wecker der Uhr, Schritte, zwei wählbare Werte, Wetter, Puls, Akku und Telefonverbindung. Bei einer Nachricht erscheint ein mit Klebeband befestigtes Blatt mit Foto, Name und Text des Absenders; Antippen öffnet den Chat. Vier Stile: schwarz, schwarz mit bunter Kreide, grün und grün mit bunter Kreide. Das Always-on-Display folgt den Farben des Stils. Nach der Installation das Zifferblatt gedrückt halten und «Tafel» wählen. Testversion.",
       "ru": "Школьная доска, исписанная мелом (Wear OS 5 или новее): время с секундами, дата, будильник часов, шаги, два показателя на выбор, погода, пульс, заряд и связь с телефоном. При сообщении появляется приклеенный скотчем лист с фото отправителя, именем и текстом; касание открывает чат. Четыре стиля: чёрная, чёрная с цветными мелками, зелёная и зелёная с цветными мелками. Постоянно включённый экран повторяет цвета стиля. После установки удерживайте циферблат и выберите «Школьная доска». Тестовая версия."
+     },
+     "novita": {
+      "it": "Il biglietto del messaggio è più grande (sei righe, copre le icone in basso) e sfumato di verde per WhatsApp, azzurro per Telegram, grigio per le altre app. Ora il messaggio si legge anche a schermo sempre acceso, con l'ora nella stessa posizione. Aggiorna prima Live Assistant.",
+      "en": "The message note is bigger (six lines, covering the icons at the bottom) and shaded green for WhatsApp, light blue for Telegram, grey for other apps. The message can now be read on the always-on display too, with the time in the same place. Update Live Assistant first.",
+      "es": "La nota del mensaje es más grande (seis líneas, cubre los iconos de abajo) y va sombreada en verde para WhatsApp, celeste para Telegram y gris para las demás apps. Ahora el mensaje también se lee con la pantalla siempre encendida, con la hora en el mismo sitio. Actualiza antes Live Assistant.",
+      "fr": "Le mot du message est plus grand (six lignes, il couvre les icônes du bas) et dégradé en vert pour WhatsApp, bleu clair pour Telegram, gris pour les autres apps. Le message se lit désormais aussi sur l'écran toujours allumé, l'heure restant à la même place. Mettez d'abord Live Assistant à jour.",
+      "pt-PT": "O bilhete da mensagem é maior (seis linhas, cobre os ícones em baixo) e tem um tom verde para o WhatsApp, azul-claro para o Telegram e cinzento para as outras apps. A mensagem lê-se agora também no ecrã sempre ligado, com as horas no mesmo sítio. Atualize primeiro o Live Assistant.",
+      "pt-BR": "O bilhete da mensagem ficou maior (seis linhas, cobre os ícones de baixo) e tem um tom verde para o WhatsApp, azul-claro para o Telegram e cinza para os outros apps. Agora a mensagem também pode ser lida na tela sempre ativa, com a hora no mesmo lugar. Atualize primeiro o Live Assistant.",
+      "bg": "Бележката със съобщението е по-голяма (шест реда, покрива иконите долу) и е с преливане в зелено за WhatsApp, светлосиньо за Telegram и сиво за другите приложения. Съобщението вече се чете и при постоянно включен екран, а часът остава на същото място. Първо обновете Live Assistant.",
+      "tr": "Mesaj notu büyüdü (altı satır, alttaki simgeleri kapatır) ve WhatsApp için yeşil, Telegram için açık mavi, diğer uygulamalar için gri tonludur. Mesaj artık her zaman açık ekranda da okunur, saat aynı yerde kalır. Önce Live Assistant'ı güncelleyin.",
+      "de": "Der Nachrichtenzettel ist größer (sechs Zeilen, er verdeckt die Symbole unten) und grün für WhatsApp, hellblau für Telegram, grau für andere Apps getönt. Die Nachricht ist jetzt auch auf dem Always-on-Display lesbar, die Uhrzeit bleibt an derselben Stelle. Zuerst Live Assistant aktualisieren.",
+      "ru": "Листок с сообщением стал больше (шесть строк, закрывает значки внизу) и окрашен в зелёный для WhatsApp, голубой для Telegram, серый для других приложений. Теперь сообщение читается и на постоянно включённом экране, а время остаётся на том же месте. Сначала обновите Live Assistant."
      }
     }
    }
