@@ -1,0 +1,58 @@
+{
+ "quadranti": [
+  {
+   "nome": "Quaderno",
+   "file": "Quaderno.bin",
+   "anteprima": "Quaderno.png",
+   "sha256": "ce16ec17ccdfc85fd4b5f4cd75e6a80629632a7bcdde891045c4c503d73f2218",
+   "desc": {
+    "it": "Foglio a righe e penna blu. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
+    "en": "Ruled paper and blue pen. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
+    "es": "Hoja rayada y bolígrafo azul. Alarma, pasos, distancia, calorías, tiempo, pulso, batería, y linterna, música y ajustes al toque.",
+    "fr": "Feuille lignée et stylo bleu. Alarme, pas, distance, calories, météo, fréquence cardiaque, batterie, et lampe, musique et réglages à toucher.",
+    "pt-PT": "Folha pautada e caneta azul. Alarme, passos, distância, calorias, tempo, ritmo cardíaco, bateria, e lanterna, música e definições ao toque.",
+    "pt-BR": "Folha pautada e caneta azul. Alarme, passos, distância, calorias, clima, batimentos, bateria, e lanterna, música e configurações ao toque.",
+    "bg": "Лист на редове и синя химикалка. Аларма, крачки, разстояние, калории, време, пулс, батерия, и фенерче, музика и настройки с докосване.",
+    "tr": "Çizgili kâğıt ve mavi kalem. Alarm, adım, mesafe, kalori, hava durumu, nabız, pil; dokununca fener, müzik ve ayarlar.",
+    "de": "Liniertes Papier und blauer Stift. Wecker, Schritte, Distanz, Kalorien, Wetter, Puls, Akku sowie Taschenlampe, Musik und Einstellungen zum Antippen.",
+    "ru": "Лист в линейку и синяя ручка. Будильник, шаги, расстояние, калории, погода, пульс, заряд, а также фонарик, музыка и настройки по касанию."
+   }
+  },
+  {
+   "nome": "Quaderno multicolor",
+   "file": "Quaderno-multicolor.bin",
+   "anteprima": "Quaderno-multicolor.png",
+   "sha256": "ef76cf40701ecdb6f75c6ab2e781eb0ee6ebc56fc301d6485fb04c075e03ff14",
+   "desc": {
+    "it": "Foglio bianco, penne ed evidenziatori colorati. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
+    "en": "White paper, coloured pens and highlighters. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
+    "es": "Hoja blanca, bolígrafos y subrayadores de colores. Alarma, pasos, distancia, calorías, tiempo, pulso, batería, y linterna, música y ajustes al toque.",
+    "fr": "Feuille blanche, stylos et surligneurs de couleur. Alarme, pas, distance, calories, météo, fréquence cardiaque, batterie, et lampe, musique et réglages à toucher.",
+    "pt-PT": "Folha branca, canetas e marcadores coloridos. Alarme, passos, distância, calorias, tempo, ritmo cardíaco, bateria, e lanterna, música e definições ao toque.",
+    "pt-BR": "Folha branca, canetas e marca-textos coloridos. Alarme, passos, distância, calorias, clima, batimentos, bateria, e lanterna, música e configurações ao toque.",
+    "bg": "Бял лист, цветни химикалки и маркери. Аларма, крачки, разстояние, калории, време, пулс, батерия, и фенерче, музика и настройки с докосване.",
+    "tr": "Beyaz kâğıt, renkli kalemler ve fosforlu kalemler. Alarm, adım, mesafe, kalori, hava durumu, nabız, pil; dokununca fener, müzik ve ayarlar.",
+    "de": "Weißes Papier, bunte Stifte und Textmarker. Wecker, Schritte, Distanz, Kalorien, Wetter, Puls, Akku sowie Taschenlampe, Musik und Einstellungen zum Antippen.",
+    "ru": "Белый лист, цветные ручки и маркеры. Будильник, шаги, расстояние, калории, погода, пульс, заряд, а также фонарик, музыка и настройки по касанию."
+   }
+  },
+  {
+   "nome": "Quaderno nero multicolor",
+   "file": "Quaderno-nero.bin",
+   "anteprima": "Quaderno-nero.png",
+   "sha256": "090e9eb9bf213a1b660e06336a5003f6874dfcd6571b469c5c9f06998a4969a7",
+   "desc": {
+    "it": "Foglio nero, penne ed evidenziatori colorati. Sveglia, passi, distanza, calorie, meteo, battito, batteria e torcia, musica e impostazioni da toccare.",
+    "en": "Black paper, coloured pens and highlighters. Alarm, steps, distance, calories, weather, heart rate, battery, plus flashlight, music and settings to tap.",
+    "es": "Hoja negra, bolígrafos y subrayadores de colores. Alarma, pasos, distancia, calorías, tiempo, pulso, batería, y linterna, música y ajustes al toque.",
+    "fr": "Feuille noire, stylos et surligneurs de couleur. Alarme, pas, distance, calories, météo, fréquence cardiaque, batterie, et lampe, musique et réglages à toucher.",
+    "pt-PT": "Folha preta, canetas e marcadores coloridos. Alarme, passos, distância, calorias, tempo, ritmo cardíaco, bateria, e lanterna, música e definições ao toque.",
+    "pt-BR": "Folha preta, canetas e marca-textos coloridos. Alarme, passos, distância, calorias, clima, batimentos, bateria, e lanterna, música e configurações ao toque.",
+    "bg": "Черен лист, цветни химикалки и маркери. Аларма, крачки, разстояние, калории, време, пулс, батерия, и фенерче, музика и настройки с докосване.",
+    "tr": "Siyah kâğıt, renkli kalemler ve fosforlu kalemler. Alarm, adım, mesafe, kalori, hava durumu, nabız, pil; dokununca fener, müzik ve ayarlar.",
+    "de": "Schwarzes Papier, bunte Stifte und Textmarker. Wecker, Schritte, Distanz, Kalorien, Wetter, Puls, Akku sowie Taschenlampe, Musik und Einstellungen zum Antippen.",
+    "ru": "Чёрный лист, цветные ручки и маркеры. Будильник, шаги, расстояние, калории, погода, пульс, заряд, а также фонарик, музыка и настройки по касанию."
+   }
+  }
+ ]
+}
