@@ -302,12 +302,12 @@
    "nome": "NextBand · Gateway Band",
    "pkg": "it.gemini.band",
    "icona": "nextband.png",
-   "versione": "0.1.2",
+   "versione": "0.1.3",
    "sistemi": {
     "xiaomi": {
      "file": "https://kkaoss969.github.io/gateway-assistant-download/store/GatewayBand.apk",
-     "versione": "0.1.2",
-     "codice": 102
+     "versione": "0.1.3",
+     "codice": 103
     }
    },
    "desc": {
@@ -347,16 +347,16 @@
     "ru": "Последние чаты WhatsApp и Telegram вместе, разными цветами\nПолные чаты WhatsApp и Telegram, с папками Telegram\nСообщения с миниатюрами фото\nБыстрые ответы (долгое нажатие)\nКлавиатура T9 с крупными кнопками\nУмные ответы от Gemini\nВопросы: планы, будильник, сохранённые вопросы\nГолосовые в виде текста или на телефоне\nДом: быстрые команды и устройства Google Home\nУстановка и обновление NextBand с телефона"
    },
    "novita": {
-    "it": "«Quadranti pronti»: scegli un quadrante dall'elenco con le anteprime e lo installi sulla band con un tocco. L'installazione dei quadranti riprova da sola se si interrompe e, se la band è piena, ti chiede quale togliere. NextBand sulla band non cambia.",
-    "en": "\"Ready-made watch faces\": pick a watch face from the list with previews and install it on the band with a tap. Watch face installation retries by itself if interrupted and, if the band is full, asks which one to remove. NextBand on the band doesn't change.",
-    "es": "«Esferas listas»: elige una esfera de la lista con vistas previas e instálala en la pulsera con un toque. La instalación de esferas se reintenta sola si se interrumpe y, si la pulsera está llena, pregunta cuál quitar. NextBand en la pulsera no cambia.",
-    "fr": "« Cadrans prêts » : choisis un cadran dans la liste avec aperçus et installe-le sur le bracelet d'un toucher. L'installation des cadrans reprend toute seule si elle s'interrompt et, si le bracelet est plein, demande lequel retirer. NextBand sur le bracelet ne change pas.",
-    "pt-PT": "«Mostradores prontos»: escolhe um mostrador na lista com pré-visualizações e instala-o na pulseira com um toque. A instalação dos mostradores tenta de novo sozinha se for interrompida e, se a pulseira estiver cheia, pergunta qual remover. O NextBand na pulseira não muda.",
-    "pt-BR": "\"Mostradores prontos\": escolha um mostrador na lista com prévias e instale na pulseira com um toque. A instalação dos mostradores tenta de novo sozinha se for interrompida e, se a pulseira estiver cheia, pergunta qual remover. O NextBand na pulseira não muda.",
-    "bg": "„Готови циферблати“: избери циферблат от списъка с визуализации и го инсталирай на гривната с едно докосване. Инсталирането на циферблати опитва отново само, ако прекъсне, а ако гривната е пълна, пита кой да се премахне. NextBand на гривната не се променя.",
-    "tr": "\"Hazır kadranlar\": önizlemeli listeden bir kadran seçin ve tek dokunuşla bilekliğe yükleyin. Kadran yükleme kesilirse kendiliğinden yeniden dener, bileklik doluysa hangisinin kaldırılacağını sorar. Bileklikteki NextBand değişmez.",
-    "de": "„Fertige Zifferblätter“: Wähle ein Zifferblatt aus der Liste mit Vorschau und installiere es mit einem Tippen auf dem Band. Die Installation versucht es bei einer Unterbrechung von selbst erneut und fragt bei vollem Band, welches entfernt werden soll. NextBand auf dem Band bleibt gleich.",
-    "ru": "«Готовые циферблаты»: выберите циферблат из списка с предпросмотром и установите его на браслет одним касанием. Установка циферблатов сама повторяется при обрыве, а если браслет заполнен, спрашивает, какой удалить. NextBand на браслете не меняется."
+    "it": "Installazione dei quadranti sulla band più veloce e robusta: non si blocca più se la band risponde in ritardo. In «Quadranti pronti» puoi sceglierne fino a 4 e installarli in fila. NextBand sulla band non cambia.",
+    "en": "Installing watch faces on the band is faster and more robust: it no longer gets stuck when the band answers late. In \"Ready-made watch faces\" you can pick up to 4 and install them in a row. NextBand on the band doesn't change.",
+    "es": "La instalación de esferas en la pulsera es más rápida y sólida: ya no se bloquea si la pulsera responde tarde. En «Esferas listas» puedes elegir hasta 4 e instalarlas seguidas. NextBand en la pulsera no cambia.",
+    "fr": "L'installation des cadrans sur le bracelet est plus rapide et plus fiable : elle ne se bloque plus si le bracelet répond en retard. Dans « Cadrans prêts », tu peux en choisir jusqu'à 4 et les installer à la suite. NextBand sur le bracelet ne change pas.",
+    "pt-PT": "A instalação dos mostradores na pulseira está mais rápida e robusta: já não bloqueia se a pulseira responder tarde. Em «Mostradores prontos» podes escolher até 4 e instalá-los de seguida. O NextBand na pulseira não muda.",
+    "pt-BR": "A instalação dos mostradores na pulseira está mais rápida e robusta: não trava mais se a pulseira responder com atraso. Em \"Mostradores prontos\" você pode escolher até 4 e instalar em sequência. O NextBand na pulseira não muda.",
+    "bg": "Инсталирането на циферблати на гривната е по-бързо и по-надеждно: вече не блокира, ако гривната отговори със закъснение. В „Готови циферблати“ можеш да избереш до 4 и да ги инсталираш един след друг. NextBand на гривната не се променя.",
+    "tr": "Bilekliğe kadran yükleme daha hızlı ve daha sağlam: bileklik geç yanıt verince artık takılmıyor. \"Hazır kadranlar\" listesinden en fazla 4 kadran seçip art arda yükleyebilirsiniz. Bileklikteki NextBand değişmez.",
+    "de": "Die Installation von Zifferblättern auf dem Band ist schneller und robuster: Sie bleibt nicht mehr hängen, wenn das Band spät antwortet. Unter „Fertige Zifferblätter“ kannst du bis zu 4 auswählen und nacheinander installieren. NextBand auf dem Band bleibt gleich.",
+    "ru": "Установка циферблатов на браслет стала быстрее и надёжнее: она больше не зависает, если браслет отвечает с задержкой. В «Готовых циферблатах» можно выбрать до 4 и установить их подряд. NextBand на браслете не меняется."
    }
   }
  ]
