@@ -1,5 +1,5 @@
 {
-  "aggiornato": "30/12/2026 20:17",
+  "aggiornato": "01/01/2027 14:48",
   "modelli": [
     {
       "id": "balance2",
@@ -14,7 +14,7 @@
     {
       "id": "trex3pro48mm",
       "nome": "Amazfit T-Rex 3 Pro (48mm)",
-      "scade": "2027-01-06 18:10:20",
+      "scade": "2027-01-08 13:47:27",
       "fonti": [
         10551552,
         10551553,
@@ -73,7 +73,7 @@
     {
       "id": "balance3ti",
       "nome": "Amazfit Balance 3 Titanium",
-      "scade": "2027-01-06 18:11:52"
+      "scade": "2027-01-08 13:48:01"
     },
     {
       "id": "balance2xt",
@@ -250,5 +250,7 @@
       ]
     }
   ],
-  "versione": "1.3.110"
+  "versione": "1.3.110",
+  "app": "Live Assistant per Amazfit",
+  "commit": "8492f65541d1209344463c13e39f3db3f3d333bd"
 }
