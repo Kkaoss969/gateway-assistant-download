@@ -127,7 +127,7 @@
    "nome": "NextUp",
    "pkg": "it.gemini.nextup",
    "icona": "nextup.png",
-   "versione": "0.1.0-136",
+   "versione": "0.1.0-137",
    "sistemi": {
     "huawei": "NextUp.apk",
     "wear": "NextUp.apk",
@@ -202,18 +202,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 136,
+   "codice": 137,
    "novita": {
-    "it": "Le reazioni messe dall'orologio ora partono anche attraverso Gateway, e sotto i messaggi si vedono quelle messe dal telefono e dagli altri. Serve Gateway 5.22 sul telefono. Le reazioni di prima dell'aggiornamento non compaiono.",
-    "en": "Reactions sent from the watch now work through Gateway too, and messages show the ones added on the phone and by others. Requires Gateway 5.22 on the phone. Reactions from before the update don't appear.",
-    "es": "Las reacciones puestas desde el reloj ahora también se envían a través de Gateway, y bajo los mensajes se ven las puestas desde el teléfono y por los demás. Requiere Gateway 5.22 en el teléfono. Las reacciones anteriores a la actualización no aparecen.",
-    "fr": "Les réactions envoyées depuis la montre passent désormais aussi par Gateway, et les messages affichent celles ajoutées sur le téléphone et par les autres. Nécessite Gateway 5.22 sur le téléphone. Les réactions antérieures à la mise à jour n'apparaissent pas.",
-    "pt-PT": "As reações enviadas do relógio agora também passam pelo Gateway, e por baixo das mensagens veem-se as feitas no telemóvel e pelos outros. Requer o Gateway 5.22 no telemóvel. As reações anteriores à atualização não aparecem.",
-    "pt-BR": "As reações enviadas do relógio agora também passam pelo Gateway, e abaixo das mensagens aparecem as feitas no celular e pelos outros. Requer o Gateway 5.22 no celular. As reações anteriores à atualização não aparecem.",
-    "bg": "Реакциите от часовника вече се изпращат и през Gateway, а под съобщенията се виждат и сложените от телефона и от другите. Нужен е Gateway 5.22 на телефона. Реакциите отпреди обновяването не се показват.",
-    "tr": "Saatten verilen tepkiler artık Gateway üzerinden de gönderiliyor; mesajların altında telefondan ve başkalarının verdiği tepkiler de görünüyor. Telefonda Gateway 5.22 gerekir. Güncellemeden önceki tepkiler görünmez.",
-    "de": "Reaktionen von der Uhr werden jetzt auch über Gateway gesendet, und unter den Nachrichten erscheinen die vom Handy und von anderen. Benötigt Gateway 5.22 auf dem Handy. Reaktionen von vor dem Update werden nicht angezeigt.",
-    "ru": "Реакции с часов теперь отправляются и через Gateway, а под сообщениями видны поставленные с телефона и другими людьми. Нужен Gateway 5.22 на телефоне. Реакции, поставленные до обновления, не показываются."
+    "it": "Tocca la tua reazione sotto un messaggio per cambiarla o rimuoverla, anche se l'hai messa dal telefono. Le reazioni messe dall'orologio ora partono anche attraverso Gateway, e sotto i messaggi si vedono quelle messe dal telefono e dagli altri. Serve Gateway 5.22 sul telefono. Le reazioni di prima dell'aggiornamento non compaiono.",
+    "en": "Tap your reaction under a message to change or remove it, even if you added it on the phone. Reactions sent from the watch now work through Gateway too, and messages show the ones added on the phone and by others. Requires Gateway 5.22 on the phone. Reactions from before the update don't appear.",
+    "es": "Toca tu reacción bajo un mensaje para cambiarla o quitarla, aunque la hayas puesto desde el teléfono. Las reacciones puestas desde el reloj ahora también se envían a través de Gateway, y bajo los mensajes se ven las puestas desde el teléfono y por los demás. Requiere Gateway 5.22 en el teléfono. Las reacciones anteriores a la actualización no aparecen.",
+    "fr": "Touchez votre réaction sous un message pour la changer ou la retirer, même si elle vient du téléphone. Les réactions envoyées depuis la montre passent désormais aussi par Gateway, et les messages affichent celles ajoutées sur le téléphone et par les autres. Nécessite Gateway 5.22 sur le téléphone. Les réactions antérieures à la mise à jour n'apparaissent pas.",
+    "pt-PT": "Toque na sua reação por baixo de uma mensagem para a mudar ou remover, mesmo que a tenha feito no telemóvel. As reações enviadas do relógio agora também passam pelo Gateway, e por baixo das mensagens veem-se as feitas no telemóvel e pelos outros. Requer o Gateway 5.22 no telemóvel. As reações anteriores à atualização não aparecem.",
+    "pt-BR": "Toque na sua reação abaixo de uma mensagem para mudar ou remover, mesmo que tenha feito no celular. As reações enviadas do relógio agora também passam pelo Gateway, e abaixo das mensagens aparecem as feitas no celular e pelos outros. Requer o Gateway 5.22 no celular. As reações anteriores à atualização não aparecem.",
+    "bg": "Докоснете реакцията си под съобщение, за да я смените или премахнете, дори ако е сложена от телефона. Реакциите от часовника вече се изпращат и през Gateway, а под съобщенията се виждат и сложените от телефона и от другите. Нужен е Gateway 5.22 на телефона. Реакциите отпреди обновяването не се показват.",
+    "tr": "Bir mesajın altındaki tepkinize dokunarak değiştirin veya kaldırın; telefondan vermiş olsanız bile. Saatten verilen tepkiler artık Gateway üzerinden de gönderiliyor; mesajların altında telefondan ve başkalarının verdiği tepkiler de görünüyor. Telefonda Gateway 5.22 gerekir. Güncellemeden önceki tepkiler görünmez.",
+    "de": "Tippe auf deine Reaktion unter einer Nachricht, um sie zu ändern oder zu entfernen, auch wenn sie vom Handy stammt. Reaktionen von der Uhr werden jetzt auch über Gateway gesendet, und unter den Nachrichten erscheinen die vom Handy und von anderen. Benötigt Gateway 5.22 auf dem Handy. Reaktionen von vor dem Update werden nicht angezeigt.",
+    "ru": "Коснитесь своей реакции под сообщением, чтобы изменить или убрать её, даже если она поставлена с телефона. Реакции с часов теперь отправляются и через Gateway, а под сообщениями видны поставленные с телефона и другими людьми. Нужен Gateway 5.22 на телефоне. Реакции, поставленные до обновления, не показываются."
    }
   },
   {
@@ -982,7 +982,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-200",
+   "versione": "0.1.0-201",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk",
@@ -1046,18 +1046,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 200,
+   "codice": 201,
    "novita": {
-    "it": "La reazione messa dall'orologio compare subito sotto il messaggio. Le reazioni messe dal telefono o dagli altri si vedono anche con la chat aperta a metà o mentre si scarica un file.",
-    "en": "A reaction sent from the watch appears under the message right away. Reactions added on the phone or by others also show when the chat is open midway or while a file is downloading.",
-    "es": "La reacción puesta desde el reloj aparece enseguida bajo el mensaje. Las puestas desde el teléfono o por los demás se ven también con el chat abierto a mitad o mientras se descarga un archivo.",
-    "fr": "La réaction envoyée depuis la montre apparaît aussitôt sous le message. Celles ajoutées sur le téléphone ou par les autres s'affichent aussi quand la discussion est ouverte au milieu ou pendant un téléchargement.",
-    "pt-PT": "A reação enviada do relógio aparece logo por baixo da mensagem. As feitas no telemóvel ou pelos outros também se veem com a conversa aberta a meio ou durante a transferência de um ficheiro.",
-    "pt-BR": "A reação enviada do relógio aparece na hora abaixo da mensagem. As feitas no celular ou pelos outros também aparecem com a conversa aberta no meio ou enquanto um arquivo é baixado.",
-    "bg": "Реакцията от часовника се показва веднага под съобщението. Реакциите от телефона или от другите се виждат и когато чатът е отворен по средата или докато се изтегля файл.",
-    "tr": "Saatten verilen tepki mesajın altında hemen görünür. Telefondan veya başkalarının verdiği tepkiler, sohbet ortasından açıkken ya da dosya indirilirken de görünür.",
-    "de": "Eine Reaktion von der Uhr erscheint sofort unter der Nachricht. Reaktionen vom Handy oder von anderen sind auch sichtbar, wenn der Chat mittendrin geöffnet ist oder eine Datei geladen wird.",
-    "ru": "Реакция с часов сразу появляется под сообщением. Реакции, поставленные с телефона или другими людьми, видны и когда чат открыт посередине или идёт загрузка файла."
+    "it": "Tocca la tua reazione sotto un messaggio per cambiarla o rimuoverla, anche se l'hai messa dal telefono. Le reazioni 😂 e 😮, che Telegram non accetta, sono diventate 🤣 e 😱. La reazione messa dall'orologio compare subito sotto il messaggio. Le reazioni messe dal telefono o dagli altri si vedono anche con la chat aperta a metà o mentre si scarica un file.",
+    "en": "Tap your reaction under a message to change or remove it, even if you added it on the phone. Reactions 😂 and 😮, which Telegram doesn't accept, are now 🤣 and 😱. A reaction sent from the watch appears under the message right away. Reactions added on the phone or by others also show when the chat is open midway or while a file is downloading.",
+    "es": "Toca tu reacción bajo un mensaje para cambiarla o quitarla, aunque la hayas puesto desde el teléfono. Las reacciones 😂 y 😮, que Telegram no acepta, ahora son 🤣 y 😱. La reacción puesta desde el reloj aparece enseguida bajo el mensaje. Las puestas desde el teléfono o por los demás se ven también con el chat abierto a mitad o mientras se descarga un archivo.",
+    "fr": "Touchez votre réaction sous un message pour la changer ou la retirer, même si elle vient du téléphone. Les réactions 😂 et 😮, refusées par Telegram, sont devenues 🤣 et 😱. La réaction envoyée depuis la montre apparaît aussitôt sous le message. Celles ajoutées sur le téléphone ou par les autres s'affichent aussi quand la discussion est ouverte au milieu ou pendant un téléchargement.",
+    "pt-PT": "Toque na sua reação por baixo de uma mensagem para a mudar ou remover, mesmo que a tenha feito no telemóvel. As reações 😂 e 😮, que o Telegram não aceita, passaram a 🤣 e 😱. A reação enviada do relógio aparece logo por baixo da mensagem. As feitas no telemóvel ou pelos outros também se veem com a conversa aberta a meio ou durante a transferência de um ficheiro.",
+    "pt-BR": "Toque na sua reação abaixo de uma mensagem para mudar ou remover, mesmo que tenha feito no celular. As reações 😂 e 😮, que o Telegram não aceita, agora são 🤣 e 😱. A reação enviada do relógio aparece na hora abaixo da mensagem. As feitas no celular ou pelos outros também aparecem com a conversa aberta no meio ou enquanto um arquivo é baixado.",
+    "bg": "Докоснете реакцията си под съобщение, за да я смените или премахнете, дори ако е сложена от телефона. Реакциите 😂 и 😮, които Telegram не приема, вече са 🤣 и 😱. Реакцията от часовника се показва веднага под съобщението. Реакциите от телефона или от другите се виждат и когато чатът е отворен по средата или докато се изтегля файл.",
+    "tr": "Bir mesajın altındaki tepkinize dokunarak değiştirin veya kaldırın; telefondan vermiş olsanız bile. Telegram'ın kabul etmediği 😂 ve 😮 tepkileri artık 🤣 ve 😱. Saatten verilen tepki mesajın altında hemen görünür. Telefondan veya başkalarının verdiği tepkiler, sohbet ortasından açıkken ya da dosya indirilirken de görünür.",
+    "de": "Tippe auf deine Reaktion unter einer Nachricht, um sie zu ändern oder zu entfernen, auch wenn sie vom Handy stammt. Die Reaktionen 😂 und 😮, die Telegram nicht annimmt, sind jetzt 🤣 und 😱. Eine Reaktion von der Uhr erscheint sofort unter der Nachricht. Reaktionen vom Handy oder von anderen sind auch sichtbar, wenn der Chat mittendrin geöffnet ist oder eine Datei geladen wird.",
+    "ru": "Коснитесь своей реакции под сообщением, чтобы изменить или убрать её, даже если она поставлена с телефона. Реакции 😂 и 😮, которые Telegram не принимает, заменены на 🤣 и 😱. Реакция с часов сразу появляется под сообщением. Реакции, поставленные с телефона или другими людьми, видны и когда чат открыт посередине или идёт загрузка файла."
    }
   },
   {
