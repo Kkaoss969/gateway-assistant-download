@@ -13,7 +13,7 @@
     {
       "id": "trex3pro48mm",
       "nome": "Amazfit T-Rex 3 Pro (48mm)",
-      "scade": "2027-01-06 18:10:19",
+      "scade": "2027-01-08 13:24:15",
       "fonti": [
         10551552,
         10551553,
@@ -72,7 +72,7 @@
     {
       "id": "balance3ti",
       "nome": "Amazfit Balance 3 Titanium",
-      "scade": "2027-01-06 18:11:27"
+      "scade": "2027-01-08 13:24:40"
     },
     {
       "id": "balance2xt",
@@ -251,5 +251,6 @@
   ],
   "app": "NextGram per Amazfit",
   "versione": "0.0.44",
-  "aggiornato": "30/12/2026 19:15"
+  "aggiornato": "01/01/2027 14:24",
+  "commit": "12380974e79eddeb817ab8fcb9641bcb09fa32b0"
 }
