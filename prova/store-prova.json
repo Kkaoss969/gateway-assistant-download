@@ -1149,12 +1149,12 @@
    "nome": "Gateway Assistant (prova)",
    "pkg": "it.gemini.ponte",
    "icona": "gateway.png",
-   "versione": "5.22",
+   "versione": "5.23",
    "sistemi": {
     "telefono": {
      "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayAssistant.apk",
-     "versione": "5.22",
-     "codice": 434
+     "versione": "5.23",
+     "codice": 435
     }
    },
    "desc": {
@@ -1170,16 +1170,16 @@
     "ru": "Тестовая версия Gateway: устанавливается поверх текущей, настройки и подключения сохраняются."
    },
    "novita": {
-    "it": "WhatsApp: Gateway registra le reazioni messe dal telefono e dagli altri e manda quelle messe da NextUp sull'orologio (NextUp 0.1.0-136 per Huawei e Wear OS).",
-    "en": "WhatsApp: Gateway records reactions added on the phone and by others, and sends those from NextUp on the watch (NextUp 0.1.0-136 for Huawei and Wear OS).",
-    "es": "WhatsApp: Gateway registra las reacciones puestas desde el teléfono y por los demás, y envía las de NextUp en el reloj (NextUp 0.1.0-136 para Huawei y Wear OS).",
-    "fr": "WhatsApp : Gateway enregistre les réactions ajoutées sur le téléphone et par les autres, et envoie celles de NextUp sur la montre (NextUp 0.1.0-136 pour Huawei et Wear OS).",
-    "pt-PT": "WhatsApp: o Gateway regista as reações feitas no telemóvel e pelos outros, e envia as do NextUp no relógio (NextUp 0.1.0-136 para Huawei e Wear OS).",
-    "pt-BR": "WhatsApp: o Gateway registra as reações feitas no celular e pelos outros, e envia as do NextUp no relógio (NextUp 0.1.0-136 para Huawei e Wear OS).",
-    "bg": "WhatsApp: Gateway записва реакциите от телефона и от другите и изпраща тези от NextUp на часовника (NextUp 0.1.0-136 за Huawei и Wear OS).",
-    "tr": "WhatsApp: Gateway telefondan ve başkalarının verdiği tepkileri kaydeder, saatteki NextUp'tan verilenleri gönderir (Huawei ve Wear OS için NextUp 0.1.0-136).",
-    "de": "WhatsApp: Gateway erfasst Reaktionen vom Handy und von anderen und sendet die von NextUp auf der Uhr (NextUp 0.1.0-136 für Huawei und Wear OS).",
-    "ru": "WhatsApp: Gateway запоминает реакции, поставленные с телефона и другими людьми, и отправляет поставленные в NextUp на часах (NextUp 0.1.0-136 для Huawei и Wear OS)."
+    "it": "Telegram: le reazioni 😂 e 😮 messe da NextGram e Live per Amazfit e da NextBand ora partono, come 🤣 e 😱 (Telegram non accetta le altre due). WhatsApp: Gateway registra le reazioni messe dal telefono e dagli altri e manda quelle messe da NextUp sull'orologio (NextUp 0.1.0-136 per Huawei e Wear OS).",
+    "en": "Telegram: reactions 😂 and 😮 from NextGram and Live for Amazfit and from NextBand now go through, as 🤣 and 😱 (Telegram doesn't accept the other two). WhatsApp: Gateway records reactions added on the phone and by others, and sends those from NextUp on the watch (NextUp 0.1.0-136 for Huawei and Wear OS).",
+    "es": "Telegram: las reacciones 😂 y 😮 desde NextGram y Live para Amazfit y desde NextBand ahora se envían, como 🤣 y 😱 (Telegram no acepta las otras dos). WhatsApp: Gateway registra las reacciones puestas desde el teléfono y por los demás, y envía las de NextUp en el reloj (NextUp 0.1.0-136 para Huawei y Wear OS).",
+    "fr": "Telegram : les réactions 😂 et 😮 depuis NextGram et Live pour Amazfit et depuis NextBand partent désormais, en 🤣 et 😱 (Telegram n'accepte pas les deux autres). WhatsApp : Gateway enregistre les réactions ajoutées sur le téléphone et par les autres, et envoie celles de NextUp sur la montre (NextUp 0.1.0-136 pour Huawei et Wear OS).",
+    "pt-PT": "Telegram: as reações 😂 e 😮 do NextGram e do Live para Amazfit e da NextBand agora são enviadas, como 🤣 e 😱 (o Telegram não aceita as outras duas). WhatsApp: o Gateway regista as reações feitas no telemóvel e pelos outros, e envia as do NextUp no relógio (NextUp 0.1.0-136 para Huawei e Wear OS).",
+    "pt-BR": "Telegram: as reações 😂 e 😮 do NextGram e do Live para Amazfit e da NextBand agora são enviadas, como 🤣 e 😱 (o Telegram não aceita as outras duas). WhatsApp: o Gateway registra as reações feitas no celular e pelos outros, e envia as do NextUp no relógio (NextUp 0.1.0-136 para Huawei e Wear OS).",
+    "bg": "Telegram: реакциите 😂 и 😮 от NextGram и Live за Amazfit и от NextBand вече се изпращат като 🤣 и 😱 (Telegram не приема другите две). WhatsApp: Gateway записва реакциите от телефона и от другите и изпраща тези от NextUp на часовника (NextUp 0.1.0-136 за Huawei и Wear OS).",
+    "tr": "Telegram: Amazfit için NextGram ve Live ile NextBand'den verilen 😂 ve 😮 tepkileri artık 🤣 ve 😱 olarak gönderiliyor (Telegram diğer ikisini kabul etmiyor). WhatsApp: Gateway telefondan ve başkalarının verdiği tepkileri kaydeder, saatteki NextUp'tan verilenleri gönderir (Huawei ve Wear OS için NextUp 0.1.0-136).",
+    "de": "Telegram: Die Reaktionen 😂 und 😮 aus NextGram und Live für Amazfit und aus NextBand werden jetzt gesendet, als 🤣 und 😱 (Telegram nimmt die anderen beiden nicht an). WhatsApp: Gateway erfasst Reaktionen vom Handy und von anderen und sendet die von NextUp auf der Uhr (NextUp 0.1.0-136 für Huawei und Wear OS).",
+    "ru": "Telegram: реакции 😂 и 😮 из NextGram и Live для Amazfit и из NextBand теперь отправляются — как 🤣 и 😱 (другие две Telegram не принимает). WhatsApp: Gateway запоминает реакции, поставленные с телефона и другими людьми, и отправляет поставленные в NextUp на часах (NextUp 0.1.0-136 для Huawei и Wear OS)."
    }
   },
   {
