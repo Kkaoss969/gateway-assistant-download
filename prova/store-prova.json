@@ -982,7 +982,7 @@
    "nome": "NextGram",
    "pkg": "it.gemini.nextgram",
    "icona": "nextgram.png",
-   "versione": "0.1.0-199",
+   "versione": "0.1.0-200",
    "sistemi": {
     "huawei": "NextGram.apk",
     "wear": "NextGram.apk",
@@ -1046,18 +1046,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 199,
+   "codice": 200,
    "novita": {
-    "it": "Vocali trascritti dal telefono vicino, senza chiavi Gemini o Groq. Servono Gateway 5.19 con il Telegram diretto sullo stesso account e Live aggiornato; se no si usano le chiavi come prima. Se scarti l'avviso di una chat senza aprirla, sparisce anche dal telefono e la chat resta da leggere (niente spunte blu). Servono il telefono collegato, Gateway 5.18 e Live Assistant 1.1.142 (su Huawei 1.1.209).",
-    "en": "Voice messages transcribed by the nearby phone, without Gemini or Groq keys. It needs Gateway 5.19 with direct Telegram on the same account and an updated Live; otherwise the keys are used as before. If you dismiss a chat alert without opening it, it also disappears from the phone and the chat stays unread (no blue ticks). It needs the phone connected, Gateway 5.18 and Live Assistant 1.1.142 (1.1.209 on Huawei).",
-    "es": "Audios transcritos por el teléfono cercano, sin claves de Gemini o Groq. Requiere Gateway 5.19 con Telegram directo en la misma cuenta y Live actualizado; si no, se usan las claves como antes. Si descartas el aviso de un chat sin abrirlo, desaparece también del teléfono y el chat queda sin leer (sin tics azules). Requiere el teléfono conectado, Gateway 5.18 y Live Assistant 1.1.142 (1.1.209 en Huawei).",
-    "fr": "Vocaux transcrits par le téléphone à proximité, sans clés Gemini ou Groq. Il faut Gateway 5.19 avec Telegram direct sur le même compte et Live à jour ; sinon les clés servent comme avant. Si vous écartez l'alerte d'une discussion sans l'ouvrir, elle disparaît aussi du téléphone et la discussion reste non lue (pas de coches bleues). Il faut le téléphone connecté, Gateway 5.18 et Live Assistant 1.1.142 (1.1.209 sur Huawei).",
-    "pt-PT": "Mensagens de voz transcritas pelo telemóvel próximo, sem chaves Gemini ou Groq. Requer o Gateway 5.19 com o Telegram direto na mesma conta e o Live atualizado; caso contrário usam-se as chaves como antes. Se dispensar o aviso de uma conversa sem a abrir, desaparece também do telemóvel e a conversa fica por ler (sem vistos azuis). Requer o telemóvel ligado, o Gateway 5.18 e o Live Assistant 1.1.142 (1.1.209 no Huawei).",
-    "pt-BR": "Áudios transcritos pelo celular próximo, sem chaves Gemini ou Groq. Requer o Gateway 5.19 com o Telegram direto na mesma conta e o Live atualizado; caso contrário as chaves são usadas como antes. Se você dispensar o aviso de uma conversa sem abri-la, ele também some do celular e a conversa continua não lida (sem tiques azuis). Requer o celular conectado, o Gateway 5.18 e o Live Assistant 1.1.142 (1.1.209 no Huawei).",
-    "bg": "Гласовите съобщения се преписват от телефона наблизо, без ключове за Gemini или Groq. Нужни са Gateway 5.19 с директен Telegram в същия акаунт и обновен Live; иначе се използват ключовете както преди. Ако отхвърлите известие за чат, без да го отваряте, то изчезва и от телефона, а чатът остава непрочетен (без сини отметки). Нужни са свързан телефон, Gateway 5.18 и Live Assistant 1.1.142 (1.1.209 на Huawei).",
-    "tr": "Sesli mesajlar yakındaki telefonda, Gemini veya Groq anahtarı olmadan yazıya dökülür. Aynı hesapta doğrudan Telegram ile Gateway 5.19 ve güncel Live gerekir; yoksa eskisi gibi anahtarlar kullanılır. Bir sohbet bildirimini açmadan kapatırsanız telefondan da kaybolur ve sohbet okunmamış kalır (mavi tik yok). Bağlı telefon, Gateway 5.18 ve Live Assistant 1.1.142 gerekir (Huawei'de 1.1.209).",
-    "de": "Sprachnachrichten werden vom Handy in der Nähe transkribiert, ohne Gemini- oder Groq-Schlüssel. Nötig sind Gateway 5.19 mit direktem Telegram im selben Konto und ein aktuelles Live; sonst werden wie bisher die Schlüssel verwendet. Verwirfst du den Hinweis eines Chats, ohne ihn zu öffnen, verschwindet er auch vom Handy und der Chat bleibt ungelesen (keine blauen Haken). Nötig sind das verbundene Handy, Gateway 5.18 und Live Assistant 1.1.142 (1.1.209 auf Huawei).",
-    "ru": "Голосовые расшифровывает телефон рядом, без ключей Gemini или Groq. Нужны Gateway 5.19 с прямым Telegram в том же аккаунте и обновлённый Live; иначе используются ключи, как раньше. Если смахнуть уведомление чата, не открывая его, оно исчезает и с телефона, а чат остаётся непрочитанным (без синих галочек). Нужны подключённый телефон, Gateway 5.18 и Live Assistant 1.1.142 (1.1.209 на Huawei)."
+    "it": "La reazione messa dall'orologio compare subito sotto il messaggio. Le reazioni messe dal telefono o dagli altri si vedono anche con la chat aperta a metà o mentre si scarica un file.",
+    "en": "A reaction sent from the watch appears under the message right away. Reactions added on the phone or by others also show when the chat is open midway or while a file is downloading.",
+    "es": "La reacción puesta desde el reloj aparece enseguida bajo el mensaje. Las puestas desde el teléfono o por los demás se ven también con el chat abierto a mitad o mientras se descarga un archivo.",
+    "fr": "La réaction envoyée depuis la montre apparaît aussitôt sous le message. Celles ajoutées sur le téléphone ou par les autres s'affichent aussi quand la discussion est ouverte au milieu ou pendant un téléchargement.",
+    "pt-PT": "A reação enviada do relógio aparece logo por baixo da mensagem. As feitas no telemóvel ou pelos outros também se veem com a conversa aberta a meio ou durante a transferência de um ficheiro.",
+    "pt-BR": "A reação enviada do relógio aparece na hora abaixo da mensagem. As feitas no celular ou pelos outros também aparecem com a conversa aberta no meio ou enquanto um arquivo é baixado.",
+    "bg": "Реакцията от часовника се показва веднага под съобщението. Реакциите от телефона или от другите се виждат и когато чатът е отворен по средата или докато се изтегля файл.",
+    "tr": "Saatten verilen tepki mesajın altında hemen görünür. Telefondan veya başkalarının verdiği tepkiler, sohbet ortasından açıkken ya da dosya indirilirken de görünür.",
+    "de": "Eine Reaktion von der Uhr erscheint sofort unter der Nachricht. Reaktionen vom Handy oder von anderen sind auch sichtbar, wenn der Chat mittendrin geöffnet ist oder eine Datei geladen wird.",
+    "ru": "Реакция с часов сразу появляется под сообщением. Реакции, поставленные с телефона или другими людьми, видны и когда чат открыт посередине или идёт загрузка файла."
    }
   },
   {
