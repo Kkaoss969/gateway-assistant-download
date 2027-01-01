@@ -127,7 +127,7 @@
    "nome": "NextUp",
    "pkg": "it.gemini.nextup",
    "icona": "nextup.png",
-   "versione": "0.1.0-135",
+   "versione": "0.1.0-136",
    "sistemi": {
     "huawei": "NextUp.apk",
     "wear": "NextUp.apk",
@@ -202,18 +202,18 @@
     "appops set $P LEGACY_STORAGE allow",
     "cmd notification allow_listener $P/$P.AvvisiTelefono"
    ],
-   "codice": 135,
+   "codice": 136,
    "novita": {
-    "it": "Se scarti l'avviso di una chat senza aprirla, sparisce anche dal telefono e la chat resta da leggere (niente spunte blu). Servono il telefono collegato, Gateway 5.18 e Live Assistant 1.1.142 (su Huawei 1.1.209). Foto e vocali trascritti più veloci negli avvisi e sul quadrante: col telefono vicino li prepara Gateway. Lontano dal telefono come prima.",
-    "en": "If you dismiss a chat alert without opening it, it also disappears from the phone and the chat stays unread (no blue ticks). It needs the phone connected, Gateway 5.18 and Live Assistant 1.1.142 (1.1.209 on Huawei). Faster photos and voice transcriptions in alerts and on the watch face: with the phone nearby, Gateway prepares them. Away from the phone, as before.",
-    "es": "Si descartas el aviso de un chat sin abrirlo, desaparece también del teléfono y el chat queda sin leer (sin tics azules). Requiere el teléfono conectado, Gateway 5.18 y Live Assistant 1.1.142 (1.1.209 en Huawei). Fotos y audios transcritos más rápidos en los avisos y en la esfera: con el teléfono cerca los prepara Gateway. Lejos del teléfono, como antes.",
-    "fr": "Si vous écartez l'alerte d'une discussion sans l'ouvrir, elle disparaît aussi du téléphone et la discussion reste non lue (pas de coches bleues). Il faut le téléphone connecté, Gateway 5.18 et Live Assistant 1.1.142 (1.1.209 sur Huawei). Photos et vocaux transcrits plus rapides dans les alertes et sur le cadran : avec le téléphone à proximité, Gateway les prépare. Loin du téléphone, comme avant.",
-    "pt-PT": "Se dispensar o aviso de uma conversa sem a abrir, desaparece também do telemóvel e a conversa fica por ler (sem vistos azuis). Requer o telemóvel ligado, o Gateway 5.18 e o Live Assistant 1.1.142 (1.1.209 no Huawei). Fotos e mensagens de voz transcritas mais rápidas nos avisos e no mostrador: com o telemóvel por perto, o Gateway prepara-as. Longe do telemóvel, como antes.",
-    "pt-BR": "Se você dispensar o aviso de uma conversa sem abri-la, ele também some do celular e a conversa continua não lida (sem tiques azuis). Requer o celular conectado, o Gateway 5.18 e o Live Assistant 1.1.142 (1.1.209 no Huawei). Fotos e áudios transcritos mais rápidos nos avisos e no mostrador: com o celular por perto, o Gateway os prepara. Longe do celular, como antes.",
-    "bg": "Ако отхвърлите известие за чат, без да го отваряте, то изчезва и от телефона, а чатът остава непрочетен (без сини отметки). Нужни са свързан телефон, Gateway 5.18 и Live Assistant 1.1.142 (1.1.209 на Huawei). По-бързи снимки и преписани гласови съобщения в известията и на циферблата: когато телефонът е наблизо, ги подготвя Gateway. Далеч от телефона е както преди.",
-    "tr": "Bir sohbet bildirimini açmadan kapatırsanız telefondan da kaybolur ve sohbet okunmamış kalır (mavi tik yok). Bağlı telefon, Gateway 5.18 ve Live Assistant 1.1.142 gerekir (Huawei'de 1.1.209). Bildirimlerde ve kadranda fotoğraflar ve ses dökümleri daha hızlı: telefon yakındayken Gateway hazırlar. Telefondan uzakta eskisi gibi.",
-    "de": "Verwirfst du den Hinweis eines Chats, ohne ihn zu öffnen, verschwindet er auch vom Handy und der Chat bleibt ungelesen (keine blauen Haken). Nötig sind das verbundene Handy, Gateway 5.18 und Live Assistant 1.1.142 (1.1.209 auf Huawei). Fotos und transkribierte Sprachnachrichten schneller in Hinweisen und auf dem Zifferblatt: ist das Handy in der Nähe, bereitet Gateway sie vor. Ohne Handy wie bisher.",
-    "ru": "Если смахнуть уведомление чата, не открывая его, оно исчезает и с телефона, а чат остаётся непрочитанным (без синих галочек). Нужны подключённый телефон, Gateway 5.18 и Live Assistant 1.1.142 (1.1.209 на Huawei). Фото и расшифровка голосовых быстрее в уведомлениях и на циферблате: когда телефон рядом, их готовит Gateway. Вдали от телефона — как раньше."
+    "it": "Le reazioni messe dall'orologio ora partono anche attraverso Gateway, e sotto i messaggi si vedono quelle messe dal telefono e dagli altri. Serve Gateway 5.22 sul telefono. Le reazioni di prima dell'aggiornamento non compaiono.",
+    "en": "Reactions sent from the watch now work through Gateway too, and messages show the ones added on the phone and by others. Requires Gateway 5.22 on the phone. Reactions from before the update don't appear.",
+    "es": "Las reacciones puestas desde el reloj ahora también se envían a través de Gateway, y bajo los mensajes se ven las puestas desde el teléfono y por los demás. Requiere Gateway 5.22 en el teléfono. Las reacciones anteriores a la actualización no aparecen.",
+    "fr": "Les réactions envoyées depuis la montre passent désormais aussi par Gateway, et les messages affichent celles ajoutées sur le téléphone et par les autres. Nécessite Gateway 5.22 sur le téléphone. Les réactions antérieures à la mise à jour n'apparaissent pas.",
+    "pt-PT": "As reações enviadas do relógio agora também passam pelo Gateway, e por baixo das mensagens veem-se as feitas no telemóvel e pelos outros. Requer o Gateway 5.22 no telemóvel. As reações anteriores à atualização não aparecem.",
+    "pt-BR": "As reações enviadas do relógio agora também passam pelo Gateway, e abaixo das mensagens aparecem as feitas no celular e pelos outros. Requer o Gateway 5.22 no celular. As reações anteriores à atualização não aparecem.",
+    "bg": "Реакциите от часовника вече се изпращат и през Gateway, а под съобщенията се виждат и сложените от телефона и от другите. Нужен е Gateway 5.22 на телефона. Реакциите отпреди обновяването не се показват.",
+    "tr": "Saatten verilen tepkiler artık Gateway üzerinden de gönderiliyor; mesajların altında telefondan ve başkalarının verdiği tepkiler de görünüyor. Telefonda Gateway 5.22 gerekir. Güncellemeden önceki tepkiler görünmez.",
+    "de": "Reaktionen von der Uhr werden jetzt auch über Gateway gesendet, und unter den Nachrichten erscheinen die vom Handy und von anderen. Benötigt Gateway 5.22 auf dem Handy. Reaktionen von vor dem Update werden nicht angezeigt.",
+    "ru": "Реакции с часов теперь отправляются и через Gateway, а под сообщениями видны поставленные с телефона и другими людьми. Нужен Gateway 5.22 на телефоне. Реакции, поставленные до обновления, не показываются."
    }
   },
   {
@@ -1143,6 +1143,44 @@
     "am set-standby-bucket $P active"
    ],
    "codice": 1200045
+  },
+  {
+   "id": "gateway",
+   "nome": "Gateway Assistant (prova)",
+   "pkg": "it.gemini.ponte",
+   "icona": "gateway.png",
+   "versione": "5.22",
+   "sistemi": {
+    "telefono": {
+     "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayAssistant.apk",
+     "versione": "5.22",
+     "codice": 434
+    }
+   },
+   "desc": {
+    "it": "Versione di prova di Gateway: si installa sopra quella che hai, senza perdere impostazioni e collegamenti.",
+    "en": "Test version of Gateway: it installs over the one you have, keeping your settings and links.",
+    "es": "Versión de prueba de Gateway: se instala sobre la que tienes, sin perder ajustes ni conexiones.",
+    "fr": "Version de test de Gateway : elle s'installe par-dessus la vôtre, sans perdre réglages ni liaisons.",
+    "pt-PT": "Versão de teste do Gateway: instala-se por cima da que tem, sem perder definições nem ligações.",
+    "pt-BR": "Versão de teste do Gateway: é instalada sobre a que você tem, sem perder configurações nem conexões.",
+    "bg": "Тестова версия на Gateway: инсталира се върху текущата, без да губите настройки и връзки.",
+    "tr": "Gateway'in test sürümü: mevcut sürümün üzerine kurulur, ayarlar ve bağlantılar kaybolmaz.",
+    "de": "Testversion von Gateway: Sie wird über die vorhandene installiert, Einstellungen und Verbindungen bleiben erhalten.",
+    "ru": "Тестовая версия Gateway: устанавливается поверх текущей, настройки и подключения сохраняются."
+   },
+   "novita": {
+    "it": "WhatsApp: Gateway registra le reazioni messe dal telefono e dagli altri e manda quelle messe da NextUp sull'orologio (NextUp 0.1.0-136 per Huawei e Wear OS).",
+    "en": "WhatsApp: Gateway records reactions added on the phone and by others, and sends those from NextUp on the watch (NextUp 0.1.0-136 for Huawei and Wear OS).",
+    "es": "WhatsApp: Gateway registra las reacciones puestas desde el teléfono y por los demás, y envía las de NextUp en el reloj (NextUp 0.1.0-136 para Huawei y Wear OS).",
+    "fr": "WhatsApp : Gateway enregistre les réactions ajoutées sur le téléphone et par les autres, et envoie celles de NextUp sur la montre (NextUp 0.1.0-136 pour Huawei et Wear OS).",
+    "pt-PT": "WhatsApp: o Gateway regista as reações feitas no telemóvel e pelos outros, e envia as do NextUp no relógio (NextUp 0.1.0-136 para Huawei e Wear OS).",
+    "pt-BR": "WhatsApp: o Gateway registra as reações feitas no celular e pelos outros, e envia as do NextUp no relógio (NextUp 0.1.0-136 para Huawei e Wear OS).",
+    "bg": "WhatsApp: Gateway записва реакциите от телефона и от другите и изпраща тези от NextUp на часовника (NextUp 0.1.0-136 за Huawei и Wear OS).",
+    "tr": "WhatsApp: Gateway telefondan ve başkalarının verdiği tepkileri kaydeder, saatteki NextUp'tan verilenleri gönderir (Huawei ve Wear OS için NextUp 0.1.0-136).",
+    "de": "WhatsApp: Gateway erfasst Reaktionen vom Handy und von anderen und sendet die von NextUp auf der Uhr (NextUp 0.1.0-136 für Huawei und Wear OS).",
+    "ru": "WhatsApp: Gateway запоминает реакции, поставленные с телефона и другими людьми, и отправляет поставленные в NextUp на часах (NextUp 0.1.0-136 для Huawei и Wear OS)."
+   }
   },
   {
    "id": "wristmirror",
