@@ -13,7 +13,7 @@
     "wear": {
      "file": "LiveAssistantWear.apk",
      "pkg": "it.gemini.ponte",
-     "versione": "1.1.147 · 692",
+     "versione": "1.1.147 · 693",
      "desc": {
       "it": "L'assistente vocale sull'orologio Wear OS: domande con Gemini, casa, messaggi, sveglie del telefono e avvisi. Gateway dà permessi, accessibilità e chiavi.",
       "en": "The voice assistant on the Wear OS watch: questions with Gemini, home, messages, phone alarms and alerts. Gateway sets permissions, accessibility and keys.",
@@ -27,16 +27,16 @@
       "ru": "Голосовой ассистент на часах Wear OS: вопросы к Gemini, умный дом, сообщения, будильники телефона и оповещения. Gateway настраивает разрешения, специальные возможности и ключи."
      },
      "novita": {
-      "it": "Messaggi sui quadranti: quelli della stessa persona sono separati, con «+N» se non ci stanno tutti. Su Pannello, in alto a destra c'è il numero dei messaggi da leggere: tocca il biglietto per scorrerli. Al posto dell'iniziale c'è l'icona dell'app; se c'è la foto, l'icona è piccola nell'angolo.",
-      "en": "Messages on the watch faces: those from the same person are now separate, with “+N” when they don't all fit. On Panel, the number of unread messages is at the top right: tap the note to swipe through them. The app icon replaces the initial letter; if there is a photo, the icon is small in the corner.",
-      "es": "Mensajes en las esferas: los de la misma persona aparecen separados, con «+N» si no caben todos. En Panel, arriba a la derecha está el número de mensajes sin leer: toca la nota para pasarlos. En lugar de la inicial aparece el icono de la app; si hay foto, el icono va pequeño en la esquina.",
-      "fr": "Messages sur les cadrans : ceux d'une même personne sont séparés, avec « +N » s'ils ne tiennent pas tous. Sur Panneau, le nombre de messages non lus est en haut à droite : touchez le mot pour les faire défiler. L'icône de l'app remplace l'initiale ; s'il y a une photo, l'icône est en petit dans le coin.",
-      "pt-PT": "Mensagens nos mostradores: as da mesma pessoa aparecem separadas, com «+N» se não couberem todas. No Painel, o número de mensagens por ler está em cima à direita: toque no bilhete para as percorrer. Em vez da inicial aparece o ícone da app; se houver foto, o ícone fica pequeno no canto.",
-      "pt-BR": "Mensagens nos mostradores: as da mesma pessoa aparecem separadas, com “+N” se não couberem todas. No Painel, o número de mensagens não lidas fica no alto à direita: toque no bilhete para passar por elas. No lugar da inicial aparece o ícone do app; se houver foto, o ícone fica pequeno no canto.",
-      "bg": "Съобщения на циферблатите: тези от един и същ човек вече са отделни, с „+N“, ако не се побират всички. На „Панел“ броят на непрочетените съобщения е горе вдясно: докоснете бележката, за да ги прелистите. Вместо първата буква се показва иконата на приложението; ако има снимка, иконата е малка в ъгъла.",
-      "tr": "Kadranlardaki mesajlar: aynı kişiden gelenler artık ayrı, hepsi sığmazsa “+N” görünür. Panel kadranında okunmamış mesaj sayısı sağ üsttedir: mesajlar arasında gezinmek için nota dokunun. Baş harf yerine uygulama simgesi görünür; fotoğraf varsa simge köşede küçük olarak yer alır.",
-      "de": "Nachrichten auf den Zifferblättern: Die Nachrichten derselben Person stehen jetzt getrennt, mit „+N“, wenn nicht alle passen. Bei Panel steht oben rechts die Zahl der ungelesenen Nachrichten: Zettel antippen, um sie durchzublättern. Statt des Anfangsbuchstabens erscheint das App-Symbol; mit Foto ist es klein in der Ecke.",
-      "ru": "Сообщения на циферблатах: сообщения от одного человека теперь показаны отдельно, с «+N», если все не помещаются. На «Панели» справа вверху — число непрочитанных: коснитесь записки, чтобы их пролистать. Вместо первой буквы — значок приложения; если есть фото, значок маленький в углу."
+      "it": "Batteria dell'orologio: le complicazioni di Live si ricontrollano ogni 30 minuti invece di 5. La batteria del telefono e i messaggi continuano ad aggiornarsi appena cambiano.",
+      "en": "Watch battery: Live's complications are rechecked every 30 minutes instead of 5. The phone battery and messages still update as soon as they change.",
+      "es": "Batería del reloj: las complicaciones de Live se revisan cada 30 minutos en lugar de 5. La batería del teléfono y los mensajes siguen actualizándose en cuanto cambian.",
+      "fr": "Batterie de la montre : les complications de Live sont revérifiées toutes les 30 minutes au lieu de 5. La batterie du téléphone et les messages se mettent toujours à jour dès qu'ils changent.",
+      "pt-PT": "Bateria do relógio: as complicações do Live são verificadas a cada 30 minutos em vez de 5. A bateria do telemóvel e as mensagens continuam a atualizar-se assim que mudam.",
+      "pt-BR": "Bateria do relógio: as complicações do Live são verificadas a cada 30 minutos em vez de 5. A bateria do celular e as mensagens continuam atualizando assim que mudam.",
+      "bg": "Батерия на часовника: усложненията на Live се проверяват на всеки 30 минути вместо на 5. Батерията на телефона и съобщенията пак се обновяват веднага щом се променят.",
+      "tr": "Saat pili: Live komplikasyonları 5 yerine 30 dakikada bir yeniden denetlenir. Telefonun pili ve mesajlar değiştikleri anda güncellenmeye devam eder.",
+      "de": "Akku der Uhr: Die Komplikationen von Live werden alle 30 statt alle 5 Minuten erneut geprüft. Telefonakku und Nachrichten aktualisieren sich weiterhin, sobald sie sich ändern.",
+      "ru": "Батарея часов: расширения Live перепроверяются каждые 30 минут вместо 5. Заряд телефона и сообщения по-прежнему обновляются сразу при изменении."
      }
     },
     "amazfit": {
