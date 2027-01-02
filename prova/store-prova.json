@@ -1225,12 +1225,11 @@
    "nome": "NextBand · Gateway Band",
    "pkg": "it.gemini.band",
    "icona": "nextband.png",
-   "versione": "0.1.4",
+   "versione": "0.1.5",
    "sistemi": {
     "xiaomi": {
      "file": "https://kkaoss969.github.io/gateway-assistant-download/prova/GatewayBand.apk",
-     "versione": "0.1.4",
-     "codice": 104
+     "versione": "0.1.5"
     }
    },
    "desc": {
@@ -1270,16 +1269,16 @@
     "ru": "Последние чаты WhatsApp и Telegram вместе, разными цветами\nПолные чаты WhatsApp и Telegram, с папками Telegram\nСообщения с миниатюрами фото\nБыстрые ответы (долгое нажатие)\nКлавиатура T9 с крупными кнопками\nУмные ответы от Gemini\nВопросы: планы, будильник, сохранённые вопросы\nГолосовые в виде текста или на телефоне\nДом: быстрые команды и устройства Google Home\nУстановка и обновление NextBand с телефона"
    },
    "novita": {
-    "it": "La band segue il Non disturbare del telefono: quando è attivo, i messaggi non la fanno vibrare né accendere. L'ultimo avviso lo trovi aprendo NextBand; la sveglia suona lo stesso. Si può spegnere in «Avvisi sulla band». «Quadranti pronti» si apre subito, anche senza internet. NextBand sulla band non cambia.",
-    "en": "The band follows the phone's Do not disturb: while it is on, messages don't make the band vibrate or light up. You'll find the latest alert when you open NextBand; the alarm still goes off. You can turn this off in \"Alerts on the band\". \"Ready-made watch faces\" opens right away, even offline. NextBand on the band doesn't change.",
-    "es": "La pulsera sigue el No molestar del teléfono: mientras está activo, los mensajes no la hacen vibrar ni encenderse. El último aviso lo encuentras al abrir NextBand; la alarma suena igualmente. Se puede desactivar en «Avisos en la pulsera». «Esferas listas» se abre al instante, también sin internet. NextBand en la pulsera no cambia.",
-    "fr": "Le bracelet suit le mode Ne pas déranger du téléphone : quand il est actif, les messages ne le font ni vibrer ni s'allumer. Tu retrouves la dernière alerte en ouvrant NextBand ; le réveil sonne quand même. Tu peux le désactiver dans « Alertes sur le bracelet ». « Cadrans prêts » s'ouvre tout de suite, même sans internet. NextBand sur le bracelet ne change pas.",
-    "pt-PT": "A pulseira segue o Não incomodar do telemóvel: quando está ativo, as mensagens não a fazem vibrar nem acender. O último aviso aparece ao abrir o NextBand; o alarme toca na mesma. Podes desligar em «Avisos na pulseira». «Mostradores prontos» abre logo, mesmo sem internet. O NextBand na pulseira não muda.",
-    "pt-BR": "A pulseira segue o Não perturbe do celular: quando está ativo, as mensagens não fazem a pulseira vibrar nem acender. O último aviso aparece ao abrir o NextBand; o alarme toca mesmo assim. Você pode desligar em \"Avisos na pulseira\". \"Mostradores prontos\" abre na hora, mesmo sem internet. O NextBand na pulseira não muda.",
-    "bg": "Гривната следва режима „Не безпокойте“ на телефона: докато е включен, съобщенията не я карат да вибрира или да светва. Последното известие е в NextBand, когато го отвориш; будилникът звъни както обикновено. Може да се изключи в „Известия на гривната“. „Готови циферблати“ се отваря веднага, дори без интернет. NextBand на гривната не се променя.",
-    "tr": "Bileklik telefonun Rahatsız etmeyin modunu izler: mod açıkken mesajlar bilekliği titretmez ve ekranını açmaz. Son uyarıyı NextBand'i açınca görürsünüz; alarm yine çalar. \"Bileklikte uyarılar\" bölümünden kapatabilirsiniz. \"Hazır kadranlar\" internet olmadan da hemen açılır. Bileklikteki NextBand değişmez.",
-    "de": "Das Band folgt dem „Nicht stören“ des Handys: Solange es an ist, lassen Nachrichten das Band weder vibrieren noch aufleuchten. Den letzten Hinweis findest du beim Öffnen von NextBand; der Wecker klingelt trotzdem. Abschalten kannst du das unter „Hinweise auf dem Band“. „Fertige Zifferblätter“ öffnet sich sofort, auch ohne Internet. NextBand auf dem Band bleibt gleich.",
-    "ru": "Браслет учитывает режим «Не беспокоить» телефона: пока он включён, от сообщений браслет не вибрирует и не загорается. Последнее оповещение видно при открытии NextBand; будильник срабатывает как обычно. Это можно отключить в «Оповещениях на браслете». «Готовые циферблаты» открываются сразу, даже без интернета. NextBand на браслете не меняется."
+    "it": "Mi Fitness non disturba più le installazioni: Gateway Band ti accompagna a toglierle per un momento il permesso «Dispositivi nelle vicinanze», parte da sola quando torni e alla fine ti ricorda di rimetterlo (serve Android 12 o più recente). In «Quadranti pronti» vedi quali sono già installati sulla band e quali hanno una versione nuova. NextBand sulla band non cambia.",
+    "en": "Mi Fitness no longer gets in the way of installations: Gateway Band walks you through removing its \"Nearby devices\" permission for a moment, starts by itself when you come back and reminds you to restore it at the end (Android 12 or later). \"Ready-made watch faces\" now shows which ones are already on the band and which have a new version. NextBand on the band doesn't change.",
+    "es": "Mi Fitness ya no molesta en las instalaciones: Gateway Band te guía para quitarle un momento el permiso «Dispositivos cercanos», empieza sola cuando vuelves y al final te recuerda que se lo devuelvas (Android 12 o posterior). En las esferas listas ves cuáles ya están en la pulsera y cuáles tienen una versión nueva. NextBand en la pulsera no cambia.",
+    "fr": "Mi Fitness ne gêne plus les installations : Gateway Band t'aide à lui retirer un moment l'autorisation « Appareils à proximité », démarre toute seule à ton retour et te rappelle à la fin de la remettre (Android 12 ou plus récent). Dans les cadrans prêts, tu vois lesquels sont déjà sur le bracelet et lesquels ont une nouvelle version. NextBand sur le bracelet ne change pas.",
+    "pt-PT": "O Mi Fitness já não atrapalha as instalações: o Gateway Band ajuda-te a retirar-lhe por um momento a permissão «Dispositivos próximos», começa sozinho quando voltas e no fim lembra-te de a voltar a dar (Android 12 ou posterior). Nos mostradores prontos vês quais já estão na pulseira e quais têm uma versão nova. O NextBand na pulseira não muda.",
+    "pt-BR": "O Mi Fitness não atrapalha mais as instalações: o Gateway Band ajuda você a tirar por um momento a permissão \"Dispositivos por perto\", começa sozinho quando você volta e no fim lembra você de devolvê-la (Android 12 ou mais recente). Nos mostradores prontos você vê quais já estão na pulseira e quais têm uma versão nova. O NextBand na pulseira não muda.",
+    "bg": "Mi Fitness вече не пречи на инсталирането: Gateway Band те превежда как да махнеш за малко разрешението „Устройства в близост“, започва само, когато се върнеш, и накрая ти напомня да го върнеш (Android 12 или по-нов). В готовите циферблати виждаш кои вече са на гривната и кои имат нова версия. NextBand на гривната не се променя.",
+    "tr": "Mi Fitness artık yüklemeleri engellemiyor: Gateway Band, “Yakındaki cihazlar” iznini kısa süreliğine kaldırmanızda yol gösterir, döndüğünüzde kendiliğinden başlar ve sonunda izni geri vermenizi hatırlatır (Android 12 veya üstü). Hazır kadranlarda hangilerinin bileklikte olduğunu ve hangilerinin yeni sürümü bulunduğunu görürsünüz. Bileklikteki NextBand değişmez.",
+    "de": "Mi Fitness stört Installationen nicht mehr: Gateway Band zeigt dir, wie du ihm kurz die Berechtigung „Geräte in der Nähe“ entziehst, startet von selbst, wenn du zurückkommst, und erinnert dich am Ende, sie wieder zu erteilen (ab Android 12). Bei den fertigen Zifferblättern siehst du, welche schon auf dem Band sind und welche eine neue Version haben. NextBand auf dem Band bleibt gleich.",
+    "ru": "Mi Fitness больше не мешает установке: Gateway Band подскажет, как ненадолго забрать у неё разрешение «Устройства поблизости», начнёт сам, когда вы вернётесь, и в конце напомнит вернуть его (Android 12 или новее). В готовых циферблатах видно, какие уже есть на браслете, а у каких вышла новая версия. NextBand на браслете не меняется."
    }
   }
  ]
